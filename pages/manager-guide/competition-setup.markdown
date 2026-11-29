@@ -99,6 +99,7 @@ A join is refused when:
 - the same couple, or the same dancer, is registered in both classes. The message names them; withdraw one of the entries first.
 - a class is part of a group or a Jack & Jill, or is linked to a WDSF competition, or the competition follows WSDC rules.
 - the class is already joined into another class. Join with the joined class instead. A joined class can take more classes.
+- judges have given marks in the first class's rounds. Join classes before their first round is judged: a judged class's heats hold only its own participants, and the join could not be undone.
 
 To undo a join, open the joined class and press **Separate classes**. Each participant goes back to their own class, also those added after the join, and the rounds go back to the first class. It is refused while participants are in the rounds: take them out first.
 
