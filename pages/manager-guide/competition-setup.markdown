@@ -91,7 +91,7 @@ What the join does:
 - **A new class dances.** The two classes become one class, named after both, such as `STPCS/STPCGS`. It has every participant of both, and the rounds the first class had. Rounds, heats, judging, results and diplomas belong to it. The classes you joined are no longer listed under **Classes** or in the results; a link to one of them opens the joined class.
 - **The classes you joined stay.** They keep their names and their registrations, and registration still shows them. Someone who registers in one of them after the join is put straight into the joined class.
 - **Each participant counts in their own class.** Promotion points, rankings and the age group go to the class they registered in. The placement and the number of starters are those of the whole joined class, so a participant from another age group is placed with everyone but keeps their own age group's points and ranking. A join never moves anyone up on its own.
-- **A participant you add by hand** to a joined class needs an **Original class**: pick the class they belong to. Only the classes joined into it are offered.
+- **A participant you add by hand** to a joined class needs an **Original class**: pick the class they belong to. Only the classes joined into it are offered. Once a participant has results in a round, their **Original class** can no longer be changed.
 - **The joined class takes over** what belongs to its classes: a sponsor of one of them shows on the joined class, the diplomas use the joined class's template or else the first class's, and a judge who must avoid one of the classes is kept out of its rounds.
 
 A join is refused when:
@@ -99,6 +99,7 @@ A join is refused when:
 - the same couple, or the same dancer, is registered in both classes. The message names them; withdraw one of the entries first.
 - a class is part of a group or a Jack & Jill, or is linked to a WDSF competition, or the competition follows WSDC rules.
 - the class is already joined into another class. Join with the joined class instead. A joined class can take more classes.
+- judges have given marks in the first class's rounds. Join classes before their first round is judged: a judged class's heats hold only its own participants, and the join could not be undone.
 
 To undo a join, open the joined class and press **Separate classes**. Each participant goes back to their own class, also those added after the join, and the rounds go back to the first class. It is refused while participants are in the rounds: take them out first.
 

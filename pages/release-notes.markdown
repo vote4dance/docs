@@ -13,6 +13,8 @@ child_nav_order: reversed
  🛠️ **Improvements**
 * Club: The **Federation** screen now says what waiting for the federation's approval means: the club is not listed among the federation's organizations yet, and its members do not count as its members when they register or apply for a license. The tag reads **Waiting for approval** instead of **Pending**. A draft club gets a notice too, since dancers cannot find it until its **State** is **Active** (see [Joining a federation](/school-club/joining-a-federation/#what-the-flow-actually-is))
 * Scrutineer (Beta): After you confirm a round, **Confirm** stays busy until the round page shows the round as confirmed. Before, the button could be pressed again for a few seconds while the page caught up, and the second press showed "The round cannot change to that status from where it is now" even though the round was already confirmed (see [The round page](/manager-guide/live-operations/#the-round-page))
+* Manager: A class can no longer be joined with another once judges have given marks in its rounds. Joining after the class was judged couldn't be undone, and its participants' promotion points would change afterwards as the field grew. Join classes before their first round is judged. See [Join classes with few entries](/manager-guide/competition-setup/#join-classes-with-few-entries).
+* Manager: In a joined class, a participant's **Original class** can no longer be changed once they have results in a round. Before, the change moved their points and ranking to the other class only when the competition closed, and their registration no longer matched.
 
 ## 2026-11-27
  ⭐ **New**
