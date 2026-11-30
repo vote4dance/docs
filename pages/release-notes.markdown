@@ -9,8 +9,9 @@ child_nav_order: reversed
 ---
 
 # Release notes
-## 2026-11-29
+## 2026-11-30
  🛠️ **Improvements**
+* Scrutineer (Beta): After you confirm a round, **Confirm** stays busy until the round page shows the round as confirmed. Before, the button could be pressed again for a few seconds while the page caught up, and the second press showed "The round cannot change to that status from where it is now" even though the round was already confirmed (see [The round page](/manager-guide/live-operations/#the-round-page))
 * Manager: A class can no longer be joined with another once judges have given marks in its rounds. Joining after the class was judged couldn't be undone, and its participants' promotion points would change afterwards as the field grew. Join classes before their first round is judged. See [Join classes with few entries](/manager-guide/competition-setup/#join-classes-with-few-entries).
 * Manager: In a joined class, a participant's **Original class** can no longer be changed once they have results in a round. Before, the change moved their points and ranking to the other class only when the competition closed, and their registration no longer matched.
 
