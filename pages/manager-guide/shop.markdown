@@ -71,6 +71,17 @@ A product that has been sold is never deleted — it is archived, so the tickets
 
 **Open public tickets page** in the toolbar opens what buyers see: the event's page with **/tickets** at the end, such as vote4dance.com/public/event/snow-ball-2026/tickets once the event is published. Send that link out; it is the same page the event's **Tickets** tab shows.
 
+### When nothing is on sale
+
+The **Tickets** tab only shows in the event's tabs while something is on sale. A link you have sent out keeps working outside the sales window, so a buyer who opens it is not left wondering whether the link is broken:
+
+- **After the last sale has ended**, the page says **Sales have closed**, the date orders closed, and that questions go to you as the organizer. This is what someone sees who opens your "order now" link after the meal pre-order deadline.
+- **Before the first sale opens**, it says **Sales haven't opened yet** and the date orders open.
+
+Both have a **Back to the event** button. If the event has never had anything on sale, the link goes to the event's overview.
+
+![The Tickets tab after the sales window: Sales have closed, the date orders closed, who to contact, and Back to the event](/assets/images/shop/tickets-sales-closed.png)
+
 ## Orders
 
 ![The Orders tab: three orders with the buyer, the items, the total and the status; two are Paid, one of them sold at the desk, and one is Awaiting payment](/assets/images/shop/orders-tab.png)
