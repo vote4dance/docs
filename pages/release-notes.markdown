@@ -9,6 +9,10 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-11-30
+ 🛠️ **Improvements**
+* Scrutineer (Beta): After you confirm a round, **Confirm** stays busy until the round page shows the round as confirmed. Before, the button could be pressed again for a few seconds while the page caught up, and the second press showed "The round cannot change to that status from where it is now" even though the round was already confirmed (see [The round page](/manager-guide/live-operations/#the-round-page))
+
 ## 2026-11-27
  ⭐ **New**
 * Manager: Joining two classes with few entries now makes a new joined class where everyone dances, and the classes you joined keep their names and registrations. Each participant counts in their own class: promotion points, rankings and the age group go there, placed against the whole joined class, as the federations' rules ask. Before, the first class was renamed and its participants' points had to be put right by hand. Late registrations go straight into the joined class, a participant added by hand picks their **Original class**, and **Separate classes** gives every participant back to their own class (see [Join classes with few entries](/manager-guide/competition-setup/#join-classes-with-few-entries))
