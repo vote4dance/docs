@@ -193,7 +193,7 @@ The import takes **every Approved entry in the competition**, whatever filter yo
 2. The **Import registrations** window opens. A line at the top says how many approved entries matched.
 3. Read the groups. Click a group to see what is in it:
    - **Added Participants**: new participants.
-   - **Changed Participants**: participants whose entry changed.
+   - **Changed Participants**: participants whose entry changed. Click a participant to see each change with its old and new value, for example "Year of birth (Lisa Shegai): empty -> 2012".
    - **Removed Participants**: participants that no longer have an approved entry.
    - **Warning Participants**: participants the import has a remark about.
    - **Added Class**: classes the import would create.
