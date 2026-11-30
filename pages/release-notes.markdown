@@ -12,6 +12,7 @@ child_nav_order: reversed
 ## 2026-11-29
  🛠️ **Improvements**
 * Manager: A class can no longer be joined with another once judges have given marks in its rounds. Joining after the class was judged couldn't be undone, and its participants' promotion points would change afterwards as the field grew. Join classes before their first round is judged. See [Join classes with few entries](/manager-guide/competition-setup/#join-classes-with-few-entries).
+* Manager: In a joined class, a participant's **Original class** can no longer be changed once they have results in a round. Before, the change moved their points and ranking to the other class only when the competition closed, and their registration no longer matched.
 
 ## 2026-11-27
  ⭐ **New**
