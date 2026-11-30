@@ -25,8 +25,17 @@ federation wants are arranged with the federation, outside Vote4Dance.
 1. Open `Organization → Administration → Federation`. Applying needs the club's
    **Administrator** role.
 2. Pick your federation in the selector below the list and press **Apply**.
-3. The federation shows as **Pending** until someone at the federation approves it, then as
-   **Approved**.
+3. The federation shows as **Waiting for approval** until someone at the federation approves
+   it, then as **Approved**. While you wait, a notice at the top of the screen says what is on
+   hold: your club is not listed among the federation's organizations, and your members do not
+   count as its members when they register or apply for a license.
+
+![The Federation screen while the federation has not approved the club yet, with the draft notice above it](/assets/images/club-admin/federation-waiting-for-approval.png)
+
+**Dancers cannot find a draft club.** A new club starts as a draft. While it is one, the screen
+also says "Your organization is a draft", and dancers cannot find the club in the list of
+organizations or on the federation's page. When the club is ready, an **Administrator** of the club
+opens its home page, chooses **Edit organization** and sets **State** to **Active**.
 
 **A club belongs to one federation at a time.** Applying to a second is refused with "The
 organization already belongs to a federation". Detach from the first if the club is really
@@ -67,7 +76,7 @@ See [Licenses for your members](/school-club/getting-a-license/).
 
 ## Common blockers and fixes
 
-### "We have been Pending for a long time"
+### "We have been Waiting for approval for a long time"
 
 There is nothing to upload and no application number. The federation has not approved the club
 yet. Contact them directly. Until they do, no license naming your club can be issued, so do not
@@ -78,6 +87,14 @@ wait long.
 Almost always because the club may not issue licenses yet: approval and **Allow license issuing**
 are separate. Ask the federation to switch it on. If that is not it, ask the federation whether
 the license item allows a club at all. Some items are for dancers to apply for themselves.
+
+### "Our dancers cannot find the club to join it"
+
+The club is probably still a draft: the **Federation** screen then says "Your organization is a
+draft". An **Administrator** of the club opens its home page, chooses **Edit organization** and
+sets **State** to **Active**. Until then, dancers can only join with a direct link to the club.
+Dancers also find clubs through the federation's page, which lists only clubs the federation has
+approved.
 
 ### "A member cannot be selected when we apply for them"
 
