@@ -237,6 +237,7 @@ Season points have their own rules: see [Who can see your points](/dancer/season
 | **That code has expired. Send a new one.** | A code works for ten minutes. Send a new one. |
 | **Too many wrong codes. Send a new one.** | Send a new one and type it carefully. |
 | **This address already has an account. Use My child already has an account instead.** | Your child already has an account. [Bring it in](#my-child-already-has-an-account) instead of creating a second one. |
+| **Yahoo and AOL can't receive your address with a name added. Use your child's own address, or a second one you read.** | Your own address is at Yahoo or AOL, which do not deliver an address with a name added. Type another address for your child. |
 | **Adults manage their own accounts.** | Family is for children under 18. |
 | **You're signed in as a child's account. Create your own first.** | You are signed in to an account whose birth date makes it under 18. [Create an account](/dancer/account-creation/) of your own. |
 | **Wrong email or password. Use the code instead.** | Use the code at the top of the dialog. |
