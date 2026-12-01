@@ -11,6 +11,7 @@ child_nav_order: reversed
 # Release notes
 ## 2026-12-01
  🛠️ **Improvements**
+* Family: **My family's IDs** now shows your own Vote4Dance ID first, before your children's, on the web and in the app, so the whole family can be checked in from one screen (see [Show your children's IDs at the entrance](/dancer/family/#show-your-childrens-ids-at-the-entrance))
 * Signing in: The e-mail with your sign-in code now shows the code alone in a box under **Your code is:**, so it is easy to read and copy. The code is still first in the subject, so the notification shows it. The codes for adding or linking a child and for moving a child's account to a new address look the same (see [Sign in with a code](/signing-in/#sign-in-with-a-code))
 
 ## 2026-11-30
