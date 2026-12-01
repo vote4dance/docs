@@ -31,7 +31,7 @@ Use this the first time, on a new device, or whenever you have no passkey.
 
    ![The sign-in screen on a phone](/assets/images/sign-in/sign-in-email-phone.png)
 
-3. Open your e-mail. Vote4Dance has sent you a 6-digit code. It works for 10 minutes. On a phone, Mail often offers the code above the keyboard, so you only tap it. In the e-mail, the code stands alone in a grey box under **Your code is:**.
+3. Open your e-mail. Vote4Dance has sent you a 6-digit code. It works for 10 minutes. On a phone, Mail often offers the code above the keyboard, so you only tap it. The code is also in the subject line of the e-mail, so you can read it in the notification without opening the e-mail. In the e-mail itself, it stands alone in a grey box under **Your code is:**.
 4. Type the code and press **Continue**.
 
    ![The screen where you type the 6-digit code](/assets/images/sign-in/sign-in-code.png)
@@ -42,7 +42,7 @@ If the code is late, press **Send again** after 30 seconds. The code in the firs
 
 You are signed in. The code proves that the inbox is yours, so there is nothing to remember and nothing to reset.
 
-**In the app.** Open the Vote4Dance app and choose **Sign in** (or **Join Vote4Dance** if you are new). Type your e-mail address, press **Continue**, and type the 6-digit code from the e-mail on the **Check your e-mail** screen. The screen has **Send again** and **use another e-mail** if the code does not arrive. The button under the code says **Continue**, and after **Send again** the first code still works too.
+**In the app.** Open the Vote4Dance app and choose **Sign in** (or **Join Vote4Dance** if you are new). Type your e-mail address, press **Continue**, and type the 6-digit code on the **Check your e-mail** screen; the code is in the e-mail's subject line, so the notification already shows it. The screen has **Send again** and **use another e-mail** if the code does not arrive. The button under the code says **Continue**, and after **Send again** the first code still works too.
 
 ![The code screen in the app](/assets/images/sign-in/app-code.png)
 
