@@ -11,7 +11,7 @@ child_nav_order: reversed
 # Release notes
 ## 2026-12-01
  🛠️ **Improvements**
-* Signing in: The e-mail with your sign-in code now shows the code alone in a box under **Your code is:**, so it is easy to read and copy. The subject reads "Your Vote4Dance sign-in code" and no longer contains the code. The codes for adding or linking a child and for moving a child's account to a new address look the same (see [Sign in with a code](/signing-in/#sign-in-with-a-code))
+* Signing in: The e-mail with your sign-in code now shows the code alone in a box under **Your code is:**, so it is easy to read and copy. The code is still first in the subject, so the notification shows it. The codes for adding or linking a child and for moving a child's account to a new address look the same (see [Sign in with a code](/signing-in/#sign-in-with-a-code))
 
 ## 2026-11-30
  🛠️ **Improvements**
