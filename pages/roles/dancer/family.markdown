@@ -48,10 +48,15 @@ Use this when your child has no Vote4Dance account yet.
    do not need a new one. You can type another address instead. If your child's name has no Latin
    letters, the field stays empty and you type the address yourself.
 
+   **If your own address is at Yahoo or AOL,** nothing is proposed. These providers do not deliver
+   addresses with a name added, so type another address: your child's own, or a second one you
+   read.
+
    ![The Add a child dialog with the name, birth date, country and the proposed email address](/assets/images/family/add-child.png)
 4. Press **Add Anna**. If your own address has not been confirmed yet, you are asked to
    [confirm it](#first-confirm-your-own-address) first.
-5. Open the mail and type the six-digit code. The code works for ten minutes. **Send a new code**
+5. Open the mail and type the six-digit code. When the address is your own with your child's name
+   added, the code is sent to your own address. The code works for ten minutes. **Send a new code**
    sends another.
 
    ![The step where you type the code from the mail](/assets/images/family/add-child-code.png)
@@ -59,8 +64,8 @@ Use this when your child has no Vote4Dance account yet.
 
 Nothing is created until the code is right.
 
-If the code never arrives, your email provider may not accept addresses with a plus sign. Press
-**Back** and type an address that reaches you.
+If the code never arrives, look in your spam folder. If it is not there, check the address for a
+typing mistake: press **Back**, correct it and send the code again.
 
 ## First, confirm your own address
 
@@ -86,6 +91,13 @@ federation IDs stay in one place. Do not create a second account.
    for ten minutes.
 
    ![The dialog My child already has an account, with the code at the top and the password below](/assets/images/family/bring-in.png)
+
+**If no mail comes,** your child may not have an account with that address yet. To keep accounts
+private, Vote4Dance sends a code only when the address has an account, and the screen looks the
+same either way. Press **Add a child** in the line above the code field to create the account
+instead. The address you typed is carried over.
+
+![After Send code: No mail after a few minutes? If your child doesn't have an account yet, add them instead, with the link Add a child](/assets/images/family/bring-in-no-mail.png)
 
 **If you cannot get the mail,** but know the account's password, use the second part of the dialog:
 type the email address and the password and press **Add to my family**. The account's address is told
@@ -225,6 +237,7 @@ Season points have their own rules: see [Who can see your points](/dancer/season
 | **That code has expired. Send a new one.** | A code works for ten minutes. Send a new one. |
 | **Too many wrong codes. Send a new one.** | Send a new one and type it carefully. |
 | **This address already has an account. Use My child already has an account instead.** | Your child already has an account. [Bring it in](#my-child-already-has-an-account) instead of creating a second one. |
+| **Yahoo and AOL can't receive your address with a name added. Use your child's own address, or a second one you read.** | Your own address is at Yahoo or AOL, which do not deliver an address with a name added. Type another address for your child. |
 | **Adults manage their own accounts.** | Family is for children under 18. |
 | **You're signed in as a child's account. Create your own first.** | You are signed in to an account whose birth date makes it under 18. [Create an account](/dancer/account-creation/) of your own. |
 | **Wrong email or password. Use the code instead.** | Use the code at the top of the dialog. |
