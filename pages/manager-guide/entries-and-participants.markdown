@@ -155,6 +155,25 @@ On the **Organizations** tab, each organization has one row with **Dancers**, **
 
 The classic Manager has no filter for this. On its **Registrations** tab, an entry that waits for its organization is **Preliminary**, a signed one is **Signed** and a declined one is **Cancelled**. Its notice about preliminary registrations counts the waiting entries too: leave them until the organization has signed.
 
+### See the dancers' ages
+
+To split a class that has grown too big by age, for example 12–14 into 12 and 13–14, look at the **Age** column on the **Sign-ups** tab of Scrutineer (Beta). It shows each dancer's age in the year of the competition, youngest first, for example `12, 14` for a couple. It counts the year only, from the year each dancer was born, so a dancer born in 2012 is 14 at a competition in 2026.
+
+1. Open the **Sign-ups** tab and filter on the class with the filter in the **Class name** heading.
+2. Press the **Age** heading to sort. The list is ordered by the oldest dancer in the entry, then by the youngest. Press it again to reverse the order. Entries where no dancer has a birth date come last either way.
+
+   ![The Sign-ups tab sorted by Age, with the heading's explanation: each dancer's age in the competition year, sorted by the oldest dancer, then the youngest](/assets/images/registration/registration-age-column.png)
+
+3. Tick the entries that go to the other class, press **Move to class** under the list, choose the class and press **OK**. If an entry cannot be moved, or the federation's rules warn about the move, the message names the entry; the others are still moved, and the ones that were refused stay ticked. Two kinds of entry are left alone and named in the message:
+   - an entry that is already in that class (**Already in that class**);
+   - an entry that is already in **Participants** (**Already in Participants, move them there**). Move the participant in **Participants** instead, so the entry and the participant stay in the same class.
+
+   ![Move to class with two entries of Single Standard U/14 A B ticked and Single Standard u/16 A B chosen](/assets/images/registration/registration-move-to-class.png)
+
+Do this before you import the entries as participants: once an entry is in **Participants**, **Move to class** leaves it where it is.
+
+The column is there when at least one dancer in the event has a birth date, and it is hidden on narrow screens.
+
 ### Mark an organization as paid (manual payment)
 
 With online payment, a card payment marks the entries paid on its own. With manual payment, mark them yourself when the money has arrived:
