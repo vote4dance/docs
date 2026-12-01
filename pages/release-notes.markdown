@@ -9,6 +9,10 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-01
+ 🛠️ **Improvements**
+* Signing in: The e-mail with your sign-in code now shows the code alone in a box under **Your code is:**, so it is easy to read and copy. The subject reads "Your Vote4Dance sign-in code" and no longer contains the code. The codes for adding or linking a child and for moving a child's account to a new address look the same (see [Sign in with a code](/signing-in/#sign-in-with-a-code))
+
 ## 2026-11-30
  🛠️ **Improvements**
 * Manager and Manager (Beta): **Update/import participants** no longer sets start numbers back to 0. Before, saving an entry in **Edit registration** before the start numbers were given could store a 0 on the entry, and the next import then offered to change participants' start numbers to 0 under **Changed Participants**. In Manager (Beta), the window also names each changed field with the dancer it concerns, such as "Year of birth (Lisa Shegai): empty -> 2012", instead of a code like `team.details.team_year_1.label` (see [Update/import participants](/manager-guide/entries-and-participants/#updateimport-participants))
