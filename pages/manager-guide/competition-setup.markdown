@@ -165,6 +165,10 @@ The class shows **Has rounds**, and **Planned for** shows the number you created
 
 ![Two classes with rounds: one opens on the number it was planned for, the other on 0 with a hint](/assets/images/plan-rounds/plan-again.png)
 
+To start over with every class at once, click **Plan all again** above the list. It ticks every class whose rounds can be replaced. **Select all** at the top of the list leaves these classes out, so you don't replace rounds by accident. When you create the rounds, you are asked to confirm, with the names of the classes whose rounds are replaced. A class whose rounds already have dancers is never ticked.
+
+![Plan all again above the list, and how many classes have no number to plan for](/assets/images/plan-rounds/plan-all-again.png)
+
 The number is remembered on the computer you created the rounds on. On another computer, **Planned for** shows 0 until people sign up, with the hint "Enter how many to plan for to create its rounds again". Enter the number, and the class is ticked.
 
 #### Choose what goes in each of your blocks
