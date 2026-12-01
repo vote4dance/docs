@@ -10,6 +10,8 @@ help:
   manager.comp.classes: step-1-create-classes
   manager.comp.classes.round: step-2-build-rounds-from-classes
   manager.comp.classes.heats-not-needed: heats-not-needed
+  manager.comp.classes.plan-rounds: plan-the-rounds-of-many-classes-at-once
+  manager.comp.classes.plan-blocks: choose-what-goes-in-each-of-your-blocks
   manager.comp.teams: step-3-add-participants
   manager.comp.teams.participants-verify: verify-entries
   manager.comp.data: data-transfer
@@ -146,6 +148,49 @@ In Scrutineer (Beta), the new version of the Manager app, the button is **Create
 The Round guide replaces the rounds the class already has. So you can run it again when the number of participants has changed, for example after registration closes.
 
 It works until participants have been put in one of the class's rounds. After that it answers "Cannot create rounds from guide if participants are already present". Then change the rounds one at a time: see [Adding rounds by hand](/manager-guide/rounds-by-hand/).
+
+### Plan the rounds of many classes at once
+
+In Scrutineer (Beta), **Plan rounds…** on the **Classes** page creates the rounds of many classes in one go, the same rounds the Round guide would give each class. It has two steps: **Rounds**, where you check each class's plan, and **Arrange the day**, where the rounds are put in the blocks of your schedule.
+
+1. On the **Classes** page, click **Plan rounds…**.
+2. Check the **Planned for** number of each class. It starts from the class's entries. When nobody has signed up yet, enter how many you expect. The class is ticked as soon as you enter a number.
+3. Click **Next: arrange the day →** to place the rounds in your blocks, or **Create without arranging** to create them now and place them later on the **Schedule** page.
+
+#### Plan a class again
+
+A class keeps its rounds until you create them again. As long as no dancers are in its rounds, you can open **Plan rounds…** again and replace them, for example when you expect more dancers than you planned for.
+
+The class shows **Has rounds**, and **Planned for** shows the number you created its rounds for. Tick the class, change the number if you like, and create its rounds again. The tag then reads **Has rounds — will be replaced**.
+
+![Two classes with rounds: one opens on the number it was planned for, the other on 0 with a hint](/assets/images/plan-rounds/plan-again.png)
+
+The number is remembered on the computer you created the rounds on. On another computer, **Planned for** shows 0 until people sign up, with the hint "Enter how many to plan for to create its rounds again". Enter the number, and the class is ticked.
+
+#### Choose what goes in each of your blocks
+
+In **Arrange the day**, **Your blocks** lists the blocks already on your schedule. Each block takes the classes whose dance and category its name mentions, marked **Read from the name**. A block named "Hip Hop Solo Rising Talent" takes every Hip Hop solo class, so when another block is named "Hip Hop Solo Ultimate Talent", both take the same classes. They show **Shared with** and the other block's name, and the classes are split between them in order.
+
+![Two blocks that both take every Hip Hop solo class](/assets/images/plan-rounds/blocks-shared.png)
+
+To choose the classes yourself:
+
+1. Click **Change** next to the block.
+2. Under **Also these classes**, pick the classes that go in this block. When a class you pick already belongs to a dance ticked under **Dances**, that dance and its categories are unticked, so the block takes only the classes you pick. A note under the field says so. Tick the dance again if the block should take every class of it as well.
+
+   ![A block that takes only the three classes picked by name](/assets/images/plan-rounds/block-picked-classes.png)
+
+3. Click **Done**. The block is marked **Chosen by you** and lists the classes it takes.
+
+   ![The Rising Talent block takes its three classes, and the Ultimate Talent block takes the rest](/assets/images/plan-rounds/blocks-picked.png)
+
+A class you pick for a block goes only to that block. The other blocks keep the classes nobody picked.
+
+If a block you chose still shares classes because a dance is ticked as well as the classes you picked, click **Take only the classes picked by name** under its warning. The dance is unticked, and the block keeps only the classes you picked.
+
+![A block with a dance and picked classes, and the link that keeps only the picked classes](/assets/images/plan-rounds/blocks-take-only-picked.png)
+
+**Go back to reading the names** above the blocks undoes every choice, and each block takes what its name says again.
 
 ### Rounds that show "Judging type not active"
 

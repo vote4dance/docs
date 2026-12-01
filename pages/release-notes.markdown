@@ -11,6 +11,8 @@ child_nav_order: reversed
 # Release notes
 ## 2026-12-01
  🛠️ **Improvements**
+* Scrutineer (Beta): In **Plan rounds…**, picking a class under **Also these classes** in a block's **Change** now makes the block take only the classes you pick, when the dance read from the block's name already covered them. Before, the dance stayed ticked, so blocks such as "Hip Hop Solo Rising Talent" and "Hip Hop Solo Ultimate Talent" both kept every solo class you hadn't picked. A block that still shares classes this way has **Take only the classes picked by name** under its warning (see [Choose what goes in each of your blocks](/manager-guide/competition-setup/#choose-what-goes-in-each-of-your-blocks))
+* Scrutineer (Beta): A class whose rounds you created in **Plan rounds…** before anyone signed up now opens on the number you planned it for, so you can create its rounds again. Before, it showed 0 and could not be ticked. Where the number isn't known, the class says to enter one, and entering it ticks the class (see [Plan a class again](/manager-guide/competition-setup/#plan-a-class-again))
 * Family: **My family's IDs** now shows your own Vote4Dance ID first, before your children's, on the web and in the app, so the whole family can be checked in from one screen (see [Show your children's IDs at the entrance](/dancer/family/#show-your-childrens-ids-at-the-entrance))
 * Signing in: The e-mail with your sign-in code now shows the code alone in a box under **Your code is:**, so it is easy to read and copy. The code is still first in the subject, so the notification shows it. The codes for adding or linking a child and for moving a child's account to a new address look the same (see [Sign in with a code](/signing-in/#sign-in-with-a-code))
 
