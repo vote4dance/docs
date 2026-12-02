@@ -9,6 +9,14 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-02
+ ⭐ **New**
+* Check-in: A club that has signed its check-in can now report one more withdrawal without unlocking and signing again. **Withdraw…** under the entry's name asks for the reason, and the entry shows **Withdrawn · waiting for the organizer** until the organizer applies it; until then the club can **Take back** (see [Withdrawals after signing](/manager-guide/organization-check-in/#withdrawals-after-signing))
+* Scrutineer (Beta): The run sheet under **Live** lists **Withdrawals to apply**, the withdrawals clubs reported that are not applied yet, with **Apply** for each or all. Under each class it says when the withdrawals mean fewer heats are enough in its next round, or that a selection round may not be needed, also once the class is under way. Rounds still to be danced show **1 withdrawn** on the schedule (see [Withdrawals the clubs report during the day](/manager-guide/live-operations/#withdrawals-the-clubs-report-during-the-day))
+
+ 🛠️ **Improvements**
+* Scrutineer (Beta): Applying the club check-in no longer says entries are marked checked in, since it only withdraws the entries the clubs cancelled. **Participants** shows **Not checked in** only once someone has ticked entries **Checked in**; before, it showed on almost every entry whenever the competition had a check-in window (see [Apply the check-in](/manager-guide/organization-check-in/#apply-the-check-in))
+
 ## 2026-12-01
  🛠️ **Improvements**
 * Scrutineer (Beta): In **Plan rounds…**, picking a class under **Also these classes** in a block's **Change** now makes the block take only the classes you pick, when the dance read from the block's name already covered them. Before, the dance stayed ticked, so blocks such as "Hip Hop Solo Rising Talent" and "Hip Hop Solo Ultimate Talent" both kept every solo class you hadn't picked. A block that still shares classes this way has **Take only the classes picked by name** under its warning (see [Choose what goes in each of your blocks](/manager-guide/competition-setup/#choose-what-goes-in-each-of-your-blocks))

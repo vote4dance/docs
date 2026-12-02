@@ -338,6 +338,30 @@ out of the result, take it out of the round before judging starts.
 If you withdrew the wrong participant after its round was closed, take back the withdrawal and
 add the participant to the round again.
 
+### Withdrawals the clubs report during the day
+
+In Scrutineer (Beta), a club that has signed its check-in can report a participant withdrawn
+later, one at a time (see
+[Withdrawals after signing](/manager-guide/organization-check-in/#withdrawals-after-signing)). The
+run sheet under **Live** then shows **Withdrawals to apply** with the number waiting. Each line
+names the participant, class, club, reason and time; **Reported after signing** marks a report
+the club made after it signed.
+
+- Press **Apply** to withdraw that participant, or **Apply all** for every one listed. Nothing is
+  withdrawn until you do. A participant already drawn in a round stays there struck through, and
+  the round is worked out again; one only in its first round and not yet marked there is taken out
+  of it, as described above.
+- Under a class's first line, a warning says what its withdrawals change in the class's next
+  round that has participants and is not judged yet, also once the class is under way: fewer
+  heats are enough, such as "Kvartfinale: 2 heats are enough for the 14 left (now 3)", or a
+  selection round would leave out at most one, such as "Semifinale: 7 left and 6 go through, so
+  the round may not be needed". Nothing changes by itself: change the heats or take out the round
+  as you otherwise would.
+- On the schedule and the run sheet, a round still to be danced shows **1 withdrawn** (or more)
+  when a participant drawn in it has been withdrawn.
+
+In the classic Manager, apply them with **Import check-in** on the Check-in page.
+
 ### Round comment
 
 A round comment is a short note about the round, such as "Presentation dance 1 min" or "Final
