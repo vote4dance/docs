@@ -588,6 +588,16 @@ are on that tablet, not on another one.
 If many devices drop at once, the fault is in the hall's network. See
 [Network](/manager-guide/screens/#network).
 
+### A judge's tablet restarts
+
+A tablet that was restarted, or whose Judging app was closed, needs only the judge's PIN. The
+judge opens the Judging app again, gets **Judge screen locked** and enters the PIN. The marks the
+judge had saved are still there.
+
+On a judge tablet you handed out, the judge does not pick their name again, and any page of the
+public site takes the tablet back to the Judging app. See
+[When a judge tablet restarts](/manager-guide/users-and-stations/#when-a-judge-tablet-restarts).
+
 ### A judge's tablet stops working
 
 Neither the classic Manager nor Scrutineer (Beta) lets you type in marks for a judge, for example
@@ -595,8 +605,11 @@ from a paper judging sheet. Marks are only given in the Judging app, by the judg
 tablet fails:
 
 1. Give the judge another phone or tablet. The judge signs in there, opens the Judging app and
-   goes on. The marks the judge had saved before the tablet failed are still there. If the judge
-   has forgotten the PIN, press **Reset PIN** on their row in `Manager → Competition → Judges`.
+   goes on. If you hand out judge tablets, nobody signs in: set the new tablet up as a
+   [judge tablet](/manager-guide/users-and-stations/#judge-tablets), and the judge picks their
+   name on it and enters the same PIN. The marks the judge had saved before the tablet failed are
+   still there. If the judge has forgotten the PIN, press **Reset PIN** on their row in
+   `Manager → Competition → Judges`.
 2. If the judge went on marking on paper meanwhile, the judge enters those marks in the Judging
    app on the new device and presses **Submit results**.
 3. If the judge cannot go on at all, mark the judge as submitted with the marks given so far, as
