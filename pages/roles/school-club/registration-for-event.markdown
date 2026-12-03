@@ -257,8 +257,16 @@ What happens when the organizer applies the check-in:
 - **If your club has not signed, applying the check-in does not cancel its entries.** An entry
   whose dancers come from two clubs is still cancelled if the other club marks it **Cancelled**
   and signs.
+- **An entry you withdraw after signing** (see below) is cancelled when the organizer applies it,
+  also when its dancers come from two clubs and the other club signed it as **Participating**.
 
 Sign in good time anyway: the organizer and the check-in desk see which clubs have signed.
+
+A dancer drops out after you have signed? While the check-in window is open, press **Withdraw…**
+under the entry's name, choose the reason and press **Withdraw**. You do not unlock, and your
+other answers stay as they are. The entry shows **Withdrawn · waiting for the organizer** until
+the organizer applies it; until then, **Take back** undoes it. Once it is applied, talk to the
+organizer.
 
 Marked the wrong entry? While the check-in window is open and the organizer has not applied the
 check-in, press **Unlock**, change it and sign again. After that, talk to the organizer.

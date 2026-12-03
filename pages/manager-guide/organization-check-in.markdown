@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Organization check-in
-description: Open the check-in window, see which clubs have said who dances and signed, and apply their answers so withdrawn participants are cancelled.
+description: Open the check-in window, see which clubs have signed, take their later withdrawals, and apply their answers so withdrawn participants are cancelled.
 permalink: /manager-guide/organization-check-in/
 parent: Registration and sales
 nav_order: 6
@@ -87,6 +87,19 @@ A manager can answer and sign for an organization at any time, also when the win
 
 Once an organization has signed, its answers are locked. To change them, press **Unlock** below its participants and confirm, change the answers and sign again. **Unlock** is greyed out once the check-in has been imported.
 
+## Withdrawals after signing
+
+An organization that has signed can still report a participant withdrawn, one at a time, while the check-in window is open. It does not unlock or sign again, and its other answers stay as they are.
+
+1. In the organization's list, press **Withdraw…** under the participant's name.
+2. Choose the reason and press **Withdraw**.
+
+The participant then shows **Withdrawn · waiting for the organizer**, and the organization's **Status** shows that it has something for you to apply. Until you apply it, the organization can press **Take back**. Nothing changes in the competition before you apply it: a withdrawal is never applied by itself. A manager can report one the same way, also when the window is closed.
+
+You apply it with the signed answers, see [Apply the check-in](#apply-the-check-in). A participant already drawn in a round is withdrawn wherever it is drawn, and those rounds are worked out again. A couple from two organizations is withdrawn when one of them reports it after signing, even if the other signed it as **Participating**: the report is the newest answer, and you decide when to apply it.
+
+In Scrutineer (Beta), the withdrawals waiting are also listed under **Live**, where you apply them one at a time and see what they change in the class's next round. See [Withdrawals the clubs report during the day](/manager-guide/live-operations/#withdrawals-the-clubs-report-during-the-day).
+
 ## Apply the check-in
 
 1. Look at the **Status** column under **Check-in**. An empty status means the organization has not signed. Chase those organizations, or [check them in yourself](#check-an-organization-in-yourself).
@@ -118,7 +131,7 @@ Whether an entry also lets a dancer *through the door* is a separate setting: ev
 |---|---|---|
 | An organization cannot answer or sign, and the Check-in page says "Checkin is closed" | The check-in window is not open now. | Change the window under **Settings**, or [check the organization in yourself](#check-an-organization-in-yourself). |
 | An organization's team leader sees "This account is not tied to this organization in this competition, so it cannot check it in…" | Their account is not a dancer on one of the organization's entries, an approved member of it or the person who registered the entries. | Have them sign in with such an account, or [check the organization in yourself](#check-an-organization-in-yourself). |
-| An organization cannot change its answers | It has signed. | Press **Unlock** below its participants. After an import, use **Reset check-in** first. |
+| An organization cannot change its answers | It has signed. | To withdraw one more participant, it presses **Withdraw…** under the participant's name (see [Withdrawals after signing](#withdrawals-after-signing)). To change other answers, press **Unlock** below its participants. After an import, use **Reset check-in** first. |
 | **Import check-in** is greyed out | No organization has signed since the last import. | Wait for an organization to sign, or sign for it. |
 | "Different status" when you press **Import check-in** | Two organizations gave different answers for the same couple. Nothing was changed. | Find the couple in **Cancellations**, unlock one of the organizations, correct the answer, sign and import again. |
 | A dancer is in the hall, marked **Arrived**, but the participant is cancelled | The organization marked the participant **Cancelled** and the check-in was imported. | Open the participant on `Competition → Participants` and set **Cancelled** to **Participating**. See [Undo an applied check-in](#undo-an-applied-check-in). |
