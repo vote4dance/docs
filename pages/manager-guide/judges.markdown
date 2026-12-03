@@ -170,7 +170,7 @@ There is nothing for a judge to accept. An **Invited** judge is on the judge lis
 
 If all your judges will mark on judge tablets, **Invited** judges need nothing more from you. If some will use their own devices, make sure those judges are **Active** before the day, and press **Resend invitation** for a judge whose link has expired.
 
-In Scrutineer (Beta), the event's overview has a checklist item **Check the judges are Active**. It counts **Invited** judges as not done ("haven't accepted the invitation yet"), even when they will mark on judge tablets. For a judge who will use a judge tablet, you can leave it as it is.
+In Scrutineer (Beta), the event's overview has a checklist item **Check the judges are Active**. It counts **Invited** judges as not done ("still Invited: they have not set a password yet"), even when they will mark on judge tablets, because Vote4Dance can't tell which judges will use one. For a judge who will use a judge tablet, you can leave it as it is.
 
 ## Invitations
 
