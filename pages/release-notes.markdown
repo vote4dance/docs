@@ -9,7 +9,7 @@ child_nav_order: reversed
 ---
 
 # Release notes
-## 2026-12-02
+## 2026-12-03
  ⭐ **New**
 * Check-in: A club that has signed its check-in can now report one more withdrawal without unlocking and signing again. **Withdraw…** under the entry's name asks for the reason, and the entry shows **Withdrawn · waiting for the organizer** until the organizer applies it; until then the club can **Take back** (see [Withdrawals after signing](/manager-guide/organization-check-in/#withdrawals-after-signing))
 * Scrutineer (Beta): The run sheet under **Live** lists **Withdrawals to apply**, the withdrawals clubs reported that are not applied yet, with **Apply** for each or all. Under each class it says when the withdrawals mean fewer heats are enough in its next round, or that a selection round may not be needed, also once the class is under way. Rounds still to be danced show **1 withdrawn** on the schedule (see [Withdrawals the clubs report during the day](/manager-guide/live-operations/#withdrawals-the-clubs-report-during-the-day))
