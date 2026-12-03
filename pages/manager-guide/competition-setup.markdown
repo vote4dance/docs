@@ -196,6 +196,10 @@ If a block you chose still shares classes because a dance is ticked as well as t
 
 **Go back to reading the names** above the blocks undoes every choice, and each block takes what its name says again.
 
+Your choices are used when you click **Arrange the day**. **Create without arranging** does not use them: it puts all the rounds in one block. So when you have chosen what goes in a block, it asks **Create without your block choices?** first. Click **Cancel** and then **Arrange the day** to place the rounds in the blocks you chose.
+
+![The question Create without your block choices?, with Cancel and Create without arranging](/assets/images/plan-rounds/create-without-arranging-asks.png)
+
 ### Rounds that show "Judging type not active"
 
 A round's judging type belongs to a federation. A round whose judging type belongs to another federation than the competition's shows **Judging type not active** in red, and its settings cannot be saved until you choose another judging type. It still judges and calculates. This happens when the competition's federation was changed after its rounds were made.
