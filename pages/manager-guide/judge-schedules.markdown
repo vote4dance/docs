@@ -31,7 +31,7 @@ Each slip shows:
 
 - The judge's letter and name, the date and the number of classes. When your letters are really names, as at some events, the slip shows just the name.
 - One line per class, by its full name: **First round** (the estimated start time), **Class**, **Starters** and **Rounds** (how many rounds the class has).
-- A QR code the judge can scan to open their live schedule in the Judging app.
+- A QR code the judge can scan to open their live schedule in the Judging app. On the judge's own phone it opens once they are signed in, so a judge who is still **Invited** sets their password first. It is not the code of a [judge tablet](/manager-guide/users-and-stations/#judge-tablets).
 
 ![A judge's printed schedule](/assets/images/judges/judge-schedule-slip.png)
 
