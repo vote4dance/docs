@@ -37,7 +37,7 @@ The page has four tabs:
 | **Judges** | Add and invite judges, give them letters, reset PINs, see each judge's needs, and, in Scrutineer (Beta), print each judge's schedule. |
 | **Judging panels** | Seat judges on panels in one grid, let Vote4Dance suggest seats, and handle a judge who can't come. See [Panels](/manager-guide/judge-panels/#panels). |
 | **Classes** | Choose the panel for each class, and give single rounds a panel of their own. See [Classes](/manager-guide/judge-panels/#classes). |
-| **Tablets** | Add tablets to hand out to the judges, and see which are in use. See [Judge tablets](/manager-guide/users-and-stations/#judge-tablets). |
+| **Tablets** | The event's one code for the tablets you hand out to the judges, and the tablets that have joined. See [Judge tablets](/manager-guide/users-and-stations/#judge-tablets). |
 
 Above the tabs, the page lists any [problems with the judging panels](/manager-guide/judge-panels/#problems-with-the-panels).
 
@@ -205,13 +205,15 @@ In Scrutineer (Beta), every judge with an email address has this button at the e
 
 ## PIN
 
-There is no event-wide judge code. Each judge sets their own four-digit PIN on their own device the first time they open the Judging app. The app asks for it again when they come back, and locks itself after 10 minutes without use or with the screen hidden.
+There is no shared judge PIN. Each judge sets their own four-digit PIN on their own device the first time they open the Judging app. The app asks for it again when they come back, and locks itself after 10 minutes without use or with the screen hidden.
 
 Closing the app or restarting the device does not sign the judge out. The Judging app opens on **Judge screen locked** again, and the PIN is all the judge needs. A tablet you handed out goes back to the Judging app by itself; see [When a judge tablet restarts](/manager-guide/users-and-stations/#when-a-judge-tablet-restarts).
 
 A judge has **one PIN for the whole event**. If they judge in several competitions of the same event, the same PIN works in all of them.
 
 If a judge forgets their PIN, press **Reset PIN** on their row and confirm. The PIN is cleared for every competition in the event, and the next time the judge opens the Judging app they set a new one. **Reset PIN** is greyed out until the judge has set a PIN.
+
+**Reset PIN** also unlocks a judge whose PIN was locked on the judge tablets after ten wrong PINs within 15 minutes. On the tablets, a locked judge shows greyed out with "PIN locked. Ask the organizer to reset it." See [Wrong PINs](/manager-guide/users-and-stations/#wrong-pins).
 
 ## Demo
 
