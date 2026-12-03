@@ -9,6 +9,11 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-02
+ ⭐ **New**
+* Scrutineer (Beta): The people who run an event can get a **Registration email**, one summary of new, paid and cancelled entries instead of nothing between visits. It lists the entries class by class and mentions judges who have not activated their account. Each person picks **Off**, **Immediately**, **Hourly** or **Daily** in the new **Registration email** column on **People & access** or in their account (see [The registration email](/summary-emails/#the-registration-email))
+* Organizations: Managers and administrators get a **Summary email** with what is waiting for the organization across all events: entries to sign, entries to pay, license applications and membership requests. Choose how often under **Your summary email** on **Permissions**; an organization without a manager gets it at its own email address (see [The organization's summary email](/summary-emails/#the-organizations-summary-email))
+
 ## 2026-12-01
  🛠️ **Improvements**
 * Scrutineer (Beta): In **Plan rounds…**, picking a class under **Also these classes** in a block's **Change** now makes the block take only the classes you pick, when the dance read from the block's name already covered them. Before, the dance stayed ticked, so blocks such as "Hip Hop Solo Rising Talent" and "Hip Hop Solo Ultimate Talent" both kept every solo class you hadn't picked. A block that still shares classes this way has **Take only the classes picked by name** under its warning (see [Choose what goes in each of your blocks](/manager-guide/competition-setup/#choose-what-goes-in-each-of-your-blocks))
