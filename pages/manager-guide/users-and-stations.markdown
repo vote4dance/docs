@@ -7,6 +7,7 @@ parent: Set up the event
 nav_order: 3
 help:
   manager.event.users: the-apps
+  manager.event.users.registration-email: the-registration-email
   manager.event.stations: stations-shared-devices
   public.station.activate: stations-shared-devices
   manager.comp.judges.tablets: judge-tablets
@@ -66,6 +67,20 @@ A helper at the check-in desk or the cafe counter does not need the Manager app,
 ![The helper's event page, with the Registration and Café & sales tiles](/assets/images/helpers/event-page-helper-tiles.jpg)
 
 The helper can open the app and look around before the day. Marking people as arrived, and the other desk actions, start working once the event is open.
+
+## The registration email
+
+The people who run the event can get a **Registration email**: a summary of new, paid and cancelled entries since the last one, sent only when something changed. What the email holds is described on [Summary emails](/summary-emails/#the-registration-email).
+
+In Scrutineer (Beta), **People & access** has a **Registration email** column with each person's choice: **Off**, **Immediately**, **Hourly** or **Daily**. As an event manager you can change it for anyone in the list:
+
+1. Open **People & access** (on the overview, under **Everything else**).
+2. In the person's row, open the choice under **Registration email**.
+3. Pick **Off**, **Immediately**, **Hourly** or **Daily**. It saves at once.
+
+![The Registration email column on People & access](/assets/images/summary-emails/people-and-access.png)
+
+New people start on **Daily** when their access includes **Runs the event** or **Organizer tools**, and on **Off** otherwise. Only people whose access lets them open the registration list (**Runs the event** or **Check-in**) can get it; for the others the column shows a dash. Judges never get it ("Not for judges"). Each person can also change it themselves under **Notification Preferences** in their account, or through the link at the bottom of the email.
 
 ## Judges
 
