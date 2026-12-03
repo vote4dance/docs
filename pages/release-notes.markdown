@@ -16,6 +16,7 @@ child_nav_order: reversed
 
  🛠️ **Improvements**
 * Scrutineer (Beta): Applying the club check-in no longer says entries are marked checked in, since it only withdraws the entries the clubs cancelled. **Participants** shows **Not checked in** only once someone has ticked entries **Checked in**; before, it showed on almost every entry whenever the competition had a check-in window (see [Apply the check-in](/manager-guide/organization-check-in/#apply-the-check-in))
+* Scrutineer (Beta): In **Plan rounds…**, **Create without arranging** now asks first when you have chosen what goes in one of your blocks. It puts all the rounds in one block and does not use those choices; before, it created the rounds at once and the choices were lost. To use them, click **Arrange the day** instead (see [Choose what goes in each of your blocks](/manager-guide/competition-setup/#choose-what-goes-in-each-of-your-blocks))
 
 ## 2026-12-01
  🛠️ **Improvements**
