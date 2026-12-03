@@ -452,15 +452,15 @@ The parts of a round are set up in its settings: see
 Such a round shows its parts above its heats: in the **Speaker** app's lineup and in the
 **Heats** card in Scrutineer (Beta). The part being danced is highlighted, a part danced after the
 other classes says **After the other classes**, and a part that is over has a tick. The **Lineup**
-app shows the parts too, without the button.
+app shows the parts and the same button too; it does not mark heats as danced.
 
 ![The Speaker lineup of an under 11 block with Runde 1 on the floor](/assets/images/round-parts/speaker-runde-1.png)
 
 When the last heat of Runde 1 has been danced, the bar says **Every heat of Runde 1 is danced. End it
 to send the next class on.** and the button turns from grey to coloured:
 
-1. Press **Runde 1 over, next class** above the class on the floor, in the Speaker app or in the
-   **Heats** card in Scrutineer (Beta).
+1. Press **Runde 1 over, next class** above the class on the floor, in the Speaker app, in the
+   Lineup app or in the **Heats** card in Scrutineer (Beta).
 2. You are asked **End Runde 1 for this class?** Press **End Runde 1**.
 
    ![The question before Runde 1 ends](/assets/images/round-parts/end-runde-1.png)
@@ -470,16 +470,19 @@ to send the next class on.** and the button turns from grey to coloured:
    they have given.
 
    In Scrutineer (Beta) the round page you are on now says which class is on the floor, for example
-   **Freestyle U11 dobbel is on the floor now**, with a button to open it. Until that class has
-   danced its Runde 1, the round you ended says **Runde 2 waits until these classes have danced**,
-   has no button and marks no heat as dancing. On the **Schedule** in Live and on the run sheet,
+   **Freestyle U11 dobbel is on the floor now**, with a button to open it. Until the classes ahead
+   of it have danced their Runde 1, the round you ended says **Runde 2 waits until these classes
+   have danced**, has no button and marks no heat as dancing. A class that has danced and only
+   waits for its last judges or for judging to close no longer holds it back, and neither does a
+   prize ceremony, show or pause run as a round in the same schedule item. On the **Schedule** in Live and on the run sheet,
    the class says **Runde 1 danced · Runde 2 after the other classes**.
 
    ![After Runde 1: the next dobbel class is on the floor, the first waits with Runde 1 ticked](/assets/images/round-parts/speaker-next-class.png)
 
 4. When the class is back on the floor, it shows Runde 1 with a tick and offers **Runde 2 over**.
    Close the round as usual once the judges have handed in. If you press **Close round…** while a
-   part is still to dance, you are asked first: **Runde 2 has not been danced yet. Close judging
+   part is still to dance, also while the class is waiting for Runde 2 or before every heat of
+   Runde 2 is marked done, you are asked first: **Runde 2 has not been danced yet. Close judging
    anyway?** Press **Keep dancing** unless you really mean to end the round there.
 
    ![Runde 1 is over and Runde 2 is next](/assets/images/round-parts/runde-2-next.png)
@@ -496,7 +499,8 @@ dances Runde 2 straight after Runde 1.
 
 Many disco rounds open with the dancers on the floor together, dance a spot in the round's own
 heats, and close together again. When the floor holds fewer dancers than the class has, the opening
-and the closing are danced in heats of their own, for example heats of at most 6. Set this up in
+and the closing are danced in heats of their own: heats of at most 12 with the **Opening, spot,
+closing** preset, or fewer on a small floor. Set this up in
 the round's parts: see
 [Dance a round in parts](/manager-guide/rounds-by-hand/#dance-a-round-in-parts).
 
@@ -507,8 +511,8 @@ evenly over as few heats as the size allows.
 While the opening or the closing is on the floor, the **Speaker** app's lineup shows its heats in
 place of the round's heats, with who dances in each. Scrutineer (Beta) shows them above the round's
 heats in the **Heats** card, and says that the round's own heats below are danced in a later part:
-none of them is marked as dancing until the spot. The **Lineup** app shows the opening heats too,
-without buttons.
+none of them is marked as dancing until the spot. The **Lineup** app shows the opening heats and
+the **Opening over** button too, without **Done** on the heats.
 
 ![The Speaker lineup with the opening on the floor in heats of at most 6](/assets/images/round-parts/speaker-opening.png)
 
