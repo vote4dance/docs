@@ -156,7 +156,7 @@ Another judge takes the tablet over with **Switch judge** in the app's menu, the
 
 ### Wrong PINs
 
-- **Five wrong PINs within five minutes on one tablet** remove that tablet. The fifth one shows "Incorrect PIN" like the others; shortly after, the tablet shows "This tablet has been removed". The other tablets go on. To use the tablet again, scan the event's code with it: it comes back as a new tablet with a new number, and the judge picks their name again.
+- **Five wrong PINs within five minutes on one tablet** remove that tablet. After the fifth, the tablet shows "This tablet has been removed" and that too many wrong PINs were entered on it. The other tablets go on. To use the tablet again, scan the event's code with it: it comes back as a new tablet with a new number, and the judge picks their name again.
 - **Ten wrong PINs for one judge within 15 minutes**, on any of the tablets, lock that judge's PIN. On **Choose your name** the judge is greyed out with "PIN locked. Ask the organizer to reset it." A judge already marking on a tablet goes on. Press **Reset PIN** on the judge's row under `Manager → Competition → Judges`; the judge then chooses a new PIN on the tablet. Without a reset, the lock ends after two days.
 - **Many wrong PINs on the event's code in a few minutes**, across its tablets, pause picking a name on every tablet for a few minutes. A tablet that tries shows "Too many wrong PINs on the judge tablets. Picking a name is paused for a few minutes; try again then." Judges already on a tablet keep judging. Scrutineer (Beta) shows "Picking a name is paused on all tablets until" and the time.
 
