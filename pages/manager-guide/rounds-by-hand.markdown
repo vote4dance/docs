@@ -150,17 +150,23 @@ spot danced in the round's own heats in between.
 You set up the parts in Scrutineer (Beta):
 
 1. Go to `Competition → Classes`, click the class and click the round.
-2. On the **Settings** tab, the **How it's danced** line in the round's settings says whether the
-   round is danced once or in parts. Press **Change…** next to it to go to the **Danced in parts**
-   card below the settings. A round without parts says it is danced once, in its own heats.
+2. On the **Settings** tab, scroll to **How it's danced** in the round's settings. A round without
+   parts is danced **Once**, in its own heats.
 
-   ![A round without parts](/assets/images/round-parts/editor-none.png)
+   ![A round danced once](/assets/images/round-parts/editor-none.png)
 
-3. Press **Two passes (pass 1, then pass 2)** for a class that dances in two passes, or
-   **Opening, spot, closing** for disco. You can also press **Add part** and fill in each part
-   yourself.
-4. For each part, give it a name, for example *Runde 1*, and choose its **Heats**. Leave
-   **Length** empty to dance the part at the round's heat length, or give it a length of its own:
+3. Pick how the round is danced:
+
+   | Pick | What it fills in |
+   |---|---|
+   | **Once** | No parts: the round is danced once, in its own heats. |
+   | **Twice (pass 1, pass 2)** | Two parts in the round's own heats, the second danced after the other classes in the same schedule item. Norwegian rounds name them **Runde 1** and **Runde 2**. |
+   | **Opening, spot, closing** | An opening and a closing in heats of at most 12 around the spot, which is danced in the round's own heats. |
+   | **Custom** | Parts you add and fill in yourself with **Add part**. |
+
+   ![Twice: pass 1, then pass 2 after the other classes](/assets/images/round-parts/editor-two-passes.png)
+
+4. Change what you need in the list. Each part has a name, its **Heats** and a **Length**:
 
    | Heats | What it means |
    |---|---|
@@ -168,12 +174,17 @@ You set up the parts in Scrutineer (Beta):
    | **Everyone in one heat** | All participants dance the part together. |
    | **Heats of at most** | The running order is cut into even heats of at most the number you give. |
 
-5. Tick **After the other classes** on a part that is danced once every other class in the same
-   schedule item has danced, like Runde 2. The first part can't wait for the other classes.
+   **Makes** says what that gives with the participants still in, such as *2 heats: 7 + 6 (13
+   dancing, 1 withdrawn)*. Leave **Length** empty to dance the part at the round's heat length. Under
+   the list, **Round time** adds up the parts, such as *2 × 0:30 + 4 × 1:00 + 2 × 1:00 = 7:00, plus
+   changeovers*.
 
-   ![Runde 1 and Runde 2, the second after the other classes](/assets/images/round-parts/editor-two-passes.png)
+   ![Opening, spot and closing, with the heats each part makes](/assets/images/round-parts/editor-disco.png)
 
-6. Press **Save parts**.
+5. With **Custom**, tick **After the other classes** on a part in the round's own heats that is
+   danced once every other class in the same schedule item has danced, like Runde 2. The first part
+   can't wait for the other classes.
+6. Press **Save changes**. The parts are saved with the round's other settings.
 7. To give other classes the same parts, press **Use for other rounds**. The rounds are listed by
    schedule item, and the rounds in this round's schedule item are already ticked. Change the
    ticks if needed and press **Save on …**. Parts a round already had are replaced.
@@ -181,13 +192,18 @@ You set up the parts in Scrutineer (Beta):
    ![Use these parts for other rounds](/assets/images/round-parts/editor-copy.png)
 
 A round danced in parts shows how many parts it has next to it in the **Class order** list. Changes
-in the **Danced in parts** card are for that round only, also when its parts came from the
-federation's rules.
+under **How it's danced** are for that round only, also when its parts came from the federation's
+rules.
 
-Use the arrows to change the order of the parts, and the bin to remove one. Remove every part and
-save to have the round danced once again. Saving the parts of a round that has already started
-them asks first, since every part starts over from the first one. Once judging is closed, the parts
-can no longer change.
+Use the arrows to change the order of the parts, and the bin to remove one. Pick **Once** and save
+to have the round danced once again.
+
+You can change the parts on the day too, for example the number per heat in the closing after
+withdrawals. A save keeps what has been danced in the parts before the first part you change: the
+opening stays danced when you change the closing. The part you change and every part after it start
+over from their first heat. When that would start over a part that has already been danced, you are
+asked first, and the question names the parts. Once judging is closed, the parts can no longer
+change.
 
 How a class danced in passes runs on the day is described in
 [A class danced in passes](/manager-guide/live-operations/#a-class-danced-in-passes).
