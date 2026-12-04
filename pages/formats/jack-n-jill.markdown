@@ -69,13 +69,17 @@ When all three classes are done, the leader class and the follower class have th
 the same round names in both, and the final class has the final. Check that the leader and
 follower classes have no final of their own.
 
+The final class can also have more than one round, for example a ranking round, duels and then
+the final. The couples are drawn into its first round, and the later rounds fill from the round
+before them like in any other class.
+
 ![The Classes page: the final class with one Final round, and the leader and follower classes with Prelims and Semifinal](/assets/images/jack-n-jill/class-setup.png)
 
 Then check the last round of the leader class and of the follower class. This is the round the
 finalists are drawn from:
 
 - On the round's **Priority** tab, **Round priority setting** is **Alternates**. The round then
-  marks each dancer as through or as an alternate. Without it nobody can be drawn into the final.
+  marks each dancer as through or as an alternate. Without it nobody can be drawn into couples.
 - Its **Judging type** is one that gives yes marks and alternates. In the picture it is "Points
   Yes+Alternates". The judging types come from your federation, so yours can have another name.
 
@@ -148,11 +152,13 @@ many are alternates, and click **Update priority**: see
 
 ### Draw the couples
 
-The couples of the final are made in the Speaker app. The round page in Manager reminds you with
+The couples are made in the Speaker app, in the first round of the final class. When the final
+class has one round, that is the final. The round page in Manager reminds you with
 **Merge competitors**, "Add and merge competitors in the Speaker app", and the button **Open
 Speaker app**.
 
-1. In the Speaker app, open **Lineup** and the final.
+1. In the Speaker app, open **Lineup** and the first round of the final class. The
+   **Merge competitors** card only shows on that round.
 2. The **Merge competitors** card lists the dancers who went through, under **Leader** and
    **Follower**. The alternates are under **Removed**, marked **Alt 1**, **Alt 2** and so on. To
    bring one in, for example when a finalist withdraws, add them with the plus on their row. To
@@ -163,12 +169,13 @@ Speaker app**.
      the order is the one you want. Then click **Ok** to make the couples.
    - **Draw for Dance**: "Select a dancer and then click on partner to pair them up". Each couple
      is saved as you make it. Select the two again to undo one couple.
-4. You see "Competitors merged". Each pair is now a couple in the final class.
+4. You see "Competitors merged". Each pair is now a couple in the first round of the final
+   class.
 
 ![The merge card in the Speaker app with Shuffle chosen: 15 leaders and 15 followers side by side, Rotate above each column, the alternates under Removed, and Ok at the bottom](/assets/images/jack-n-jill/merge-teams.png)
 
-The reset button next to **Ok** starts over. It also deletes the heats of the final, so use it
-before the final is on the floor, not during it.
+The reset button next to **Ok** starts over. It also deletes the heats of that round, so use it
+before the round is on the floor, not during it.
 
 ## 6. Judge the final and publish
 
