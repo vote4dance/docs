@@ -246,6 +246,59 @@ Things to know:
 4. Plan the rounds on days, floors and times under `Event → Schedule` (see [Schedule and conflicts](/manager-guide/schedule/)). The schedule can be built before the import, but participant counts, heat counts and estimated end times only fill in once the participants exist and are in rounds.
 5. Check the organizations in, then run the rounds. See [Organization check-in](/manager-guide/organization-check-in/) and [Live operations](/manager-guide/live-operations/).
 
+### When the start list and a registration differ
+
+After the import, each entry stays linked to its participant on the start list. Plans change once the lineup is built: you move a couple to another class, a partner is replaced, a dancer falls ill. You make those changes in `Competition → Participants`, and the **Sign-ups** tab of Scrutineer (Beta) shows them on the registration they came from. You see at once which registrations no longer match what is danced, and you decide which of them to bring in line.
+
+Why it helps: the registration is what the dancers see on **My registration**, and what invoices and registration reports are built on. Keeping it in step with the start list means you don't enter the same change twice, and nothing that was paid is moved or re-priced unless you choose to.
+
+What you see on a registration:
+
+| What changed on the start list | What the registration shows |
+| --- | --- |
+| The entry is withdrawn | A tag after the status with the reason, for example **Withdrawn · Sickness**. Hover over it to see that the registration itself still stands, for example "Withdrawn on the start list. The registration is still approved." The tag is grey when the registration was cancelled too, so the two agree. |
+| The entry is disqualified | A **Disqualified** tag after the status. |
+| The entry is in another class | Under the class: **On the start list in** and the class, with **Apply to registration**. |
+| The entry has other dancers | Under the names: **Start list has other dancers:** and their names, with **Apply to registration**. |
+
+A withdrawn or disqualified entry does not change the registration: it keeps its status and its payment. If the registration should be cancelled as well, cancel it as usual (see [Approve, reject or cancel an entry](#approve-reject-or-cancel-an-entry)).
+
+![The Sign-ups tab filtered on Differs from start list, with a registration whose entry is in another class and one whose entry has other dancers](/assets/images/registration/differs-from-start-list.png)
+
+![A registration whose entry is withdrawn on the start list, with the tag Withdrawn · Sickness after its status](/assets/images/registration/withdrawn-tag.png)
+
+#### Apply the start list to one registration
+
+1. Open the **Sign-ups** tab. To see only the registrations that differ, click **Differs from start list** next to **All** above the list. The number in brackets says how many there are.
+2. On the registration, click **Apply to registration** under the class or the names.
+3. A window asks "Apply the start list to …'s registration?" and says what will change: that the registration moves from one class to the other, or which dancers it gets instead of which. Dancers who come in will see the entry on their **My registration**; dancers who leave no longer will. It also says that payment and price stay as they are, and that the entry on the start list does not change.
+4. Click **Apply**. The registration now shows the start list's class or dancers, and the line under it is gone.
+
+No e-mail is sent to the dancers.
+
+![The window that asks to apply the start list to one registration](/assets/images/registration/apply-confirm.png)
+
+#### Apply the start list to several registrations
+
+1. Tick the registrations you want to bring in line. **Differs from start list** helps you find them.
+2. Click **Apply start list to registration** at the bottom of the list. The number in brackets is how many rows are ticked.
+3. A window lists each registration and what will change for it. A ticked row that has nothing to apply, for example because it already matches the start list or is not on the start list, is listed as skipped with the reason.
+4. Click **Apply to** and the number. A message says how many registrations were applied and lists the ones that were skipped, each with its reason. The others are applied even when some are skipped.
+
+![The result after applying the start list to several registrations, with one skipped](/assets/images/registration/apply-bulk-result.png)
+
+#### When applying is refused
+
+The same dancers cannot have two registrations in one class. If they already have a registration in the class their entry dances in, the registration is not changed, and the row says, for example, "Not applied: Sara Holm already has a registration in Modern Clipdance Mini Kids Rising Talent." followed by "Cancel the one you don't need, then apply again."
+
+1. Click **Show it** to jump to the other registration.
+2. Decide which of the two registrations to keep, and cancel the other one (see [Approve, reject or cancel an entry](#approve-reject-or-cancel-an-entry)). Check what was paid on each before you cancel.
+3. Go back to the first registration and click **Apply to registration** again.
+
+In a bulk apply, such a registration is listed as skipped with "already registered in" and the class.
+
+![A registration where applying was refused because the dancers already have a registration in that class](/assets/images/registration/apply-refused.png)
+
 ## Team image upload
 
 A couple or team can have one image. Replace or remove it as needed.

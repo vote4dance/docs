@@ -10,6 +10,10 @@ child_nav_order: reversed
 
 # Release notes
 ## 2026-12-04
+ ⭐ **New**
+* Scrutineer (Beta): The **Sign-ups** tab now shows when you have changed an entry on the start list. A registration whose entry is withdrawn or disqualified gets a tag after its status, such as **Withdrawn · Sickness** or **Disqualified**. One whose entry is in another class or has other dancers says **On the start list in** the class, or **Start list has other dancers:** and their names, with **Apply to registration** to bring the registration in line. **Differs from start list** next to **All** shows only those, and **Apply start list to registration** applies several at once. Payment and price stay as they are, the start list does not change and no e-mail is sent; a registration that would give the dancers two registrations in one class is not applied, and **Show it** takes you to the other one (see [When the start list and a registration differ](/manager-guide/entries-and-participants/#when-the-start-list-and-a-registration-differ))
+* Public: **My registration** shows what the organizer changed on the start list. A class still has the class you registered for as its title, and says **You dance in** and the class when the organizer moved your entry, with that class's rounds. An entry the organizer took off says **Withdrawn by the organizer** with the reason, or **Disqualified by the organizer** (see [When the organizer changes your entry](/dancer/my-registration/#when-the-organizer-changes-your-entry))
+
  🛠️ **Improvements**
 * Public: The **About** page is now **For organizers**, with what you can run, pricing and where to get help. The old address still leads there (see [Plan your competition](/organizer/plan/))
 
