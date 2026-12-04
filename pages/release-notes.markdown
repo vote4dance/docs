@@ -10,6 +10,9 @@ child_nav_order: reversed
 
 # Release notes
 ## 2026-12-04
+ ⭐ **New**
+* Scrutineer (Beta): You can now choose who dances on the left (red) side in battles. **Sides** in the **Bracket** card of a class's first battle round puts the lower ranked dancer on the left in every battle (the hiphop rule), the higher ranked, or the lowest start number as before, and the later rounds follow the same choice. **Swap sides** in a battle's **⋯** menu swaps one battle by hand until a judge has voted. Each dancer's seed now shows in the bracket (see [Who dances on the left (red) side](/battle-bracket/#who-dances-on-the-left-red-side))
+
  🛠️ **Improvements**
 * Federation: Clicking **Organizations awaiting approval** on the **Overview** now opens the Organizations list showing only the clubs waiting for your approval. Before, it opened the whole list, so a waiting club had to be found among all the others. **Waiting for approval** and **All** above the list switch between the two (see [What you are actually doing](/federation/joining-a-federation/#what-you-are-actually-doing))
 * Public: The **About** page is now **For organizers**, with what you can run, pricing and where to get help. The old address still leads there (see [Plan your competition](/organizer/plan/))
