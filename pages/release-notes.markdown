@@ -9,6 +9,10 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-04
+ 🛠️ **Improvements**
+* Public: The **About** page is now **For organizers**, with what you can run, pricing and where to get help. The old address still leads there (see [Plan your competition](/organizer/plan/))
+
 ## 2026-12-03
  ⭐ **New**
 * Check-in: A club that has signed its check-in can now report one more withdrawal without unlocking and signing again. **Withdraw…** under the entry's name asks for the reason, and the entry shows **Withdrawn · waiting for the organizer** until the organizer applies it; until then the club can **Take back** (see [Withdrawals after signing](/manager-guide/organization-check-in/#withdrawals-after-signing))
