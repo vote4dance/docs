@@ -12,6 +12,7 @@ child_nav_order: reversed
 ## 2026-12-04
  🛠️ **Improvements**
 * Public: The **About** page is now **For organizers**, with what you can run, pricing and where to get help. The old address still leads there (see [Plan your competition](/organizer/plan/))
+* Scrutineer (Beta) and Speaker: A Jack'n'Jill final class can now have more than one round, such as a ranking round, duels and a final. The partner draw puts the couples in its first round, and only that round shows **Merge competitors** in the Speaker app and **Draw partners first** on the run sheet. Before, the couples went into the final and every round of the class waited for a draw. The draw page also names the round it fills instead of saying "the final" (see [Draw the couples](/jack-n-jill/#draw-the-couples))
 
 ## 2026-12-03
  ⭐ **New**
