@@ -12,6 +12,7 @@ child_nav_order: reversed
 ## 2026-12-04
  🛠️ **Improvements**
 * Public: The **About** page is now **For organizers**, with what you can run, pricing and where to get help. The old address still leads there (see [Plan your competition](/organizer/plan/))
+* Federation: **Winners who may enter anyway** on a competition level can now name more than one class level, so the winners of several class levels, such as Rising Talent and No Class, may enter with too few points (see [Who may enter an event](/federation/season-ranking/#who-may-enter-an-event))
 
 ## 2026-12-03
  ⭐ **New**

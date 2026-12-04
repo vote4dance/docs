@@ -25,7 +25,7 @@ These rules are set on a **competition level**, so they apply whenever a competi
 2. Open the **Federation rules** tab and pick the competition level.
 3. Fill in the rules you need:
    - **Points needed to enter**: for each class level, **At least** and **At most**. A competitor with exactly that number can enter. A class level left empty has no range. "At least" cannot be higher than "At most".
-   - **Winners who may enter anyway**: choose a **Competition level** and a **Class level**. A competitor that placed 1st at that competition level, in that class level, earlier this season in the same discipline and category may enter with too few points. It lifts only the minimum: it does not lift the upper limit or the number of competitions.
+   - **Winners who may enter anyway**: choose a **Competition level** and one or more **Class levels**. A competitor that placed 1st at that competition level, in one of those class levels, earlier this season in the same discipline and category may enter with too few points. For example, choose both Rising Talent and No Class to let the winners of either one in. It lifts only the minimum: it does not lift the upper limit or the number of competitions.
    - **Competitions danced before entering**: how many earlier competitions this season, in the same discipline and category, a competitor must have danced. Leave it empty for no minimum.
 4. Press **Save rules**.
 
