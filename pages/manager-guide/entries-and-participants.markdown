@@ -226,7 +226,7 @@ What the import does:
 - It creates one participant per approved entry, with the dancers' names, clubs, years of birth, federation ids and class. Start numbers are left at 0.
 - It updates participants whose entry changed (a new partner, a new club, a renamed team). Only the fields the entry knows about are touched, so start numbers and check-in state survive a new run.
 - Under **Changed Participants** it lists only the participants where something the import saves is different. Running the import again to add new entries leaves everyone already imported untouched, and keeps their order in the class.
-- Under **Removed Participants** it lists every participant that no longer has an approved entry. That includes entries that were cancelled or rejected after an earlier import. If you leave the group ticked, those participants are deleted from the lineup.
+- Under **Removed Participants** it lists every participant that no longer has an approved entry. That includes entries that were cancelled or rejected after an earlier import. If you leave the group ticked, those participants are deleted from the lineup. A participant who is already in a round, or who dances as part of a couple or team in a partnering competition, is never deleted this way and is not listed: take them out of their rounds first if they really should go.
 - It does not send any email.
 
 You can run it as often as you like. The normal rhythm is once when the period closes, and once more after late approvals or cancellations.
