@@ -777,7 +777,7 @@ To turn it on, in Scrutineer (Beta):
 4. Press **Save changes**. When the event is already public, Manager first lists what will
    change; press **Save and update the public page**.
 
-<!-- screenshot: Scrutineer (Beta) Results online page with Show the list of entries and Show registrations on -->
+![Results online with Show the list of entries and Show registrations on](/assets/images/public-registrations/manager-show-registrations.png)
 
 Like the switches around it, it is marked **Whole event**: it applies to every competition in
 the event. **Open the public page** at the top of the page lets you check the result.

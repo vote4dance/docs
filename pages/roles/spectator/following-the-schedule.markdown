@@ -104,7 +104,9 @@ After registration closes, it can take a while before the organizer puts everyon
 2. A class with registrations still waiting shows how many next to its number of entries, such as **+3 registered**.
 3. Open the class. Below the entries on the start list, **Registered, not on the start list yet** lists the waiting couples and dancers with their club. They have no start number yet; a dash is shown instead.
 
-<!-- screenshot: public Competitors tab with a class showing +N registered, and the opened class with the Registered, not on the start list yet list -->
+![The Competitors tab: classes with registrations waiting show +1 registered next to their number of entries](/assets/images/public-registrations/public-class-list-registered.png)
+
+![An opened class: two entries on the start list, and one couple under Registered, not on the start list yet](/assets/images/public-registrations/public-class-registered.png)
 
 The organization filter and the search find these dancers too. In the search they are marked **Registered**.
 
