@@ -11,6 +11,7 @@ child_nav_order: reversed
 # Release notes
 ## 2026-12-05
  🛠️ **Improvements**
+* Check-in: In **Organization check-in**, an organization whose start list the organizer imported can again be answered and signed for by anyone signed in. Since 2026-11-19, a team leader was refused when one of the organization's dancers had an account. When the entries were registered through Vote4Dance, the organization's coaches, managers and administrators now act for it, together with its dancers and the person who registered the entries (see [Confirming who dances on the day](/school-club/registration-for-event/#confirming-who-dances-on-the-day))
 * Scrutineer (Beta): The printed schedule now shows each round's number on the schedule, with the floor code when there are several floors (such as **4A**), in front of the round, the same way as on the printed heat lists and judging sheets. Before, it showed only when **Group by class** was off, and could print the whole floor name. **Show round number and floor** turns it off, and **Show heats and floors** is now **Show heats** (see [Printing](/manager-guide/schedule/#printing))
 
 ## 2026-12-04
