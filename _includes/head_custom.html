@@ -1,0 +1,10 @@
+<script defer>
+  document.addEventListener('click', function (event) {
+    var link = event.target.closest && event.target.closest('a.support-email');
+    if (!link) return;
+    event.preventDefault();
+    var address = link.getAttribute('data-address').split('').reverse().join('');
+    link.textContent = address;
+    window.location.href = 'mailto:' + address;
+  });
+</script>

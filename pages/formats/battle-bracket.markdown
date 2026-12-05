@@ -5,6 +5,8 @@ description: "How to run battle rounds in Manager: 1-vs-1 elimination battles an
 permalink: /battle-bracket/
 parent: Classes, rounds and judges
 nav_order: 9
+help:
+  manager.comp.live.battle-sides: who-dances-on-the-left-red-side
 ---
 
 # Battle bracket
@@ -236,6 +238,46 @@ For every battle round:
 ## Judging the battles live
 
 In Scrutineer (Beta), the new Manager, open the battle round under **Live**. The battle on the floor shows each judge's pick as it comes in, the votes for each dancer, and **Confirm winner**. The **Bracket** below it shows every battle and who goes on.
+
+### Who dances on the left (red) side
+
+In every battle, the first dancer dances on the **left** and is shown in **red**, the second on the right in **blue**. It is the same on the venue screen, in the Judging app and in the **Bracket**: the top row of a battle in the bracket is the left, red dancer. Unless you choose otherwise, the dancer with the lowest start number dances on the left.
+
+Some styles have a rule for this. In hiphop, the lower ranked dancer (the worse placing in the round that seeded the bracket) dances on the red side and the higher ranked on the blue. To follow such a rule:
+
+1. Open the class's first battle round under **Live**, for example the round of 16, once its battles are placed.
+2. In the **Bracket** card, click **Sides**.
+3. Choose who dances on the left:
+   - **Lowest start number on the left · red**: as before.
+   - **Lower ranked on the left · red**: the worse placing in the seeding round dances left (red), the better right (blue). The hiphop rule.
+   - **Higher ranked on the left · red**: the better placing dances left (red), the worse right (blue).
+
+   ![The Sides menu in the Bracket card](/assets/images/battle-bracket/sides-menu.png)
+4. A dialog lists the battles that change sides and those that already follow the rule. Only who stands where changes, never who meets whom. Click **Set sides**.
+
+   ![The dialog before the sides are set, listing the battles that change](/assets/images/battle-bracket/sides-confirm.png)
+
+The button then shows the rule, for example **Sides: lower ranked left · red**, and each round in the bracket says which rule it follows. Each dancer shows their seed next to the name, so you can check it at a glance. The later rounds (quarterfinal, semifinal, final and B‑final) follow the same choice when their battles are placed, so you only choose once per class.
+
+![The bracket with the lower ranked dancer on top in every battle, and Battle 2 swapped by hand](/assets/images/battle-bracket/sides-bracket.png)
+
+You can choose the sides after judging has started. A battle that a judge has already voted in keeps its sides, and the judges' votes stay as they are.
+
+#### Swap one battle by hand
+
+To put the other dancer on the left in a single battle, for example when the dancers ask for it:
+
+1. Click the **⋯** button above the battle in the **Bracket**.
+2. Choose **Swap sides**. The item shows who will dance first after the swap.
+
+   ![Swap sides in a battle's menu](/assets/images/battle-bracket/swap-sides.png)
+3. A message confirms the change and offers **Undo**.
+
+The battle is marked **Swapped**, and its round says how many battles were swapped by hand. Only that battle changes; the next rounds keep following the rule. Once a judge has voted in the battle, **Swap sides** is greyed out: sides can change only before the first vote.
+
+On a phone the bracket shows one round at a time, with **Sides** above the battles and the reminder **Top = left · red**.
+
+![The bracket on a phone, with the Sides button and the reminder that the top dancer is left and red](/assets/images/battle-bracket/sides-phone.png)
 
 ### When a battle is tied
 
