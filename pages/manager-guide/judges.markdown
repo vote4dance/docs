@@ -207,6 +207,8 @@ In Scrutineer (Beta), every judge with an email address has this button at the e
 
 There is no event-wide judge code. Each judge sets their own four-digit PIN on their own device the first time they open the Judging app. The app asks for it again when they come back, and locks itself after 10 minutes without use or with the screen hidden.
 
+Closing the app or restarting the device does not sign the judge out. The Judging app opens on **Judge screen locked** again, and the PIN is all the judge needs. A tablet you handed out goes back to the Judging app by itself; see [When a judge tablet restarts](/manager-guide/users-and-stations/#when-a-judge-tablet-restarts).
+
 A judge has **one PIN for the whole event**. If they judge in several competitions of the same event, the same PIN works in all of them.
 
 If a judge forgets their PIN, press **Reset PIN** on their row and confirm. The PIN is cleared for every competition in the event, and the next time the judge opens the Judging app they set a new one. **Reset PIN** is greyed out until the judge has set a PIN.
