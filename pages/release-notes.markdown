@@ -9,6 +9,10 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-05
+ 🛠️ **Improvements**
+* Scrutineer (Beta): The printed schedule now shows each round's number on the schedule, with the floor code when there are several floors (such as **4A**), in front of the round, the same way as on the printed heat lists and judging sheets. Before, it showed only when **Group by class** was off, and could print the whole floor name. **Show round number and floor** turns it off, and **Show heats and floors** is now **Show heats** (see [Printing](/manager-guide/schedule/#printing))
+
 ## 2026-12-04
  ⭐ **New**
 * Scrutineer (Beta): You can now choose who dances on the left (red) side in battles. **Sides** in the **Bracket** card of a class's first battle round puts the lower ranked dancer on the left in every battle (the hiphop rule), the higher ranked, or the lowest start number as before, and the later rounds follow the same choice. **Swap sides** in a battle's **⋯** menu swaps one battle by hand until a judge has voted. Each dancer's seed now shows in the bracket (see [Who dances on the left (red) side](/battle-bracket/#who-dances-on-the-left-red-side))
