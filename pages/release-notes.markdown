@@ -10,6 +10,9 @@ child_nav_order: reversed
 
 # Release notes
 ## 2026-12-05
+ ⭐ **New**
+* Scrutineer (Beta) and Public: Dancers and clubs can now see that they are registered before the start list is in. Turn on **Show registrations** on the **Results online** page, and each class on the public **Competitors** tab shows how many approved registrations are waiting, such as **+3 registered**, and lists them under **Registered, not on the start list yet**. Once you bring them onto the start list they move to the ordinary list. It needs **Show the list of entries** (see [Show registrations before the start list is in](/manager-guide/live-operations/#show-registrations-before-the-start-list-is-in))
+
  🛠️ **Improvements**
 * Scrutineer (Beta): The delay on the **Live** schedule is right again when several rounds share a start time, such as all the presentation rounds at 10:30. Each of those rounds added the delay again, so a day running a few minutes late could show over two hours behind, and **Move start times…** offered to move the next session that much later (see [Schedule drift](/manager-guide/live-operations/#schedule-drift))
 * Scrutineer (Beta): When the event has only one floor, Manager no longer shows its name next to every round. The schedule's **Floor** column, the floor on the run sheet, in Live, on the autopilot page and on the overview, and **Sort…** by floor now only show when there are two or more floors, which leaves room for the class names. In Live's schedule a long class name no longer wraps one letter per line (see [Rounds](/manager-guide/floors/#rounds))

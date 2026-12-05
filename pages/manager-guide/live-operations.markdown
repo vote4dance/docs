@@ -745,10 +745,58 @@ If a screen does not follow the schedule, the speaker may have put something els
   **Disabled**, **Show only rounds before final** or **Show all rounds**. **Show judges marks on
   web** can be **Disabled**, **Show all marks** or **Only show marks after competition is
   closed**.
+- In Scrutineer (Beta), the same settings are on the **Results online** page. Besides
+  **Judges' marks**, **Live placings in the app** and **Audience voting**, it has switches for
+  the public page of the whole event: **Show exact times in the schedule**, **Show the list of
+  entries**, **Show registrations** and **Show who judges each class**. See
+  [Show registrations before the start list is in](#show-registrations-before-the-start-list-is-in).
 - **Notifications** send official updates to the event's followers. See
   [Notifications](/manager-guide/notifications/).
 - **Screens** show the hall what is on the floor, and the **Speaker** app is what the speaker
   runs the floor from. See [Screens, projectors and venue technology](/manager-guide/screens/).
+
+### Show registrations before the start list is in
+
+Until you bring the approved registrations onto the start list, the public **Competitors** tab
+only shows the entries already on it. Dancers, parents and clubs then can't see that their
+registration went through, and they ask you instead. With **Show registrations** on, the
+approved registrations that are not on the start list yet are listed under each class, so
+everyone can check for themselves that they are registered.
+
+**Show registrations** needs **Show the list of entries**. While the list of entries is
+hidden, the switch is greyed out and the page says "Turn on Show the list of entries to use
+this."
+
+To turn it on, in Scrutineer (Beta):
+
+1. Open **Results online** from the menu.
+2. Make sure **Show the list of entries** is on.
+3. Turn on **Show registrations**, just below it. Manager describes it like this: "Approved
+   registrations that aren't on the start list yet are listed under each class on the public
+   Competitors tab."
+4. Press **Save changes**. When the event is already public, Manager first lists what will
+   change; press **Save and update the public page**.
+
+<!-- screenshot: Scrutineer (Beta) Results online page with Show the list of entries and Show registrations on -->
+
+Like the switches around it, it is marked **Whole event**: it applies to every competition in
+the event. **Open the public page** at the top of the page lets you check the result.
+
+What the public then sees:
+
+- On the **Competitors** tab, each class shows how many registrations are waiting next to its
+  number of entries, such as **+3 registered**.
+- Opening the class lists them under **Registered, not on the start list yet**, without a start
+  number.
+- Once you bring them onto the start list with **Update/import participants** (**Bring in** in
+  Scrutineer (Beta)), they move to the ordinary list of the class.
+- The organization filter and the search on the **Competitors** tab find them too.
+- A registration in a class that you later joined with another class is shown under the joined
+  class.
+- Nothing is shown while the event is hidden, or for a practice event.
+
+For how this looks to the public, see
+[Registered dancers who are not on the start list yet](/spectator/following-the-schedule/#registered-dancers-who-are-not-on-the-start-list-yet).
 
 ## After the last round
 
