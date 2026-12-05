@@ -13,6 +13,7 @@ help:
   manager.comp.live.send-through: check-where-the-round-sends-its-participants
   manager.comp.live.autopilot-try: let-autopilot-run-a-round
   manager.comp.live.heats-after-cut: when-the-cut-puts-more-on-the-floor-than-allowed
+  manager.comp.live.round-passes: a-class-danced-in-passes
   manager.comp.live.withdrawals: withdrawals-the-clubs-report-during-the-day
 ---
 
@@ -484,6 +485,143 @@ and change the number of **Heats** there.
 
 When there are more heats than needed, the **Classes** page says so: see
 [Heats not needed](/manager-guide/competition-setup/#heats-not-needed).
+
+### A class danced in passes
+
+Some classes dance their round more than once in the same block of the schedule, with the other
+classes in between. Under 11 in Norway, for example, dances **Runde 1** of every class in the
+block, then **Runde 2** of every class. The class still has one round: the judges fill in one
+judging sheet over both passes and hand it in once, at the end.
+
+The parts of a round are set up in its settings: see
+[Dance a round in parts](/manager-guide/rounds-by-hand/#dance-a-round-in-parts).
+
+Such a round shows its parts above its heats: in the **Speaker** app's lineup and in the
+**Heats** card in Scrutineer (Beta). The part being danced is highlighted, a part danced after the
+other classes says **After the other classes**, and a part that is over has a tick. The **Lineup**
+app shows the parts and the same button too; it does not mark heats as danced.
+
+On top of the lineup, the Speaker app has a **Say now** card and the Lineup app a **Line up next**
+card: the class, the part, the heat and its start numbers, who is withdrawn, and what comes after.
+On the last heat of a round, the Speaker card says **Last heat of …: the judges hand in after it,
+then results and prizes can follow.**
+
+![The Speaker lineup of an under 11 block with Runde 1 on the floor](/assets/images/round-parts/speaker-runde-1.png)
+
+When the last heat of Runde 1 has been danced, the bar says **Every heat of Runde 1 is danced. End it
+to send the next class on.** and the button turns from grey to coloured:
+
+1. Press **Runde 1 over, next class** above the class on the floor, in the Speaker app, in the
+   Lineup app or in the **Heats** card in Scrutineer (Beta).
+2. You are asked **End Runde 1 for …?**, with the name of the class, and told that the class comes
+   back for Runde 2 after the other classes in the block. Press **End Runde 1**. A message confirms
+   **Runde 1 ended for …**.
+
+   ![The question before Runde 1 ends](/assets/images/round-parts/end-runde-1.png)
+
+3. The class moves to the end of its schedule item, so the next class there is on the floor. When
+   the class comes back for Runde 2, its heats start again from heat 1. The judges keep the marks
+   they have given.
+
+   In Scrutineer (Beta) the round page you are on now says which class is on the floor, for example
+   **Freestyle U11 dobbel is on the floor now**, with a button to open it. Until the classes ahead
+   of it have danced their Runde 1, the round you ended says **Runde 2 waits until these classes
+   have danced**, has no button and marks no heat as dancing. A class that has danced and only
+   waits for its last judges or for judging to close no longer holds it back, and neither does a
+   prize ceremony, show or pause run as a round in the same schedule item. On the **Schedule** in Live and on the run sheet,
+   the class says **Runde 1 danced · Runde 2 after the other classes**, with the time it is about
+   back on the floor. The Lineup app says the same, such as **Runde 2 after Freestyle U11 dobbel ·
+   about 10:04**.
+
+   ![After Runde 1: the next dobbel class is on the floor, the first waits with Runde 1 ticked](/assets/images/round-parts/speaker-next-class.png)
+
+   ![After Runde 1, the round page in Scrutineer (Beta) names the class on the floor now](/assets/images/round-parts/runde-2-next.png)
+
+4. When the class is back on the floor, it shows Runde 1 with a tick and offers **Runde 2 over**.
+   The Speaker and Lineup cards say **Same heats and order as Runde 1.**
+   Close the round as usual once the judges have handed in. If you press **Close round…** while a
+   part is still to dance, also while the class is waiting for Runde 2 or before every heat of
+   Runde 2 is marked done, you are asked first: **Runde 2 has not been danced yet. Close judging
+   anyway?** Press **Keep dancing** unless you really mean to end the round there.
+
+Pressing the button twice does not move the class twice. The scrutineer, the speaker and the
+line-up staff may all end a pass, the same people who mark heats as danced.
+
+A class only moves behind the other classes of its own block, so put the classes that dance their
+passes together in a block of their own. If doubles dance both passes before the singles start,
+make one block for the dobbel classes and one for the singel classes. A class alone in its block
+dances Runde 2 straight after Runde 1.
+
+Closing judging in the classic Manager asks first too when a part has not been danced, from
+**Close round** and from the **Closed** step.
+
+### A round with an opening and a closing
+
+Many disco rounds open with the dancers on the floor together, dance a spot in the round's own
+heats, and close together again. When the floor holds fewer dancers than the class has, the opening
+and the closing are danced in heats of their own: heats of up to 12 with **Opening, spot,
+closing**, or fewer on a small floor. Set this up in
+the round's parts: see
+[Dance a round in parts](/manager-guide/rounds-by-hand/#dance-a-round-in-parts).
+
+The judges keep the round's own heats and fill in one judging sheet for the whole round. The
+opening and closing heats exist only on the floor: the participants in running order, shared
+evenly over as few heats as the size allows. They are titled by their part, such as **Opening heat
+1**, so they are not mixed up with the round's own heats.
+
+Until a part starts, its heats are cut from the participants still in: a participant withdrawn in
+the morning leaves no empty place, and 13 dancers in heats of up to 12 dance 7 + 6. Once the first
+heat of the part is done, the heats stay as they are: a participant withdrawn later keeps a place.
+In Scrutineer (Beta) you can change the number per heat on the floor card, which shows what it
+makes, such as **= 2 heats: 7 + 6**. The Lineup app and the hall screen show the big heat on the
+floor, such as **Opening · heat 1 of 2**.
+
+While the opening or the closing is on the floor, the **Speaker** app's lineup shows its heats in
+place of the round's heats, with who dances in each. Scrutineer (Beta) shows them above the round's
+heats in the **Heats** card, and says that the round's own heats below are danced in a later part:
+none of them is marked as dancing until the spot. The **Lineup** app shows the opening heats and
+the **Opening over** button too, without **Done** on the heats.
+
+![The Speaker lineup with the opening on the floor in heats of up to 6](/assets/images/round-parts/speaker-opening.png)
+
+1. When a heat has danced, press **Done** on it. The next heat is now the one on the floor. If you
+   pressed it too early, **Not done after all** beside the last **Done** takes it back.
+
+   ![The first opening heat done](/assets/images/round-parts/speaker-opening-danced.png)
+
+2. The **Done** on the last heat ends the opening: the round's own heats come back for the spot.
+   If that was too early, **Opening not over after all** on the parts bar takes it back, as long as
+   no heat of the spot is done. You can also end the opening with **Opening over** before every
+   heat is marked.
+3. After the spot, press **Spot over**. The closing shows its heats the same way.
+
+   ![The closing heats in Scrutineer (Beta), above the round's own heats](/assets/images/round-parts/manager-closing.png)
+
+### What the judges see in a round danced in parts
+
+The judges' sheet in the **Judging** app names the parts above the marks, with the part on the
+floor highlighted. In an opening or a closing danced in heats of its own, it also says which heat
+is on the floor and the start numbers dancing in it, and it follows along as the heats are marked
+done. The judges mark the round's own heats as usual, over all the parts.
+
+![The judge's sheet with the opening on the floor](/assets/images/round-parts/judge-parts.png)
+
+For Runde 2, the sheet says **Same dancers and heats as Runde 1. Fill in what you have not marked
+yet; change a mark if you want to.**
+
+A judge who presses **Submit results** before the last part has been danced is told which parts
+have not started yet, for example **Still to dance: Spot, Closing. You can hand in now anyway, or
+keep judging and hand in after the last part.** The judge can press **Hand in now** or **Keep
+judging**. A closing that follows a finished spot does not count: the judges hand in during it, as
+usual.
+
+### What spectators see
+
+In the public schedule and in the favorites timetable, a class that has danced Runde 1 and waits
+for Runde 2 keeps a row for Runde 1 marked **Danced**, so families still find it. A round danced in
+one pass in several parts is named by all of them, such as **Final · Opening, Spot, Closing**. The
+heats dialog of such a round lists the big heats still to come with their start numbers, and for a
+followed dancer **Your next heat: …**.
 
 ### Where a redance dances
 
