@@ -745,6 +745,11 @@ If a screen does not follow the schedule, the speaker may have put something els
   **Disabled**, **Show only rounds before final** or **Show all rounds**. **Show judges marks on
   web** can be **Disabled**, **Show all marks** or **Only show marks after competition is
   closed**.
+- **The same everywhere.** The public site, the app, the hall screens and the results on
+  club websites all follow these settings, and the event's hidden competitors, schedule times
+  and judges, the same way. A round that hides results from a position says so above its
+  results, such as "Judge marks are hidden from place 4." Private and practice events are not
+  shown to the public.
 - **Notifications** send official updates to the event's followers. See
   [Notifications](/manager-guide/notifications/).
 - **Screens** show the hall what is on the floor, and the **Speaker** app is what the speaker
