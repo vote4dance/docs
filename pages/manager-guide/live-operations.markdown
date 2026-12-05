@@ -13,6 +13,7 @@ help:
   manager.comp.live.send-through: check-where-the-round-sends-its-participants
   manager.comp.live.autopilot-try: let-autopilot-run-a-round
   manager.comp.live.heats-after-cut: when-the-cut-puts-more-on-the-floor-than-allowed
+  manager.comp.live.withdrawals: withdrawals-the-clubs-report-during-the-day
 ---
 
 # Live operations
@@ -342,21 +343,43 @@ add the participant to the round again.
 
 In Scrutineer (Beta), a club that has signed its check-in can report a participant withdrawn
 later, one at a time (see
-[Withdrawals after signing](/manager-guide/organization-check-in/#withdrawals-after-signing)). The
-run sheet under **Live** then shows **Withdrawals to apply** with the number waiting. Each line
-names the participant, class, club, reason and time; **Reported after signing** marks a report
-the club made after it signed.
+[Withdrawals after signing](/manager-guide/organization-check-in/#withdrawals-after-signing)).
+Nothing is withdrawn until you apply it: until then the couple is still drawn to dance, and
+nothing stops you from starting its round. So Vote4Dance shows a waiting withdrawal in red in
+three places:
 
-- Press **Apply** to withdraw that participant, or **Apply all** for every one listed. Nothing is
-  withdrawn until you do. A participant already drawn in a round stays there struck through, and
-  the round is worked out again; one only in its first round and not yet marked there is taken out
-  of it, as described above.
-- Under a class's first line, a warning says what its withdrawals change in the class's next
+- At the top of the run sheet under **Live**, **Withdrawals to apply** lists every withdrawal
+  waiting in the event, with the number in the header. Each line names the participant, class,
+  club, reason and time; **Reported after signing** marks a report the club made after it signed.
+  Under a class's first line, a warning says what its withdrawals change in the class's next
   round that has participants and is not judged yet, also once the class is under way: fewer
   heats are enough, such as "Kvartfinale: 2 heats are enough for the 14 left (now 3)", or a
   selection round would leave out at most one, such as "Semifinale: 7 left and 6 go through, so
   the round may not be needed". Nothing changes by itself: change the heats or take out the round
   as you otherwise would.
+- In the **Now** and **Up next** cards on the run sheet, when the round's class has a withdrawal
+  waiting, such as "1 withdrawal to apply in this class: the couple is still drawn to dance".
+- On the round page, above the round's status, for its own class.
+
+![Withdrawals to apply at the top of the run sheet, with three couples and Apply all 3](/assets/images/live-operations/withdrawals-to-apply-card.png)
+
+![The Up next card with a withdrawal waiting in its class](/assets/images/live-operations/withdrawals-up-next.png)
+
+![The round page with a withdrawal waiting, above Ready to start](/assets/images/live-operations/withdrawals-round-page.png)
+
+To apply them:
+
+1. Check the withdrawal with the club if you are unsure.
+2. Press **Apply** to withdraw that participant, or **Apply all** for every one listed. In the
+   **Now** and **Up next** cards and on the round page, the button applies only that class's
+   withdrawals.
+
+When you apply:
+
+- The withdrawal disappears from all three places.
+- A participant already drawn in a round stays there struck through, and the round is worked out
+  again; one only in its first round and not yet marked there is taken out of it, as described
+  above.
 - On the schedule and the run sheet, a round still to be danced shows **1 withdrawn** (or more)
   when a participant drawn in it has been withdrawn.
 

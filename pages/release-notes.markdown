@@ -11,6 +11,7 @@ child_nav_order: reversed
 # Release notes
 ## 2026-12-05
  🛠️ **Improvements**
+* Scrutineer (Beta): A withdrawal a club reported during the day is now hard to miss. **Withdrawals to apply** at the top of the run sheet is red and says that the couples are still drawn to dance until you apply their withdrawal, and a red warning with **Apply** now also shows in the **Now** and **Up next** cards and on the round page when that round's class has a withdrawal waiting. The run sheet no longer shows "Check-in is open: make sure the dancers have arrived" under **Up next**, which showed even after check-in had closed (see [Withdrawals the clubs report during the day](/manager-guide/live-operations/#withdrawals-the-clubs-report-during-the-day))
 * Scrutineer (Beta): The printed schedule now shows each round's number on the schedule, with the floor code when there are several floors (such as **4A**), in front of the round, the same way as on the printed heat lists and judging sheets. Before, it showed only when **Group by class** was off, and could print the whole floor name. **Show round number and floor** turns it off, and **Show heats and floors** is now **Show heats** (see [Printing](/manager-guide/schedule/#printing))
 
 ## 2026-12-04
