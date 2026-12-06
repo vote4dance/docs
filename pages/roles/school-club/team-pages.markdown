@@ -80,5 +80,6 @@ When you upload a picture, **In the picture** lists the dancers in the team with
 
 - If a junior's guardian is not linked in Vote4Dance, nobody can say yes for them. The page says so: take the dancer out of the picture, or ask the family to link a guardian under [Family](/dancer/family/).
 - If an adult asked for the picture to come down, the page names them. Upload another picture to replace it.
+- A **no** stays with the picture. Once a guardian or a dancer has said no, the picture stays hidden and that dancer's **In the picture** switch is locked, so switching them off afterwards does not bring the picture back. Upload another picture and the dancers in it are asked again.
 
 The dancers and guardians answer under **Team pictures to approve** on their account page or the app's **Profile** tab (see [Team pictures to approve](/dancer/public-profile/#team-pictures-to-approve)).
