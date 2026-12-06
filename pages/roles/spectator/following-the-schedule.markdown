@@ -33,7 +33,7 @@ When the event has more than one day, pick the day at the top. The schedule open
 
 ## Find your club's rounds
 
-When you follow a whole club, the schedule picks out the rounds its dancers are in. Team leaders and coaches use this to see when their dancers are on during the day. You can also follow single dancers. Following needs a Vote4Dance account with Premium.
+When you follow a whole club, the schedule picks out the rounds its dancers are in. Team leaders and coaches use this to see when their dancers are on during the day. You can also follow single dancers (see [Following dancers and clubs](/dancer/following-dancers/)). In the app, following a club or a dancer is free with a Vote4Dance account, and picking out their rounds in the schedule is part of Premium. On the website, following a club at an event and the timetable need Premium.
 
 On the website:
 
@@ -72,8 +72,8 @@ The schedule can change on the day, with late withdrawals or rounds run ahead of
 In the app:
 
 1. Open the competition and the **Competitors** tab.
-2. Unfold **Organizations at this event** and tap the heart next to your club.
-3. Open the **Schedule** tab and pick **Favorites**. The app marks the same rounds with a heart; open a round to see who dances. Printing is done on the website.
+2. Unfold **Organizations at this event** and tap the heart next to your club. This is free, and follows the club at every event of the same federation: see [Follow a club](/dancer/following-dancers/#follow-a-club).
+3. Open the **Schedule** tab and pick **Following** (with Premium). The app marks the same rounds with a heart; open a round to see who dances. Printing is done on the website.
 
 ### List your club's entries
 
@@ -94,7 +94,7 @@ You don't need Premium for this. On the **Competitors** tab, unfold **Organizati
 
 ![The Competitors tab with a club picked: Showing ADK and Download CSV next to All and Favorites](/assets/images/spectator-schedule/web-club-csv.png)
 
-You follow a club for one event at a time, so follow it again at the next event. The app's **Favorites** tab collects what you follow, grouped by competition: see [Follow dancers and clubs with Premium](/dancer/following-in-the-app/#follow-dancers-and-clubs-with-premium).
+On the website you follow a club for one event at a time, so follow it again at the next event. In the app a club you follow stays followed at every event of the same federation. The app's **Following** tab collects what you follow: see [Follow dancers and clubs](/dancer/following-in-the-app/#follow-dancers-and-clubs).
 
 Without Premium, the heart, **Favorites**, the list and printing open the Premium offer instead. The club's CSV download works without Premium. When you are not signed in, the heart cannot be clicked.
 

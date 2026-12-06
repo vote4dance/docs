@@ -76,7 +76,7 @@ During and after a quiz you see your own place and points. The top 10 is open to
 
 A quiz shows up in your history once it has closed. Until you have played one, the screen says "No quizzes yet. Join a quiz at an event and it shows up here when it has finished."
 
-If you don't have Premium, the card shows a **Premium** label, and tapping it opens the Premium offer instead. See [Follow dancers and clubs with Premium](/dancer/following-in-the-app/#follow-dancers-and-clubs-with-premium).
+If you don't have Premium, the card shows a **Premium** label, and tapping it opens the Premium offer instead. See [Live alerts with Premium](/dancer/following-in-the-app/#live-alerts-with-premium).
 
 ## Free and Premium
 

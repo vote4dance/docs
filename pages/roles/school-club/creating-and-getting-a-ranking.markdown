@@ -44,7 +44,7 @@ So when a dancer moves to your club, the federation has to reissue the license t
 
 ## Your teams' season points
 
-If your federation closes a class at a number of points per season, the club's coaches and managers can follow every team's points in the Vote4Dance app. Open a dancer's or team's public profile and look at **Ranking and progression** on **Overview**. In a class's results, each team's place is followed by the points it earned there.
+If your federation closes a class at a number of points per season, the club's coaches and managers can follow every team's points in the Vote4Dance app. Open a dancer's public profile and look at **Ranking and progression** on **Overview**: it has a row for each of the dancer's teams. In a class's results, each team's place is followed by the points it earned there.
 
 When a competition's results are public and some of the club's teams have reached a limit, the coaches get one message for all of them, for example **2 of your teams move up**, naming each team and its category. Entries already made stay. To stop these messages, switch off **My club's teams move up a class** under **Profile** → **Settings** → **Notifications** in the app, or under **My account** → **Notification Preferences** on the website.
 

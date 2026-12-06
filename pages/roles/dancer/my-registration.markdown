@@ -369,7 +369,7 @@ top. It shows what you still have to do, your Vote4Dance ID and **My classes**, 
 
 Paying, adding a class and withdrawing open the website. You may need to sign in there.
 
-From ten days before an event until two days after it, the **Favorites** tab lists your classes at
+From ten days before an event until two days after it, the **Following** tab lists your classes at
 the event under **Mine**, with your rounds and how they went. **My registration, ID and payment**
 under them opens the event's page.
 

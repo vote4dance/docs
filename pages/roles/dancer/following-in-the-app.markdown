@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Following results in the app
-description: "Use the Vote4Dance app at the venue: find results, follow dancers and clubs with Premium, and vote for a competitor."
+description: "Use the Vote4Dance app at the venue: find results, follow dancers and clubs at every event, get live alerts with Premium, and vote for a competitor."
 permalink: /dancer/following-in-the-app/
 parent: Dancer
 nav_order: 6
@@ -11,7 +11,7 @@ nav_order: 6
 
 The Vote4Dance app is for what happens at the venue: seeing when you dance, following the results as they come in, and showing your ID at the entrance. Registering and paying is done on the website.
 
-The app has three tabs at the bottom: **Competitions**, **Favorites** and **Profile**.
+The app has three tabs at the bottom: **Competitions**, **Following** and **Profile**. In app versions from before following across events, the middle tab is called **Favorites**.
 
 To see when you dance, open the competition's **Schedule** tab. [Following the schedule](/spectator/following-the-schedule/) explains what it shows.
 
@@ -26,29 +26,43 @@ The **Results** tab opens on **With results** as soon as at least one class has 
 
 The pink number next to a class is how many competitors are in it, not how many results there are.
 
-## Follow dancers and clubs with Premium
+## Follow dancers and clubs
 
-The **Favorites** tab collects the dancers and clubs you follow, grouped by competition. For each followed competitor you see the class, when they dance, and whether they got through. **Clear** removes everything you follow in that competition.
+Following a dancer is free. Follow them once and you see them at every event they dance: their entries show up with a heart, and you hear when they are entered at an upcoming event and how they did after it. [Following dancers and clubs](/dancer/following-dancers/) explains it all, also on the website.
+
+- **On a dancer's profile:** tap **Follow**. If the dancer approves new followers, the button says **Ask to follow** and your request waits for a yes.
+- **On an entry:** tap the heart. On a couple's entry this follows both dancers at every event. **Only this event** in the message that follows keeps it to this event.
+- **A club:** open the competition's **Competitors** tab, unfold **Organizations at this event** and tap the heart next to the club. This follows the club at every event of the same federation (see [Follow a club](/dancer/following-dancers/#follow-a-club)). [Find your club's rounds](/spectator/following-the-schedule/#find-your-clubs-rounds) shows how to pick out their rounds in the schedule.
+
+The **Following** tab collects what you follow. **My dancers** at the top lists the dancers and clubs you follow at every event. Tap a dancer to open their profile, or the heart to stop following. A line under a name tells you more:
+
+- **Waiting for approval**: your request has not been answered yet.
+- **Not getting updates**: the dancer has turned following off, so you hear nothing about them for now.
+- **Clubs**: a club you follow.
+
+![My dancers on the Following tab: two followed dancers, a request waiting for approval and a club](/assets/images/following/app-my-dancers-waiting.png)
+
+Below them, the dancers and clubs you follow are grouped by competition. For each followed competitor you see the class, when they dance, and whether they got through. **Clear** removes everything you follow in that competition.
 
 Competitions that are over and archived move to **Earlier events** at the bottom of the tab, folded away. Tap the heading to unfold it. Each competition there is one line with its date and how many dancers and clubs you follow at it. Tap the line to open the competition and see its results, or tap **Clear** to stop following them. What you follow there stays followed until you clear it.
 
-![Earlier events on the Favorites tab, unfolded, with two competitions](/assets/images/app/favorites-earlier-events.png)
+![Earlier events on the Following tab, unfolded, with two competitions](/assets/images/app/favorites-earlier-events.png)
 
-In app versions from before **Earlier events**, archived competitions are no longer listed on the Favorites tab. What you follow there is kept and shows again under **Earlier events** once you update the app.
+In app versions from before **Earlier events**, archived competitions are no longer listed on the tab. What you follow there is kept and shows again under **Earlier events** once you update the app.
 
-![Favorites tab with an example of followed dancers and a club](/assets/images/app/favorites-example.png)
+### Live alerts with Premium
 
-*The example card shown on the Favorites tab before you have Premium. The names are made up.*
+Premium adds what happens while it happens: a notification the moment a dancer you follow goes through a round or gets their placing, and the **Favorites** view of the schedule and the results (**Following** in the app), which picks out the rounds and places of everyone you follow. Without Premium you still follow dancers and clubs, see their entries with a heart and get the summary after each event.
 
-Following dancers and clubs, real-time updates and notifications are part of Premium.
+![Following tab with an example of followed dancers and a club](/assets/images/app/favorites-example.png)
 
-To follow a club, open the competition's **Competitors** tab, unfold **Organizations at this event** and tap the heart next to the club. [Find your club's rounds](/spectator/following-the-schedule/#find-your-clubs-rounds) shows how to pick out their rounds in the schedule.
+*The example card shown on the tab before you have Premium. The names are made up.*
 
-1. Open the **Favorites** tab.
+1. Open the **Following** tab.
 2. Read what Premium gives you, and look at the example to see how followed dancers will appear.
 3. Tap **Upgrade to Premium** when you want it.
 
-The Favorites tab no longer opens the Premium offer by itself. It only opens when you tap **Upgrade to Premium**.
+The tab never opens the Premium offer by itself. It only opens when you tap **Upgrade to Premium**.
 
 ### Cancel Premium
 

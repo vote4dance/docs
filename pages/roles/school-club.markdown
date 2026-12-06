@@ -23,6 +23,7 @@ Some of these pages only apply when your club is part of a federation.
 
 - [Joining a federation](/school-club/joining-a-federation/): apply to your federation and check that the club is approved.
 - [Licenses for your members](/school-club/getting-a-license/): apply for a member, approve, pay, and apply again for a new season.
+- [Team pages](/school-club/team-pages/): each team's public page, who sees it, and the team picture.
 - [Organization admin](/federation-licenses/organization-admin/): the club's license screens.
 
 ## Register and compete
