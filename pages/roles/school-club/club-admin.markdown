@@ -69,6 +69,21 @@ Rules the screen follows:
 - Making someone a **Coach**, **Manager** or **Administrator** also approves their membership.
 - A manager sees this screen, but the selectors and delete buttons are disabled, with the note "Changing roles needs a club Administrator."
 
+### Summary email
+
+The club's managers and administrators get a **Summary email** with what is waiting for the club: entries to sign, entries to pay, license applications and membership requests, across all events. It is only sent when something is waiting. What the email holds is described on [Summary emails](/summary-emails/#the-organizations-summary-email).
+
+At the top of **Permissions**, **Your summary email** shows how often you get it. Under each manager and administrator in the list, **Summary email** shows their choice.
+
+![Your summary email and the Summary email under each manager on Permissions](/assets/images/summary-emails/permissions.png)
+
+| Action | How | Who |
+|---|---|---|
+| Change how often you get it | Pick **Off**, **Immediately**, **Hourly** or **Daily** under **Your summary email**. It saves at once. | Manager, Administrator |
+| Change it for a manager | Pick a choice under **Summary email** in their row. | Administrator |
+
+Managers and administrators start on **Daily**. Coaches and members don't get it; a coach's row says "Managers only". When the club has no manager or administrator, the summary goes once a day to the club's own email address instead, and the line under the list says so. That address changes its choice through the link in the email (see [The organization's own email address](/summary-emails/#the-organizations-own-email-address)).
+
 ## Members
 
 `Organization → Administration → Members`
