@@ -142,11 +142,13 @@ If judge tablets exist that no device is using, the screen lists them under **Ju
 3. **Judge tablet codes** opens with a QR code and a six-character code for each tablet. **View tablets** opens it again, and **Print** gives a page to print. In Scrutineer (Beta) the codes are in the **Code** column of the list, and **Print the codes ↗** opens the page to print.
 4. Scan a tablet's QR code with the camera of the tablet that is to be that judge tablet.
 
+The codes belong to the tablets, not to the judges: "Judge tablet 3" has its own code, whoever ends up judging on it. The judge chooses who they are on the tablet itself; see [What the judge does](#what-the-judge-does).
+
 Give each tablet its own code. Two devices on the same code act as the same judge.
 
 ### What the judge does
 
-1. On **Choose your name**, the judge taps their name. The list has every judge of the event who has an account, from all its competitions.
+1. On **Choose your name**, the judge taps their name. The list has every judge of the event who has an account, from all its competitions, also judges whose status is still **Invited**: a judge does not need a password to mark on a judge tablet. Every judge tablet shows the same list, so it does not matter which tablet a judge gets.
 2. A judge who has no PIN yet gets **Choose a PIN** ("This will become the PIN for this judge."). A judge who has one gets **Enter PIN**. The PIN has four digits and is the judge's one PIN for the event, the same as on a device of their own.
 3. The tablet says "You're now judging as" and the judge's name, and from there it is the Judging app as described under [What the judge sees](/manager-guide/judges/#what-the-judge-sees).
 

@@ -96,6 +96,24 @@ Without Premium, the heart, **Favorites**, the list and printing open the Premiu
 
 To see which of your club's dancers are entered, and download the list, open the club's **Administration → Registration**: see [Registration](/school-club/club-admin/#registration).
 
+### Registered dancers who are not on the start list yet
+
+After registration closes, it can take a while before the organizer puts everyone on the start list. Some organizers choose to show the registrations in the meantime, so you can check that your couple or your club's dancers are registered without asking.
+
+1. Open the event and the **Competitors** tab.
+2. A class with registrations still waiting shows how many next to its number of entries, such as **+3 registered**.
+3. Open the class. Below the entries on the start list, **Registered, not on the start list yet** lists the waiting couples and dancers with their club. They have no start number yet; a dash is shown instead.
+
+![The Competitors tab: classes with registrations waiting show +1 registered next to their number of entries](/assets/images/public-registrations/public-class-list-registered.png)
+
+![An opened class: two entries on the start list, and one couple under Registered, not on the start list yet](/assets/images/public-registrations/public-class-registered.png)
+
+The organization filter and the search find these dancers too. In the search they are marked **Registered**.
+
+Once the organizer puts them on the start list, they move to the ordinary list of the class and get their start number. A registration in a class that the organizer later joined with another class is shown under the joined class.
+
+You only see this when the organizer has turned it on for the event; see [Show registrations before the start list is in](/manager-guide/live-operations/#show-registrations-before-the-start-list-is-in).
+
 ## Times on your phone
 
 Each round shows the time it is planned to start, so you know when to be in the hall. On a phone held upright the website shows the time where the block number used to be. You no longer need to turn the phone sideways to see it. The app shows both the time and the block number.

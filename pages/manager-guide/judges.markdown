@@ -159,6 +159,19 @@ In Scrutineer (Beta) you are asked first: "This replaces the letters of all judg
 
 The status describes the person's account, not this competition. A judge you add from an existing account is usually **Active** at once, even if you have never sent them anything.
 
+### Invited judges can judge
+
+There is nothing for a judge to accept. An **Invited** judge is on the judge list and on their panels like any other judge. What they have not done yet is choose a password for their account, and whether that matters depends on the device they judge on:
+
+| The judge marks on | Needs a password? |
+|---|---|
+| A [judge tablet](/manager-guide/users-and-stations/#judge-tablets) you hand out | No. They pick their name on the tablet and choose a PIN. **Invited** judges are on the tablet's list too. |
+| Their own phone, tablet or computer | Yes. They sign in to their account first, so they set the password with the **Set your password** button in the invitation email. The QR code on the [printed schedule](/manager-guide/judge-schedules/) and the [demo](#demo) need the same sign-in. |
+
+If all your judges will mark on judge tablets, **Invited** judges need nothing more from you. If some will use their own devices, make sure those judges are **Active** before the day, and press **Resend invitation** for a judge whose link has expired.
+
+In Scrutineer (Beta), the event's overview has a checklist item **Check the judges are Active**. It counts **Invited** judges as not done ("still Invited: they have not set a password yet"), even when they will mark on judge tablets, because Vote4Dance can't tell which judges will use one. For a judge who will use a judge tablet, you can leave it as it is.
+
 ## Invitations
 
 The button at the end of each row opens the invitation dialog. Its label depends on the status:

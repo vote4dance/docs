@@ -13,7 +13,7 @@ help:
 
 For organizers and scrutineers who want every judge to know when they judge. This page covers printing a schedule for each judge, the schedule the judge sees in the Judging app, and the class list in the invitation email.
 
-Every judge can get a schedule of their own: the classes they judge, when the first round of each starts, and how many dancers start in it. It is the slip judges are used to from international competitions, and Vote4Dance makes it from your panels and your schedule, so there is nothing to type.
+Every judge can get a schedule of their own: every round they judge, when it starts, its number on the schedule, and how many dancers start in it. It is the slip judges are used to from international competitions, and Vote4Dance makes it from your panels and your schedule, so there is nothing to type.
 
 A judge's classes come from the panels they sit on: the panel of each class on the [Classes](/manager-guide/judge-panels/#classes) tab, or a round's own panel. Seat your judges and set up the [schedule](/manager-guide/schedule/) first; then the schedules are ready.
 
@@ -29,17 +29,18 @@ Printing is in Scrutineer (Beta), the new version of the Manager app.
 
 Each slip shows:
 
-- The judge's letter and name, the date and the number of classes. When your letters are really names, as at some events, the slip shows just the name.
-- One line per class, by its full name: **First round** (the estimated start time), **Class**, **Starters** and **Rounds** (how many rounds the class has).
-- A QR code the judge can scan to open their live schedule in the Judging app.
+- The judge's letter and name, the date and the number of rounds. When your letters are really names, as at some events, the slip shows just the name.
+- One line per round the judge sits on, in time order: **Time** (the estimated start), **Round no.** (the round's number and floor as on the schedule, such as **12** or **12A**), **Class** by its full name, **Round** (such as **Round 1 of 3** or **Final**) and **Starters**. A class with a preliminary round and a final gets a line for each, so the judge sees every time they are needed.
+- A QR code the judge can scan to open their live schedule in the Judging app. On the judge's own phone it opens once they are signed in, so a judge who is still **Invited** sets their password first. It is not the code of a [judge tablet](/manager-guide/users-and-stations/#judge-tablets).
 
 ![A judge's printed schedule](/assets/images/judges/judge-schedule-slip.png)
 
 Good to know:
 
 - The times are the schedule's estimate when you print, and the footer says when that was. If the schedule moves on the day, the Judging app has the latest times.
-- **Starters** shows **–** while the entries for that class are not closed yet. Print again once they are.
-- When a judge sits on only some rounds of a class, their line shows the first round they judge.
+- **Starters** shows **–** while the number of dancers in that round is not known yet, for example for a final before the earlier round is done. Print again once the entries are closed.
+- **Round no.** shows **–** for a round without a number on the schedule.
+- When a judge sits on only some rounds of a class, only those rounds are on their slip.
 - A judge with no class to judge gets no slip.
 - There is no PIN on the slip. Each judge chooses their own PIN in the Judging app; see [PIN](/manager-guide/judges/#pin).
 - You can print schedules for an archived event too.
@@ -59,7 +60,7 @@ While there is nothing to judge, the Judging app shows the judge's schedule inst
 
 - **Your next round**: the time, the class, and which round it is, such as **Round 2 of 4** or **Final**, with its number of starters.
 - **Today**: how many classes the judge has today, and the first and last time.
-- **My schedule**: every round the judge sits on, in time order. Rounds they have finished are greyed out with **done**, and the next one is highlighted with **next**.
+- **My schedule**: every round the judge sits on, in time order, with the round's number on the schedule in grey before the class. Rounds they have finished are greyed out with **done**, and the next one is highlighted with **next**.
 
 ![My schedule in the Judging app while waiting for a round](/assets/images/judges/judge-app-my-schedule.png)
 
@@ -69,7 +70,7 @@ At an event over several days, the list opens at today: each earlier day is fold
 
 ## In the invitation email
 
-Every [invitation](/manager-guide/judges/#invitations) sent once the judge has classes to judge lists **Your classes**, with the same first-round times and starters as the printed slip. Send **Notify** again after you change panels or the schedule, so the judge has the latest list.
+Every [invitation](/manager-guide/judges/#invitations) sent once the judge has classes to judge lists **Your classes**, with the start time of each class's first round and its starters. Send **Notify** again after you change panels or the schedule, so the judge has the latest list.
 
 ## Related pages
 
