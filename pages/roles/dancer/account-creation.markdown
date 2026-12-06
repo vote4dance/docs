@@ -63,6 +63,8 @@ You need to be 13 to create your own account. If the birth date you type makes y
 
 ![The sign-up step with the birth date, refused for a dancer under 13](/assets/images/minors/signup-birthdate.png)
 
+![The same refusal in the app](/assets/images/minors/signup-birthdate-app.png)
+
 If you are a parent, add your child under [Add a child](/dancer/family/#add-a-child) in your own account. The child gets an account of their own, in their own name, and can [take it over](/dancer/family/#let-your-child-take-over) later.
 
 ### Step 2: Complete your profile

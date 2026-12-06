@@ -43,6 +43,8 @@ The **Following** tab collects what you follow. **My dancers** at the top lists 
 
 ![My dancers on the Following tab: two followed dancers, a request waiting for approval and a club](/assets/images/following/app-my-dancers-waiting.png)
 
+![A dancer's profile in the app with Waiting for a guardian](/assets/images/minors/follow-waiting-for-guardian-app.png)
+
 Below them, the dancers and clubs you follow are grouped by competition. For each followed competitor you see the class, when they dance, and whether they got through. **Clear** removes everything you follow in that competition.
 
 Competitions that are over and archived move to **Earlier events** at the bottom of the tab, folded away. Tap the heading to unfold it. Each competition there is one line with its date and how many dancers and clubs you follow at it. Tap the line to open the competition and see its results, or tap **Clear** to stop following them. What you follow there stays followed until you clear it.
