@@ -37,9 +37,11 @@ Your followers are under your name, on the line with a heart: how many follow yo
 
 You and your family always see your profile, whatever you choose. Someone who may not see it gets "This dancer has no public profile.". A profile shown to fewer people also changes start lists and results: your name stays on them, but it no longer leads to your profile for people who may not see it.
 
-**Only me** goes further. The public start lists, rounds, heats and results leave your name out: your entry shows its start number, your club and your partner, if you have one. The judges and the organizer, and the event's own screens, still show your full name. Your name is otherwise shown in full, whatever your age.
+**Only me** goes further. The public start lists, rounds, heats and results, and the registrations listed before the start list is out, leave your name out: your entry shows its start number, your club and your partner, if you have one. The judges and the organizer, and the event's own screens, still show your full name. Your name is otherwise shown in full, whatever your age.
 
 ![A public start list where one dancer's name is left out: the entry shows its start number and club](/assets/images/minors/startlist-hidden-name.png)
+
+![A registration listed before the start list is out, for a couple where one dancer's profile is set to Only me: only the partner's name is shown](/assets/images/minors/registrations-hidden-name.png)
 
 ### Turn following off
 

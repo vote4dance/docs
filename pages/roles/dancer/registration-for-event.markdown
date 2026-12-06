@@ -63,6 +63,11 @@ receive the confirmation and status emails.
 
 **Whoever registers the couple pays for both of you.**
 
+**If one of you is under 18,** the one who registers must be 18 or older and the parent or
+guardian of the dancer under 18, linked under [Family](/dancer/family/). Otherwise the parent of
+the dancer under 18 registers the couple from their own account, or staff of your club does. See
+[When someone under 18 dances in the entry](#when-someone-under-18-dances-in-the-entry).
+
 ### Step 2: Create the couple
 
 1. On the event's **Registration** tab, open **With partner**. When an event only has classes for
@@ -126,6 +131,29 @@ competitor for a couples class: open **With partner** and pick or create your co
 ## Registering your child
 
 [Open their account](/dancer/family/#open-your-childs-account) first, then follow the same steps.
+
+### When someone under 18 dances in the entry
+
+An entry with a dancer under 18 in it is registered and paid by an adult who is responsible for
+every dancer under 18 in it:
+
+- a parent or guardian, linked to each of those dancers under [Family](/dancer/family/), or
+- staff of the dancers' club, under **As coach**.
+
+A dancer under 18 cannot register themselves, and an adult dancer cannot register a partner under
+18 who is not their own child. The cart then says why:
+
+![The cart refuses an entry with a partner under 18: "Someone under 18 dances in this entry. Their parent or guardian registers it, from their own account under Family, or staff of their club does."](/assets/images/minors/registration-minor-needs-guardian.png)
+
+1. If you are the parent, link your child's account under [Family](/dancer/family/) first, if it
+   is not linked yet.
+2. Open your child's account from **Family**, or register from your own account if you dance in
+   the entry yourself.
+3. Pick the competitor and the class and pay, as above.
+
+Siblings can dance together: a parent linked to both registers them. When the partner is someone
+else's child, that child's parent or your club registers the entry. The event's organizer can
+always enter it for you.
 
 ## Entering several classes
 
@@ -246,6 +274,7 @@ To reach the organizer, see [Reaching the organizer](/getting-help/#reaching-the
 | **You must first select/create competitors to register** | Nobody is picked yet, so no classes are shown. | Pick yourself under **Select competitor**, or press **Create competitor**. With a partner, open **With partner**. |
 | **Age missing** | A dancer has no birth date on their account. | Press **User details** and add your birth date. Your partner adds theirs on their own account. |
 | **Every dancer needs a birthdate to be registered. Missing for: …** | Every dancer you register needs a birth date, whatever the class. The names after **Missing for** have none. | Press **Add birthdate**, enter the date for each dancer named and press **Save birthdates**, then press **Send registration** again. See [A birth date for every dancer](#a-birth-date-for-every-dancer). |
+| **Someone under 18 dances in this entry. Their parent or guardian registers it, from their own account under Family, or staff of their club does.** | A dancer under 18 is in the entry, and you are not the parent of every dancer under 18 in it. | The parent registers it from their own account, or your club does. See [When someone under 18 dances in the entry](#when-someone-under-18-dances-in-the-entry). |
 | **No classes fit this competitor right now** | Classes your competitor cannot enter are hidden to keep the list short. | Press **Show more**. The classes that do not fit are listed there, each with the reason it is locked. |
 | **This class needs a competitor with 2 people** | You picked a solo competitor for a couples class. | Open **With partner** and pick your couple, or press **Create competitors** and add your partner. If your partner has no Vote4Dance account, you can create it there. |
 | A class is locked, or **Add** is greyed out | A rule of the event or of the federation stops this competitor. | Read the reason next to the class. The common ones are explained in [Depends on your event](#depends-on-your-event). |
