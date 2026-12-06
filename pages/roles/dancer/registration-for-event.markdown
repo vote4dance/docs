@@ -245,6 +245,7 @@ To reach the organizer, see [Reaching the organizer](/getting-help/#reaching-the
 | **Registration closed** and a date | Registration is over. The date is the day it closed. | Late entries are up to the organizer: ask the organizer. |
 | **You must first select/create competitors to register** | Nobody is picked yet, so no classes are shown. | Pick yourself under **Select competitor**, or press **Create competitor**. With a partner, open **With partner**. |
 | **Age missing** | A dancer has no birth date on their account. | Press **User details** and add your birth date. Your partner adds theirs on their own account. |
+| **Every dancer needs a birthdate to be registered. Missing for: …** | Every dancer you register needs a birth date, whatever the class. The names after **Missing for** have none. | Press **Add birthdate**, enter the date for each dancer named and press **Save birthdates**, then press **Send registration** again. See [A birth date for every dancer](#a-birth-date-for-every-dancer). |
 | **No classes fit this competitor right now** | Classes your competitor cannot enter are hidden to keep the list short. | Press **Show more**. The classes that do not fit are listed there, each with the reason it is locked. |
 | **This class needs a competitor with 2 people** | You picked a solo competitor for a couples class. | Open **With partner** and pick your couple, or press **Create competitors** and add your partner. If your partner has no Vote4Dance account, you can create it there. |
 | A class is locked, or **Add** is greyed out | A rule of the event or of the federation stops this competitor. | Read the reason next to the class. The common ones are explained in [Depends on your event](#depends-on-your-event). |
@@ -257,6 +258,22 @@ To reach the organizer, see [Reaching the organizer](/getting-help/#reaching-the
 | "Edit the lineup in the cart before registering", or the cart refuses a team entry | The rules are checked on the lineup that dances, with skipped and replacement dancers applied. | Use **Edit lineup** in the cart to skip or replace the dancer who does not fit, for example one who is too old. Your club usually does this. |
 | You registered in the wrong class | You do not have to withdraw and register again. | Press **Change class** on **My registration**. See [Changing class](#changing-class). |
 | None of the above | | Ask the organizer. |
+
+## A birth date for every dancer
+
+Every dancer in an entry needs a birth date on their account before the entry can be registered, in every class. This also goes for a partner or child you added yourself, and for dancers your club registers. If a dancer in the entry has none, the cart says who, and you can add it there:
+
+1. In the cart, press **Add birthdate** under the entry.
+
+   ![The cart names the dancer without a birth date](/assets/images/registration/birthdate-missing-cart.jpg)
+
+2. Enter the birth date of each dancer named and press **Save birthdates**.
+
+   ![Add birthdate](/assets/images/registration/birthdate-dialog.jpg)
+
+3. Press **Send registration** again.
+
+A birth date that is already on an account cannot be changed here: the dancer, or their guardian, changes it on their own account.
 
 ## Depends on your event
 
