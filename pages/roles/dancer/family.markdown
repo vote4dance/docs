@@ -24,7 +24,7 @@ no second inbox or password to keep track of.
 results and federation IDs (the Family screens call them member numbers). You just reach it from
 yours, and they can take it over when they are old enough.
 
-Family is for children under 18. An account can have up to ten children. What other people can
+Family is for children under 18. It is also how a child without a linked parent gets one: when someone asks to follow a dancer under 16, or when a dancer under 18 is to be given staff rights, a parent has to be linked first (see [My child already has an account](#my-child-already-has-an-account)). A child under 13 cannot create their own account: you create it under [Add a child](#add-a-child). An account can have up to ten children. What other people can
 see of a child's account is listed under [What other people can see](#what-other-people-can-see).
 
 Buttons on this page carry your child's name. The steps below use Anna, Erik and Maja as examples.
@@ -107,6 +107,8 @@ If the account has no birth date, you are asked to enter it, because it is neede
 class. If you came in by code, a new code is mailed at the same time: type the birth date and the new
 code, and press **Add to my family** again. If neither way works,
 [write to Vote4Dance](/getting-help/#writing-to-vote4dance).
+
+A child under 16 whose account has no parent linked yet sees a prompt that explains these steps and asks them to show them to a parent: see [If you are under 16 and no guardian is linked](/dancer/public-profile/#if-you-are-under-16-and-no-guardian-is-linked). If someone is waiting to follow your child, the waiting requests move to you the moment you have linked the account.
 
 ## Your children
 
@@ -215,21 +217,21 @@ account stays as it is.
 
 ## What other people can see
 
-Names in start lists and results are shown in the same way for a child as for an adult. The dancer
+Names in start lists and results are shown in the same way for a child as for an adult, unless the dancer's profile is set to **Only me**. The dancer
 profile is not: a child's profile is never more open than their age allows, and you choose who sees
 it and who may follow your child.
 
 | Who | What they see |
 |---|---|
-| **Anyone** | The child's name in the start lists and results of the competitions they dance in. |
+| **Anyone** | The child's name in the start lists and results of the competitions they dance in, unless the child's profile is set to **Only me**: then the name is left out and the entry shows its start number, club and partner. |
 | **Who the profile is open to** | The child's dancer profile, on the website and in the app: name, club, teams and results. Under 13 it is open at most to followers a guardian has approved, and from 13 to 15 at most to signed-in users, who see the first name and the first letter of the last name. See [Choose who sees your profile](/dancer/public-profile/#choose-who-sees-your-profile). The birth date, the e-mail address, the phone number and the ID photo are never on it. |
 | **Someone who searches for a dancer**, for example to add a partner | The child's name. The e-mail address is shown with most of its letters hidden, unless they typed the exact address or are in the same club or federation. |
 | **The child's club, and the federations the club belongs to** | The child's personal details, such as name, e-mail address and birth date. This is what you agree to when the child joins the club: see [Joining your club](/dancer/applying-for-a-school-club/). |
 | **Staff at an event the child is registered for** | The child's Vote4Dance ID when it is scanned: name, photo, birth date and club. See [What the desk sees](/dancer/vote4dance-id/#what-the-desk-sees). |
 | **You, as the parent** | The whole account. You do everything the child could do, except the things listed under [Open your child's account](#open-your-childs-account). |
 
-**Names and results cannot be hidden**, for a child or for an adult. The dancer profile can: choose
-**Who sees my profile** on the child's **Followers** screen in the app. Every new follower of a child
+**Results cannot be hidden**, for a child or for an adult. The dancer's name on public start lists and results can: choose **Only me** under
+**Who sees my profile** on the child's **Followers** screen in the app, and the public lists leave the name out. Judges and organizers still see it. Every new follower of a child
 under 16 waits for a guardian's yes: see
 [As a guardian](/dancer/public-profile/#as-a-guardian).
 Deleting the account takes away the dancer profile, but not the results of competitions already

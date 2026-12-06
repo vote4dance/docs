@@ -44,6 +44,8 @@ Which screens each role sees in the sidebar:
 | [Federation](#federation) | No | No | Yes | Yes |
 | [Licenses](#licenses) | No | No | Yes | Yes |
 
+A dancer under 18 can be made **Coach**, **Manager** or **Administrator** only when a parent or guardian is linked to their account. Without one, the change is refused, with the message that the parent links it under **Family** in their own account, with **My child already has an account** (see [My child already has an account](/dancer/family/#my-child-already-has-an-account)). Take the role away whenever you like: that is never refused. The same goes for a dancer under 18 who creates a club: it needs a linked parent first. A plain **Member** needs none.
+
 Typing the address of a screen your role does not show does not get you further: what your role does not allow is refused. Vote4Dance's own staff can do everything on every screen.
 
 The club's details and its website embeds are not under **Administration**. They are on the club's **Home** page, and only administrators see them: **Edit organization** opens the **Organization details** form, and the **Website embeds** card sits below it. See [Creating your club](/school-club/account-creation/) and [Embed widgets](/school-club/embed-widgets/).
@@ -296,6 +298,8 @@ Coaches do not see this screen. The steps, and what the federation checks before
 There is none. People join by pressing **Join organization** on the club's page, and show up here once they have joined. See [Permissions](#permissions).
 
 ### "I cannot change someone's role"
+
+If the person is under 18 and you are making them Coach, Manager or Administrator, check that a parent is linked to their account: see [Roles](#roles).
 
 You cannot change your own role, and on this screen nobody can change or remove an administrator. Managers can only look.
 

@@ -56,6 +56,17 @@ This guide describes the classic Manager unless a sentence names Scrutineer (Bet
 
 Each user can also be given a free-text **role title** (for example "Chairperson" or "Floor manager"). It is only a label shown in the list; access follows the ticked apps.
 
+## Staff under 18
+
+A dancer under 18 can only be given access to an event when a parent or guardian is linked to their account. Without one, adding them is refused, with the message that someone under 18 can only be staff when a parent is linked, and that the parent links it under **Family** in their own account, with **My child already has an account**.
+
+![Adding a dancer under 18 as event staff is refused until a parent is linked](/assets/images/minors/staff-minor-refused.png)
+
+1. Ask the dancer's parent to link the account: see [My child already has an account](/dancer/family/#my-child-already-has-an-account).
+2. Add the dancer again under **Users** (**People & access** in Scrutineer (Beta)).
+
+The same rule applies when a dancer under 18 creates an event of their own. It does not apply to adults, or to a dancer whose account has no birth date. You can always remove a person or take access away, whatever their age.
+
 ## Getting a helper in before the day
 
 A helper at the check-in desk or the cafe counter does not need the Manager app, and does not need to wait for the event to open. Their tile is on the event page as soon as they have been given access:

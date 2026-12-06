@@ -20,7 +20,7 @@ You need a Vote4Dance account to follow anyone. A dancer can follow and be follo
 
 ## Open a dancer's page
 
-Every dancer with an account has a page with their name, club, teams and recent results. To get there, click or tap a dancer's name on a start list, in a heat or in the results. Names that lead to a page are coloured; a name without an account, or of a dancer who keeps their profile to fewer people, is plain text.
+Every dancer with an account has a page with their name, club, teams and recent results. To get there, click or tap a dancer's name on a start list, in a heat or in the results. Names that lead to a page are coloured; a name without an account, or of a dancer who keeps their profile to fewer people, is plain text. A dancer whose profile is set to **Only me** is left out of public start lists and results: see [Who can see what](#who-can-see-what).
 
 ![A start list where the couple's names lead to their pages](/assets/images/following/web-start-list-names.png)
 
@@ -56,7 +56,7 @@ To stop following, click **Following** and then **Unfollow**. You stop hearing a
 
 Some dancers want to know who follows them. Their page then shows **Ask to follow** instead of **Follow**:
 
-- A dancer under 16 always approves through a parent: a guardian linked to their account says yes or no.
+- A dancer under 16 always approves through a parent: a guardian linked to their account says yes or no. Until a guardian is linked, your request waits: see [When the dancer has no guardian linked yet](#when-the-dancer-has-no-guardian-linked-yet).
 - A dancer who shows their profile to **My followers** only approves each new follower themselves (from 16). Until the dancer turns 18, a guardian can approve too.
 
 1. Click **Ask to follow**. The button changes to **Requested**.
@@ -69,6 +69,14 @@ Some dancers want to know who follows them. Their page then shows **Ask to follo
    ![The same profile after the request was approved: the dancer's name, Following with a bell, and Share profile link](/assets/images/following/app-profile-following.png)
 
 3. To withdraw your request, click **Requested** and then **Unfollow**.
+
+### When the dancer has no guardian linked yet
+
+A follow of a dancer under 16 needs a guardian's yes. If no guardian is linked to the dancer's account yet, there is nobody who can answer, so your request waits. The dancer's page and the app's profile say **Waiting for a guardian**, and the same note shows next to the dancer under **My Favorites** on the website and under **My dancers** in the app.
+
+![A dancer's page after you asked to follow: Waiting for a guardian, because no guardian is linked to the account yet](/assets/images/minors/follow-waiting-for-guardian.png)
+
+You do not have to do anything more. When a parent links the dancer's account to their own under [Family](/dancer/family/#my-child-already-has-an-account), your request goes to the parent as usual, and you follow the dancer once they say yes. The dancer sees what to ask their parent: see [If you are under 16 and nobody follows you yet](/dancer/public-profile/#if-you-are-under-16-and-no-guardian-is-linked).
 
 ![Ask to follow on a young dancer's page, on a phone](/assets/images/following/web-ask-to-follow-phone.png)
 
@@ -97,7 +105,7 @@ To stop following the club, tap the filled heart again. On the website, the hear
 
 **In the app**, open the **Following** tab. **My dancers** lists the dancers and clubs you follow at every event. See [Following results in the app](/dancer/following-in-the-app/#follow-dancers-and-clubs).
 
-**On the website**, the **My Favorites** page lists them under **Dancers and clubs you follow**. Click a name to open their page, or **Unfollow** to stop.
+**On the website**, the **My Favorites** page lists them under **Dancers and clubs you follow**. Click a name to open their page, or **Unfollow** to stop. A dancer under 16 with no guardian linked yet shows **Waiting for a guardian: this dancer has none linked yet**.
 
 ![Dancers and clubs you follow, on the website](/assets/images/following/web-dancers-you-follow.png)
 
@@ -114,6 +122,7 @@ Turn these off in the app under **Profile → Settings → Notifications**, or o
 - Nobody sees the list of who you follow.
 - Only the dancer and their guardians see who follows them. Others, the people who follow them included, never see this list.
 - A dancer can remove a follower. They are not told, and cannot follow again for 30 days.
+- A dancer whose profile is set to **Only me** has no name on public start lists, rounds, heats and results: the entry shows its start number, club and partner. Judges and the organizer still see the name.
 - A deleted account shows as **Unknown dancer** in start lists and results, and has no page.
 
 What a dancer shows and to whom is set on their own profile: see [Your public profile and followers](/dancer/public-profile/).

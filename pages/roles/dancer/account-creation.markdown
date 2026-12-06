@@ -46,6 +46,7 @@ two different addresses. They can belong to a parent; they just cannot be shared
 | **Firstname** | Letters, spaces, hyphens and apostrophes only. |
 | **Lastname** | Same. Use the name your federation and organizers know you by, not a nickname: this is how you are found in entry lists. |
 | **Nationality** | Required. |
+| **Birthdate** | Required. Your own birth date. You must be at least 13. |
 | **I accept the Terms of Service and Privacy Policy** | Required. |
 
 5. Press **Create account**
@@ -54,13 +55,23 @@ You are **signed in immediately**. There is **no password to invent**. If you al
 
 After signing in on a phone or computer that supports it, Vote4Dance offers to save a **passkey**, so your face or fingerprint signs you in next time. See [Save a passkey](/signing-in/#save-a-passkey).
 
-There is no birth date, club or license on this form. Those come next.
+There is no club or license on this form. Those come next.
+
+### If you are under 13
+
+You need to be 13 to create your own account. If the birth date you type makes you younger, sign-up stops with the message that a parent can create an account for you from their own account, under **Family**. The same applies in the app. Nothing is created until a real birth date of someone 13 or older is entered.
+
+![The sign-up step with the birth date, refused for a dancer under 13](/assets/images/minors/signup-birthdate.png)
+
+![The same refusal in the app](/assets/images/minors/signup-birthdate-app.png)
+
+If you are a parent, add your child under [Add a child](/dancer/family/#add-a-child) in your own account. The child gets an account of their own, in their own name, and can [take it over](/dancer/family/#let-your-child-take-over) later.
 
 ### Step 2: Complete your profile
 
 1. Open your name at the top right and choose **My account**, then **Settings**.
 2. Under **User details**, fill in:
-   - **Birthdate**: your birth date. Classes depend on age, and a license cannot be applied for without it
+   - **Birthdate**: your birth date, if you want to change it. Classes depend on age, and a license cannot be applied for without it
    - **Gender**
    - **Nationality**
 3. Press **Save changes**.

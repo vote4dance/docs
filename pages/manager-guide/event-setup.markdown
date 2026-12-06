@@ -18,6 +18,7 @@ This page is for the organizer who is about to create an event in Vote4Dance, of
 ## Before you start
 
 - **A Vote4Dance account, signed in.** There is no separate organizer account and no approval step: whoever creates the event gets Manager on it. See [Your organizer account](/organizer/account-creation/).
+- **If you are under 18:** a parent or guardian has to be linked to your account first, under [Family](/dancer/family/#my-child-already-has-an-account). Without one, creating an event is refused.
 - **The name, the date or dates and the venue** of the event.
 - **Practice or live.** A practice event is for trying things out and is not billed. A live competition is a real one, and needs billing information before it can be published.
 - **Which federation, if any.** Its classes, rules and license checks follow from that choice. See [Running an event under a federation](/organizer/joining-a-federation/).

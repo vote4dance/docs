@@ -37,10 +37,13 @@ Following a dancer is free. Follow them once and you see them at every event the
 The **Following** tab collects what you follow. **My dancers** at the top lists the dancers and clubs you follow at every event. Tap a dancer to open their profile, or the heart to stop following. A line under a name tells you more:
 
 - **Waiting for approval**: your request has not been answered yet.
+- **Waiting for a guardian**: the dancer is under 16 and has no guardian linked to their account yet, so nobody can answer your request. It waits until a parent links the account. See [When the dancer has no guardian linked yet](/dancer/following-dancers/#when-the-dancer-has-no-guardian-linked-yet).
 - **Not getting updates**: the dancer has turned following off, so you hear nothing about them for now.
 - **Clubs**: a club you follow.
 
 ![My dancers on the Following tab: two followed dancers, a request waiting for approval and a club](/assets/images/following/app-my-dancers-waiting.png)
+
+![A dancer's profile in the app with Waiting for a guardian](/assets/images/minors/follow-waiting-for-guardian-app.png)
 
 Below them, the dancers and clubs you follow are grouped by competition. For each followed competitor you see the class, when they dance, and whether they got through. **Clear** removes everything you follow in that competition.
 
