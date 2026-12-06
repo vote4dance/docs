@@ -4,7 +4,7 @@ title: Team pages
 description: "Every couple, group and formation that competes gets a team page with its dancers and results. How the club edits it, who sees it, and how the team picture is approved."
 permalink: /school-club/team-pages/
 parent: School/Club
-nav_order: 6
+nav_order: 6.5
 help:
   public.team: ""
   public.team.edit: edit-a-team-page
