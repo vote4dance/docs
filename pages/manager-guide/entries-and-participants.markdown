@@ -216,9 +216,11 @@ The import takes **every Approved entry in the competition**, whatever filter yo
    - **Added Participants**: new participants.
    - **Changed Participants**: participants whose entry changed. Click a participant to see each change with its old and new value, for example "Year of birth (Lisa Shegai): empty -> 2012".
    - **Removed Participants**: participants that no longer have an approved entry.
+   - **Registration cancelled: withdraw from the start list**: participants already in a round whose registration was cancelled. They are withdrawn as **Registration cancelled**, so their rounds are worked out again as for any withdrawal.
+   - **Registered again: back on the start list**: participants withdrawn as **Registration cancelled** whose registration is active again. They are put back.
    - **Warning Participants**: participants the import has a remark about.
    - **Added Class**: classes the import would create.
-4. Every group is ticked. Untick a group you do not want applied. If you untick **Added Class**, untick **Added Participants** as well. Otherwise nothing is imported, and the message is "Some participants are in a class that isn't in the competition. Tick the new classes in the import, or untick those participants."
+4. Every group is ticked except **Removed Participants**, which you tick when those participants should go. Untick a group you do not want applied. If you untick **Added Class**, untick **Added Participants** as well. Otherwise nothing is imported, and the message is "Some participants are in a class that isn't in the competition. Tick the new classes in the import, or untick those participants."
 5. Press **OK**. "Registrations imported successfully" confirms it. Close the window.
 
 If no entry is approved, nothing opens and the message is "No approved registrations to import yet."
@@ -240,6 +242,21 @@ Things to know:
 - Run the import on the **competition**, not on the parent event. A multi-day event with child competitions imports per competition.
 - Do not mix CSV-imported participants and the import from registrations in the same competition. Participants that did not come from an entry are listed under **Removed Participants**.
 
+### Changes from dancers and clubs
+
+Dancers, parents and clubs never change the start list themselves. When they cancel a registration, move it to another class or change its dancers, the registration changes, but the participant on the start list stays as it is. The change waits for you on the **Sign-ups** tab, and the next **Update/import participants** applies it. Why it helps: nobody disappears from a heat or a lineup without you knowing, and a change pressed by mistake can still be talked through before it reaches the start list.
+
+1. Open the **Sign-ups** tab and click **Differs from start list** above the list. A cancelled registration whose participant is still on the start list shows **Cancelled, still on the start list**; a changed class or changed dancers show under the class or the names (see [When the start list and a registration differ](#when-the-start-list-and-a-registration-differ)).
+2. Press **Update/import participants**.
+3. In the window, a cancelled registration's participant is under **Removed Participants** when it is in no round yet (tick the group to take it out), or under **Registration cancelled: withdraw from the start list** when it is already in a round.
+4. Press **OK**.
+
+What you and other event staff change on the **Sign-ups** tab, and what the check-in desk changes, still reaches the start list at once, as before.
+
+![The Sign-ups tab filtered on Differs from start list: two cancelled registrations still on the start list, and one registered again after its entry was withdrawn](/assets/images/registration/changes-wait-sign-ups.png)
+
+![The Import registrations window with the groups Registration cancelled: withdraw from the start list and Registered again: back on the start list](/assets/images/registration/changes-wait-import.png)
+
 ### After the import
 
 1. Open `Competition → Participants` and check the lineup per class. Add or correct participants by hand if needed.
@@ -259,6 +276,8 @@ What you see on a registration:
 | What changed on the start list | What the registration shows |
 | --- | --- |
 | The entry is withdrawn | A tag after the status with the reason, for example **Withdrawn · Sickness**. Hover over it to see that the registration itself still stands, for example "Withdrawn on the start list. The registration is still approved." The tag is grey when the registration was cancelled too, so the two agree. |
+| The dancer, a parent or their club cancelled the registration, and the entry is still on the start list | An orange **Cancelled, still on the start list** tag after the status. The entry stays until you import registrations again (see [Changes from dancers and clubs](#changes-from-dancers-and-clubs)). |
+| The entry was withdrawn as **Registration cancelled**, and the registration is active again | The withdrawal tag, with the hint that the next import puts the entry back. |
 | The entry is disqualified | A **Disqualified** tag after the status. |
 | The entry is in another class | Under the class: **On the start list in** and the class, with **Apply to registration**. |
 | The entry has other dancers | Under the names: **Start list has other dancers:** and their names, with **Apply to registration**. |

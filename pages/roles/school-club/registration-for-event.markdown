@@ -220,7 +220,8 @@ coaches, managers and administrators. After the period closes,
 1. Press the cancel button on the entry.
 2. Check the class named in **Withdraw from …?** and press **Withdraw**, or **Keep it** to stop.
 
-Everyone on the entry gets an email confirming it. Cancelling does not refund anything: if the
+Everyone on the entry gets an email confirming it. If the organizer has already made the start
+list, the entry stays on it until the organizer updates the start list from the registrations. Cancelling does not refund anything: if the
 entry is paid, the confirmation says so, and the organizer decides on refunds and makes them from
 Manager.
 
