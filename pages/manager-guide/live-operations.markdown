@@ -13,6 +13,8 @@ help:
   manager.comp.live.send-through: check-where-the-round-sends-its-participants
   manager.comp.live.autopilot-try: let-autopilot-run-a-round
   manager.comp.live.heats-after-cut: when-the-cut-puts-more-on-the-floor-than-allowed
+  manager.comp.live.round-passes: a-class-danced-in-passes
+  manager.comp.live.withdrawals: withdrawals-the-clubs-report-during-the-day
 ---
 
 # Live operations
@@ -342,21 +344,43 @@ add the participant to the round again.
 
 In Scrutineer (Beta), a club that has signed its check-in can report a participant withdrawn
 later, one at a time (see
-[Withdrawals after signing](/manager-guide/organization-check-in/#withdrawals-after-signing)). The
-run sheet under **Live** then shows **Withdrawals to apply** with the number waiting. Each line
-names the participant, class, club, reason and time; **Reported after signing** marks a report
-the club made after it signed.
+[Withdrawals after signing](/manager-guide/organization-check-in/#withdrawals-after-signing)).
+Nothing is withdrawn until you apply it: until then the couple is still drawn to dance, and
+nothing stops you from starting its round. So Vote4Dance shows a waiting withdrawal in red in
+three places:
 
-- Press **Apply** to withdraw that participant, or **Apply all** for every one listed. Nothing is
-  withdrawn until you do. A participant already drawn in a round stays there struck through, and
-  the round is worked out again; one only in its first round and not yet marked there is taken out
-  of it, as described above.
-- Under a class's first line, a warning says what its withdrawals change in the class's next
+- At the top of the run sheet under **Live**, **Withdrawals to apply** lists every withdrawal
+  waiting in the event, with the number in the header. Each line names the participant, class,
+  club, reason and time; **Reported after signing** marks a report the club made after it signed.
+  Under a class's first line, a warning says what its withdrawals change in the class's next
   round that has participants and is not judged yet, also once the class is under way: fewer
   heats are enough, such as "Kvartfinale: 2 heats are enough for the 14 left (now 3)", or a
   selection round would leave out at most one, such as "Semifinale: 7 left and 6 go through, so
   the round may not be needed". Nothing changes by itself: change the heats or take out the round
   as you otherwise would.
+- In the **Now** and **Up next** cards on the run sheet, when the round's class has a withdrawal
+  waiting, such as "1 withdrawal to apply in this class: the couple is still drawn to dance".
+- On the round page, above the round's status, for its own class.
+
+![Withdrawals to apply at the top of the run sheet, with three couples and Apply all 3](/assets/images/live-operations/withdrawals-to-apply-card.png)
+
+![The Up next card with a withdrawal waiting in its class](/assets/images/live-operations/withdrawals-up-next.png)
+
+![The round page with a withdrawal waiting, above Ready to start](/assets/images/live-operations/withdrawals-round-page.png)
+
+To apply them:
+
+1. Check the withdrawal with the club if you are unsure.
+2. Press **Apply** to withdraw that participant, or **Apply all** for every one listed. In the
+   **Now** and **Up next** cards and on the round page, the button applies only that class's
+   withdrawals.
+
+When you apply:
+
+- The withdrawal disappears from all three places.
+- A participant already drawn in a round stays there struck through, and the round is worked out
+  again; one only in its first round and not yet marked there is taken out of it, as described
+  above.
 - On the schedule and the run sheet, a round still to be danced shows **1 withdrawn** (or more)
   when a participant drawn in it has been withdrawn.
 
@@ -461,6 +485,143 @@ and change the number of **Heats** there.
 
 When there are more heats than needed, the **Classes** page says so: see
 [Heats not needed](/manager-guide/competition-setup/#heats-not-needed).
+
+### A class danced in passes
+
+Some classes dance their round more than once in the same block of the schedule, with the other
+classes in between. Under 11 in Norway, for example, dances **Runde 1** of every class in the
+block, then **Runde 2** of every class. The class still has one round: the judges fill in one
+judging sheet over both passes and hand it in once, at the end.
+
+The parts of a round are set up in its settings: see
+[Dance a round in parts](/manager-guide/rounds-by-hand/#dance-a-round-in-parts).
+
+Such a round shows its parts above its heats: in the **Speaker** app's lineup and in the
+**Heats** card in Scrutineer (Beta). The part being danced is highlighted, a part danced after the
+other classes says **After the other classes**, and a part that is over has a tick. The **Lineup**
+app shows the parts and the same button too; it does not mark heats as danced.
+
+On top of the lineup, the Speaker app has a **Say now** card and the Lineup app a **Line up next**
+card: the class, the part, the heat and its start numbers, who is withdrawn, and what comes after.
+On the last heat of a round, the Speaker card says **Last heat of …: the judges hand in after it,
+then results and prizes can follow.**
+
+![The Speaker lineup of an under 11 block with Runde 1 on the floor](/assets/images/round-parts/speaker-runde-1.png)
+
+When the last heat of Runde 1 has been danced, the bar says **Every heat of Runde 1 is danced. End it
+to send the next class on.** and the button turns from grey to coloured:
+
+1. Press **Runde 1 over, next class** above the class on the floor, in the Speaker app, in the
+   Lineup app or in the **Heats** card in Scrutineer (Beta).
+2. You are asked **End Runde 1 for …?**, with the name of the class, and told that the class comes
+   back for Runde 2 after the other classes in the block. Press **End Runde 1**. A message confirms
+   **Runde 1 ended for …**.
+
+   ![The question before Runde 1 ends](/assets/images/round-parts/end-runde-1.png)
+
+3. The class moves to the end of its schedule item, so the next class there is on the floor. When
+   the class comes back for Runde 2, its heats start again from heat 1. The judges keep the marks
+   they have given.
+
+   In Scrutineer (Beta) the round page you are on now says which class is on the floor, for example
+   **Freestyle U11 dobbel is on the floor now**, with a button to open it. Until the classes ahead
+   of it have danced their Runde 1, the round you ended says **Runde 2 waits until these classes
+   have danced**, has no button and marks no heat as dancing. A class that has danced and only
+   waits for its last judges or for judging to close no longer holds it back, and neither does a
+   prize ceremony, show or pause run as a round in the same schedule item. On the **Schedule** in Live and on the run sheet,
+   the class says **Runde 1 danced · Runde 2 after the other classes**, with the time it is about
+   back on the floor. The Lineup app says the same, such as **Runde 2 after Freestyle U11 dobbel ·
+   about 10:04**.
+
+   ![After Runde 1: the next dobbel class is on the floor, the first waits with Runde 1 ticked](/assets/images/round-parts/speaker-next-class.png)
+
+   ![After Runde 1, the round page in Scrutineer (Beta) names the class on the floor now](/assets/images/round-parts/runde-2-next.png)
+
+4. When the class is back on the floor, it shows Runde 1 with a tick and offers **Runde 2 over**.
+   The Speaker and Lineup cards say **Same heats and order as Runde 1.**
+   Close the round as usual once the judges have handed in. If you press **Close round…** while a
+   part is still to dance, also while the class is waiting for Runde 2 or before every heat of
+   Runde 2 is marked done, you are asked first: **Runde 2 has not been danced yet. Close judging
+   anyway?** Press **Keep dancing** unless you really mean to end the round there.
+
+Pressing the button twice does not move the class twice. The scrutineer, the speaker and the
+line-up staff may all end a pass, the same people who mark heats as danced.
+
+A class only moves behind the other classes of its own block, so put the classes that dance their
+passes together in a block of their own. If doubles dance both passes before the singles start,
+make one block for the dobbel classes and one for the singel classes. A class alone in its block
+dances Runde 2 straight after Runde 1.
+
+Closing judging in the classic Manager asks first too when a part has not been danced, from
+**Close round** and from the **Closed** step.
+
+### A round with an opening and a closing
+
+Many disco rounds open with the dancers on the floor together, dance a spot in the round's own
+heats, and close together again. When the floor holds fewer dancers than the class has, the opening
+and the closing are danced in heats of their own: heats of up to 12 with **Opening, spot,
+closing**, or fewer on a small floor. Set this up in
+the round's parts: see
+[Dance a round in parts](/manager-guide/rounds-by-hand/#dance-a-round-in-parts).
+
+The judges keep the round's own heats and fill in one judging sheet for the whole round. The
+opening and closing heats exist only on the floor: the participants in running order, shared
+evenly over as few heats as the size allows. They are titled by their part, such as **Opening heat
+1**, so they are not mixed up with the round's own heats.
+
+Until a part starts, its heats are cut from the participants still in: a participant withdrawn in
+the morning leaves no empty place, and 13 dancers in heats of up to 12 dance 7 + 6. Once the first
+heat of the part is done, the heats stay as they are: a participant withdrawn later keeps a place.
+In Scrutineer (Beta) you can change the number per heat on the floor card, which shows what it
+makes, such as **= 2 heats: 7 + 6**. The Lineup app and the hall screen show the big heat on the
+floor, such as **Opening · heat 1 of 2**.
+
+While the opening or the closing is on the floor, the **Speaker** app's lineup shows its heats in
+place of the round's heats, with who dances in each. Scrutineer (Beta) shows them above the round's
+heats in the **Heats** card, and says that the round's own heats below are danced in a later part:
+none of them is marked as dancing until the spot. The **Lineup** app shows the opening heats and
+the **Opening over** button too, without **Done** on the heats.
+
+![The Speaker lineup with the opening on the floor in heats of up to 6](/assets/images/round-parts/speaker-opening.png)
+
+1. When a heat has danced, press **Done** on it. The next heat is now the one on the floor. If you
+   pressed it too early, **Not done after all** beside the last **Done** takes it back.
+
+   ![The first opening heat done](/assets/images/round-parts/speaker-opening-danced.png)
+
+2. The **Done** on the last heat ends the opening: the round's own heats come back for the spot.
+   If that was too early, **Opening not over after all** on the parts bar takes it back, as long as
+   no heat of the spot is done. You can also end the opening with **Opening over** before every
+   heat is marked.
+3. After the spot, press **Spot over**. The closing shows its heats the same way.
+
+   ![The closing heats in Scrutineer (Beta), above the round's own heats](/assets/images/round-parts/manager-closing.png)
+
+### What the judges see in a round danced in parts
+
+The judges' sheet in the **Judging** app names the parts above the marks, with the part on the
+floor highlighted. In an opening or a closing danced in heats of its own, it also says which heat
+is on the floor and the start numbers dancing in it, and it follows along as the heats are marked
+done. The judges mark the round's own heats as usual, over all the parts.
+
+![The judge's sheet with the opening on the floor](/assets/images/round-parts/judge-parts.png)
+
+For Runde 2, the sheet says **Same dancers and heats as Runde 1. Fill in what you have not marked
+yet; change a mark if you want to.**
+
+A judge who presses **Submit results** before the last part has been danced is told which parts
+have not started yet, for example **Still to dance: Spot, Closing. You can hand in now anyway, or
+keep judging and hand in after the last part.** The judge can press **Hand in now** or **Keep
+judging**. A closing that follows a finished spot does not count: the judges hand in during it, as
+usual.
+
+### What spectators see
+
+In the public schedule and in the favorites timetable, a class that has danced Runde 1 and waits
+for Runde 2 keeps a row for Runde 1 marked **Danced**, so families still find it. A round danced in
+one pass in several parts is named by all of them, such as **Final · Opening, Spot, Closing**. The
+heats dialog of such a round lists the big heats still to come with their start numbers, and for a
+followed dancer **Your next heat: …**.
 
 ### Where a redance dances
 
@@ -735,10 +896,58 @@ If a screen does not follow the schedule, the speaker may have put something els
   **Disabled**, **Show only rounds before final** or **Show all rounds**. **Show judges marks on
   web** can be **Disabled**, **Show all marks** or **Only show marks after competition is
   closed**.
+- In Scrutineer (Beta), the same settings are on the **Results online** page. Besides
+  **Judges' marks**, **Live placings in the app** and **Audience voting**, it has switches for
+  the public page of the whole event: **Show exact times in the schedule**, **Show the list of
+  entries**, **Show registrations** and **Show who judges each class**. See
+  [Show registrations before the start list is in](#show-registrations-before-the-start-list-is-in).
 - **Notifications** send official updates to the event's followers. See
   [Notifications](/manager-guide/notifications/).
 - **Screens** show the hall what is on the floor, and the **Speaker** app is what the speaker
   runs the floor from. See [Screens, projectors and venue technology](/manager-guide/screens/).
+
+### Show registrations before the start list is in
+
+Until you bring the approved registrations onto the start list, the public **Competitors** tab
+only shows the entries already on it. Dancers, parents and clubs then can't see that their
+registration went through, and they ask you instead. With **Show registrations** on, the
+approved registrations that are not on the start list yet are listed under each class, so
+everyone can check for themselves that they are registered.
+
+**Show registrations** needs **Show the list of entries**. While the list of entries is
+hidden, the switch is greyed out and the page says "Turn on Show the list of entries to use
+this."
+
+To turn it on, in Scrutineer (Beta):
+
+1. Open **Results online** from the menu.
+2. Make sure **Show the list of entries** is on.
+3. Turn on **Show registrations**, just below it. Manager describes it like this: "Approved
+   registrations that aren't on the start list yet are listed under each class on the public
+   Competitors tab."
+4. Press **Save changes**. When the event is already public, Manager first lists what will
+   change; press **Save and update the public page**.
+
+![Results online with Show the list of entries and Show registrations on](/assets/images/public-registrations/manager-show-registrations.png)
+
+Like the switches around it, it is marked **Whole event**: it applies to every competition in
+the event. **Open the public page** at the top of the page lets you check the result.
+
+What the public then sees:
+
+- On the **Competitors** tab, each class shows how many registrations are waiting next to its
+  number of entries, such as **+3 registered**.
+- Opening the class lists them under **Registered, not on the start list yet**, without a start
+  number.
+- Once you bring them onto the start list with **Update/import participants** (**Bring in** in
+  Scrutineer (Beta)), they move to the ordinary list of the class.
+- The organization filter and the search on the **Competitors** tab find them too.
+- A registration in a class that you later joined with another class is shown under the joined
+  class.
+- Nothing is shown while the event is hidden, or for a practice event.
+
+For how this looks to the public, see
+[Registered dancers who are not on the start list yet](/spectator/following-the-schedule/#registered-dancers-who-are-not-on-the-start-list-yet).
 
 ## After the last round
 

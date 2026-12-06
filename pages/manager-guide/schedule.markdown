@@ -158,7 +158,7 @@ You can also type a number directly in a round's settings under **Round number**
 Times are calculated, not typed per round. For each schedule item:
 
 1. The item's time is the start. An item without a time gives its rounds no planned times.
-2. Each round takes **Heat length × Number of heats**, both set in the round settings. **Heat length** is the whole time for one heat, including transitions.
+2. Each round takes **Heat length × Number of heats**, both set in the round settings. **Heat length** is the whole time for one heat, including transitions. A round [danced in parts](/manager-guide/rounds-by-hand/#dance-a-round-in-parts) takes all its parts: two passes take its heats twice, and an opening or closing in heats of its own takes those heats at the part's own length. The schedule names the part on the floor after the round, such as **Final · Runde 1**.
 3. Rounds follow each other in the order shown.
 4. Rounds with the same round number start together. The next round starts when the longest of them is expected to end.
 5. Rounds of a class that follow each other on different sections of a floor also start together.
@@ -198,11 +198,14 @@ To print the schedule, publish it first. The line "Schedule is published" at the
 
 | Option | Effect |
 |---|---|
-| **Group by classes** (on by default) | Rounds of the same division and discipline that follow each other are merged into one line, showing the time of the first round. |
-| **Include details** | Adds the number of heats to each line. |
+| **Group by class** (on by default) | Rounds of the same division and discipline that follow each other are merged into one line, showing the time of the first round. |
+| **Show heats** | Adds the number of heats to each line. |
 | **Show round times** (on by default) | Prints the time each round is planned to start in front of it. Turn it off for a printout with only the block start times. |
+| **Show round number and floor** (on by default) | Prints each round's number on the schedule in front of its name, with the floor's code when the event has several floors, such as **4A**. It is written the same way as on the printed heat lists and judging sheets. A merged line shows each of its numbers, such as **4A / 4B**. |
 | **Print** | Opens the browser's print dialog. The settings bar is not printed. |
 | **Download .csv file** | Downloads the schedule as a CSV: start, round, number, floor and heats per round, with the page and item rows in between. |
+
+![A printed schedule with each round's number and floor code in front of it](/assets/images/schedule/print-schedule-round-numbers.png)
 
 Each page of the schedule starts on a new sheet, with its date when the event spans several days. The printout is made from your staff view, so it includes staff-only items; remove or rename them before printing a copy for the public.
 
