@@ -8,6 +8,7 @@ nav_order: 7
 help:
   manager.event.schedule: pages
   manager.event.schedule.page: schedule-items
+  manager.event.schedule.items: programme-items
   manager.event.conflicts: conflicts
   manager.print.schedule: printing
 ---
@@ -152,6 +153,65 @@ The round number is the short code the speaker announces and the screens show (f
 Select the rounds, click **Assign round numbers**, and enter a **Starting round number**. The selected rounds are numbered in schedule order from that number. Sub-rounds that belong together on one floor keep the same number, and matching groups on sibling floors start on the same number. **Clear round numbers** in the same dialog removes the numbers from the selected rounds.
 
 You can also type a number directly in a round's settings under **Round number**.
+
+## Programme items
+
+A pause, a lunch, a prize-giving, a show or an information slot often sits between two rounds, and should move later when the rounds before it run late. In Scrutineer (Beta) you add these as **programme items** in a block's rounds. An item has a length, takes its place in the running order like a round, and its time moves with the rounds around it.
+
+Before, the usual way to do this was an extra class named ".", "-" or "Info" with unjudged rounds called "Paus 10 min" or "Prisutdelning". Events that already have such a class keep it as it is, and it still works. For new events, use programme items: they are not a class, so they never show up in class lists, registration, start lists, results or exports.
+
+A programme item is not the same as a [schedule item](#schedule-items). A schedule item is a block of the day with its own start time; a programme item sits inside a block, among its rounds.
+
+### Adding an item
+
+1. Open **Setup** → **Schedule** and expand the block.
+2. Click **Add item** at the bottom of the block's rounds, to add it at the end of the block.
+
+   ![Add item at the bottom of a block's rounds](/assets/images/programme-items/add-item-button.png)
+
+   To add it straight after a certain round, open the **⋯** menu at the end of the round's row and choose **Add item after**.
+
+   ![Add item after in the menu of a round's row](/assets/images/programme-items/add-item-after-menu.png)
+
+3. In **Add item**, fill in:
+
+   | Field | What it does |
+   |---|---|
+   | **Kind** | **Pause**, **Lunch**, **Prize-giving**, **Show** or **Information**. It decides the item's icon. A **Prize-giving** item is also a prize ceremony in Live. |
+   | **Text** | What everyone sees, as written. It is filled in with the kind's name in the event's language, such as "Paus" for a Swedish event; change it if you like. Leave the time out: it is worked out live. |
+   | **Length** | How many minutes the item takes, between 1 and 240. It is filled in for the kind: 15 for a pause, 45 for a lunch, 15 for a prize-giving, 10 for a show and 5 for information. |
+   | **Floor** | Only shown when the event has more than one floor. **All floors** holds up every floor; pick one floor for an item that only holds up that floor. |
+   | **Position** | Which round the item comes after. |
+
+   Under the fields, the dialog shows when the item is estimated to run and how much later the rounds after it move, for example "Estimated 13:30–13:45 · the rounds after it move 15 min later."
+
+   ![The Add item dialog with Pause picked](/assets/images/programme-items/add-item-dialog.png)
+
+4. Click **Add**.
+
+The item shows in the block as a coloured row with its icon, its text and its length, such as **Paus · 15 min**. A prize-giving item also says how many classes it covers, such as "Ends a ceremony · 14 classes since the last one"; see [Prize-giving items](/manager-guide/live-operations/#prize-giving-items).
+
+![A prize-giving item and a pause among the rounds of a block](/assets/images/programme-items/items-in-block.png)
+
+To move an item, drag its row by the handle at the end, like a round.
+
+### Editing or removing an item
+
+1. Open the **⋯** menu at the end of the item's row and choose **Edit item**.
+2. Change the fields and click **Save changes**. **Position** here also offers **At the start of the block**.
+3. To take the item out of the schedule, click **Remove** in the same dialog. You are asked "Remove … from the schedule?", and told how many minutes earlier the rounds after it move. Click **Remove** to confirm.
+
+If you delete the block an item was in, the item moves to **Unscheduled**. You can still edit or remove it there.
+
+### How the times work
+
+An item takes its length in the running order, just as a round takes **Heat length** × **Number of heats**. Its **Start** column shows the estimated start and end, such as **13:31–13:46**, and the rounds after it start when it is expected to end. When the rounds before it run late, the item and everything after it move later too. How the day is run with items is described in [Programme items on the run sheet](/manager-guide/live-operations/#programme-items-on-the-run-sheet).
+
+A block counts as finished when all its rounds are, whether or not its items are done.
+
+### No round number
+
+An item gets no round number. **Assign round numbers** skips items, also when you have ticked them, so the rounds on either side of a pause are numbered one after the other.
 
 ## Times
 

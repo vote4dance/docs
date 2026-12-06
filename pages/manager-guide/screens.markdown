@@ -102,6 +102,12 @@ own, without anyone touching it. **Result (sent by the speaker)** is the excepti
 There is no separate "prize ceremony" setting: **the podium and the spotlight are part of
 Result**, and the spotlight durations are the screen's own settings.
 
+**Schedule (no heats)** also shows the [programme items](/manager-guide/schedule/#programme-items)
+of the block, such as a pause or a prize-giving, with their estimated start, and **Back at ~13:46**
+while one is on. **Lineup** leaves them out.
+
+![A schedule screen with a prize-giving and a pause that is on](/assets/images/programme-items/venue-schedule-items.png)
+
 ### What the speaker pushes
 
 During the competition the **Speaker** app overrides what a screen shows, with **Show on
@@ -123,6 +129,13 @@ The speaker sends a round's result from the **Results** page of the Speaker app.
 listed there once it is **Confirmed**; a round danced as battles is listed as soon as its first
 battle has started. In a final, each place has a **Show** button, and that place appears on the
 screen when the speaker presses it. The speaker's **Done** button publishes the round.
+
+The Speaker app's **Lineup** shows a programme item that is on or next, such as a pause, with
+its text, its time (**Back at ~13:46** while it is on) and the round **Up next** after it, so the
+speaker knows what to announce. Once the item is done or passed, it drops off the lineup. The
+Supervisor app's lineup shows items the same way.
+
+![The Speaker lineup with a prize-giving and a pause, each with the round up next](/assets/images/programme-items/speaker-lineup-items.png)
 
 The speaker also sends the quiz to a screen: see [Quiz screens](#quiz-screens). A round danced
 as battles has its own view in the Speaker app: see

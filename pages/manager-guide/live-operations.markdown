@@ -15,6 +15,8 @@ help:
   manager.comp.live.heats-after-cut: when-the-cut-puts-more-on-the-floor-than-allowed
   manager.comp.live.round-passes: a-class-danced-in-passes
   manager.comp.live.withdrawals: withdrawals-the-clubs-report-during-the-day
+  manager.live.programme-items: programme-items-on-the-run-sheet
+  manager.live.ceremony.item: prize-giving-items
 ---
 
 # Live operations
@@ -918,6 +920,71 @@ To win time back, or to change the plan:
 If a screen does not follow the schedule, the speaker may have put something else on it. See
 [Who controls what is shown](/manager-guide/screens/#who-controls-what-is-shown).
 
+### Programme items on the run sheet
+
+Pauses, lunches, prize-givings, shows and information slots added as
+[programme items](/manager-guide/schedule/#programme-items) appear in Scrutineer (Beta) under
+**Live**, on the **Schedule** and on the run sheet beside it, in their place among the rounds.
+An item has no judges, heats or participants. It only needs one thing from you: **Done** when it
+is over.
+
+An item goes through these steps:
+
+| Step | When | The run sheet shows |
+|---|---|---|
+| Coming up | Until the round before it on its floor is closed | Its length and estimated time, such as **15 min · ~13:31–13:46** |
+| On | Once the round before it on its floor is closed | **15 min · back at ~13:46**, and **Done** |
+| Done | When someone presses **Done** | **Done 13:52 · 21 min**: when it ended and how long it took |
+| Passed | Nobody pressed **Done**, and a later round on its floor is being danced | **Passed · counted as 15 min** |
+
+While an item is on, the **Now** card shows it with the time the floor is expected back, when it
+started against the plan, and a bar that fills as the minutes go, such as "0 of 15 min · press
+Done when the floor is ready again".
+
+![The Now card during a pause, with Done](/assets/images/programme-items/now-card-item.png)
+
+When the floor is ready again:
+
+1. Press **Done** on the **Now** card, or on the item's row on the run sheet or the **Schedule**.
+2. A message confirms it, such as **Paus is done**. Pressed by mistake? Press **Undo** in the
+   message, and the item is on again.
+3. Open and start the next round as usual. **Done** does not start it for you.
+
+**Done** moves the estimated times of the rounds after the item by how much the item ran over or
+under its length. A 15-minute pause that took 21 minutes moves them 6 minutes later; one that
+took 10 minutes moves them 5 minutes earlier. The Speaker app, the screens, the public page and
+the app show the new times. Pressed before the item's estimated start, for example when the day
+runs well ahead, **Done** shows only the time, such as **Done 13:20**.
+
+When nobody presses **Done**, the item counts as **Passed** once a later round on its floor is
+being danced. It then counts its planned length. Once that later round has ended, the item only
+counts up to when that round started, so a pause cut short because the next round started early
+does not make the day look later than it is.
+
+![A prize-giving that passed without Done, and a pause marked Done before its estimated start](/assets/images/programme-items/run-sheet-passed-and-done.png)
+
+Autopilot never runs an item and never presses **Done** for one. An item on one part floor, such
+as A, only holds up the rounds on that floor; the other floors carry on.
+
+### Prize-giving items
+
+A programme item of the kind **Prize-giving** is a prize ceremony. It covers the rounds since the
+previous ceremony on the page, or since the start of the page, up to the item, and it shows on
+the **Schedule** in **Live** with **Prepare ceremony**, as other ceremonies do.
+
+On the ceremony page, the **Timing** card shows the item's planned time and its estimated time,
+such as "Planned 13:25–13:40 · estimated 13:24–13:25 · 15 min", and **Done** while it is on.
+
+![The top of the ceremony page of a prize-giving item, with its timing](/assets/images/programme-items/ceremony-item-timing.png)
+
+Publishing the results and ending the item are two separate steps:
+
+- **Publish together** on the ceremony page publishes the results of the classes, as for any
+  ceremony.
+- **Done** ends the item and moves the rounds after it, as described under
+  [Programme items on the run sheet](#programme-items-on-the-run-sheet). It does not publish.
+  If results are still held, the card says so, such as "Done 13:52 · 2 results still held".
+
 ## What the audience sees
 
 - **Results** are public once the round is **Published**.
@@ -939,6 +1006,13 @@ If a screen does not follow the schedule, the speaker may have put something els
   [Show registrations before the start list is in](#show-registrations-before-the-start-list-is-in).
 - **Notifications** send official updates to the event's followers. See
   [Notifications](/manager-guide/notifications/).
+- **Programme items** such as a pause or a prize-giving show in the public schedule on the
+  web and in the app as a line with an icon, the item's text and its estimated time, such as
+  **13:31–13:46 (est.)**. They have no class, heats or results, and cannot be opened. See
+  [Programme items](/manager-guide/schedule/#programme-items).
+
+  ![A prize-giving and a pause in the public schedule](/assets/images/programme-items/public-schedule-items.png)
+
 - **Screens** show the hall what is on the floor, and the **Speaker** app is what the speaker
   runs the floor from. See [Screens, projectors and venue technology](/manager-guide/screens/).
 
