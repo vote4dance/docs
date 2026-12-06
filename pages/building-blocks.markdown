@@ -50,5 +50,6 @@ Organizers send event updates as push notifications from Manager, see
 [Notifications](/manager-guide/notifications/). You choose which ones you receive in your own
 settings: **Settings → Notifications** in the app, or **Account → Notification preferences** on
 the website. Results for teams you have favorited and updates for competitions you follow can be
-switched off separately. Both are on by default. E-mails, such as registration confirmations,
-are always sent.
+switched off separately. Both are on by default. **Dancers I follow: entries and results** (for the
+dancers and clubs you follow at every event) and **Requests to follow my child** (for parents) can be
+switched off too. E-mails, such as registration confirmations, are always sent.

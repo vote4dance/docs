@@ -27,7 +27,8 @@ Coming to watch, not to dance? See [Spectator](/spectator/).
 
 - [Registering for an event](/dancer/registration-for-event/): enter on your own or with a partner, and what to do if you cannot register.
 - [My registration](/dancer/my-registration/): your own page for each event you are registered for.
-- [Following results in the app](/dancer/following-in-the-app/): see when you dance and follow the results at the venue.
+- [Following results in the app](/dancer/following-in-the-app/): see when you dance, follow the results at the venue, and follow dancers and clubs at every event.
+- [Your profile, followers and team pages](/dancer/profile-and-followers/): who sees your profile, approving followers, and team pages.
 
 ## Club and license
 

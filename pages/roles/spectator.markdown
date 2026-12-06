@@ -26,6 +26,7 @@ has_children: true
 - [Hearts and Call it](/spectator/hearts-and-calls/) — give hearts and call who goes through or wins
 - [Quizzes](/spectator/quizzes/) — the live quiz and all-day quizzes
 - [The Audience page](/spectator/audience-page/) — what is on and the results so far
+- [Follow dancers and clubs](/dancer/following-in-the-app/#follow-dancers-and-clubs) — follow a dancer or a club at every event, for free, in the app
 
 ## Good to know
 
