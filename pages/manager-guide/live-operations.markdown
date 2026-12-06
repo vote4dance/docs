@@ -15,6 +15,8 @@ help:
   manager.comp.live.heats-after-cut: when-the-cut-puts-more-on-the-floor-than-allowed
   manager.comp.live.round-passes: a-class-danced-in-passes
   manager.comp.live.withdrawals: withdrawals-the-clubs-report-during-the-day
+  manager.live.programme-items: programme-items-on-the-run-sheet
+  manager.live.ceremony.item: prize-giving-items
 ---
 
 # Live operations
@@ -688,6 +690,37 @@ was closed and confirmed, and that there was nothing for you to settle.
   number of rounds). Tick **Wait for me to press Confirm in these rounds** to keep confirming
   yourself.
 
+### Confirm yourself in preliminary rounds, let finals confirm by themselves
+
+A tie at the line matters in a preliminary round, so you may want to press **Confirm** there
+yourself, while a final can confirm by itself. You set this once for the whole event:
+
+1. Open **Autopilot** in the menu under your name at the top right. **Event settings** in the
+   window that switches rounds on opens the same page.
+2. Under **Event defaults**, set **Confirm preliminary rounds** to **Wait for me to press
+   Confirm**.
+3. Set **Confirm finals** to a countdown, for example **After a 30 s countdown**. With **The same
+   as preliminary rounds**, finals confirm the way the row above says.
+4. Click **Save changes**.
+
+![Confirm preliminary rounds waits for you, Confirm finals after a 30 s countdown](/assets/images/autopilot/event-confirm-finals.png)
+
+When you then switch rounds on with **Autopilot on…**, leave **Wait for me to press Confirm in
+these rounds** unticked. The window lists the two ways, for example **Wait for you to press
+Confirm** for the preliminary rounds and **Confirm after a 30 s countdown** for the finals. You
+can still hold a final's countdown with **Hold**.
+
+![Switching on a preliminary round and a final: the preliminary round waits, the final counts down](/assets/images/autopilot/switch-on-confirm-finals.png)
+
+Good to know:
+
+- Ticking **Wait for me to press Confirm in these rounds** stores the wait on each round you
+  switch on, finals too, and a round's own setting goes before the event's. Switching rounds on
+  with the box unticked takes that wait off again, so they follow the event's settings. A round
+  that is already on is not offered by **Autopilot on…**: switch it off with **Autopilot off**
+  first.
+- A change on a round's own **Autopilot** tab goes before the event's settings too.
+
 ## When things go wrong
 
 While a round is **In progress**, the **Round status** card has a **Stuck?** link next to the
@@ -749,6 +782,16 @@ are on that tablet, not on another one.
 If many devices drop at once, the fault is in the hall's network. See
 [Network](/manager-guide/screens/#network).
 
+### A judge's tablet restarts
+
+A tablet that was restarted, or whose Judging app was closed, needs only the judge's PIN. The
+judge opens the Judging app again, gets **Judge screen locked** and enters the PIN. The marks the
+judge had saved are still there.
+
+On a judge tablet you handed out, the judge does not pick their name again, and any page of the
+public site takes the tablet back to the Judging app. See
+[When a judge tablet restarts](/manager-guide/users-and-stations/#when-a-judge-tablet-restarts).
+
 ### A judge's tablet stops working
 
 Neither the classic Manager nor Scrutineer (Beta) lets you type in marks for a judge, for example
@@ -756,8 +799,11 @@ from a paper judging sheet. Marks are only given in the Judging app, by the judg
 tablet fails:
 
 1. Give the judge another phone or tablet. The judge signs in there, opens the Judging app and
-   goes on. The marks the judge had saved before the tablet failed are still there. If the judge
-   has forgotten the PIN, press **Reset PIN** on their row in `Manager → Competition → Judges`.
+   goes on. If you hand out judge tablets, nobody signs in: set the new tablet up as a
+   [judge tablet](/manager-guide/users-and-stations/#judge-tablets), and the judge picks their
+   name on it and enters the same PIN. The marks the judge had saved before the tablet failed are
+   still there. If the judge has forgotten the PIN, press **Reset PIN** on their row in
+   `Manager → Competition → Judges`.
 2. If the judge went on marking on paper meanwhile, the judge enters those marks in the Judging
    app on the new device and presses **Submit results**.
 3. If the judge cannot go on at all, mark the judge as submitted with the marks given so far, as
@@ -874,6 +920,71 @@ To win time back, or to change the plan:
 If a screen does not follow the schedule, the speaker may have put something else on it. See
 [Who controls what is shown](/manager-guide/screens/#who-controls-what-is-shown).
 
+### Programme items on the run sheet
+
+Pauses, lunches, prize-givings, shows and information slots added as
+[programme items](/manager-guide/schedule/#programme-items) appear in Scrutineer (Beta) under
+**Live**, on the **Schedule** and on the run sheet beside it, in their place among the rounds.
+An item has no judges, heats or participants. It only needs one thing from you: **Done** when it
+is over.
+
+An item goes through these steps:
+
+| Step | When | The run sheet shows |
+|---|---|---|
+| Coming up | Until the round before it on its floor is closed | Its length and estimated time, such as **15 min · ~13:31–13:46** |
+| On | Once the round before it on its floor is closed | **15 min · back at ~13:46**, and **Done** |
+| Done | When someone presses **Done** | **Done 13:52 · 21 min**: when it ended and how long it took |
+| Passed | Nobody pressed **Done**, and a later round on its floor is being danced | **Passed · counted as 15 min** |
+
+While an item is on, the **Now** card shows it with the time the floor is expected back, when it
+started against the plan, and a bar that fills as the minutes go, such as "0 of 15 min · press
+Done when the floor is ready again".
+
+![The Now card during a pause, with Done](/assets/images/programme-items/now-card-item.png)
+
+When the floor is ready again:
+
+1. Press **Done** on the **Now** card, or on the item's row on the run sheet or the **Schedule**.
+2. A message confirms it, such as **Paus is done**. Pressed by mistake? Press **Undo** in the
+   message, and the item is on again.
+3. Open and start the next round as usual. **Done** does not start it for you.
+
+**Done** moves the estimated times of the rounds after the item by how much the item ran over or
+under its length. A 15-minute pause that took 21 minutes moves them 6 minutes later; one that
+took 10 minutes moves them 5 minutes earlier. The Speaker app, the screens, the public page and
+the app show the new times. Pressed before the item's estimated start, for example when the day
+runs well ahead, **Done** shows only the time, such as **Done 13:20**.
+
+When nobody presses **Done**, the item counts as **Passed** once a later round on its floor is
+being danced. It then counts its planned length. Once that later round has ended, the item only
+counts up to when that round started, so a pause cut short because the next round started early
+does not make the day look later than it is.
+
+![A prize-giving that passed without Done, and a pause marked Done before its estimated start](/assets/images/programme-items/run-sheet-passed-and-done.png)
+
+Autopilot never runs an item and never presses **Done** for one. An item on one part floor, such
+as A, only holds up the rounds on that floor; the other floors carry on.
+
+### Prize-giving items
+
+A programme item of the kind **Prize-giving** is a prize ceremony. It covers the rounds since the
+previous ceremony on the page, or since the start of the page, up to the item, and it shows on
+the **Schedule** in **Live** with **Prepare ceremony**, as other ceremonies do.
+
+On the ceremony page, the **Timing** card shows the item's planned time and its estimated time,
+such as "Planned 13:25–13:40 · estimated 13:24–13:25 · 15 min", and **Done** while it is on.
+
+![The top of the ceremony page of a prize-giving item, with its timing](/assets/images/programme-items/ceremony-item-timing.png)
+
+Publishing the results and ending the item are two separate steps:
+
+- **Publish together** on the ceremony page publishes the results of the classes, as for any
+  ceremony.
+- **Done** ends the item and moves the rounds after it, as described under
+  [Programme items on the run sheet](#programme-items-on-the-run-sheet). It does not publish.
+  If results are still held, the card says so, such as "Done 13:52 · 2 results still held".
+
 ## What the audience sees
 
 - **Results** are public once the round is **Published**.
@@ -883,6 +994,11 @@ If a screen does not follow the schedule, the speaker may have put something els
   **Disabled**, **Show only rounds before final** or **Show all rounds**. **Show judges marks on
   web** can be **Disabled**, **Show all marks** or **Only show marks after competition is
   closed**.
+- **The same everywhere.** The public site, the app, the hall screens and the results on
+  club websites all follow these settings, and the event's hidden competitors, schedule times
+  and judges, the same way. A round that hides results from a position says so above its
+  results, such as "Judge marks are hidden from place 4." Private and practice events are not
+  shown to the public.
 - In Scrutineer (Beta), the same settings are on the **Results online** page. Besides
   **Judges' marks**, **Live placings in the app** and **Audience voting**, it has switches for
   the public page of the whole event: **Show exact times in the schedule**, **Show the list of
@@ -890,6 +1006,13 @@ If a screen does not follow the schedule, the speaker may have put something els
   [Show registrations before the start list is in](#show-registrations-before-the-start-list-is-in).
 - **Notifications** send official updates to the event's followers. See
   [Notifications](/manager-guide/notifications/).
+- **Programme items** such as a pause or a prize-giving show in the public schedule on the
+  web and in the app as a line with an icon, the item's text and its estimated time, such as
+  **13:31–13:46 (est.)**. They have no class, heats or results, and cannot be opened. See
+  [Programme items](/manager-guide/schedule/#programme-items).
+
+  ![A prize-giving and a pause in the public schedule](/assets/images/programme-items/public-schedule-items.png)
+
 - **Screens** show the hall what is on the floor, and the **Speaker** app is what the speaker
   runs the floor from. See [Screens, projectors and venue technology](/manager-guide/screens/).
 
