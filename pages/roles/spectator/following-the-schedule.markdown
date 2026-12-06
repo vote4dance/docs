@@ -25,6 +25,10 @@ The dot after a block tells you where it stands:
 - **Green**: all results in the block are out.
 - **Grey**: the block has not started.
 
+A pause, a lunch, a prize-giving, a show or an information slot shows among the rounds as a line with an icon, its text and when it is expected to run, such as **13:31–13:46 (est.)**. The time moves when the day runs late or early. These lines have no class or heats and cannot be opened.
+
+![A prize-giving and a pause in the schedule on a phone](/assets/images/programme-items/public-schedule-items-phone.png)
+
 When the event has more than one day, pick the day at the top. The schedule opens on today.
 
 ## Find your club's rounds

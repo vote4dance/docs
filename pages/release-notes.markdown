@@ -10,6 +10,9 @@ child_nav_order: reversed
 
 # Release notes
 ## 2026-12-06
+ ⭐ **New**
+* Scrutineer (Beta), Speaker, Screens and Public: A pause, lunch, prize-giving, show or information slot can now be added to the schedule as a programme item that moves with the rounds around it. Under **Setup** → **Schedule**, use **Add item** at the bottom of a block or **Add item after** in a round's **⋯** menu, and give it a kind, a text and its length in minutes. In **Live** the item is on once the round before it is closed, and staff press **Done** when the floor is ready again; the rounds after it then move by how much it ran over or under. An item nobody presses **Done** on counts as passed once a later round on its floor is being danced. A **Prize-giving** item is a prize ceremony; its **Done** ends the item and does not publish. The public schedule, the app, the Speaker lineup and the **Schedule (no heats)** screen show items with their estimated time. Events that use a "." or "-" class with unjudged rounds as pauses keep it as it is (see [Programme items](/manager-guide/schedule/#programme-items))
+
  🛠️ **Improvements**
 * Scrutineer (Beta), Speaker and Public: Events without start numbers, such as DSF events and many battles, now show the dancers' names where an entry has no number, instead of **0** or a lone **#**. This covers the live round, battle brackets and battle texts, the printed start numbers and the public timetable, which now lists entries without a number first. In a class whose result adds up points from several rounds, couples without a start number now each get their own points. Before, they could get each other's. When a file you import has a start number Vote4Dance cannot read, such as **12a**, the import now says so instead of leaving that entry without a number, and importing the same file again no longer reports every entry without a number as changed (see [Start numbers](/manager-guide/start-numbers/))
 
