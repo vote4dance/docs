@@ -9,6 +9,10 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-06
+ 🛠️ **Improvements**
+* Scrutineer (Beta), Speaker and Public: Events without start numbers, such as DSF events and many battles, now show the dancers' names where an entry has no number, instead of **0** or a lone **#**. This covers the live round, battle brackets and battle texts, the printed start numbers and the public timetable, which now lists entries without a number first. In a class whose result adds up points from several rounds, couples without a start number now each get their own points. Before, they could get each other's. When a file you import has a start number Vote4Dance cannot read, such as **12a**, the import now says so instead of leaving that entry without a number, and importing the same file again no longer reports every entry without a number as changed (see [Start numbers](/manager-guide/start-numbers/))
+
 ## 2026-12-05
  ⭐ **New**
 * Scrutineer (Beta) and Public: Dancers and clubs can now see that they are registered before the start list is in. Turn on **Show registrations** on the **Results online** page, and each class on the public **Competitors** tab shows how many approved registrations are waiting, such as **+3 registered**, and lists them under **Registered, not on the start list yet**. Once you bring them onto the start list they move to the ordinary list. It needs **Show the list of entries** (see [Show registrations before the start list is in](/manager-guide/live-operations/#show-registrations-before-the-start-list-is-in))
