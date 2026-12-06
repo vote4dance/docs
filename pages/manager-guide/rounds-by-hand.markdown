@@ -7,6 +7,7 @@ parent: Classes, rounds and judges
 nav_order: 2
 help:
   manager.comp.classes.round.place: add-a-round-between-two-rounds
+  manager.comp.classes.round.parts: dance-a-round-in-parts
 ---
 
 # Adding rounds by hand
@@ -120,6 +121,9 @@ Good to know:
 - When you confirm the round on the day, the rest are sent to the round you chose, and that round's **Best placement** is set to the first place after those who went through unless you choose otherwise. A best placement of the round's own does not change that: a quarterfinal placed from 14 that sends 7 on sets its second chance to 8.
 - When the round is itself a second chance, the places of those who went straight on from the round before count too. For example, four went from the first round to the final and the rest to an extra chance placed from 5: when the extra chance sends 2 on, the round its rest go to is set to 7.
 - When the round you chose for the non-qualified is also the round for those that qualify, its **Best placement** is left as it is.
+- In Scrutineer (Beta), you can also set how many go on from the round for the non-qualified when you confirm. In **How many go through?**, or in **Settle the tie at the cut** when there is a tie, open **Round for non-qualified participants**: under **Best placement**, **How many go through from** (with the round's name) starts at that round's own number. Change it, for example to let the judges bring 3 back from the second chance instead of 2, and it is saved when you press **Confirm**. It shows only while that round sends participants on (not for a B-final) and has not started.
+
+  ![How many go through from Andra Chansen under Best placement in the How many go through? window](/assets/images/round-guide/how-many-from-second-try.png)
 
 ## Add a child round or a chance round
 
@@ -138,6 +142,74 @@ A child round is a round under another round, for example one dance of a round t
 4. For a child round or a chance round, the form for a new round opens, filled in from the round you have open. Check the values and click **Save changes**. If the round you have open already has participants, the new round gets the same participants when you save it.
 
 Participants are sent to a chance round like to any other round: choose it under **Round for non-qualified participants** when the round before it is closed. See [Check where the round sends its participants](/manager-guide/live-operations/#check-where-the-round-sends-its-participants). A chance round gives no places of its own. A participant who does not go on from it keeps the place from the round it came from. Unlike other child rounds, a chance round has its own **Publish results online** button.
+
+## Dance a round in parts
+
+Some rounds are danced in parts while they stay one round, with one judging sheet that the judges
+hand in once. Under 11 in Norway dances **Runde 1** of every class in the block and then
+**Runde 2** of every class. In disco, everyone opens and closes the round in big heats, with the
+spot danced in the round's own heats in between.
+
+You set up the parts in Scrutineer (Beta):
+
+1. Go to `Competition → Classes`, click the class and click the round.
+2. On the **Settings** tab, scroll to **How it's danced** in the round's settings. A round without
+   parts is danced **Once**, in its own heats.
+
+   ![A round danced once](/assets/images/round-parts/editor-none.png)
+
+3. Pick how the round is danced:
+
+   | Pick | What it fills in |
+   |---|---|
+   | **Once** | No parts: the round is danced once, in its own heats. |
+   | **Twice (pass 1, pass 2)** | Two parts in the round's own heats, the second danced after the other classes in the same schedule item. Norwegian rounds name them **Runde 1** and **Runde 2**. |
+   | **Opening, spot, closing** | An opening and a closing in heats of at most 12 around the spot, which is danced in the round's own heats. |
+   | **Custom** | Parts you add and fill in yourself with **Add part**. |
+
+   ![Twice: pass 1, then pass 2 after the other classes](/assets/images/round-parts/editor-two-passes.png)
+
+4. Change what you need in the list. Each part has a name, its **Heats** and a **Length**:
+
+   | Heats | What it means |
+   |---|---|
+   | **The round's own heats** | The part is danced in the heats of the round. |
+   | **Everyone in one heat** | All participants dance the part together. |
+   | **Heats of at most** | The running order is cut into even heats of at most the number you give. |
+
+   **Makes** says what that gives with the participants still in, such as *2 heats: 7 + 6 (13
+   dancing, 1 withdrawn)*. Leave **Length** empty to dance the part at the round's heat length. Under
+   the list, **Round time** adds up the parts, such as *2 × 0:30 + 4 × 1:00 + 2 × 1:00 = 7:00, plus
+   changeovers*.
+
+   ![Opening, spot and closing, with the heats each part makes](/assets/images/round-parts/editor-disco.png)
+
+5. With **Custom**, tick **After the other classes** on a part in the round's own heats that is
+   danced once every other class in the same schedule item has danced, like Runde 2. The first part
+   can't wait for the other classes.
+6. Press **Save changes**. The parts are saved with the round's other settings.
+7. To give other classes the same parts, press **Use for other rounds**. The rounds are listed by
+   schedule item, and the rounds in this round's schedule item are already ticked. Change the
+   ticks if needed and press **Save on …**. Parts a round already had are replaced.
+
+   ![Use these parts for other rounds](/assets/images/round-parts/editor-copy.png)
+
+A round danced in parts shows how many parts it has next to it in the **Class order** list. Changes
+under **How it's danced** are for that round only, also when its parts came from the federation's
+rules.
+
+Use the arrows to change the order of the parts, and the bin to remove one. Pick **Once** and save
+to have the round danced once again.
+
+You can change the parts on the day too, for example the number per heat in the closing after
+withdrawals. A save keeps what has been danced in the parts before the first part you change: the
+opening stays danced when you change the closing. The part you change and every part after it start
+over from their first heat. When that would start over a part that has already been danced, you are
+asked first, and the question names the parts. Once judging is closed, the parts can no longer
+change.
+
+How a class danced in passes runs on the day is described in
+[A class danced in passes](/manager-guide/live-operations/#a-class-danced-in-passes).
 
 ## Delete a round
 
