@@ -29,7 +29,7 @@ When the event has more than one day, pick the day at the top. The schedule open
 
 ## Find your club's rounds
 
-When you follow a whole club, the schedule picks out the rounds its dancers are in. Team leaders and coaches use this to see when their dancers are on during the day. You can also follow single dancers. Following needs a Vote4Dance account with Premium.
+When you follow a whole club, the schedule picks out the rounds its dancers are in. Team leaders and coaches use this to see when their dancers are on during the day. You can also follow single dancers (see [Following dancers and clubs](/dancer/following-dancers/)). Following is free with a Vote4Dance account; picking out their rounds in the schedule is part of Premium.
 
 On the website:
 
@@ -90,7 +90,7 @@ You don't need Premium for this. On the **Competitors** tab, unfold **Organizati
 
 ![The Competitors tab with a club picked: Showing ADK and Download CSV next to All and Favorites](/assets/images/spectator-schedule/web-club-csv.png)
 
-You follow a club for one event at a time, so follow it again at the next event. The app's **Favorites** tab collects what you follow, grouped by competition: see [Follow dancers and clubs with Premium](/dancer/following-in-the-app/#follow-dancers-and-clubs-with-premium).
+A club you follow stays followed at every event it takes part in, so you do not have to follow it again. The app's **Following** tab collects what you follow: see [Follow dancers and clubs](/dancer/following-in-the-app/#follow-dancers-and-clubs).
 
 Without Premium, the heart, **Favorites**, the list and printing open the Premium offer instead. The club's CSV download works without Premium. When you are not signed in, the heart cannot be clicked.
 
