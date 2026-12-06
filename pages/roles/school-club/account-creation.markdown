@@ -18,6 +18,8 @@ Your school or club is an organization in Vote4Dance. Unlike a personal account,
 
 ## Who does this step
 
+A dancer under 18 can create a club only when a parent or guardian is linked to their account, under [Family](/dancer/family/#my-child-already-has-an-account). Adults are not affected.
+
 You create the club if you are the one who will administer it: often a coach, a director or another member of staff.
 
 Dancers do not create a club. They create a personal account instead, see [Creating your account](/dancer/account-creation/).

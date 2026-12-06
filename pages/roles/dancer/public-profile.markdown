@@ -37,6 +37,10 @@ Your followers are under your name, on the line with a heart: how many follow yo
 
 You and your family always see your profile, whatever you choose. Someone who may not see it gets "This dancer has no public profile.". A profile shown to fewer people also changes start lists and results: your name stays on them, but it no longer leads to your profile for people who may not see it.
 
+**Only me** goes further. The public start lists, rounds, heats and results leave your name out: your entry shows its start number, your club and your partner, if you have one. The judges and the organizer, and the event's own screens, still show your full name. Your name is otherwise shown in full, whatever your age.
+
+![A public start list where one dancer's name is left out: the entry shows its start number and club](/assets/images/minors/startlist-hidden-name.png)
+
 ### Turn following off
 
 **Let people follow me** is on unless you turn it off. When it is off, nobody new can follow you, and the people who already follow you stop getting updates about you. Turn it on again and they get them again.
@@ -89,7 +93,28 @@ Follow requests are answered in the app; the website has no **Followers** page.
 
 You can change your child's settings from the same screen. Your child sees **Waiting for a guardian** next to a request, as only a guardian can answer it. Turn off **Requests to follow my child** in the app's notification settings if you would rather not get the notification.
 
-If no guardian is linked to a child's account, nobody can approve their followers yet, and the **Followers** screen says so. Link your account to your child's under [Family](/dancer/family/).
+If no guardian is linked to a child's account, nobody can approve their followers yet, and the **Followers** screen says so. Link your account to your child's under [Family](/dancer/family/#my-child-already-has-an-account). Requests that came in meanwhile then go to you.
+
+### If you are under 16 and no guardian is linked
+
+Someone who asks to follow you must have a guardian's yes. If no parent has linked your account yet, nobody can answer, and the request waits. You are told in two places, and by a notification on your phone:
+
+- **On the website:** your account page shows **Ask a parent to link your account**, with how many people are asking to follow you.
+
+  ![The prompt on a dancer's account page: Ask a parent to link your account, with the steps for the parent](/assets/images/minors/guardian-prompt-web.png)
+
+- **In the app:** the same prompt is on your profile card.
+
+  ![The prompt on the profile card in the app](/assets/images/minors/guardian-prompt-app.png)
+
+Show or send the steps to your parent. A parent does this on the Vote4Dance website, in their own account:
+
+1. Sign in to their own account.
+2. Open **Account** → **Family** and press **My child already has an account**.
+3. Type your e-mail address and press **Send code**.
+4. The code arrives in your inbox. Give it to your parent, who types it and presses **Add to my family**.
+
+Once the account is linked, the waiting requests go to your parent, who answers them as described under [As a guardian](#as-a-guardian). The prompt goes away. [My child already has an account](/dancer/family/#my-child-already-has-an-account) describes the steps in full.
 
 ## Team pictures to approve
 
