@@ -18,7 +18,10 @@ page covers those decisions and what a club can do once it is in.
 ## What you are actually doing
 
 Clubs apply to you from their own side (`Organization → Administration → Federation` →
-**Apply**), and land on `Federation → Members → Organizations` as **pending**. You have two separate decisions to make about each one:
+**Apply**), and land on `Federation → Members → Organizations` as **pending**. To see only those,
+click **Organizations awaiting approval** on the federation's **Overview**, or pick
+**Waiting for approval** above the list; **All** shows every club again. You have two separate
+decisions to make about each one:
 
 | Decision | Effect |
 |---|---|

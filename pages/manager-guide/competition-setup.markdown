@@ -10,6 +10,8 @@ help:
   manager.comp.classes: step-1-create-classes
   manager.comp.classes.round: step-2-build-rounds-from-classes
   manager.comp.classes.heats-not-needed: heats-not-needed
+  manager.comp.classes.plan-rounds: plan-the-rounds-of-many-classes-at-once
+  manager.comp.classes.plan-blocks: choose-what-goes-in-each-of-your-blocks
   manager.comp.teams: step-3-add-participants
   manager.comp.teams.participants-verify: verify-entries
   manager.comp.data: data-transfer
@@ -70,8 +72,8 @@ A class has these fields:
 Buttons at the bottom of the dialog change how classes belong together:
 
 - **Group** shows **Group under**, where you pick the class this one belongs under, and **Class role**.
-- **Merge class** shows **Merge with**, where you pick the class to merge this one with. It is refused while the other class has rounds.
-- **Separate classes** splits a merged class again. It shows on a class whose short letter contains `/`, such as `BJITT/BVITT`.
+- **Merge class** shows **Merge with**, where you pick the class to join this one with, then **Save**. It is refused while the other class has rounds. See [Join classes with few entries](#join-classes-with-few-entries).
+- **Separate classes** splits a joined class again. It shows on a joined class, and on a class joined the old way, whose short letter contains `/`, such as `BJITT/BVITT`.
 - **Delete** removes the class. It is refused while the class has participants or rounds, or is part of a registration period.
 
 If the class's short letter is one of the federation's class codes, such as `BJITT`, the class is linked to that **Federation Class** by itself when you save it, and its division, discipline and category are filled in from the federation. This also works for older codes the federation still lists, and for each class when you split a merged class such as `BJITT/BVITT`. If two of the federation's classes share the code, set the **Discipline** first so the right one is picked. A Federation Class you chose yourself is never changed.
@@ -82,13 +84,38 @@ Good to know:
 - In a competition that follows a federation's rules, use the federation's names.
 - Pick the Federation Class with care. The rules follow from it.
 
+### Join classes with few entries
+
+When few have registered in a class, it can dance together with another class, usually one in the same discipline. Open the class, press **Merge class**, pick the other class in **Merge with**, and press **Save**.
+
+What the join does:
+
+- **A new class dances.** The two classes become one class, named after both, such as `STPCS/STPCGS`. It has every participant of both, and the rounds the first class had. Rounds, heats, judging, results and diplomas belong to it. The classes you joined are no longer listed under **Classes** or in the results; a link to one of them opens the joined class.
+- **The classes you joined stay.** They keep their names and their registrations, and registration still shows them. Someone who registers in one of them after the join is put straight into the joined class.
+- **Each participant counts in their own class.** Promotion points, rankings and the age group go to the class they registered in. The placement and the number of starters are those of the whole joined class, so a participant from another age group is placed with everyone but keeps their own age group's points and ranking. A join never moves anyone up on its own.
+- **A participant you add by hand** to a joined class needs an **Original class**: pick the class they belong to. Only the classes joined into it are offered. Once a participant has results in a round, their **Original class** can no longer be changed.
+- **The joined class takes over** what belongs to its classes: a sponsor of one of them shows on the joined class, the diplomas use the joined class's template or else the first class's, and a judge who must avoid one of the classes is kept out of its rounds.
+
+A join is refused when:
+
+- the same couple, or the same dancer, is registered in both classes. The message names them; withdraw one of the entries first.
+- a class is part of a group or a Jack & Jill, or is linked to a WDSF competition, or the competition follows WSDC rules.
+- the class is already joined into another class. Join with the joined class instead. A joined class can take more classes.
+- judges have given marks in the first class's rounds. Join classes before their first round is judged: a judged class's heats hold only its own participants, and the join could not be undone.
+
+To undo a join, open the joined class and press **Separate classes**. Each participant goes back to their own class, also those added after the join, and the rounds go back to the first class. It is refused while participants are in the rounds: take them out first.
+
+In Scrutineer (Beta), the new version of the Manager, you join from the class's dialog under **Join with another class**, with **Join classes**, and split under **Split a joined class**, with **Split into separate classes**. A joined class there lists its classes under **Classes joined into this one**, each with its own edit button.
+
+In the phone app, joined classes show this way from its next release. Classes joined before this change, by name with `/`, work as they did.
+
 ## Step 2: Build rounds from classes
 
 Every class needs its rounds, for example a semifinal and a final. The **Round guide** creates all rounds of a class in one go, from your federation's rules for the Federation Class and the number of participants. Use it for every class.
 
 1. Go to `Competition → Classes` and click the class. Its rounds open under it.
 2. Click **Round guide**.
-3. Check **Division**, **Discipline** and **Federation Class**. They are filled in from the class.
+3. Check **Division**, **Discipline** and **Federation Class**. They are filled in from the class. The **Federation** is the competition's own and cannot be changed in the Round guide. To plan from another federation's classes, change the federation in the event's details first.
 4. Pick the **Schedule item** the rounds go on, and the **Floor**. See [Schedule and conflicts](/manager-guide/schedule/) for schedule items.
 5. Enter the **Number of Participants**. If the class already has participants, their number is filled in. If not, enter the number you expect.
 6. Click **Preview** to see the rounds you will get: for each round its name, how many participants dance in it, its judging type, its heats and how many go on. A point summary from the federation's rules is marked **Unscheduled · calculated after the final**.
@@ -122,6 +149,78 @@ The Round guide replaces the rounds the class already has. So you can run it aga
 
 It works until participants have been put in one of the class's rounds. After that it answers "Cannot create rounds from guide if participants are already present". Then change the rounds one at a time: see [Adding rounds by hand](/manager-guide/rounds-by-hand/).
 
+### Plan the rounds of many classes at once
+
+In Scrutineer (Beta), **Plan rounds…** on the **Classes** page creates the rounds of many classes in one go, the same rounds the Round guide would give each class. It has two steps: **Rounds**, where you check each class's plan, and **Arrange the day**, where the rounds are put in the blocks of your schedule.
+
+1. On the **Classes** page, click **Plan rounds…**.
+2. Check the **Planned for** number of each class. It starts from the class's entries. When nobody has signed up yet, enter how many you expect. The class is ticked as soon as you enter a number.
+3. Click **Next: arrange the day →** to place the rounds in your blocks, or **Create without arranging** to create them now and place them later on the **Schedule** page.
+
+#### Plan a class again
+
+A class keeps its rounds until you create them again. As long as no dancers are in its rounds, you can open **Plan rounds…** again and replace them, for example when you expect more dancers than you planned for.
+
+The class shows **Has rounds**, and **Planned for** shows the number you created its rounds for. Tick the class, change the number if you like, and create its rounds again. The tag then reads **Has rounds — will be replaced**.
+
+![Two classes with rounds: one opens on the number it was planned for, the other on 0 with a hint](/assets/images/plan-rounds/plan-again.png)
+
+To start over with every class at once, click **Plan all again** above the list. It ticks every class whose rounds can be replaced. **Select all** at the top of the list leaves these classes out, so you don't replace rounds by accident. When you create the rounds, you are asked to confirm, with the names of the classes whose rounds are replaced. A class whose rounds already have dancers is never ticked.
+
+![Plan all again above the list, and how many classes have no number to plan for](/assets/images/plan-rounds/plan-all-again.png)
+
+The number is remembered on the computer you created the rounds on. On another computer, **Planned for** shows 0 until people sign up, with the hint "Enter how many to plan for to create its rounds again". Enter the number, and the class is ticked.
+
+#### Choose what goes in each of your blocks
+
+In **Arrange the day**, **Your blocks** lists the blocks already on your schedule. Each block takes the classes whose dance and category its name mentions, marked **Read from the name**. A block named "Hip Hop Solo Rising Talent" takes every Hip Hop solo class, so when another block is named "Hip Hop Solo Ultimate Talent", both take the same classes. They show **Shared with** and the other block's name, and the classes are split between them in order.
+
+![Two blocks that both take every Hip Hop solo class](/assets/images/plan-rounds/blocks-shared.png)
+
+To choose the classes yourself:
+
+1. Click **Change** next to the block.
+2. Under **Also these classes**, pick the classes that go in this block. When a class you pick already belongs to a dance ticked under **Dances**, that dance and its categories are unticked, so the block takes only the classes you pick. A note under the field says so. Tick the dance again if the block should take every class of it as well.
+
+   ![A block that takes only the three classes picked by name](/assets/images/plan-rounds/block-picked-classes.png)
+
+3. Click **Done**. The block is marked **Chosen by you** and lists the classes it takes.
+
+   ![The Rising Talent block takes its three classes, and the Ultimate Talent block takes the rest](/assets/images/plan-rounds/blocks-picked.png)
+
+A class you pick for a block goes only to that block. The other blocks keep the classes nobody picked.
+
+If a block you chose still shares classes because a dance is ticked as well as the classes you picked, click **Take only the classes picked by name** under its warning. The dance is unticked, and the block keeps only the classes you picked.
+
+![A block with a dance and picked classes, and the link that keeps only the picked classes](/assets/images/plan-rounds/blocks-take-only-picked.png)
+
+**Go back to reading the names** above the blocks undoes every choice, and each block takes what its name says again.
+
+Your choices are used when you click **Arrange the day**. **Create without arranging** does not use them: it puts all the rounds in one block. So when you have chosen what goes in a block, it asks **Create without your block choices?** first. Click **Cancel** and then **Arrange the day** to place the rounds in the blocks you chose.
+
+![The question Create without your block choices?, with Cancel and Create without arranging](/assets/images/plan-rounds/create-without-arranging-asks.png)
+
+### Rounds that show "Judging type not active"
+
+A round's judging type belongs to a federation. A round whose judging type belongs to another federation than the competition's shows **Judging type not active** in red, and its settings cannot be saved until you choose another judging type. It still judges and calculates. This happens when the competition's federation was changed after its rounds were made.
+
+In Scrutineer (Beta), the **Classes** page then says how many rounds this is, with a button to switch them:
+
+![The Classes page saying that 8 rounds use judging types of another federation](/assets/images/judging-switch/classes-notice.jpg)
+
+1. Click **Switch judging types…**. The list shows each judging type the rounds use now, what it becomes, and how many rounds it is. Each round gets the competition's judging of the same kind that its class's division can use, the one with the same name when there are several.
+
+   ![The list of judging types before and after the switch](/assets/images/judging-switch/switch-dialog.jpg)
+
+2. Click **Switch** with the number of rounds. The notice goes away when no round is left to switch.
+
+Some rounds are not switched:
+
+- A round that judges have already marked keeps its judging type, so the marks stay as they were given.
+- A judging type the competition has nothing of the same kind for shows **No match: choose one in the round's settings**. Open the round and choose a **Judging type** yourself.
+
+When you change the federation in the event's details, **Save changes** asks the same question before it saves. **Switch** is chosen for you; **Keep them as they are** leaves the rounds for later.
+
 ### Heats not needed
 
 When fewer participants come than the rounds were created for, for example after withdrawals, a round can be left with more heats than it needs, and each heat with only a few dancers on the floor. Scrutineer (Beta) points this out for you, from the federation's max on the floor for the class.
@@ -140,7 +239,15 @@ To fix it:
 
 If you want to keep the heats, for example because the floor is small, click **Keep as they are**. The warning is then not shown again on this computer until the number of participants changes.
 
-Only rounds that haven't started are checked, and only a round with more heats than it needs: a round with fewer heats is left as it is. A class whose number of participants means a whole round is no longer needed shows **1 round not needed** first; once that round is removed, its heats are checked.
+#### Too few heats
+
+It also works the other way. When participants are added after the rounds were created, for example a late entry, a round can end up with a heat that holds more dancers than the federation allows on the floor. The class then gets a tag such as **1 more heat needed**, and **Problems** lists it under **1 class has too few heats for its entries**. Hold the pointer over the tag to see the round, for example "Semifinal: 2 heats for 11 entries (now 1)".
+
+![A class on Classes with the tag "1 more heat needed" and the round it lists](/assets/images/heats-not-needed/too-few-heats-tag.png)
+
+Fix it the same way: click the tag, check the rounds, and click **Set the heats** to add the heats. The participants are spread over the heats again. A round with fewer heats than the federation would give, but where every heat still fits within the max on the floor, is left as it is.
+
+Only rounds that haven't started are checked. A class whose number of participants means a whole round is no longer needed shows **1 round not needed** first; once that round is removed, its heats are checked.
 
 ### Round settings
 
@@ -318,6 +425,7 @@ The import is refused when a participant it should add or change has no class in
 | A participant is not in the class. | The registration is not **Approved**, or it was approved after the last import. | Approve it and click **Update/import participants** again. For a participant added by hand, check **Starting in**. |
 | A participant is in the class but not in the round. | Participants are put in the first round with a button, not by themselves. | Click **Add participants** on the round. |
 | The Round guide says "Cannot create rounds from guide if participants are already present". | A round of the class already has participants. | Change the rounds one at a time. See [Adding rounds by hand](/manager-guide/rounds-by-hand/). |
+| A round shows **Judging type not active** in red. | The round uses a judging type of another federation than the competition's. | Switch it on the **Classes** page in Scrutineer (Beta). See [Rounds that show "Judging type not active"](#rounds-that-show-judging-type-not-active). |
 | A panel cannot be changed. | A panel locks once a round that uses it has scores. | See [When assignment locks](/manager-guide/judge-panels/#when-assignment-locks). |
 | A file import put participants in the wrong class. | The file names the wrong class for them. | Correct the file and upload it again on **Data transfer**. The preview shows what will change. |
 

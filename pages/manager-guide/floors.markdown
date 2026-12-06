@@ -7,6 +7,7 @@ parent: Set up the event
 nav_order: 4
 help:
   manager.event.floor: ""
+  speaker.floor-sides: a-split-floor-seen-from-where-you-stand
 ---
 
 # Floors
@@ -32,8 +33,8 @@ Each floor and each section has two fields:
 
 | Field | What it does |
 |---|---|
-| **Floor name** | Shown in the floor lists in Manager, Speaker, Supervisor and Screens, and in the **Floor** column of the schedule. |
-| **Letter code** | A short code such as `A` or `B`. It is added after the **Round number** wherever the round number is shown: on the public schedule, the screens and the judges' round list. For example, round `3` on the section with code `A` shows as `3A`. The code also replaces the name in the schedule's **Floor** column. The hint on the field reads "Leavy empty on main floor", so leave it empty on the main floor and give the sections a code. |
+| **Floor name** | Shown in the floor lists in Manager, Speaker, Supervisor and Screens, and in the **Floor** column of the schedule when the event has more than one floor. |
+| **Letter code** | A short code such as `A` or `B`. It is added after the **Round number** wherever the round number is shown: on the public schedule, the screens and the judges' round list. For example, round `3` on the section with code `A` shows as `3A`. The code also replaces the name in the schedule's **Floor** column. The hint on the field reads "Leavy empty on main floor", so leave it empty on the main floor and give the sections a code. A section without a code whose name is only one or two characters, such as `A` or `B`, uses its name as the code in Speaker, Supervisor, the screens and the public schedule. |
 
 ## Create a floor
 
@@ -79,7 +80,7 @@ Each round has a **Floor** field in its settings, next to **Schedule item** and 
 
 - The **Round guide** fills in the **Floor** field for you with the first floor in the list.
 - A round does not need a floor. A round with no floor shows on every floor filter in Speaker, Supervisor and Screens.
-- If no round in a list has a floor, the schedule's **Floor** column is hidden.
+- With only one floor, Manager leaves the floor out next to the rounds: the schedule has no **Floor** column, the run sheet, Live and the overview don't name the floor, and **Sort…** has no floor option. The floor name only tells you something once there are two or more floors. The same goes when no round in a list has a floor.
 
 ## Screens
 
@@ -111,6 +112,14 @@ What the filter includes:
 Rounds with no floor are always included.
 
 Give each floor's MC their own Speaker set to that floor. Your chief scrutineer can keep Supervisor on **All floors**.
+
+### A split floor, seen from where you stand
+
+When a floor is split into sections, such as A and B, the rounds that are danced at the same time are shown side by side on **Lineup**, in the order A, B. If you stand on the other side of the floor, B is on your left: choose **B \| A** under **Floor sides** at the top of **Lineup**.
+
+![Floor sides at the top of the Speaker's Lineup, set to B \| A](/assets/images/floors/speaker-floor-sides.png)
+
+Both Speaker and Supervisor have **Floor sides**. Each app remembers the choice on the phone or computer it was made on, so the speaker and the scrutineer can be on opposite sides of the floor. In Supervisor it turns **Results** as well, see [A split floor, seen from your seat](/scrutineer/#a-split-floor-seen-from-your-seat). **Floor sides** only shows when a split floor is on the page.
 
 ## Several floors at once
 

@@ -24,7 +24,7 @@ and the federation decides classes, age groups and licenses.
 | Which class or age group you belong in | Your federation | Through your club, or the federation's own contact |
 | A license: whether you need one, why it is held or suspended | Your federation, or your club if it applies for you | Through your club, or the federation's own contact |
 | Changing the e-mail address of your account, or deleting the account | You do it yourself | [Change your e-mail address](/signing-in/#change-your-e-mail-address), [Delete your account](/signing-in/#delete-your-account) |
-| Signing in, your account, or something that does not work | Vote4Dance | [info@vote4dance.com](mailto:info@vote4dance.com) |
+| Signing in, your account, or something that does not work | Vote4Dance | {% include support-email.html label="E-mail Vote4Dance" %} |
 
 ## Reaching the organizer
 
@@ -37,7 +37,7 @@ and the federation decides classes, age groups and licenses.
 
 ## Writing to Vote4Dance
 
-Write to [info@vote4dance.com](mailto:info@vote4dance.com). It helps to include:
+{% include support-email.html label="Write to Vote4Dance by e-mail" %}. It helps to include:
 
 - the e-mail address of your account
 - the name of the event or the club it is about

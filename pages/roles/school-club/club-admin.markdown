@@ -228,11 +228,13 @@ Cancelling does not refund a payment by itself. New registrations are made from 
 
 `Organization → Administration → Federation`
 
-This screen lists the federation your club is linked to, tagged **Approved** or **Pending**. Click the row to open the federation's page.
+This screen lists the federation your club is linked to, tagged **Approved** or **Waiting for approval**. Click the row to open the federation's page.
+
+While the federation has not approved the club, a notice above the list says what is on hold. Another notice, "Your organization is a draft", shows while the club is a draft, which dancers cannot find in the lists of organizations.
 
 | Action | How | Who |
 |---|---|---|
-| Apply to a federation | Pick the federation in the selector below the list, then press **Apply**. The link starts as **Pending** until the federation approves it. | Administrator |
+| Apply to a federation | Pick the federation in the selector below the list, then press **Apply**. The link shows **Waiting for approval** until the federation approves it. | Administrator |
 | Cancel an application, or detach | The delete button on the row, then confirm "Are you sure you want to cancel *federation*?" | Administrator |
 
 A club belongs to one federation at a time. Applying while any link exists, approved or pending, fails with "The organization already belongs to a federation". Managers see the screen and the **Apply** button, but an application is only accepted from an administrator. The steps are on [Joining a federation](/school-club/joining-a-federation/).

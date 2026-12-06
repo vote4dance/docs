@@ -53,6 +53,25 @@ Two tabs are made by the system and cannot be edited or moved:
 
 A page can only be deleted when it is empty, and the schedule must keep at least one page.
 
+### A day outside the event's dates
+
+The event's own dates decide on which days the event is running. On vote4dance.com it is shown as running only from its first day to its last. A page dated outside those days, such as a Sunday page in an event set to Saturday only, is a day the event is not shown as running, even though rounds are planned for it.
+
+Scrutineer (Beta) warns about this at the top of **Schedule**, naming the days and the event's dates, for example "November 22, 2026 is in the schedule, but the event is set to November 21, 2026."
+
+![The warning above the tabs of the schedule when a page is dated after the event's last day](/assets/images/schedule/day-outside-event-dates.png)
+
+When the event really runs on that day, change the event's dates:
+
+1. Click **Change event dates →** in the warning. **Event details** opens.
+2. Under **When**, choose **Multiple days**.
+3. Set **Date** so it runs from the first day of the schedule to the last.
+4. Click **Save changes**. The warning goes away.
+
+When it is the page that has the wrong date, click the pencil on its tab and change **Date** there instead.
+
+The **Schedule page** dialog gives the same warning under **Date** as soon as you pick a day outside the event's dates: "The event is set to November 21, 2026. Change the event's dates to include this day." You can still save the page.
+
 ## Schedule items
 
 **Add schedule item** on a page opens **Schedule information**:
@@ -116,6 +135,14 @@ Scrutineer (Beta) shows **Estimated end**, **Total delay** and the **Offset** co
   - **Assign round numbers** numbers them; see below.
   - **Edit** opens the round settings for all selected rounds together.
 
+- **Sort…** below a block's rounds puts them in order in one step. Pick one of:
+  - **By class order**: the rounds follow the order of the classes.
+  - **By stage (finals last)**: earlier rounds first, finals last.
+  - **Alternate the floors**: the rounds take turns between the floors.
+  - **By round number**: the rounds follow the round numbers you set with **Assign round numbers**, so 9 comes before 10. Rounds without a number go last, and rounds that share a number keep their order. This option keeps the numbers' order exactly: it does not move a class's final back after its semifinal, because the numbers are yours.
+
+  ![The Sort… menu below a block's rounds, with By round number as the last option](/assets/images/schedule/sort-menu.png)
+
 Every change is saved immediately and the times are recalculated.
 
 ### Round numbers
@@ -131,7 +158,7 @@ You can also type a number directly in a round's settings under **Round number**
 Times are calculated, not typed per round. For each schedule item:
 
 1. The item's time is the start. An item without a time gives its rounds no planned times.
-2. Each round takes **Heat length × Number of heats**, both set in the round settings. **Heat length** is the whole time for one heat, including transitions.
+2. Each round takes **Heat length × Number of heats**, both set in the round settings. **Heat length** is the whole time for one heat, including transitions. A round [danced in parts](/manager-guide/rounds-by-hand/#dance-a-round-in-parts) takes all its parts: two passes take its heats twice, and an opening or closing in heats of its own takes those heats at the part's own length. The schedule names the part on the floor after the round, such as **Final · Runde 1**.
 3. Rounds follow each other in the order shown.
 4. Rounds with the same round number start together. The next round starts when the longest of them is expected to end.
 5. Rounds of a class that follow each other on different sections of a floor also start together.
@@ -171,11 +198,14 @@ To print the schedule, publish it first. The line "Schedule is published" at the
 
 | Option | Effect |
 |---|---|
-| **Group by classes** (on by default) | Rounds of the same division and discipline that follow each other are merged into one line, showing the time of the first round. |
-| **Include details** | Adds the number of heats to each line. |
+| **Group by class** (on by default) | Rounds of the same division and discipline that follow each other are merged into one line, showing the time of the first round. |
+| **Show heats** | Adds the number of heats to each line. |
 | **Show round times** (on by default) | Prints the time each round is planned to start in front of it. Turn it off for a printout with only the block start times. |
+| **Show round number and floor** (on by default) | Prints each round's number on the schedule in front of its name, with the floor's code when the event has several floors, such as **4A**. It is written the same way as on the printed heat lists and judging sheets. A merged line shows each of its numbers, such as **4A / 4B**. |
 | **Print** | Opens the browser's print dialog. The settings bar is not printed. |
 | **Download .csv file** | Downloads the schedule as a CSV: start, round, number, floor and heats per round, with the page and item rows in between. |
+
+![A printed schedule with each round's number and floor code in front of it](/assets/images/schedule/print-schedule-round-numbers.png)
 
 Each page of the schedule starts on a new sheet, with its date when the event spans several days. The printout is made from your staff view, so it includes staff-only items; remove or rename them before printing a copy for the public.
 
@@ -249,6 +279,7 @@ The report follows the schedule as you change it. A **Tight** row is a warning, 
 | "You must remove all schedule items in the page before deleting." | Delete or move the page's items first. |
 | "You must keep at least one schedule page break." | The last page cannot be deleted. Rename it instead. |
 | "You must remove all rounds in the schedule before deleting." | The item still has rounds. Use **Move to other** or change the rounds' **Schedule item**. |
+| "… is in the schedule, but the event is set to …" | A page is dated outside the event's dates. Change the event's dates, or the page's date; see [A day outside the event's dates](#a-day-outside-the-events-dates). |
 | No **Start** column and no **Planned end** | The item has no time, or the rounds have no **Heat length** or **Number of heats**. |
 | Buttons are greyed out | The event is closed or archived, or you do not have edit access. |
 | The public page says there is no schedule | The schedule is not published, or all items are **Visible for staff only**. |

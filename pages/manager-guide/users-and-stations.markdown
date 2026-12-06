@@ -104,48 +104,94 @@ Rule of thumb: people get users, devices get stations.
 
 ## Judge tablets
 
-A judge tablet is a tablet you hand to a judge, for a judge who does not mark on a device of their own. It is a station that runs the Judging app. Nobody is signed in on it: the judge picks their name on the tablet and proves it with their PIN.
+A judge tablet is a tablet you hand to a judge, for a judge who does not mark on a device of their own. Nobody is signed in on it: the judge picks their name on the tablet and proves it with their PIN.
 
-You need the **Manager** app on the event to set up or remove a judge tablet, and the event must not be **Closed** or **Archived**. There are two ways to set one up.
+The event has **one code** for all its judge tablets. Every tablet scans the same code, and each one that does gets a name of its own: "Judge tablet 1", "Judge tablet 2" and so on. You don't need to know beforehand how many tablets you will use.
 
-### On the tablet itself
+You need the **Manager** app on the event to set up or remove judge tablets, and the event must not be **Closed** or **Archived**.
 
-Nothing to scan and no code to type, so this also works on a tablet without a camera.
+### Make the code
+
+1. Open `Manager → Competition → Judges` and the **Tablets** tab.
+2. Press **Make the code**.
+
+![The Tablets tab before the event has a code](/assets/images/judge-tablets/no-code-yet.png)
+
+The tab now shows the code as a QR code and as six characters, with the day it works until.
+
+- **Print** opens a page to print with the code and three short steps for setting a tablet up. Keep it with the scrutineers. In Scrutineer (Beta) the button is **Print the code ↗**.
+- **Show large** shows the QR code over the whole screen, for scanning straight off your own screen.
+
+![The printed page with the event's code](/assets/images/judge-tablets/print-sheet.png)
+
+The code only lets a tablet join the event. To mark, a judge still needs their own PIN, so a code in the wrong hands cannot hand in marks.
+
+### Set a tablet up
+
+There are two ways, and you can mix them.
+
+**With the code.** Point the tablet's camera at the QR code and open the link. Do this once on each tablet.
+
+**On the tablet itself.** Nothing to scan and no code to type, so this also works on a tablet without a camera.
 
 1. On the tablet, sign in with your own account.
 2. Open the event page and tap the **Judges** tile. The Judging app opens on **Set this tablet up for a judge**. If you are also a judge at this event, the tile opens your own rounds instead: choose **Set up tablet** in the app's menu.
 3. Press **Set up this tablet**.
 
-You are signed out on the tablet, and it opens on **Choose your name**, ready for a judge. Do this once on each tablet.
+![Setting a tablet up on the tablet itself](/assets/images/judge-tablets/set-up-this-tablet.png)
 
-If judge tablets exist that no device is using, the screen lists them under **Judge tablets free to pick up**, each marked "Never used" or "Last used by" and the judge's name. Press **Use on this tablet** to take one over, or **Set up a new tablet instead** to make another.
+You are signed out on the tablet, so your login is not left behind on it. If the event has no code yet, this makes it.
 
-### With a QR code
-
-1. Open `Manager → Competition → Judges` and the **Tablets** tab.
-2. Press **Add tablets**, enter how many, and press **Add tablets** again. They are named "Judge tablet 1", "Judge tablet 2" and so on.
-3. **Judge tablet codes** opens with a QR code and a six-character code for each tablet. **View tablets** opens it again, and **Print** gives a page to print. In Scrutineer (Beta) the codes are in the **Code** column of the list, and **Print the codes ↗** opens the page to print.
-4. Scan a tablet's QR code with the camera of the tablet that is to be that judge tablet.
-
-Give each tablet its own code. Two devices on the same code act as the same judge.
+Either way, the tablet shows its own name above **Choose your name**, such as "Judge tablet 5". Write that number on a sticker on the tablet: it is how you find the tablet in the list.
 
 ### What the judge does
 
-1. On **Choose your name**, the judge taps their name. The list has every judge of the event who has an account, from all its competitions.
+![Choose your name on a judge tablet](/assets/images/judge-tablets/choose-your-name.png)
+
+1. On **Choose your name**, the judge taps their name. The list has every judge of the event who has an account, from all its competitions, also judges whose status is still **Invited**: a judge does not need a password to mark on a judge tablet. Every judge tablet shows the same list, so it does not matter which tablet a judge gets.
 2. A judge who has no PIN yet gets **Choose a PIN** ("This will become the PIN for this judge."). A judge who has one gets **Enter PIN**. The PIN has four digits and is the judge's one PIN for the event, the same as on a device of their own.
 3. The tablet says "You're now judging as" and the judge's name, and from there it is the Judging app as described under [What the judge sees](/manager-guide/judges/#what-the-judge-sees).
 
 Another judge takes the tablet over with **Switch judge** in the app's menu, their name and their PIN.
 
-Five wrong PINs within five minutes lock the tablet: "Too many attempts — this tablet has been locked. Ask a manager for a new station code." The tablet is then removed, as if you had removed it yourself. Set it up again.
+### Wrong PINs
+
+- **Five wrong PINs within five minutes on one tablet** remove that tablet. After the fifth, the tablet shows "This tablet has been removed" and that too many wrong PINs were entered on it. The other tablets go on. To use the tablet again, scan the event's code with it: it comes back as a new tablet with a new number, and the judge picks their name again.
+- **Ten wrong PINs for one judge within 15 minutes**, on any of the tablets, lock that judge's PIN. On **Choose your name** the judge is greyed out with "PIN locked. Ask the organizer to reset it." A judge already marking on a tablet goes on. Press **Reset PIN** on the judge's row under `Manager → Competition → Judges`; the judge then chooses a new PIN on the tablet. Without a reset, the lock ends after two days.
+- **Many wrong PINs on the event's code in a few minutes**, across its tablets, pause picking a name on every tablet for a few minutes. A tablet that tries shows "Too many wrong PINs on the judge tablets. Picking a name is paused for a few minutes; try again then." Judges already on a tablet keep judging. Scrutineer (Beta) shows "Picking a name is paused on all tablets until" and the time.
+
+### When a judge tablet restarts
+
+A judge tablet stays a judge tablet, and stays with the judge who took it, when the Judging app or the browser is closed and when the tablet is restarted. Nothing is scanned again, and the judge does not pick their name again.
+
+1. The judge opens the browser again. A page of the public site, such as vote4dance.com or the event page, takes the tablet back to the Judging app by itself.
+2. The app opens on **Judge screen locked**: "Enter your PIN to continue." The judge enters their PIN.
+3. The judge is back in the round. The marks they had saved are still there.
+
+If the tablet still does not reach the Judging app, scan the event's code again, from the **Tablets** tab or your printed page. The tablet keeps its name and its judge, and opens on the same locked screen.
+
+A judge tablet has to be set up from the start only when the browser's data was cleared on it, when the page is opened in a private window or in another browser, or when the tablet was removed. It then comes back with a new number. A judge who moves to another judge tablet picks their name there and enters the same PIN.
 
 ### Keeping track of the tablets
 
-The **Tablets** tab lists each judge tablet as **Online** or **Offline**.
+Under the code, the **Tablets** tab lists every tablet that has joined: its name, the judge on it and since when, and whether it is **Online** or **Offline**, with its battery level. A tablet on **Choose your name** shows **Picking a name**.
 
-- **Remove** takes a tablet out of use: "Its code stops working for good. Anything already saved from it is kept." A judge who is using it is disconnected at once, and the tablet shows "This tablet has been removed". The marks they had saved are safe.
-- A judge tablet stops working by itself at the end of the day after the event's last day. A competition without dates has no such limit.
-- Judge tablets are also listed under `Manager → Event → Stations`.
+![The Tablets tab with the event's code and four tablets](/assets/images/judge-tablets/tablets-tab.png)
+
+- **Remove** takes one tablet out of use. The other tablets keep working, and anything already saved from it is kept. If the tablet is in use, the judge on it is disconnected at once. To use the tablet again, scan the event's code with it: it comes back as a new tablet.
+- **Replace code…** makes a new code and stops the old one, printed pages too. Every tablet stops at once and has to scan the new code, and each judge picks their name and enters their PIN again. Marks already saved are kept. Use it only if the code itself got out, and print the new page. If just one tablet is in the wrong hands, remove that tablet instead.
+
+  ![Replace the code for all judge tablets](/assets/images/judge-tablets/replace-code.png)
+
+- The code stops working by itself at the end of the day after the event's last day. A competition without dates has no such limit.
+
+### Tablets set up before the event had one code
+
+Judge tablets set up earlier each had a code of their own. They keep working and need nothing from you. The **Tablets** tab lists each of them with **Own code** and its code, and a note says how many there are.
+
+To have one code for all, press **Move them to this code…** and confirm. Their own codes stop at once, so do it between rounds: each of those tablets then scans the event's code once, and its judge picks their name and enters their PIN again.
+
+**Remove** on a tablet with its own code stops that code, and every tablet on it.
 
 ## Related pages
 

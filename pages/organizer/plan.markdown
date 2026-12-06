@@ -6,6 +6,8 @@ permalink: /organizer/plan/
 parent: Organizer
 nav_order: 1
 has_children: true
+help:
+  public.organizers: ""
 ---
 
 # Plan your competition

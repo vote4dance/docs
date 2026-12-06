@@ -37,7 +37,7 @@ The page has four tabs:
 | **Judges** | Add and invite judges, give them letters, reset PINs, see each judge's needs, and, in Scrutineer (Beta), print each judge's schedule. |
 | **Judging panels** | Seat judges on panels in one grid, let Vote4Dance suggest seats, and handle a judge who can't come. See [Panels](/manager-guide/judge-panels/#panels). |
 | **Classes** | Choose the panel for each class, and give single rounds a panel of their own. See [Classes](/manager-guide/judge-panels/#classes). |
-| **Tablets** | Add tablets to hand out to the judges, and see which are in use. See [Judge tablets](/manager-guide/users-and-stations/#judge-tablets). |
+| **Tablets** | The event's one code for the tablets you hand out to the judges, and the tablets that have joined. See [Judge tablets](/manager-guide/users-and-stations/#judge-tablets). |
 
 Above the tabs, the page lists any [problems with the judging panels](/manager-guide/judge-panels/#problems-with-the-panels).
 
@@ -159,6 +159,19 @@ In Scrutineer (Beta) you are asked first: "This replaces the letters of all judg
 
 The status describes the person's account, not this competition. A judge you add from an existing account is usually **Active** at once, even if you have never sent them anything.
 
+### Invited judges can judge
+
+There is nothing for a judge to accept. An **Invited** judge is on the judge list and on their panels like any other judge. What they have not done yet is choose a password for their account, and whether that matters depends on the device they judge on:
+
+| The judge marks on | Needs a password? |
+|---|---|
+| A [judge tablet](/manager-guide/users-and-stations/#judge-tablets) you hand out | No. They pick their name on the tablet and choose a PIN. **Invited** judges are on the tablet's list too. |
+| Their own phone, tablet or computer | Yes. They sign in to their account first, so they set the password with the **Set your password** button in the invitation email. The QR code on the [printed schedule](/manager-guide/judge-schedules/) and the [demo](#demo) need the same sign-in. |
+
+If all your judges will mark on judge tablets, **Invited** judges need nothing more from you. If some will use their own devices, make sure those judges are **Active** before the day, and press **Resend invitation** for a judge whose link has expired.
+
+In Scrutineer (Beta), the event's overview has a checklist item **Check the judges are Active**. It counts **Invited** judges as not done ("still Invited: they have not set a password yet"), even when they will mark on judge tablets, because Vote4Dance can't tell which judges will use one. For a judge who will use a judge tablet, you can leave it as it is.
+
 ## Invitations
 
 The button at the end of each row opens the invitation dialog. Its label depends on the status:
@@ -192,11 +205,15 @@ In Scrutineer (Beta), every judge with an email address has this button at the e
 
 ## PIN
 
-There is no event-wide judge code. Each judge sets their own four-digit PIN on their own device the first time they open the Judging app. The app asks for it again when they come back, and locks itself after 10 minutes without use or with the screen hidden.
+There is no shared judge PIN. Each judge sets their own four-digit PIN on their own device the first time they open the Judging app. The app asks for it again when they come back, and locks itself after 10 minutes without use or with the screen hidden.
+
+Closing the app or restarting the device does not sign the judge out. The Judging app opens on **Judge screen locked** again, and the PIN is all the judge needs. A tablet you handed out goes back to the Judging app by itself; see [When a judge tablet restarts](/manager-guide/users-and-stations/#when-a-judge-tablet-restarts).
 
 A judge has **one PIN for the whole event**. If they judge in several competitions of the same event, the same PIN works in all of them.
 
 If a judge forgets their PIN, press **Reset PIN** on their row and confirm. The PIN is cleared for every competition in the event, and the next time the judge opens the Judging app they set a new one. **Reset PIN** is greyed out until the judge has set a PIN.
+
+**Reset PIN** also unlocks a judge whose PIN was locked on the judge tablets after ten wrong PINs within 15 minutes. On the tablets, a locked judge shows greyed out with "PIN locked. Ask the organizer to reset it." See [Wrong PINs](/manager-guide/users-and-stations/#wrong-pins).
 
 ## Demo
 
@@ -244,7 +261,7 @@ When the same person judges in more than one competition of the event (the same 
 
 ## Removing a judge
 
-The delete icon on a judge's row removes them from the competition. In Scrutineer (Beta) it is **Remove from this competition** in the row's **⋯** menu.
+The delete icon on a judge's row removes them from the competition. In Scrutineer (Beta) it is **Remove from this competition** in the row's **⋯** menu, on the **Judges** page in both **Setup** and **Live**.
 
 1. Click the delete icon on the judge's row.
 2. **Remove … from this competition?** opens. It names the panels the judge sits on, for example "They also leave their seats on 2 panels: Panel 1, Final. If you add them again later, the seats are not put back." For a judge without a seat it says "They are not on any panel. They can be added again later."
@@ -258,13 +275,18 @@ To take a judge off one panel and keep them on the list, don't remove them here.
 
 ### When a judge can't be removed
 
-A judge who sits on a panel that already has scores can't be removed. That is every judge who has given marks, and also a judge who has given none while others on the panel have.
+A judge can't be removed from the competition in two cases:
 
-**… can't be removed** then opens instead of the question. It names the panels, for example "They sit on Panel 1, which already has scores, and a panel with scores keeps its judges."
+- **They have given marks.** Their marks count in the results of those rounds, so a judge who has marked stays in the competition. This holds also after you have taken them off the panel.
+- **They sit on a panel that already has scores**, also when they have given no marks themselves while others on the panel have.
 
-The judge stays on the list and on that panel. To let someone else judge the panel's remaining rounds, give those rounds their own panel on the [Classes](/manager-guide/judge-panels/#classes) tab; see [Judges on the day](/manager-guide/judges-on-the-day/).
+**… can't be removed** then opens and says which case it is. For marks it names the rounds, for example "They have given marks in Bugg Grand Senior – Kvalrunda. Their marks count in the results of that round, so a judge who has marked stays in the competition." For a panel it names the panel, for example "They sit on Panel 1, which already has scores, and a panel with scores keeps its judges." **How it works** in the message opens this section.
 
-A page that has been open since before the scores came in may still ask the question. The removal is then refused with one of the messages under [Troubleshooting](#troubleshooting), and nothing is removed. Reload the page to see the panels as they are now.
+![A judge with marks can't be removed](/assets/images/judges/cant-remove-marks.jpg)
+
+The judge stays on the list. To keep them out of the rounds still to come, mark them absent for the time they should not judge; see [Judges on the day](/manager-guide/judges-on-the-day/). To let someone else judge a panel's remaining rounds, give those rounds their own panel on the [Classes](/manager-guide/judge-panels/#classes) tab.
+
+For a judge with marks and no seat, the question **Remove … from this competition?** may still open first, saying they are not on any panel. When you confirm, **… can't be removed** follows, and nothing is removed. The same happens on a page that has been open since before the scores came in; reload the page to see the panels as they are now.
 
 A panel with scores keeps its judges so that marks are not given by a panel that has changed since; see [When assignment locks](/manager-guide/judge-panels/#when-assignment-locks).
 
@@ -275,7 +297,7 @@ A panel with scores keeps its judges so that marks are not given by a panel that
 3. They see the rounds that are open for judging and that their panel judges. With nothing to judge, the screen says "Great job! Waiting for a round..." and shows their next round and their schedule; see [In the Judging app](/manager-guide/judge-schedules/#in-the-judging-app).
 4. The toolbar has **Theme Light/Dark**, **Lock** (asks for the PIN again) and **Hide screen** (blanks the screen between heats).
 
-The judge's app also has the schedule, the café and the results.
+The judge's app also has the schedule and the café. At DSF competitions its menu has **Results** too: a class's results show there once every round of the class is confirmed, so judges don't see results from a class they are still judging. A [point summary](/point-summary/) that has not been run yet doesn't hold the results back.
 
 ## The judge's own notes
 
@@ -324,7 +346,7 @@ On some rounds the judge can switch between **Start number** and **Ranked** abov
 | "A user with this email already exists — pick them from the list." | You tried to create a new account with an email that already has one. | Press the name under the message, or pick them under **Possible existing accounts**. |
 | "Already a judge in this competition" | You tried to add someone who is on the judge list already. | Nothing; find them in the list. |
 | "This judge has no email address on file." | The judge's account has no email. | Invitations cannot be sent; give the judge the link yourself. |
-| "Cannot change judge with results" | You confirmed removing a judge who has given marks, on a page that had not shown the marks yet. | The judge stays on the list. Reload the page. To let someone else judge the rest of their rounds, see [Judges on the day](/manager-guide/judges-on-the-day/). |
+| "This judge has given marks, and their marks count in the results, so they stay in the competition." | You removed a judge who has given marks (the classic manager shows this message). | The judge stays on the list; see [When a judge can't be removed](#when-a-judge-cant-be-removed). To keep them out of the rounds still to come, see [Judges on the day](/manager-guide/judges-on-the-day/). |
 | "This judge sits on a panel that already has scores, so they can't be removed from the competition." | You confirmed removing a judge whose panel has scores, on a page that had not shown the scores yet. | The judge stays on the list. Reload the page, and see [When a judge can't be removed](#when-a-judge-cant-be-removed). |
 
 ## Not in this version
