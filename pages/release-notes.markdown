@@ -12,6 +12,7 @@ child_nav_order: reversed
 ## 2026-12-06
  🛠️ **Improvements**
 * Scrutineer (Beta), Speaker and Public: Events without start numbers, such as DSF events and many battles, now show the dancers' names where an entry has no number, instead of **0** or a lone **#**. This covers the live round, battle brackets and battle texts, the printed start numbers and the public timetable, which now lists entries without a number first. In a class whose result adds up points from several rounds, couples without a start number now each get their own points. Before, they could get each other's. When a file you import has a start number Vote4Dance cannot read, such as **12a**, the import now says so instead of leaving that entry without a number, and importing the same file again no longer reports every entry without a number as changed (see [Start numbers](/manager-guide/start-numbers/))
+* Manager and Scrutineer (Beta): **Update/import participants** and **Import registrations** no longer take out a participant who is already in a round, or one dancing as part of a couple or team in a partnering competition, when the import doesn't list them. Before, ticking the take-out deleted them along with their marks, though the window says entries with marks are kept. The import from registrations also only takes the start number, names, club, country and picture from an entry, never a placing or a check-in (see [Update/import participants](/manager-guide/entries-and-participants/#updateimport-participants))
 
 ## 2026-12-05
  ⭐ **New**
