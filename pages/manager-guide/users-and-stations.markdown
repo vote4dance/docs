@@ -139,7 +139,19 @@ Give each tablet its own code. Two devices on the same code act as the same judg
 
 Another judge takes the tablet over with **Switch judge** in the app's menu, their name and their PIN.
 
-Five wrong PINs within five minutes lock the tablet: "Too many attempts — this tablet has been locked. Ask a manager for a new station code." The tablet is then removed, as if you had removed it yourself. Set it up again.
+Five wrong PINs within five minutes on **Enter PIN**, where a judge takes the tablet, lock the tablet: "Too many attempts — this tablet has been locked. Ask a manager for a new station code." The tablet is then removed, as if you had removed it yourself. Set it up again.
+
+### When a judge tablet restarts
+
+A judge tablet stays a judge tablet, and stays with the judge who took it, when the Judging app or the browser is closed and when the tablet is restarted. Nothing is scanned again, and the judge does not pick their name again.
+
+1. The judge opens the browser again. A page of the public site, such as vote4dance.com or the event page, takes the tablet back to the Judging app by itself.
+2. The app opens on **Judge screen locked**: "Enter your PIN to continue." The judge enters their PIN.
+3. The judge is back in the round. The marks they had saved are still there.
+
+If the tablet still does not reach the Judging app, scan the tablet's own QR code again, from **View tablets** or your printed page. It opens on the same locked screen. Make sure it is this tablet's code: with another tablet's code, the two tablets act as the same judge. Writing each tablet's number on the tablet helps.
+
+A judge tablet has to be set up from the start only when the browser's data was cleared on it, when the page is opened in a private window or in another browser, or when the tablet was removed or locked. A judge who moves to another judge tablet picks their name there and enters the same PIN.
 
 ### Keeping track of the tablets
 
