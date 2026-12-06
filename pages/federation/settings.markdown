@@ -1,9 +1,10 @@
 ---
 layout: page
 title: Federation settings
+description: Change the federation's details, decide who has access, choose what the public federation page shows, and set up API keys and integrations.
 permalink: /federation/settings/
-parent: Federation
-nav_order: 7
+parent: Set up your federation
+nav_order: 2
 help:
   federation.admin: ""
   federation.admin.roles: roles--access
@@ -57,15 +58,17 @@ Press **Save changes** to save. The images are uploaded when you save, not when 
 
 If a required field is empty, the form shows "This is required" and does not save.
 
+The day your season starts is not on this form. It is the federation rule **Season start**, set under `Federation → Structure → Federation rules`: see [Season start](/federation/age-moves/#season-start).
+
 ### Stripe payout account
 
-Licence payments are paid to the federation's connected Stripe account. Vote4Dance keeps a 5% application fee. The field shows a **Connected** or **Not connected** tag and, once one exists, the Stripe account ID.
+License payments are paid to the federation's connected Stripe account. Vote4Dance keeps a 5% application fee. The field shows a **Connected** or **Not connected** tag and, once one exists, the Stripe account ID.
 
 - **Connect Stripe** creates a Stripe account for the federation and sends you to Stripe to complete onboarding. When you finish, Stripe sends you back to Settings.
 - **Manage Stripe connection** appears once an account exists. If onboarding is not finished, it sends you back to Stripe to finish it. If the account is already fully set up, you get the message "Stripe account is already connected".
 - The red clear button next to it disconnects the Stripe account from the federation after you confirm **Clear Stripe account**.
 
-The account counts as **Connected** only when Stripe reports that the details are submitted and charges are enabled. Vote4Dance checks this when you press **Manage Stripe connection**, so after finishing onboarding, open the dialog and press it once to update the tag. Licence checkout is refused until the account is **Connected**.
+The account counts as **Connected** only when Stripe reports that the details are submitted and charges are enabled. Vote4Dance checks this when you press **Manage Stripe connection**, so after finishing onboarding, open the dialog and press it once to update the tag. License checkout is refused until the account is **Connected**.
 
 See [Federation licenses](/federation-licenses/federation-admin/) for how payments are used.
 
@@ -108,8 +111,8 @@ Press the red delete button on the row and confirm. The same limits apply: an Ad
 | **Rankings** | The rankings menu item and page. It only appears once the federation has at least one active ranking. |
 | **Divisions** | The divisions menu item and page. |
 | **Getting started** | The getting started page. |
-| **Organizations** | The list of approved organizations. |
-| **Licenses** | The public licence catalog. It only appears once the federation has at least one active licence item. |
+| **Organizations** | The list of approved clubs. Vote4Dance calls a club an organization. |
+| **Licenses** | The public license catalog. It only appears once the federation has at least one active license item. |
 
 A disabled section is hidden for all visitors. Signed-in federation staff still see buttons for the hidden sections in the admin box on the public federation home page, so you can check a section before you turn it on.
 
@@ -141,7 +144,19 @@ The **API keys** tab is only shown to Administrators, Owners and Vote4Dance syst
 
 ### API keys for your website
 
-An API key lets an outside system, such as the federation's own website, read the federation's public events from Vote4Dance. Keep keys secret: they belong on a server, never in a web page.
+An API key lets an outside system, such as the federation's own website, read the federation's public events from Vote4Dance, for example to show them in the website's own calendar. Keep keys secret: they belong on a server, never in a web page.
+
+With a key, the website can read:
+
+- the federation's public events: name, dates, place, country, image, short description, organizer and a link to the event's page on Vote4Dance
+- which of the federation's divisions and disciplines each event has classes in, so the website can label or filter the events by them
+- the list of the federation's divisions and disciplines, so the website's own categories can be matched to them once
+
+A key reads this federation only, and nothing else of it: no registrations, dancers, results, classes or rules. It cannot change anything. Events that are not public are never included, and neither are practice competitions.
+
+An event gets its divisions and disciplines from its classes. A class counts when it has a **Division** and a **Discipline**, which it gets when the organizer creates it from the federation's classes or links it to a **Federation Class** (see [Step 1: Create classes](/manager-guide/competition-setup/#step-1-create-classes)). An event whose classes are not linked comes without any. If an event is missing its labels on your website, ask its organizer to link the classes.
+
+To create a key:
 
 1. Press **Create key**.
 2. Under **Label**, write what the key is for, for example the name of the website.
@@ -150,39 +165,28 @@ An API key lets an outside system, such as the federation's own website, read th
 
 To stop a key, press **Revoke key** on its row, then **OK**. Systems using it stop working right away, and this cannot be undone.
 
+The addresses the website uses are at the end of this page, for the person who builds the connection: see [For the person building the website](#for-the-person-building-the-website).
+
 ### Personal configuration keys
 
-A personal configuration key lets a script change this federation's configuration through the Vote4Dance API, instead of you clicking through the federation pages. It is useful for big, repetitive changes, such as entering a new season's round setup for every discipline. Vote4Dance support may also ask you for a key to make such a change for you.
+A personal configuration key lets a script change this federation's configuration through the Vote4Dance API, instead of you clicking through the federation pages. It is useful for big, repetitive changes, such as entering a new season's round setup for every discipline. [Vote4Dance support](/getting-help/#writing-to-vote4dance) may also ask you for a key to make such a change for you.
+
+You create the key yourself, as described below. The script that uses it is written by your federation's technical contact, or by Vote4Dance.
 
 A configuration key can:
 
 - read the federation's divisions, disciplines, dances, classes, categories, age groups and class levels
 - change the round setup: edit several rules at once, add a rule at a chosen place in the list, merge two rules into one, or delete a rule
 - create and change classes, age groups and categories, and change or retire a discipline
+- add a dance to a discipline, and change a dance's name, its place in the list or its settings, for example which place a bronze battle starts from. A dance is never deleted this way, because class rules and rounds refer to it
 - read the rules set at each place in the structure (the federation, a division, a discipline, a category, an age group, a class level, a class or a competition level), and change one rule there, keeping the others
 - read the rules a class ends up with, and where each one comes from, also as at an event of a chosen competition level
 - list, create and change competition levels with their rules. A code that another competition level already uses is refused
-- read the federation's licence items, and set which of them a class accepts
+- read the federation's license items, and set which of them a class accepts
 
-It cannot reach members, the licences dancers hold, clubs, competitions, rankings or points, and it cannot create or change the licence items themselves. A change is refused when someone else changed the same thing since the script read it, so nothing is overwritten by mistake.
+It cannot reach members, the licenses dancers hold, clubs, competitions, rankings or points, and it cannot create or change the license items themselves. A change is refused when someone else changed the same thing since the script read it, so nothing is overwritten by mistake.
 
-For the person writing the script, these are the addresses for rules, competition levels, licence items and new categories, below `/public/v1/federation`:
-
-| Method | Path | What it does |
-|---|---|---|
-| `GET` | `/rule-profiles` | every stored set of rules |
-| `GET` | `/rule-profiles/:scope_type/:scope_id` | the rules set at one place in the structure |
-| `PATCH` | `/rule-profiles/:scope_type/:scope_id` | set or remove one rule there; needs `If-Match` |
-| `GET` | `/classes/:id/rules` | the rules a class resolves to, optionally `?competition_level_id=` |
-| `GET` | `/competition-levels` | competition levels with their rules, optionally `?division_id=` |
-| `POST` | `/competition-levels` | create a competition level; a code already in use answers 409 |
-| `PATCH` | `/competition-levels/:id` | change a competition level; needs `If-Match` |
-| `GET` | `/license-items` | the federation's licence items |
-| `GET` | `/classes/:id/license-items` | the licence items a class accepts |
-| `PUT` | `/classes/:id/license-items` | set the licence items a class accepts; needs `If-Match` |
-| `POST` | `/categories` | create a category |
-
-The full reference, with every address, is at `/public/v1/openapi.json`.
+The addresses a script uses are at the end of this page, for the person who writes it: see [For the person writing the script](#for-the-person-writing-the-script).
 
 The key is your own:
 
@@ -217,7 +221,7 @@ If you lose a key, revoke it and create a new one.
 
 The only integration on this tab is **NORRIQ MemberSport**, and it is only shown for the DSV federation. Every other federation sees "No integrations are configured for this federation."
 
-NORRIQ MemberSport is used to verify a licence holder's member number, and their birthdate, against the club's NORRIQ records.
+NORRIQ MemberSport is used to verify a license holder's member number, and their birthdate, against the club's NORRIQ records.
 
 | Field | What it is |
 |---|---|
@@ -232,11 +236,74 @@ The client credentials are not entered here. Each club has its own **NORRIQ Memb
 
 The **Guide** tab is a short map of where federation work is done. It has three cards:
 
-- **Federation-wide** links to **Organizations** (approving clubs, issuer role and representation), **Licenses** (issued licences and licence items), **Rulebook** (the shared rules and what is still automated) and **Enforcement log** (why rules allowed, blocked, skipped or promoted someone). **Organizations** and **Enforcement log** open the matching tabs under **Members**.
-- **Division work** links to **Division**, the **Structure** page, where rankings, class state, history and class licence rules are handled per division, and each discipline holds its classes and class-level licence rules.
-- **Manual operations guide** says which page to use when a rule is not automated: ranking corrections for selection exceptions and ties, membership edits for manual promotion, demotion and class changes, representation history for moving a competitor between organizations, and the enforcement log to check the result afterwards.
+- **Federation-wide** links to **Organizations** (approving clubs, issuer role and representation), **Licenses** (issued licenses and license items), **Rulebook** (the shared rules and what is still automated) and **Enforcement log** (why rules allowed, blocked, skipped or promoted someone). **Organizations** and **Enforcement log** open the matching tabs under **Members**.
+- **Division work** links to **Division**, the **Structure** page, where rankings, class state, history and class license rules are handled per division, and each discipline holds its classes and class-level license rules.
+- **Manual operations guide** says which page to use when a rule is not automated: ranking corrections for selection exceptions and ties, membership edits for manual promotion, demotion and class changes, representation history for moving a competitor between clubs, and the enforcement log to check the result afterwards.
 
 The tab has nothing to set.
+
+## For the person building the website
+
+This section is for whoever connects the federation's website to Vote4Dance. Nothing here is needed to use the Settings screen.
+
+An [API key for your website](#api-keys-for-your-website) works on two addresses on `https://api.vote4dance.com`. Send the key in the `Authorization` header as `Bearer <key>`, from a server. Never put it in the address.
+
+| Method | Path | What it gives |
+|---|---|---|
+| `GET` | `/public/v1/events` | the federation's public events, each with its `divisions` and `disciplines` |
+| `GET` | `/public/v1/divisions` | the federation's divisions, each with its disciplines: id, name, code and state |
+
+**Labels.** Read `/public/v1/divisions` once and match the `id` of each division and discipline to a category on the website. Every event then lists the ids it has, so its labels can be set without anyone doing it by hand. Both lists are empty for an event whose classes are not placed in a division or a discipline.
+
+**Ids are stable.** The `id` of an event, of a division and of a discipline never changes and is never given to another one, so store what you import under it. Names and dates can change, and so can an event's `slug` and `url`.
+
+**Events that were deleted.** There is no list of deleted events. An event that is deleted, or made private again, is simply no longer in the answer. To find those:
+
+1. Send the same fixed `from` every time: the first day you keep events from, for example `?from=2026-01-01`. Without it the list starts today, so an event leaves it the day after its last day although nothing was deleted.
+2. Read every page, following `next_cursor` until it is `null`.
+3. Remove the events you hold from that day on that were not in the answer. If you also send `to`, look no further than that day. Leave every event outside the dates you asked for alone.
+
+**Reading often.** The answer to `/public/v1/events` carries an `ETag`. Send it back as `If-None-Match` and you get `304` without a body when nothing changed. If you ask too often you get `429` with `Retry-After`: wait that many seconds.
+
+The full reference is at `https://api.vote4dance.com/public/v1/openapi.json`.
+
+## For the person writing the script
+
+This section is for the federation's technical contact. Nothing here is needed to use the Settings screen.
+
+A [personal configuration key](#personal-configuration-keys) works on the addresses below `/public/v1/federation`. These are the ones for rules, competition levels, license items, new categories and dances:
+
+| Method | Path | What it does |
+|---|---|---|
+| `GET` | `/rule-profiles` | every stored set of rules |
+| `GET` | `/rule-profiles/:scope_type/:scope_id` | the rules set at one place in the structure |
+| `PATCH` | `/rule-profiles/:scope_type/:scope_id` | set or remove one rule there; needs `If-Match` |
+| `GET` | `/classes/:id/rules` | the rules a class resolves to, optionally `?competition_level_id=` |
+| `GET` | `/competition-levels` | competition levels with their rules, optionally `?division_id=` |
+| `POST` | `/competition-levels` | create a competition level; a code already in use answers 409 |
+| `PATCH` | `/competition-levels/:id` | change a competition level; needs `If-Match` |
+| `GET` | `/license-items` | the federation's license items |
+| `GET` | `/classes/:id/license-items` | the license items a class accepts |
+| `PUT` | `/classes/:id/license-items` | set the license items a class accepts; needs `If-Match` |
+| `POST` | `/categories` | create a category |
+| `GET` | `/disciplines/:id/dances` | a discipline's dances, each with its `etag` |
+| `GET` | `/dances/:id` | one dance with its `etag` |
+| `POST` | `/disciplines/:id/dances` | add a dance; without `dance_order` it goes last |
+| `PATCH` | `/dances/:id` | change a dance; needs `If-Match` |
+
+A dance's settings are a list, as in a class rule. To change one setting and keep the others, send it in `changes_set`; to remove one, name it in `changes_unset`. Sending `dance_changes` replaces the whole list instead. For example, to make a bronze battle start from 3rd place, read the dance, then send its `etag` with:
+
+```
+PATCH /public/v1/federation/dances/:id
+If-Match: <etag>
+Content-Type: application/json
+
+{"changes_set": [{"key": "round_position", "value": 3}]}
+```
+
+The full reference, with every address, is at `/public/v1/openapi.json`.
+
+A change is refused when someone else changed the same thing since the script read it. That is what `If-Match` is for.
 
 ## Not in this version
 
@@ -251,3 +318,5 @@ The tab has nothing to set.
 - [Public rankings](/federation-rankings/public/)
 - [Federation rules](/federation-rules/)
 - [Club transfers](/federation/club-transfers/)
+- [Age moves](/federation/age-moves/#season-start): where the season start is set
+- [Getting help](/getting-help/#writing-to-vote4dance)

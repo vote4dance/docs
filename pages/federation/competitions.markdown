@@ -1,9 +1,10 @@
 ---
 layout: page
 title: Competitions
+description: "The federation's Competitions screen: every competition run under your federation, its state, and what a finished one has still not given you."
 permalink: /federation/competitions/
 parent: Federation
-nav_order: 7.5
+nav_order: 6
 help:
   federation.competition: ""
 ---
@@ -50,9 +51,11 @@ For the organizer's side of this, see [Event setup](/manager-guide/event-setup/)
 ### What is left out
 
 - **Practice events.** An event whose **Event mode** is **Practice event** is never listed, and it
-  is not counted in any number on this screen.
+  is not counted in any number on this screen. That is so even when the organizer has picked your
+  federation for it. Your federation's checks still run when dancers register for such an event;
+  see [Rankings and rules](#rankings-and-rules).
 - **Single days of a multi-day event.** A multi-day event is one row. Its entries, classes, judges
-  and organizations are counted across all its days.
+  and clubs are counted across all its days.
 
 ## Ranges
 
@@ -83,7 +86,7 @@ bookmark or share one range.
 | **Dates** | The first and last day. A one-day event shows one date. |
 | **Organiser** | The organizer named on the event, or the name of the person who created it if none is set. The event's contact email is shown underneath. |
 | **State** | Where the event is in its own life. See [State](#state). While an event is **Live**, the line underneath says **Check-in open** or **Check-in closed**. |
-| **Entries** | Entries that are not cancelled, with the number of organizations they come from underneath. |
+| **Entries** | Entries that are not cancelled, with the number of clubs they come from underneath. The screen calls a club an organization. |
 | **Classes** | Classes on the event, with how many have finished underneath. A class has finished when it has rounds and none of them is still open or being danced. A class without rounds never counts as finished. |
 | **Federation** | What the event still owes the federation. See [Federation standing](#federation-standing). |
 
@@ -101,7 +104,7 @@ Click the arrow at the start of a row to see more about that event:
 | **Contact** | The event's contact email. |
 | **Check-in window** | When check-in opens and closes. |
 | **Judges** | Judges on the event, across all its days. |
-| **Organizations** | Distinct organizations with entries, counted once across all days. |
+| **Organizations** | Distinct clubs with entries, counted once across all days. |
 | **Results** | **Not published** when the organizer has turned results off. Both other results settings, publish now and hold until the event is closed, show **Published**; the **Federation** column tells you whether results can actually be seen. |
 | **Live placement** | **Enabled** or **Disabled**. |
 
@@ -174,10 +177,13 @@ The same link between an event and your federation is what your rankings and rul
   classes and the event date falls in the ranking's time window. An event that shows
   **Not published** here does not count towards a ranking yet. See
   [Federation rankings](/federation-rankings/).
-- **Rules.** Your federation's rules, classes and licence checks apply to an event once it is
+- **Rules.** Your federation's rules, classes and license checks apply to an event once it is
   linked to your federation. The rules for a tier of events, such as whether a championship awards
   promotion points, are set on its **Competition level**. See
   [Federation rules](/federation-rules/) and [Promotion points](/federation/progression/).
+- **Practice events.** A practice event that names your federation is treated like any other
+  event at registration: in a class linked to one of your federation classes, the license checks
+  and your other registration rules apply. Its results do not count towards season points.
 
 ## Not in this version
 

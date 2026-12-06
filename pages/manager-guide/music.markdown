@@ -1,9 +1,10 @@
 ---
 layout: page
 title: Music from the dancers
+description: Follow up on the music tracks dancers upload for their entries, upload or change a track yourself, and hand the music to the DJ.
 permalink: /manager-guide/music/
-parent: Manager Guide
-nav_order: 3.3
+parent: Registration and sales
+nav_order: 7
 help:
   manager.event.music: ""
 ---
@@ -75,7 +76,7 @@ Dancers normally upload their own music, and they are reminded on **My registrat
 
 ## Download the music for the DJ
 
-1. **Assign start numbers first.** The files are named by start number, so the DJ can sort them in the running order. See [After the import](/manager-guide/registration-checkin/#after-the-import). Until then the page says **no start numbers yet**.
+1. **Assign start numbers first.** The files are named by start number, so the DJ can sort them in the running order. See [Start numbers](/manager-guide/start-numbers/). Until then the page says **no start numbers yet**.
 2. Press **Download class** on a class to get that class, or **Download all** at the top to get every class.
 3. Chrome and Edge first ask where to save the file. Then wait while the download is put together: a window shows the progress, for example **File 3 of 12**. Keep the page open until it says **The zip is saved**.
 
@@ -115,3 +116,10 @@ Tell the DJ to download again if you change start numbers after their download.
 The tracks are not kept for ever. Vote4Dance deletes them automatically some days after the competition has ended. The federation decides how many days; without a number from the federation it is 8 days. Download what you want to keep before then.
 
 After that, the entry says **Deleted after the competition**, with the date, and the top of the page counts how many were **deleted after the competition**.
+
+## Related pages
+
+- [Your music](/dancer/my-registration/#your-music): how a dancer uploads their track
+- [Own music](/federation-rules/own-music/): how a federation decides which classes ask for own music, and the limits
+- [Start numbers](/manager-guide/start-numbers/): assigning start numbers
+- [Users, apps and stations](/manager-guide/users-and-stations/): access for the people who work at your event

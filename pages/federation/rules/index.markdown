@@ -1,9 +1,10 @@
 ---
 layout: page
 title: Federation Rules
+description: "The federation rules Vote4Dance enforces automatically: which teams may enter a class, how a class's rounds are generated and how battles are built."
 permalink: /federation-rules/
-parent: Federation
-nav_order: 4
+parent: Structure and rules
+nav_order: 3
 has_children: true
 help:
   federation.rules: ""
@@ -22,9 +23,9 @@ generated, and how battles are built. Promotion points, license requirements
 and rankings are also federation rules, but each has its own guide, linked
 under *Related* below.
 
-Rules work as a **hierarchy of layers**. The broadest setting sits at the
-federation level; narrower layers override it for that specific scope. Only set a
-rule where it genuinely differs from the layer above — empty fields inherit.
+Rules are set on **levels**. The widest level is the federation; a narrower
+level overrides it for its own classes. Only set a rule where it genuinely
+differs from the level above — empty fields inherit.
 
 ```
 Federation
@@ -38,13 +39,15 @@ Federation
 Competition level: applies at events of that level, whichever class is dancing
 ```
 
-The most specific layer that sets a value wins. Not every rule can be set at
-every layer; the **Rulebook** lists the layers each rule accepts.
+The most specific level that sets a value wins. Not every rule can be set at
+every level; the **Rulebook** lists the levels each rule accepts.
 
-Each layer has its own **Federation rules** editor under **Federation →
-Structure**, and the federation itself has **Structure → Federation rules**. See
-[Setting federation rules](/federation-rules/editor/). Check the result in
-**Federation → Rulebook** before going live: for one class it says in plain
+Rules are set in one place and read in another. Each level has its own
+**Federation rules** editor under **Federation → Structure**, and the federation
+itself has **Structure → Federation rules**. See
+[Setting federation rules](/federation-rules/editor/). The **Rulebook** changes
+nothing: it shows what applies and takes you to the level where a rule is set.
+Check the result in **Federation → Rulebook** before going live: for one class it says in plain
 sentences what applies and which level set each rule. Rules nobody has set use
 the platform default.
 
@@ -58,12 +61,12 @@ the platform default.
   shares: the level strip, finding a rule, inherited and set-here values, and
   saving.
 - [How the round setup works](/federation-rules/reference/) — **read this first.**
-  The thinking behind the round setup, a worked example, a step-by-step method, and
-  a reference of every condition, action and setting.
+  The thinking behind the round setup, a worked example, a step-by-step method, the
+  common mistakes and a glossary.
 - [Age category rules](/federation-rules/age-category-rules/) — how the age
   category is decided for solos, duos, and groups, and where to set the rules.
 - [Battle round setup](/federation-rules/battle-class-rules/) — how to configure
-  the round setup so the Round Guide auto-generates the correct skeleton for each
+  the round setup so the Round guide auto-generates the correct skeleton for each
   competitor count in a 1v1 battle discipline.
 - [Battle sub-rounds](/federation-rules/battle-sub-rounds/) — battles danced in
   several rounds with a tie-break, and a final made of a bronze and a gold
@@ -85,7 +88,7 @@ plain sentences, with the level that set it.
    level from the federation down to the class, with how many of the rules each
    level sets.
 4. Each rule is one sentence, such as *Only the dancer can apply for a
-   licence.*, grouped by topic. Under it you see the rule's name and value, and
+   license.*, grouped by topic. Under it you see the rule's name and value, and
    on the right the level that set it, such as **Discipline · FDJ**.
 5. Click **Where it comes from** to see which levels can set the rule and the
    value each of them sets. The level that wins is highlighted.
@@ -141,7 +144,7 @@ It checks for:
   divisions that are set up differently. Often deliberate.
 - active classes that sit on a division, discipline, category, age group or
   class level that is still a draft or already retired
-- classes with no licence item. This only matters if dancers need a licence to
+- classes with no license item. This only matters if dancers need a license to
   register.
 - classes that are still drafts
 
@@ -151,7 +154,7 @@ The whole federation as one picture: a column per division and a block per
 discipline, sized by its number of classes. Pick what to colour the blocks by:
 **Draft levels**, **Promotion** (classes that advance but have no class to move
 into), **Progression warnings**, **Team size** (no member limit anywhere in the
-rules), **Licence** (no licence item) or **Draft classes**. Each block shows how
+rules), **License** (no license item) or **Draft classes**. Each block shows how
 many of its classes are affected. Click a block to open its classes, or a
 division name to open the division. **Most affected disciplines** lists the
 worst ones.

@@ -1,9 +1,10 @@
 ---
 layout: page
 title: Following results in the app
+description: "Use the Vote4Dance app at the venue: find results, follow dancers and clubs with Premium, and vote for a competitor."
 permalink: /dancer/following-in-the-app/
 parent: Dancer
-nav_order: 1.7
+nav_order: 6
 ---
 
 # Following results in the app
@@ -28,6 +29,12 @@ The pink number next to a class is how many competitors are in it, not how many 
 ## Follow dancers and clubs with Premium
 
 The **Favorites** tab collects the dancers and clubs you follow, grouped by competition. For each followed competitor you see the class, when they dance, and whether they got through. **Clear** removes everything you follow in that competition.
+
+Competitions that are over and archived move to **Earlier events** at the bottom of the tab, folded away. Tap the heading to unfold it. Each competition there is one line with its date and how many dancers and clubs you follow at it. Tap the line to open the competition and see its results, or tap **Clear** to stop following them. What you follow there stays followed until you clear it.
+
+![Earlier events on the Favorites tab, unfolded, with two competitions](/assets/images/app/favorites-earlier-events.png)
+
+In app versions from before **Earlier events**, archived competitions are no longer listed on the Favorites tab. What you follow there is kept and shows again under **Earlier events** once you update the app.
 
 ![Favorites tab with an example of followed dancers and a club](/assets/images/app/favorites-example.png)
 
@@ -63,7 +70,9 @@ When the gift has ended, tap **Upgrade to Premium** in Settings and then **Start
 
 ## Vote for a competitor
 
-When the organizer has switched on audience voting, you can give a competitor up to five hearts, until that round's results are published. Voting is free. See [Hearts and Call it](/spectator/hearts-and-calls/) for calling who goes through as well.
+You can give a competitor up to five hearts while their round is being judged: from when the round starts until the organizer closes it, when the judges are done. The organizer can switch audience voting off for an event.
+
+Giving hearts is part of Premium, and the [free welcome gift](#if-you-have-the-free-welcome-gift) counts. Without Premium, **Vote** opens the Premium offer. See [Hearts and Call it](/spectator/hearts-and-calls/) for calling who goes through as well, which is free.
 
 1. In the schedule, tap **Vote** next to the competitor. The voting card opens.
 2. Tap the big heart to fill the ring a little at a time, or **hold** it to fill the ring while your finger is down. Lift your finger and it stops where it is.

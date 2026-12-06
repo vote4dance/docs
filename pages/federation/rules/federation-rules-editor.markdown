@@ -1,16 +1,17 @@
 ---
 layout: page
 title: Setting federation rules
+description: "How the federation rules editors work: find a rule, see whether it is inherited or set here, and make one discipline different."
 permalink: /federation-rules/editor/
 parent: Federation Rules
-nav_order: 0.5
+nav_order: 7
 help:
   federation.structure.federation-rules: ""
 ---
 
 # Setting federation rules
 
-Federation rules decide how your federation works: who applies and pays for a licence, how big a
+Federation rules decide how your federation works: who applies and pays for a license, how big a
 team may be and whose age decides its age group, how promotion points are earned, when the season
 starts, whether dancers bring their own music, and what the public lists show next to a team.
 
@@ -71,8 +72,8 @@ here**.
   or **none set**. These are the rules your level inherits.
 - The levels **below** yours show how many rules are set further down, and where, such as
   **4 rules set** on the disciplines.
-- Click a level to open its editor. This is the quickest way to go from a rule you see to the place
-  it is set.
+- Click a level to open its editor. This is the quickest way to go from a rule you see to the level
+  it is set on.
 
 On a category, age group, class level or competition level, the picker above the strip chooses
 which one you are editing.
@@ -83,7 +84,7 @@ which one you are editing.
 
 ## Find a rule
 
-The rules are grouped by topic: **Licences & approval**, **Teams & ages**, **Points & promotion**,
+The rules are grouped by topic: **Licenses & approval**, **Teams & ages**, **Points & promotion**,
 **Season & ranking**, **Music** and **Public lists**. The list on the left shows each topic with
 the number of rules in it, and a badge such as **5 set** when some of them are set on this level.
 Click a topic to jump to it.
@@ -92,7 +93,7 @@ Click a topic to jump to it.
 
 To find one rule:
 
-1. Type a word in **Find a rule**, such as *licence*, *music* or *points*. Only the rules that
+1. Type a word in **Find a rule**, such as *license*, *music* or *points*. Only the rules that
    match stay in the list.
 2. Use **All** to see every rule this level accepts, or **Set here** to see only the rules this
    level sets itself. The numbers tell you how many there are of each.
@@ -156,27 +157,34 @@ bottom of the editor lists your changes in words, with the value before and afte
 ![The save bar with one change](/assets/images/federation-rules-editor/save-bar.png)
 
 1. Change one or more rules on the level.
-2. Read the bar, for example **1 change: Club must approve a licence inherited → Yes**.
+2. Read the bar, for example **1 change: Club must approve a license inherited → Yes**.
 3. Press **Save rules**, or **Discard** to undo every change since you last saved.
 
 Save before you leave the page or pick another level in the strip.
+
+A saved rule applies from that moment and until you change it. The editors have no start or end
+date, and the Federation app has no screen that creates a rule which starts or stops on a given
+day. For a rule that changes with a new season, change it on the day it should start to apply. The
+same goes for a discipline's round setup rules, which have no dates either. The **Rulebook** has a
+**Timed profiles** tab for dated rules, shown only when the federation has any; see
+[Checking the whole setup](/federation-rules/#checking-the-whole-setup).
 
 ---
 
 ## Example: one discipline is different
 
-Your federation lets the dancer or the club apply for a licence, but in one discipline only the
+Your federation lets the dancer or the club apply for a license, but in one discipline only the
 dancer may apply.
 
-1. Open **Structure** → **Federation rules** and check **Who applies for a licence**. It shows
+1. Open **Structure** → **Federation rules** and check **Who applies for a license**. It shows
    **Dancer or club**, from the federation or the platform default.
 2. Click **Disciplines** in the level strip, or open **Structure** → (division) → **Disciplines** →
    (discipline) → **Federation rules**.
-3. In **Licences & approval**, set **Who applies for a licence** to **Dancer**. The line below now
+3. In **Licenses & approval**, set **Who applies for a license** to **Dancer**. The line below now
    says what it replaces.
 4. Press **Save rules**.
 5. Open **Rulebook** → **Rules**, pick a class in that discipline and check that it says **Only the
-   dancer can apply for a licence.** See [What applies to one class](/federation-rules/#what-applies-to-one-class).
+   dancer can apply for a license.** See [What applies to one class](/federation-rules/#what-applies-to-one-class).
 
 ---
 

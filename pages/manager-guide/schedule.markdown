@@ -1,9 +1,10 @@
 ---
 layout: page
 title: Schedule and conflicts
+description: Put the rounds in running order, set start times, publish and print the schedule, and check that no dancer is due in two rounds at once.
 permalink: /manager-guide/schedule/
-parent: Manager Guide
-nav_order: 2.5
+parent: Classes, rounds and judges
+nav_order: 7
 help:
   manager.event.schedule: pages
   manager.event.schedule.page: schedule-items
@@ -13,9 +14,11 @@ help:
 
 # Schedule and conflicts
 
-The schedule is the running order of the whole event: which rounds dance on which day, in what order, from what time, and on which floor. It lives on the event, so all competitions in the event share one schedule. Open it at `Manager → Event → Schedule`.
+For organizers and scrutineers who plan the day. Here you put the rounds in running order, give the blocks of the day their start times, publish and print the schedule, and check that no dancer is due in two rounds at once.
 
-The same data drives the public event page, the Speaker app, the screens, the printed schedule, the dressing-room and schedule-load statistics, and the conflicts report that checks whether a dancer is due on two floors at once.
+The schedule is the running order of the whole event: which rounds dance on which day, in what order, from what time, and on which floor. It belongs to the event, so all competitions in the event share one schedule. Open it at `Manager → Event → Schedule`.
+
+The same schedule is what the public event page, the Speaker app, the screens, the printed schedule, the dressing-room and schedule-load statistics and the conflicts report show.
 
 ## How the schedule is built
 
@@ -50,6 +53,25 @@ Two tabs are made by the system and cannot be edited or moved:
 
 A page can only be deleted when it is empty, and the schedule must keep at least one page.
 
+### A day outside the event's dates
+
+The event's own dates decide on which days the event is running. On vote4dance.com it is shown as running only from its first day to its last. A page dated outside those days, such as a Sunday page in an event set to Saturday only, is a day the event is not shown as running, even though rounds are planned for it.
+
+Scrutineer (Beta) warns about this at the top of **Schedule**, naming the days and the event's dates, for example "November 22, 2026 is in the schedule, but the event is set to November 21, 2026."
+
+![The warning above the tabs of the schedule when a page is dated after the event's last day](/assets/images/schedule/day-outside-event-dates.png)
+
+When the event really runs on that day, change the event's dates:
+
+1. Click **Change event dates →** in the warning. **Event details** opens.
+2. Under **When**, choose **Multiple days**.
+3. Set **Date** so it runs from the first day of the schedule to the last.
+4. Click **Save changes**. The warning goes away.
+
+When it is the page that has the wrong date, click the pencil on its tab and change **Date** there instead.
+
+The **Schedule page** dialog gives the same warning under **Date** as soon as you pick a day outside the event's dates: "The event is set to November 21, 2026. Change the event's dates to include this day." You can still save the page.
+
 ## Schedule items
 
 **Add schedule item** on a page opens **Schedule information**:
@@ -82,22 +104,28 @@ Items with rounds in progress or partly confirmed open expanded, so the live par
 
 Each round has a **Schedule item** field in its settings. Pick the item there when you create or edit the round; new rounds from a class template default to the last item of the first competition day. A round without an item sits on **Unscheduled**.
 
-Expand an item to see its rounds in a table. The columns are icons; hover them for the name:
+Expand an item to see its rounds in a table. The column headings are icons. Hover over an icon to see its name:
 
-| Column | Content |
-|---|---|
-| **Round** | Class and round, linked to the round |
-| **Number** | The round number |
-| **Floor** | The floor code or name (hidden when no round has a floor) |
-| **Start** | Estimated start time (shown once times can be calculated) |
-| **Offset** | How far that round ran over (red) or under (green) its plan |
-| **Judging** | The judging system |
-| **Status** | Round status |
-| **Participants** | Number of competitors in the round |
-| **Advance** | How many go through |
-| **Heats** | Number of heats |
+| Icon | Name when you hover | What the column shows |
+|---|---|---|
+| Box | **Round** | The class and the round. A speech bubble marks a round with a comment; hover over it to read the comment. A **+** button (**Add participants**) is shown when there are new participants to add to the round. |
+| `#` | **Number** | The round number. |
+| Table with rows | **Floor** | The floor's letter code, or its name when it has no code. The column is hidden when no round has a floor. |
+| Clock | **Start** | The estimated start time. Shown once times can be calculated; see [Times](#times). |
+| Hourglass | **Offset** | How far the round ran over its plan (red, with a plus) or under it (green, with a minus), for example `+02:30`. Empty when the round has no offset. |
+| No icon | No name | A ring that fills as the round moves on: started, all judges handed in, closed, confirmed, and full with a tick once the results are published. |
+| Open book | **Judging** | The judging system. For a round with sub-rounds, how it adds them up, for example **Sum placements**. |
+| Tag | **Status** | **Not started**, **In progress**, **Closed** or **Confirmed**. A tick is added when all judges have handed in, and a trophy when the results are published. |
+| People | **Participants** | The number of participants in the round. |
+| Arrow turning back | **Advance** | How many go through: the round's **Number to advance**. |
+| Branching lines | **Heats** | The number of heats. |
+| Crossed-out eye | **Hide results from position** | Only shown when a round hides results: the position results are hidden from, and an icon for what is hidden. Hover over the icon to read it. |
+
+Only two things in a row can be clicked: the round's name opens the round, and **+** adds the new participants to it. The tick box at the start of a row selects the round, and the handle at the end is for dragging; see [Moving and ordering rounds](#moving-and-ordering-rounds). On a narrow screen some of the columns are left out.
 
 Below the table the item shows **Planned end**, and, once the day is running late or early, **Estimated end** and **Total delay**.
+
+Scrutineer (Beta) shows **Estimated end**, **Total delay** and the **Offset** column under **Setup** → **Schedule** once a round of the item has started. An item where nothing has started shows **Planned end** only.
 
 ### Moving and ordering rounds
 
@@ -106,6 +134,14 @@ Below the table the item shows **Planned end**, and, once the day is running lat
   - **Move to other** moves them to the end of another schedule item, on any page.
   - **Assign round numbers** numbers them; see below.
   - **Edit** opens the round settings for all selected rounds together.
+
+- **Sort…** below a block's rounds puts them in order in one step. Pick one of:
+  - **By class order**: the rounds follow the order of the classes.
+  - **By stage (finals last)**: earlier rounds first, finals last.
+  - **Alternate the floors**: the rounds take turns between the floors.
+  - **By round number**: the rounds follow the round numbers you set with **Assign round numbers**, so 9 comes before 10. Rounds without a number go last, and rounds that share a number keep their order. This option keeps the numbers' order exactly: it does not move a class's final back after its semifinal, because the numbers are yours.
+
+  ![The Sort… menu below a block's rounds, with By round number as the last option](/assets/images/schedule/sort-menu.png)
 
 Every change is saved immediately and the times are recalculated.
 
@@ -122,12 +158,14 @@ You can also type a number directly in a round's settings under **Round number**
 Times are calculated, not typed per round. For each schedule item:
 
 1. The item's time is the start. An item without a time gives its rounds no planned times.
-2. Each round takes **Heat length × Number of heats**, both set in the round settings. **Heat length** is the whole time for one heat, including transitions.
+2. Each round takes **Heat length × Number of heats**, both set in the round settings. **Heat length** is the whole time for one heat, including transitions. A round [danced in parts](/manager-guide/rounds-by-hand/#dance-a-round-in-parts) takes all its parts: two passes take its heats twice, and an opening or closing in heats of its own takes those heats at the part's own length. The schedule names the part on the floor after the round, such as **Final · Runde 1**.
 3. Rounds follow each other in the order shown.
 4. Rounds with the same round number start together. The next round starts when the longest of them is expected to end.
-5. Consecutive rounds of a class on different sub-floors (floors with a parent floor) also start together.
+5. Rounds of a class that follow each other on different sections of a floor also start together.
 
 During the event the plan is compared with reality: when a round is submitted, the difference from its planned end is its **Offset**, and the following rounds' estimated starts move by the accumulated delay. That is what the Speaker, the screens and the public page show as the estimated time.
+
+Scrutineer (Beta) counts a round as finished when it is confirmed, not when it is submitted, so its **Offset** and **Total delay** can be a little larger than Manager's for the same round. They are the figures behind the **behind** and **ahead** tags of its **Live** schedule.
 
 The event's timezone (see [Event setup](/manager-guide/event-setup/)) is the clock all of these times are in.
 
@@ -156,21 +194,24 @@ Only people who can edit the event can publish or change the schedule, and only 
 
 ## Printing
 
-The print view is at `/manager/print/<event id>/schedule`. When the schedule is published, the print button on the schedule page opens it; before that, open the address directly.
+To print the schedule, publish it first. The line "Schedule is published" at the top of the schedule page then has a print button (a printer icon). Click it to open the print view. While the schedule is hidden from the public, the button is not shown.
 
 | Option | Effect |
 |---|---|
-| **Group by classes** (on by default) | Rounds of the same division and discipline that follow each other are merged into one line, showing the time of the first round. |
-| **Include details** | Adds the number of heats to each line. |
+| **Group by class** (on by default) | Rounds of the same division and discipline that follow each other are merged into one line, showing the time of the first round. |
+| **Show heats** | Adds the number of heats to each line. |
 | **Show round times** (on by default) | Prints the time each round is planned to start in front of it. Turn it off for a printout with only the block start times. |
+| **Show round number and floor** (on by default) | Prints each round's number on the schedule in front of its name, with the floor's code when the event has several floors, such as **4A**. It is written the same way as on the printed heat lists and judging sheets. A merged line shows each of its numbers, such as **4A / 4B**. |
 | **Print** | Opens the browser's print dialog. The settings bar is not printed. |
 | **Download .csv file** | Downloads the schedule as a CSV: start, round, number, floor and heats per round, with the page and item rows in between. |
+
+![A printed schedule with each round's number and floor code in front of it](/assets/images/schedule/print-schedule-round-numbers.png)
 
 Each page of the schedule starts on a new sheet, with its date when the event spans several days. The printout is made from your staff view, so it includes staff-only items; remove or rename them before printing a copy for the public.
 
 ## Conflicts
 
-**Open conflicts page** at the top of the schedule page opens **Schedule conflicts** (`/manager/event/<event id>/conflicts`). It lists every dancer who is due in two rounds at the same time, or with very little time between them, across all competitions in the event.
+**Open conflicts page** at the top of the schedule page opens **Schedule conflicts**. It lists every dancer who is due in two rounds at the same time, or with very little time between them, across all competitions in the event.
 
 Opening it needs the **Supervisor** app on `Event → Users`; see [Users, apps and stations](/manager-guide/users-and-stations/).
 
@@ -229,7 +270,7 @@ Click the round in **Round A** or **Round B** and change the plan so the windows
 
 The report follows the schedule as you change it. A **Tight** row is a warning, not an error: decide whether the dancer can make the change of floor in that time.
 
-**Problems**, which appears in the sidebar when any setup check fails, runs the same check and fails when any dancer identified by account or federation ID has a hard conflict, so it is worth clearing both before the event.
+[Problems](/manager-guide/validator/#schedule-conflicts), which appears in the sidebar when a setup check fails, looks for the same clashes. It lists a dancer recognised by account or federation ID who has a **Conflict**, so clear both before the event.
 
 ## Troubleshooting
 
@@ -238,6 +279,7 @@ The report follows the schedule as you change it. A **Tight** row is a warning, 
 | "You must remove all schedule items in the page before deleting." | Delete or move the page's items first. |
 | "You must keep at least one schedule page break." | The last page cannot be deleted. Rename it instead. |
 | "You must remove all rounds in the schedule before deleting." | The item still has rounds. Use **Move to other** or change the rounds' **Schedule item**. |
+| "… is in the schedule, but the event is set to …" | A page is dated outside the event's dates. Change the event's dates, or the page's date; see [A day outside the event's dates](#a-day-outside-the-events-dates). |
 | No **Start** column and no **Planned end** | The item has no time, or the rounds have no **Heat length** or **Number of heats**. |
 | Buttons are greyed out | The event is closed or archived, or you do not have edit access. |
 | The public page says there is no schedule | The schedule is not published, or all items are **Visible for staff only**. |

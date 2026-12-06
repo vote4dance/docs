@@ -1,9 +1,10 @@
 ---
 layout: page
-title: Age transfer
+title: Moving to a new age group
+description: How your age is counted for age groups, when a couple moves up and what moves with you, where your federation uses age groups.
 permalink: /dancer/age-transfer/
 parent: Dancer
-nav_order: 7
+nav_order: 13
 ---
 
 # Moving to a new age group
@@ -21,8 +22,8 @@ your couple is in, and register in that one.
 
 - By **birth year**, not by birthday: your age is the year the season ends minus your birth year.
   If the season runs August 2026 to July 2027, you count as the age you turn in 2027.
-- From the **birth date on your account**. If it is missing or wrong, fix it in your account
-  settings.
+- From the **birth date on your account**. If it is missing or wrong, fix it under
+  **My account** → **Settings**.
 
 ## When a couple moves up
 
@@ -59,7 +60,3 @@ The federation's side of this, including what can block a move, is on
 
 Ask before the season starts if one of you is close to an age limit. Do not assume last season's
 age group still applies.
-
-## Next step
-
-Continue to [Class transfer](/dancer/class-transfer/) if your class level is also changing.

@@ -1,9 +1,10 @@
 ---
 layout: page
 title: Family
+description: "Register and manage your children from your own account: add a child under Family, open their account, pay for them and show their IDs."
 permalink: /dancer/family/
 parent: Dancer
-nav_order: 1.6
+nav_order: 3
 help:
   public.account.family: ""
   public.account.family.add: add-a-child
@@ -20,10 +21,11 @@ under **Family**. From then on you open their account with one click, register t
 no second inbox or password to keep track of.
 
 **In short:** every child still has an account of their own, in their own name, with their own
-results and member numbers. You just reach it from yours, and they can take it over when they are
-old enough.
+results and federation IDs (the Family screens call them member numbers). You just reach it from
+yours, and they can take it over when they are old enough.
 
-Family is for children under 18. An account can have up to ten children.
+Family is for children under 18. An account can have up to ten children. What other people can
+see of a child's account is listed under [What other people can see](#what-other-people-can-see).
 
 Buttons on this page carry your child's name. The steps below use Anna, Erik and Maja as examples.
 
@@ -39,17 +41,22 @@ Use this when your child has no Vote4Dance account yet.
 
 1. On the **Family** page, press **Add a child**.
 2. Type your child's **First name** and **Birthdate**. The **Last name** and **Country** are filled
-   in from your own account, so change them if they differ. The birthdate puts your child in the
+   in from your own account, so change them if they differ. The birth date puts your child in the
    right age class.
 3. Check the email address. Vote4Dance proposes your own address with your child's name added, for
    example `karin.lindgren+anna@example.com`. Mail to that address lands in your own inbox, so you
    do not need a new one. You can type another address instead. If your child's name has no Latin
    letters, the field stays empty and you type the address yourself.
 
-   ![The Add a child dialog with the name, birthdate, country and the proposed email address](/assets/images/family/add-child.png)
+   **If your own address is at Yahoo or AOL,** nothing is proposed. These providers do not deliver
+   addresses with a name added, so type another address: your child's own, or a second one you
+   read.
+
+   ![The Add a child dialog with the name, birth date, country and the proposed email address](/assets/images/family/add-child.png)
 4. Press **Add Anna**. If your own address has not been confirmed yet, you are asked to
    [confirm it](#first-confirm-your-own-address) first.
-5. Open the mail and type the six-digit code. The code works for ten minutes. **Send a new code**
+5. Open the mail and type the six-digit code. When the address is your own with your child's name
+   added, the code is sent to your own address. The code works for ten minutes. **Send a new code**
    sends another.
 
    ![The step where you type the code from the mail](/assets/images/family/add-child-code.png)
@@ -57,15 +64,15 @@ Use this when your child has no Vote4Dance account yet.
 
 Nothing is created until the code is right.
 
-If the code never arrives, your email provider may not accept addresses with a plus sign. Press
-**Back** and type an address that reaches you.
+If the code never arrives, look in your spam folder. If it is not there, check the address for a
+typing mistake: press **Back**, correct it and send the code again.
 
 ## First, confirm your own address
 
 Before you add your first child or bring in an existing account, Vote4Dance checks that your own
 address reaches you. This happens once, and only if your address has not been confirmed already.
 
-1. If your account has no birthdate, enter yours. A child's account cannot manage other children.
+1. If your account has no birth date, enter yours. A child's account cannot manage other children.
 2. Press **Send me a code**, and type the code from the mail. It works for ten minutes.
 3. Press **Confirm**. You go straight back to what you were doing, with everything you typed still
    there.
@@ -75,7 +82,7 @@ address reaches you. This happens once, and only if your address has not been co
 ## My child already has an account
 
 Use this when your child already has a Vote4Dance account, so their registrations, results and
-member numbers stay in one place. Do not create a second account.
+federation IDs stay in one place. Do not create a second account.
 
 1. On the **Family** page, press **My child already has an account**.
 2. Type the email address of your child's account and press **Send code**. Usually that inbox is
@@ -85,14 +92,21 @@ member numbers stay in one place. Do not create a second account.
 
    ![The dialog My child already has an account, with the code at the top and the password below](/assets/images/family/bring-in.png)
 
+**If no mail comes,** your child may not have an account with that address yet. To keep accounts
+private, Vote4Dance sends a code only when the address has an account, and the screen looks the
+same either way. Press **Add a child** in the line above the code field to create the account
+instead. The address you typed is carried over.
+
+![After Send code: No mail after a few minutes? If your child doesn't have an account yet, add them instead, with the link Add a child](/assets/images/family/bring-in-no-mail.png)
+
 **If you cannot get the mail,** but know the account's password, use the second part of the dialog:
 type the email address and the password and press **Add to my family**. The account's address is told
 by mail that it was added to your family.
 
-If the account has no birthdate, you are asked to enter it, because it is needed for the right age
-class. If you came in by code, a new code is mailed at the same time: type the birthdate and the new
-code, and press **Add to my family** again. If neither way works, write to
-[info@vote4dance.com](mailto:info@vote4dance.com).
+If the account has no birth date, you are asked to enter it, because it is needed for the right age
+class. If you came in by code, a new code is mailed at the same time: type the birth date and the new
+code, and press **Add to my family** again. If neither way works,
+[write to Vote4Dance](/getting-help/#writing-to-vote4dance).
 
 ## Your children
 
@@ -129,28 +143,32 @@ If your child has no Premium of their own, the Premium on your account follows y
 ## Show your children's IDs at the entrance
 
 At the event, the entrance checks each dancer in with their Vote4Dance ID. **My family's IDs** shows
-every child's ID on one screen, so you don't have to open each child's account in the queue.
+your own ID and every child's ID on one screen, so you don't have to open each child's account in the
+queue. Your own ID comes first, so you can check in too when you dance or help out at the event.
 
 1. On the day of the event, open **My account**. When your children are registered, a card at the
    top names the event and the children who dance. Press **Show the children's IDs**. On other
    days, press **My family's IDs** at the top of **My account**, or on the **Family** page.
 
    ![My account on the day of an event: Alva and Noah are registered, with the button Show the children's IDs](/assets/images/family/family-ids-today.png)
-2. On a phone you see one child's ID at a time. Swipe sideways, or press a child's name above the
-   card, to show the next one. Children who dance today come first.
+2. On a phone you see one ID at a time, your own first. Swipe sideways, or press a name above the
+   card, to show the next one. After yours, children who dance today come first.
 
-   ![My family's IDs on a phone: Alva's ID with her name, birthdate, club, today's event and the QR code](/assets/images/family/family-ids-phone.png)
+   ![My family's IDs on a phone: Karin, Alva and Noah above the card, and Karin's own ID first with her name, birth date and the QR code](/assets/images/family/family-ids-phone.png)
 3. Hold each QR code up to the desk in turn. The desk scans it and sees the same ID your child would
    show from their own account.
 
 On a computer or tablet, all IDs are shown side by side.
 
-![My family's IDs on a computer: three IDs side by side](/assets/images/family/family-ids-wide.png)
+![My family's IDs on a computer: Karin's own ID first, then Alva's and Noah's, side by side](/assets/images/family/family-ids-wide.png)
 
 - A child who is not registered at an event today still has an ID; it checks them in at any event
   they are registered for.
 - The entrance compares the photo with the face. If a child has no photo yet, the ID says so: press
-  **Open Alva's account to add one** and add the photo from **Vote4Dance ID** there.
+  **Open Alva's account to add one** and add the photo from **Vote4Dance ID** there. If your own ID
+  has no photo, press **Add one on your account page**. In the app, tap the text where the photo
+  should be.
+- Your own ID is shown once at least one child is linked to your account.
 - In the app, the same IDs are under **Profile** → **My family's IDs**. Swipe between them the same
   way.
 - **My family's IDs** is only there in your own account. Inside a child's account, press **Back to
@@ -158,8 +176,8 @@ On a computer or tablet, all IDs are shown side by side.
 
 ## Let your child take over
 
-When your child is old enough, they can sign in on their own. Their registrations, results and member
-numbers stay with them. You stay in their family until one of you removes the link.
+When your child is old enough, they can sign in on their own. Their registrations, results and
+federation IDs stay with them. You stay in their family until one of you removes the link.
 
 1. On your child's card, press **···** and choose **Let Anna take over**.
 2. Choose where your child should sign in.
@@ -195,6 +213,26 @@ account stays as it is.
 
 ![Who can open your account, with one name and a Remove button](/assets/images/family/who-can-open.png)
 
+## What other people can see
+
+A child's account is shown to other people in the same way as an adult's. Nothing more is shown,
+and nothing more is hidden, because of the child's age.
+
+| Who | What they see |
+|---|---|
+| **Anyone** | The child's name in the start lists and results of the competitions they dance in. The child's public dancer page in the Vote4Dance app: first and last name, country, club, teams and results. The birth date, the e-mail address, the phone number and the ID photo are not on it. |
+| **Someone who searches for a dancer**, for example to add a partner | The child's name. The e-mail address is shown with most of its letters hidden, unless they typed the exact address or are in the same club or federation. |
+| **The child's club, and the federations the club belongs to** | The child's personal details, such as name, e-mail address and birth date. This is what you agree to when the child joins the club: see [Joining your club](/dancer/applying-for-a-school-club/). |
+| **Staff at an event the child is registered for** | The child's Vote4Dance ID when it is scanned: name, photo, birth date and club. See [What the desk sees](/dancer/vote4dance-id/#what-the-desk-sees). |
+| **You, as the parent** | The whole account. You do everything the child could do, except the things listed under [Open your child's account](#open-your-childs-account). |
+
+**You cannot hide any of this.** There is no setting that hides a dancer's name, public dancer
+page or results, for a child or for an adult. Deleting the account takes away the public dancer
+page, but not the results of competitions already danced: see
+[Delete your account](/signing-in/#delete-your-account).
+
+Season points have their own rules: see [Who can see your points](/dancer/season-points/#who-can-see-your-points).
+
 ## If something does not work
 
 | What you see | What it means and what to do |
@@ -203,9 +241,10 @@ account stays as it is.
 | **That code has expired. Send a new one.** | A code works for ten minutes. Send a new one. |
 | **Too many wrong codes. Send a new one.** | Send a new one and type it carefully. |
 | **This address already has an account. Use My child already has an account instead.** | Your child already has an account. [Bring it in](#my-child-already-has-an-account) instead of creating a second one. |
+| **Yahoo and AOL can't receive your address with a name added. Use your child's own address, or a second one you read.** | Your own address is at Yahoo or AOL, which do not deliver an address with a name added. Type another address for your child. |
 | **Adults manage their own accounts.** | Family is for children under 18. |
-| **You're signed in as a child's account. Create your own first.** | You are signed in to an account with a birthdate under 18. [Create an account](/dancer/account-creation/) of your own. |
+| **You're signed in as a child's account. Create your own first.** | You are signed in to an account whose birth date makes it under 18. [Create an account](/dancer/account-creation/) of your own. |
 | **Wrong email or password. Use the code instead.** | Use the code at the top of the dialog. |
-| **Ten children is the most one account can manage. Write to us if you need more.** | Write to [info@vote4dance.com](mailto:info@vote4dance.com). |
+| **Ten children is the most one account can manage. Write to us if you need more.** | [Write to Vote4Dance](/getting-help/#writing-to-vote4dance). |
 | **Sign in to this account directly to change this.** | You are in your child's account. The password, email address, passkeys, deleting the account and subscribing can only be done by signing in as your child. |
 | **Try again in an hour.** | Too many mails or tries in a short time. Wait an hour. |

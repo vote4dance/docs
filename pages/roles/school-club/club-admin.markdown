@@ -1,9 +1,10 @@
 ---
 layout: page
 title: Club admin screens
+description: "The club's admin screens one by one: what each one lists, what you can do there and which club role you need."
 permalink: /school-club/club-admin/
 parent: School/Club
-nav_order: 1.5
+nav_order: 2
 help:
   public.organization.admin: permissions
   public.organization.member: members
@@ -15,7 +16,7 @@ help:
 
 # Club admin screens
 
-This page is a reference for the club's admin screens: what each one lists, what you can do there, and which club role you need to do it. For the longer flows, follow the links to the task pages.
+The club's admin screens, one by one: what each one lists, what you can do there, and which club role you need to do it.
 
 Open your club from your account, then open **Administration** in the club's sidebar. It holds **Permissions**, **Members**, **Competitors**, **Registration**, **Federation** and **Licenses**. **Administration** is only there for a club's coaches, managers and administrators. A plain member sees only **Home**.
 
@@ -23,12 +24,14 @@ Open your club from your account, then open **Administration** in the club's sid
 
 A club has four roles, and each one includes everything the role below it can do. You set roles on [Permissions](#permissions).
 
-| Role | In short |
-|---|---|
-| **Member** | Belongs to the club, with no admin access. Coaches can put a member on a competitor. |
-| **Coach** | Day-to-day work: competitors, registrations and payment. |
-| **Manager** | Everything a coach does, plus membership approval and the club's licences. |
-| **Administrator** | Everything a manager does, plus roles, federations and the club's own details. |
+| Role | What they can do | Give it to |
+|---|---|---|
+| **Member** | Belongs to the club, with no admin access. Represents the club, and its coaches can put a member on a competitor and enter them. Cannot register on the club's behalf or manage members. | Dancers. A dancer left on **Member** is correct. |
+| **Coach** | The day-to-day work: create and update the club's competitors, register them, pay for the club's registrations, and see the member list. | Whoever enters the club's dancers. |
+| **Manager** | Everything a coach can do, plus approving and rejecting people who ask to join, applying and paying for the club's licenses, and approving members' license applications where the federation asks clubs to approve them. | Whoever approves members and handles licenses. |
+| **Administrator** | Everything a manager can do, plus setting the role of everyone below administrator, applying to a federation and detaching from it, editing the club's details and its website embeds, and deleting the club. | Whoever runs the club. Have at least two. |
+
+A role only counts once the person's membership is approved.
 
 Which screens each role sees in the sidebar:
 
@@ -41,15 +44,15 @@ Which screens each role sees in the sidebar:
 | [Federation](#federation) | No | No | Yes | Yes |
 | [Licenses](#licenses) | No | No | Yes | Yes |
 
-A hidden screen can still be opened by typing its address, but the server refuses anything your role does not allow. Vote4Dance system administrators can do everything on every screen.
+Typing the address of a screen your role does not show does not get you further: what your role does not allow is refused. Vote4Dance's own staff can do everything on every screen.
 
-The club's details and its website embeds are not under **Administration**. They are on the club's **Home** page, and only administrators see them: **Edit organization** opens the **Organization details** form, and the **Website embeds** card sits below it. See [Account creation](/school-club/account-creation/) and [Embed widgets](/school-club/embed-widgets/).
+The club's details and its website embeds are not under **Administration**. They are on the club's **Home** page, and only administrators see them: **Edit organization** opens the **Organization details** form, and the **Website embeds** card sits below it. See [Creating your club](/school-club/account-creation/) and [Embed widgets](/school-club/embed-widgets/).
 
 ## Permissions
 
 `Organization → Administration → Permissions`
 
-This screen lists the club's approved members, each with name, email address and a role selector. Next to the list, the **Guide to permissions** panel describes each role. Some lines in the panel only appear when they apply, for example the licence approval line for managers, which only shows when the club's federation asks clubs to approve licences.
+This screen lists the club's approved members, each with name, email address and a role selector. Next to the list, the **Guide to permissions** panel describes each role. Some lines in the panel only appear when they apply, for example the license approval line for managers, which only shows when the club's federation asks clubs to approve licenses.
 
 | Action | How | Who |
 |---|---|---|
@@ -60,10 +63,11 @@ You cannot add people to the club yourself. Dancers, coaches and other staff joi
 
 Rules the screen follows:
 
-- You cannot change your own role or remove yourself. To leave, use **Leave organization** on **Home**. The last administrator cannot leave ("You are the only administrator. Promote another member to administrator before leaving."). Despite the wording, an administrator cannot make someone else Administrator: ask Vote4Dance support to add a second Administrator first.
-- An administrator can change and remove anyone below **Administrator**, up to **Manager**. The **Administrator** role is not offered. Only Vote4Dance support can make someone an Administrator of an existing club, or change or remove another administrator.
+- You cannot change your own role or remove yourself. To leave, use **Leave organization** on **Home**. The last administrator cannot leave ("You are the only administrator. Promote another member to administrator before leaving."). Despite the wording, an administrator cannot make someone else Administrator: [write to Vote4Dance](/getting-help/#writing-to-vote4dance) and ask for a second Administrator first.
+- An administrator can change and remove anyone below **Administrator**, up to **Manager**. The **Administrator** role is not offered. Only Vote4Dance can make someone an Administrator of an existing club, or change or remove another administrator.
+- **A club can end up with no Administrator.** The only administrator cannot leave the club, but deleting their own account is not stopped, and it removes them from the club. The club, its members and its entries stay, and its coaches and managers keep working. Nobody can change roles, edit the club's details, or apply to or detach from a federation until Vote4Dance has made someone Administrator: [write to Vote4Dance](/getting-help/#writing-to-vote4dance) and name the club and the person.
 - Making someone a **Coach**, **Manager** or **Administrator** also approves their membership.
-- A manager sees this screen, but the selectors and delete buttons are disabled. **Add** is shown to managers too, but the server refuses it.
+- A manager sees this screen, but the selectors and delete buttons are disabled, with the note "Changing roles needs a club Administrator."
 
 ## Members
 
@@ -78,8 +82,8 @@ Four cards at the top count the club's members. Click a card to show only those 
 | Card | Shows |
 |---|---|
 | **Members** | Everyone (click to clear the filter) |
-| **No licence this season** | Members without an active or pending licence through your club for the current season |
-| **Licence pending** | Members whose licence is applied for but not active yet |
+| **No license this season** | Members without an active or pending license through your club for the current season |
+| **License pending** | Members whose license is applied for but not active yet |
 | **Not entered this season** | Members with no entry in a competition this season |
 
 Each row shows:
@@ -87,15 +91,15 @@ Each row shows:
 | Column | Shows |
 |---|---|
 | **Dancer** | The name, the birth year, and the role if it is not **Member** |
-| **Licence this season** | **Active**, **Pending** or **No licence with this club** |
+| **License this season** | **Active**, **Pending** or **No license with this club** |
 | **Competitors this season** | The dancer's competitors this season, such as **Solo**, **Duo with** *name* or a group's name |
 | **Entries this season** | How many competitions and entries the dancer has this season, such as **5 competitions · 12 entries**, the **Next** competition they are entered in, and how many entries are unpaid. Click the name to see every entry. |
 
-Click a name to open the dancer on the right: their licence, all their competitors (marked **Entered**, **This season** or **Earlier seasons**) and each entry with its status and payment. When the dancer has no licence, **Apply for a licence** takes you to [Licenses](#licenses).
+Click a name to open the dancer on the right: their license, all their competitors (marked **Entered**, **This season** or **Earlier seasons**) and each entry with its status and payment. When the dancer has no license, **Apply for a license** takes you to [Licenses](#licenses).
 
 Use **Search members** to find someone, and **Export CSV** to download the list as it is filtered, for example to tick off dancers in a spreadsheet. The list shows 50 members per page.
 
-The licence column only counts licences issued through your club. A dancer licensed through another club shows **No licence with this club**.
+The license column only counts licenses issued through your club. A dancer licensed through another club shows **No license with this club**.
 
 People only wait to join when **Member approval** is on in the club's details. With it off, anyone who presses **Join organization** becomes a member straight away.
 
@@ -106,7 +110,7 @@ People only wait to join when **Member approval** is on in the club's details. W
 | Reject one applicant | **Reject** on their row, then confirm. The application is deleted, and the person can apply again. | Manager, Administrator |
 | Approve everyone waiting | **Approve all**, then confirm | Manager, Administrator |
 
-Coaches do not see the **Requires your action** box. To add someone directly or change a role, use [Permissions](#permissions). For the full joining flow, see [Applying for a school/club](/school-club/applying-for-a-school-club/).
+Coaches do not see the **Requires your action** box. To change a role, use [Permissions](#permissions). How people find and join the club is on [How members join](/school-club/applying-for-a-school-club/).
 
 ## Competitors
 
@@ -150,7 +154,7 @@ In the edit window:
 
 | Field | Notes |
 |---|---|
-| **Search by name or email** | Finds the club's members. If you type an email address that is not a member's, a **Create account for partner** section appears. Fill in first name, last name, country, language and, optionally, birthdate to create an account for that dancer and add them. |
+| **Search by name or email** | Finds the club's members. If you type an email address that is not a member's, a **Create account for partner** section appears. Fill in first name, last name, country, language and, if you know it, the birth date to create an account for that dancer and add them. |
 | **Dance role** | **Leader**, **Follower** or **No role**, per dancer. Shown when the competitor has two or three dancers. |
 | **Participant name** | **Use participant name** (the dancers' names) or **Assign custom name**. |
 | **Owned by organization** | Only when creating, and only once there are more than two dancers or you choose a custom name. It is ticked by default and makes the club the owner. |
@@ -165,7 +169,7 @@ Moving a competitor to another club is done by the federation. See [Club transfe
 
 `Organization → Administration → Registration`
 
-This screen shows your club's event registrations for the season. It includes registrations for competitors the club owns, and for independent competitors whose dancers' licences (or, without a licence, their club membership) point at your club.
+This screen shows your club's event registrations for the season. It includes registrations for competitors the club owns, and for independent competitors whose dancers' licenses (or, without a license, their club membership) point at your club.
 
 ![The Registration screen with the season's events and entries folded per class](/assets/images/club-admin/registrations.png)
 
@@ -218,26 +222,28 @@ To see when your dancers dance during the day, follow the club in the schedule: 
 | See the price | **Get cost**, for approved entries not yet paid | Coach, Manager, Administrator |
 | Pay online | **Get cost**, then **Pay now** with the amount, when the event takes online payment. The payment is billed to the club, which gets a receipt and an invoice. With manual payment you see the amount and the organizer's payment information instead. | Coach, Manager, Administrator |
 
-Cancelling does not refund a payment by itself. New registrations are made from the event's own registration page. See [Registration for event](/school-club/registration-for-event/).
+Cancelling does not refund a payment by itself. New registrations are made from the event's own registration page. See [Registering your dancers for an event](/school-club/registration-for-event/).
 
 ## Federation
 
 `Organization → Administration → Federation`
 
-This screen lists the federation your club is linked to, tagged **Approved** or **Pending**. Click the row to open the federation's page.
+This screen lists the federation your club is linked to, tagged **Approved** or **Waiting for approval**. Click the row to open the federation's page.
+
+While the federation has not approved the club, a notice above the list says what is on hold. Another notice, "Your organization is a draft", shows while the club is a draft, which dancers cannot find in the lists of organizations.
 
 | Action | How | Who |
 |---|---|---|
-| Apply to a federation | Pick the federation in the selector below the list, then press **Apply**. The link starts as **Pending** until the federation approves it. | Administrator |
+| Apply to a federation | Pick the federation in the selector below the list, then press **Apply**. The link shows **Waiting for approval** until the federation approves it. | Administrator |
 | Cancel an application, or detach | The delete button on the row, then confirm "Are you sure you want to cancel *federation*?" | Administrator |
 
-A club belongs to one federation at a time. Applying while any link exists, approved or pending, fails with "The organization already belongs to a federation". Managers see the screen and the **Apply** button, but the server refuses the application. The full flow is on [Joining a federation](/school-club/joining-a-federation/).
+A club belongs to one federation at a time. Applying while any link exists, approved or pending, fails with "The organization already belongs to a federation". Managers see the screen and the **Apply** button, but an application is only accepted from an administrator. The steps are on [Joining a federation](/school-club/joining-a-federation/).
 
 ## Licenses
 
 `Organization → Administration → Licenses`
 
-This screen is headed **License Applications**. It shows the licences your club has applied for or holds, for the federation chosen in **Select federation**. Without a federation link it only says "Connect this organization to a federation first." The **Licenses** item in the sidebar shows a badge with the number of applications that need you.
+This screen is headed **License Applications**. It shows the licenses your club has applied for or holds, for the federation chosen in **Select federation**. Without a federation link it only says "Connect this organization to a federation first." The **Licenses** item in the sidebar shows a badge with the number of applications that need you.
 
 ![The Licenses screen opened on Active, with the summary cards and status tabs](/assets/images/club-admin/licenses.png)
 
@@ -247,22 +253,22 @@ The page has these parts:
 |---|---|
 | The application form | Choose a **Member**, a **License item**, the **Season year** (or a **Federation ID** or **Competition ID** when the item needs one) and an optional **Note**, then press **Apply for license**. |
 | Season, search and export | Pick the season to show, or **All seasons**. **Search by member name** narrows the list, and **Export CSV** downloads it as shown. |
-| Summary cards | **Needs your action**, **Active**, **In progress** and **Members without a licence**. The **Needs your action** card and tab only show when your federation asks clubs to approve licences or something waits for your club. Click a card to open that tab. **Members without a licence** opens [Members](#members), where the **No licence this season** card lists them. |
+| Summary cards | **Needs your action**, **Active**, **In progress** and **Members without a license**. The **Needs your action** card and tab only show when your federation asks clubs to approve licenses or something waits for your club. Click a card to open that tab. **Members without a license** opens [Members](#members), where the **No license this season** card lists them. |
 | Status tabs | **Needs your action**, **Active**, **In progress**, **Expired or cancelled** and **All**, each with its count |
 
-The list opens on **Needs your action** when something waits for your club, and on **Active** otherwise, so you see straight away who holds a licence. **Needs your action** shows applications waiting for your club to approve or pay, from every season, so nothing waiting on you is hidden by the season. The **What's needed** column says **Awaiting your approval** or **Payment due**. The other tabs follow the season you picked. The list is sorted by member and shows 50 licences per page.
+The list opens on **Needs your action** when something waits for your club, and on **Active** otherwise, so you see straight away who holds a license. **Needs your action** shows applications waiting for your club to approve or pay, from every season, so nothing waiting on you is hidden by the season. The **What's needed** column says **Awaiting your approval** or **Payment due**. The other tabs follow the season you picked. The list is sorted by member and shows 50 licenses per page.
 
 | Action | How | Who |
 |---|---|---|
 | Apply for a member | The form, then **Apply for license** | Manager, Administrator |
-| Approve an application | **Approve** on the row. It only appears when your federation asks clubs to approve licences. | Manager, Administrator |
+| Approve an application | **Approve** on the row. It only appears when your federation asks clubs to approve licenses. | Manager, Administrator |
 | Approve several | On **Needs your action** or **In progress**, tick the applications, then press **Approve** | Manager, Administrator |
-| Decline an application | **Decline**, then confirm "Decline license application for *name*?" The licence becomes cancelled. | Manager, Administrator |
+| Decline an application | **Decline**, then confirm "Decline license application for *name*?" The license becomes cancelled. | Manager, Administrator |
 | Decline several | Tick the applications, press **Decline** and confirm | Manager, Administrator |
-| Pay | **Pay** on an unpaid row. It stays disabled until the licence is approved, and when the federation has not connected Stripe. | Manager, Administrator |
+| Pay | **Pay** on an unpaid row. It stays disabled until the license is approved, and when the federation has not connected Stripe. | Manager, Administrator |
 | Remove an application | The delete button on a pending or draft row, then confirm "Remove application for *name*?" | Manager, Administrator |
 
-Coaches do not see this screen. The full flow, including the federation's checks, is on [Getting a license](/school-club/getting-a-license/).
+Coaches do not see this screen. The steps, and what the federation checks before a license is active, are on [Licenses for your members](/school-club/getting-a-license/).
 
 ## Troubleshooting
 
@@ -270,29 +276,29 @@ Coaches do not see this screen. The full flow, including the federation's checks
 
 **Export CSV** and **Download list (CSV)** use the list separator that goes with your browser's language: a semicolon where numbers are written with a decimal comma, as in Belgium, the Netherlands or Sweden, and a comma elsewhere. When your computer's Excel is set up for a different country than your browser, open the file in Excel with **Data → From Text/CSV** and choose the separator there.
 
-### "Add does nothing on Permissions"
+### "I cannot find a way to add someone on Permissions"
 
-Only an administrator can add people. The search needs at least three letters. The person must already have a Vote4Dance account, and adding someone who is already in the club (approved or waiting) fails.
+There is none. People join by pressing **Join organization** on the club's page, and show up here once they have joined. See [Permissions](#permissions).
 
 ### "I cannot change someone's role"
 
 You cannot change your own role, and on this screen nobody can change or remove an administrator. Managers can only look.
 
-### "There is no Approve button on a licence"
+### "There is no Approve button on a license"
 
-**Approve** only appears when your federation asks clubs to approve licences. Without that, an application your club does not have to approve waits under **In progress**: on the federation, or on the dancer's payment. See [Getting a license](/school-club/getting-a-license/).
+**Approve** only appears when your federation asks clubs to approve licenses. Without that, an application your club does not have to approve waits under **In progress**: on the federation, or on the dancer's payment. See [Licenses for your members](/school-club/getting-a-license/).
 
 ### "Competitors lists old duos"
 
 They come from dancers claiming results from earlier competitions. They are not entered in anything. They sit under **Earlier seasons** once they have not competed this season, and **This season** leaves them out.
 
-### "A dancer shows No licence with this club"
+### "A dancer shows No license with this club"
 
-**Members** only counts licences issued through your club. A dancer licensed through another club, or who has not applied yet, shows **No licence with this club**. Check **Licenses**, or ask the dancer.
+**Members** only counts licenses issued through your club. A dancer licensed through another club, or who has not applied yet, shows **No license with this club**. Check **Licenses**, or ask the dancer.
 
-### "I cannot remove a licence application"
+### "I cannot remove a license application"
 
-"Only pending license applications can be deleted." Once a licence is active or cancelled, it stays.
+"Only pending license applications can be deleted." Once a license is active or cancelled, it stays.
 
 ### "The competitor has too many dancers"
 
@@ -301,16 +307,16 @@ They come from dancers claiming results from earlier competitions. They are not 
 ## Not in this version
 
 - The **Guide to permissions** mentions moving a club-owned competitor to another club. There is no button for this on the club's screens. The federation does it, see [Club transfers](/federation/club-transfers/).
-- There is no bulk licence application. Apply for one member at a time. You can approve or decline several applications at once.
-- Several licences cannot be paid in one checkout. Pay them one at a time.
+- There is no bulk license application. Apply for one member at a time. You can approve or decline several applications at once.
+- Several licenses cannot be paid in one checkout. Pay them one at a time.
 - Members cannot be retired or suspended in the club. They can only be removed.
 
 ## Related pages
 
-- [Account creation](/school-club/account-creation/)
-- [Applying for a school/club](/school-club/applying-for-a-school-club/)
+- [Creating your club](/school-club/account-creation/)
+- [How members join](/school-club/applying-for-a-school-club/)
 - [Joining a federation](/school-club/joining-a-federation/)
-- [Getting a license](/school-club/getting-a-license/)
-- [Registration for event](/school-club/registration-for-event/)
+- [Licenses for your members](/school-club/getting-a-license/)
+- [Registering your dancers for an event](/school-club/registration-for-event/)
 - [Embed widgets](/school-club/embed-widgets/)
 - [Club transfers](/federation/club-transfers/)

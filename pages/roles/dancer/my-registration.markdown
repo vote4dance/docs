@@ -1,9 +1,10 @@
 ---
 layout: page
 title: My registration
+description: "The My registration page of an event: what you still have to do, your classes and results, paying, changing class, withdrawing and your music."
 permalink: /dancer/my-registration/
 parent: Dancer
-nav_order: 5.5
+nav_order: 5
 help:
   public.event.me: ""
   public.event.me.music: your-music
@@ -18,7 +19,7 @@ Every event you are registered for has a page of its own: **My registration**. I
 still have to do, every class you are in with its rounds and results, and whether your start number
 has been picked up. You also pay, add a class, change class and withdraw from a class there.
 
-In the Dancer app the same page is called **My event**. See [In the Dancer app](#in-the-dancer-app).
+The Vote4Dance app has a page for each event too. See [In the Vote4Dance app](#in-the-vote4dance-app).
 
 ![My registration on the day of an event](/assets/images/my-registration/page.png)
 
@@ -60,6 +61,25 @@ The card at the top tells you what is left, and counts it (**1 thing left**). It
 Below the card you see until when you can change your classes online (**You can change classes
 online until…**). After that, changes are made at the desk.
 
+### Your receipt
+
+The receipt for an online payment comes by e-mail, to the account that paid. **My registration**
+has no receipt link, so keep the e-mail.
+
+- **You dance in the entry you paid for.** When your payment turns the class **Approved**, as it
+  does when you pay while you register, the e-mail that confirms the registration says
+  **Your payment is complete.** and has a **View receipt** link. Your partner gets the e-mail too,
+  but without the receipt.
+- **You paid from inside your child's account.** The e-mail with the receipt goes to your child's
+  e-mail address.
+- **You paid for an entry you do not dance in.** The receipt is mailed to you on its own.
+- **No receipt came.** This happens when you pay for a class the organizer had already approved:
+  no e-mail follows that payment. [Ask the organizer](/getting-help/#reaching-the-organizer) for
+  a receipt. The payment went to the organizer.
+
+A payment you made the organizer's own way, for example by bank transfer or at the desk, has no
+receipt in Vote4Dance. Ask the organizer.
+
 ## When your organization signs your entry
 
 At some events, your club or organization has to sign your entry before it counts. Then:
@@ -77,7 +97,7 @@ At some events, your club or organization has to sign your entry before it count
 
    ![My registration with a declined entry and the Contact your organization card](/assets/images/organization-signing/6c-my-event-declined.png)
 
-If you have no organization, your entry skips signing and you pay yourself. The same texts show in the Dancer app, on **My event**.
+If you have no organization, your entry skips signing and you pay yourself. The Vote4Dance app shows **Waiting for the organization** and **Declined by the organization** on the event's page too.
 
 ## Your classes
 
@@ -97,8 +117,27 @@ If you have no organization, your entry skips signing and you pay yourself. The 
 Rounds after one you did not go through from are not listed: they are not yours any more.
 
 If the event you are at started from a start list the organizer imported, instead of
-registrations in Vote4Dance, your entries are found by the Federation ID on your licence, so they
+registrations in Vote4Dance, your entries are found by the Federation ID on your license, so they
 are listed here too.
+
+### When the organizer changes your entry
+
+The organizer builds the start list from the registrations, and can still change your entry there:
+move it to another class, for example when two small classes are danced together, or withdraw it.
+Your class shows what is actually danced:
+
+- **You dance in** and a class: the organizer has put your entry in another class. The class you
+  registered for stays as the title, and the rounds and times shown are those of the class you
+  dance in.
+- **Withdrawn by the organizer** and the reason, for example **Withdrawn by the organizer:
+  Sickness**, in place of the rounds: the organizer has taken your entry off the start list. When
+  the reason is private or "other", it just says **Withdrawn by the organizer**.
+- **Disqualified by the organizer**: the organizer has disqualified your entry.
+
+Your payment is not changed by any of these. If you think something is wrong, or want to ask about
+a refund, [contact the organizer](/getting-help/#reaching-the-organizer).
+
+![A class on My registration that says You dance in another class, and one withdrawn by the organizer](/assets/images/my-registration/my-registration-entry-lines.png)
 
 ### The buttons at the top
 
@@ -139,7 +178,7 @@ What you can move to:
   side when you register, for example the other levels or regions of the same group of classes.
   They cost the same, so nothing is charged and nothing is refunded.
 - **Only classes you are allowed to dance.** A class you do not qualify for, for example because of
-  your age, your level or your licence, is shown greyed out with the reason. A class where you
+  your age, your level or your license, is shown greyed out with the reason. A class where you
   already dance another level of the same category is greyed out too, when the federation allows
   only one class per category.
 - **Not the classes you are already in**, and not a class you withdrew from earlier.
@@ -149,7 +188,7 @@ A duo or team moves as one: everyone on the entry moves to the new class.
 The **Change class** button is missing when:
 
 - **Registration has closed.** The class says **Registration has closed: changes only at the desk**:
-  ask the organizer.
+  [ask the organizer](/getting-help/#reaching-the-organizer).
 - **Your club owns the entry.** The club changes it: ask your club's coach or administrator. They
   change the class from the club's **Registration** page (see
   [Moving an entry to another class](/school-club/registration-for-event/#moving-an-entry-to-another-class)).
@@ -248,7 +287,7 @@ DJ**. Once every class has its music, the **Upload music** reminder at the top g
 
 ![A class with its music uploaded](/assets/images/my-registration/music-uploaded.png)
 
-The server checks the length once more after the upload. This is why a file can still be refused
+Vote4Dance checks the length once more after the upload. This is why a file can still be refused
 even though your browser accepted it (see [If your file is refused](#if-your-file-is-refused)).
 
 In a class danced by a couple or a team, anyone on the entry can upload. In a class your club has
@@ -283,7 +322,7 @@ Your browser tells you straight away when a file cannot be used, and you can pic
 | **0:55 is shorter than the class minimum of min 2:30** | The track is shorter than the class requires. | Use a longer track. |
 | **This file could not be read as an MP3** | The file is damaged or is not really an MP3. | Export it again as MP3. |
 
-If the server refuses a file after it was sent, the line says **Not accepted:** and the reason, and
+If the file is refused after it was sent, the line says **Not accepted:** and the reason, and
 **Fix the track and upload it again.** Press **Upload MP3** again.
 
 If the class already had a music file, nothing is lost: the line keeps **Music uploaded** and adds
@@ -322,20 +361,19 @@ Press an event to open its **My registration**. Paying and withdrawing happen th
 
 ![Your events on the account page](/assets/images/my-registration/account.png)
 
-## In the Dancer app
+## In the Vote4Dance app
 
-In the app, open **Profile → Registrations** and tap an event to open **My event**. It shows the
-same things to do, your Vote4Dance ID and your classes, including **Waiting for the organization** and **Declined by the organization** (see [When your organization signs your entry](#when-your-organization-signs-your-entry)). Inside an event, the **Mine** part lists
-your classes and links to **My event** with **My registration, ID and payment**.
+In the app, open **Profile → Registrations** and tap an event. Its page has the event's name at the
+top. It shows what you still have to do, your Vote4Dance ID and **My classes**, including
+**Waiting for the organization** and **Declined by the organization** (see [When your organization signs your entry](#when-your-organization-signs-your-entry)).
 
-Paying, adding a class and withdrawing open this page on the website. You may need to sign in there.
+Paying, adding a class and withdrawing open the website. You may need to sign in there.
 
-Under a class you have finished, **Share result** opens your phone's share sheet with a picture of
+From ten days before an event until two days after it, the **Favorites** tab lists your classes at
+the event under **Mine**, with your rounds and how they went. **My registration, ID and payment**
+under them opens the event's page.
+
+Under a class you have finished there, **Share** opens your phone's share sheet with a picture of
 the result, and **Diploma** opens your diploma as a PDF. The same two buttons are on a team's own
 page (tap a couple or team anywhere in the app): everyone can share a published result there, and
 the diploma button appears when you are in the team.
-
-## Next step
-
-Continue to [Results, points and rankings](/dancer/creating-and-getting-a-ranking/) to see how
-competing affects your rankings.

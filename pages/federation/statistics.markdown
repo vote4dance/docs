@@ -1,9 +1,10 @@
 ---
 layout: page
 title: Federation statistics
+description: "The federation's Statistics screen: licenses, members, participation, competitions and clubs for the season, with filters and exports."
 permalink: /federation/statistics/
 parent: Federation
-nav_order: 8
+nav_order: 7
 help:
   federation.statistics: ""
   federation.statistics.licences: licenses
@@ -15,8 +16,9 @@ help:
 # Federation statistics
 
 This page is for **federation staff**. The Statistics screen shows how your federation's season
-stands: licences, members, who is competing, how the competition calendar is going, and which
-organizations carry it. It only shows numbers; nothing can be changed from it.
+stands: licenses, members, who is competing, how the competition calendar is going, and which
+clubs carry it. It only shows numbers; nothing can be changed from it. The screen calls a club an
+**Organization**.
 
 Open it with **Statistics** at the right end of the bar at the top of the federation console:
 `Federation → Statistics`. The address is `/federation/<federation id>/statistics`.
@@ -33,17 +35,17 @@ page. See [Federation staff roles](/federation/staff-roles/).
 
 ## The season
 
-"This season" follows your federation's **Season start (MM-DD)** rule (see
-[Before the season: set the rules](/federation/age-transfer/#before-the-season-set-the-rules)). With
+"This season" follows your federation's **Season start** rule (see
+[Season start](/federation/age-moves/#season-start)). With
 a season starting 1 September, the season that started on 1 September 2026 runs until 31 August 2027,
 and it is written **2026/2027**. Without a season start, the season is the calendar year. You cannot
 choose another season.
 
 | Kind of number | How the season is applied |
 |---|---|
-| Licences | A licence for the current season counts. A licence with no season, such as one checked against your federation's own member register, counts in every season it is valid for. Its price and the month it was issued count only once, in the season it was paid or issued. |
+| Licenses | A license for the current season counts. A license with no season, such as one checked against your federation's own member register, counts in every season it is valid for. Its price and the month it was issued count only once, in the season it was paid or issued. |
 | Competitions, entries and competitors | The competition's date must be in the current season. For a multi-day event, each day's own date is used for the entries danced that day. |
-| Members, organizations, classes and class memberships | No season. These are counts of how things stand today. |
+| Members, clubs, classes and class memberships | No season. These are counts of how things stand today. |
 
 Wherever competitions are counted, **practice events are left out**, and so are cancelled entries.
 Hidden (not yet published) competitions are included.
@@ -54,26 +56,26 @@ Eight headline numbers.
 
 | Number | How it is counted |
 |---|---|
-| **Active competitors** | Competitors (couples, solos and teams) with at least one active class membership in your federation. Each competitor counts once, however many classes they are in. |
-| **Licensed people** | People who hold at least one active licence for this season. A person with two licences counts once. |
-| **Active licenses** | Licences for this season with the status **Active**. A person with two licences counts twice. |
-| **Organizations** | Organizations approved into your federation. Organizations still waiting for approval are not counted. |
-| **Members** | People who are approved members of at least one of those approved organizations. Each person counts once. |
+| **Active competitors** | Competitors (couples, solo dancers, duos and groups) with at least one active class membership in your federation. Each competitor counts once, however many classes they are in. |
+| **Licensed people** | People who hold at least one active license for this season. A person with two licenses counts once. |
+| **Active licenses** | Licenses for this season with the status **Active**. A person with two licenses counts twice. |
+| **Organizations** | Clubs approved into your federation. Clubs still waiting for approval are not counted. |
+| **Members** | People who are approved members of at least one of those approved clubs. Each person counts once. |
 | **Active classes** | Federation classes whose state is active. |
 | **Competitions this season** | Events linked to your federation and dated this season. A multi-day event counts once. |
-| **License revenue** | The sum of the price paid on this season's licences whose payment status is **Paid**. A licence with no season counts in the season it was paid. If you have taken payments in more than one currency, only the currency with the largest total is shown and the others are not added in. |
+| **License revenue** | The sum of the price paid on this season's licenses whose payment status is **Paid**. A license with no season counts in the season it was paid. If you have taken payments in more than one currency, only the currency with the largest total is shown and the others are not added in. |
 
 ## Licenses
 
-All the charts on this tab, except **Members by role**, count this season's licences.
+All the charts on this tab, except **Members by role**, count this season's licenses.
 
 | Chart | What it shows |
 |---|---|
-| **Licenses by status** | Licences per status: **Draft**, **Pending**, **Active**, **Expired**, **Suspended**, **Cancelled**. |
-| **Licenses by category** | Licences per category: **Dancer**, **Judge**, **Coach**, **Scrutineer**, **Supervisor**, **Music**, **Organizer**, **Other**. |
-| **Licenses by payment** | Licences per payment status: **Unpaid**, **Paid**, **Invoiced**, **Waived**, **Refunded**. |
-| **Licenses issued per month** | This season's licences by the month the licence record was created. A licence with no season shows only in the season it was created. |
-| **Members by role** | Members of your approved organizations per role in their organization: **Member**, **Coach**, **Manager**, **Administrator**. A person with different roles in two organizations counts once in each role. |
+| **Licenses by status** | Licenses per status: **Draft**, **Pending**, **Active**, **Expired**, **Suspended**, **Cancelled**. |
+| **Licenses by category** | Licenses per category: **Dancer**, **Judge**, **Coach**, **Scrutineer**, **Supervisor**, **Music**, **Organizer**, **Other**. |
+| **Licenses by payment** | Licenses per payment status: **Unpaid**, **Paid**, **Invoiced**, **Waived**, **Refunded**. |
+| **Licenses issued per month** | This season's licenses by the month the license record was created. A license with no season shows only in the season it was created. |
+| **Members by role** | Members of your approved clubs per role in their club: **Member**, **Coach**, **Manager**, **Administrator**. A person with different roles in two clubs counts once in each role. |
 
 For what the statuses mean, see [Federation licenses](/federation-licenses/).
 
@@ -105,7 +107,7 @@ can take a moment on a large federation.
 | **Lapsed** | People who competed last season but not this season. |
 | **Came back** | Of the people who competed last season, the share who have competed this season. Shows **—** when nobody competed last season. |
 | **How often they compete** | People who competed this season, split by how many events they entered: **One competition only**, **2 to 4 competitions**, **5 or more**. A multi-day event counts as one. |
-| **Organizations losing competitors** | Up to 10 organizations with fewer competitors this season than last season, biggest drop first. The number is the change, for example -4. The organization is the club name written on the entries, so a club entered under two spellings counts as two. |
+| **Organizations losing competitors** | Up to 10 clubs with fewer competitors this season than last season, biggest drop first. The number is the change, for example -4. The club is the name written on the entries, so a club entered under two spellings counts as two. |
 
 Because the current season is still running, **Lapsed** and **Came back** move during the season as
 people enter their first competition of the season. Early in a season, before its first competition,
@@ -134,7 +136,7 @@ For the event-by-event view behind these numbers, see [Competitions](/federation
 
 | List | What it shows |
 |---|---|
-| **Top organizations by licensed members** | Up to 10 organizations with the most people holding an active licence for this season, using the organization named on the licence. |
+| **Top organizations by licensed members** | Up to 10 clubs with the most people holding an active license for this season, using the club named on the license. |
 | **Active classes without competitors** | Active federation classes that nobody has an active class membership in. The tag shows how many there are. |
 
 ## Filters and exports
@@ -146,7 +148,7 @@ also no export. For a list of competitions you can download, use **Download CSV*
 ## When the numbers update
 
 The numbers are worked out when you open the page. The **Overview**, **Licenses**, **Participation**
-and **Organizations** figures refresh on their own when a licence, organization or class
+and **Organizations** figures refresh on their own when a license, club or class
 membership changes while the page is open. The **Competitions** tab does not refresh on its own when a
 competition or its entries change; reload the page to see the latest figures.
 
@@ -156,7 +158,7 @@ competition or its entries change; reload the page to see the latest figures.
 |---|---|
 | **Could not load statistics** | The headline numbers or the charts could not be loaded. The message underneath gives the reason. Reload the page. The server only answers Managers, Administrators, Owners and system administrators, so check your role if it keeps failing. |
 | **Failed to load data** | Shown in place of the competitor numbers at the top of the **Competitions** tab when only that part failed. The rest of the tab still works. |
-| **No data yet** | Shown on a chart or list that has nothing to count, for example the licence charts before any licence has been issued for this season. |
+| **No data yet** | Shown on a chart or list that has nothing to count, for example the license charts before any license has been issued for this season. |
 
 ## Not in this version
 

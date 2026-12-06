@@ -1,9 +1,10 @@
 ---
 layout: page
 title: Customizing diplomas
+description: Print a personalized diploma for every competitor from Manager, on your own diploma paper, with print options and custom CSS.
 permalink: /manager-guide/diploma-customization/
-parent: Manager Guide
-nav_order: 6
+parent: After the event
+nav_order: 3
 help:
   manager.print.diploma: ""
 ---

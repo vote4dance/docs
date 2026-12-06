@@ -46,6 +46,81 @@ That writes `.bundle/config`, which is local to your checkout and not committed.
   whole build on a typographic dash or a curly quote in a comment.
 - The look is set in `_sass/color_schemes/v4d.scss` (palette) and
   `_sass/custom/custom.scss` (everything else). No theme file is forked.
+- Spell it **license**, also as a noun. Quote a label or a message from the app exactly as
+  the app shows it, in bold or in quotation marks, whatever its spelling.
+- The guide describes the **classic Manager**. Where the new Manager (Scrutineer Beta) differs,
+  say so in a sentence that names it, so it can be found and removed later.
+- No "Next step: continue to…" at the end of a page. Link to a related page where the reader
+  needs it.
+
+## Where a page goes
+
+The sidebar is set by front matter, not by folders. A page's place is its `parent` (the title
+of the page above it) and its `nav_order` among its siblings. Its address is its `permalink`.
+The three are independent, so a page can move in the sidebar without changing address, and
+the folder it sits in does not matter.
+
+The sections, in sidebar order:
+
+| Section | For | Grouped by |
+|---|---|---|
+| Start here | Everyone | Signing in, the apps, the glossary, getting help |
+| Organizer | Whoever runs a competition | The phases of an event: plan, set up, classes and judges, registration and sales, rehearsal and event day, after, federations and seasons |
+| Dancer | Dancers and parents | The dancer's path: account, registering, club and license, results |
+| School/Club | Club administrators | The club's path: create, members, federation, licenses, registering, results |
+| Spectator | The audience | Tickets, schedule, voting, quizzes |
+| Federation | Federation staff | Set up, clubs and people, structure and rules, licenses, points and rankings |
+| Scrutineer | Officials at an event | One page, plus getting event access |
+| Release notes | Everyone | The current month, with a page per earlier month |
+
+Rules the checks enforce:
+
+- **The sidebar `title` is the page's first heading**, word for word.
+- **A `parent` is the title of exactly one page.** Give a new group page a title no other page has.
+- **Siblings have different `nav_order`s.**
+- **Every page has a `description`**: one sentence or two, about 160 characters at most, saying
+  what the page answers and for whom. It is the text under the page's title in a search result,
+  the preview when the link is shared, and the page's line in `llms.txt`. When a page changes
+  what it covers, change its description too.
+- **Do not change a `permalink`** of a page the app links to: any page with `help:` keys, and
+  the addresses listed in `CLAUDE.md`.
+
+**Removing or merging a page.** Move what is worth keeping into the page that owns the topic,
+delete the file, and list its old address on the destination page, so the address keeps
+working:
+
+```yaml
+redirect_from:
+  - /dancer/renew-license/
+```
+
+Then change the links that pointed at the old address. A link to an address that only
+redirects fails the check.
+
+**Release notes.** New notes go at the top of `pages/release-notes.markdown`, one section per date.
+When the top section already has today's date, add your line to it, under **⭐ New** or
+**🛠️ Improvements**, and add that list if the section doesn't have it yet: **New** before
+**Improvements**, with a blank line between the last **New** line and **🛠️ Improvements**. Start
+a new `## YYYY-MM-DD` section only for a new date, with a blank line before the heading. Two
+branches that add to the same day can conflict there; keep both lines. Escape a `|` in a note as
+`\|`, or it can turn the line into a table.
+
+When a month is over, cut its sections from the bottom of that file into
+`pages/release-notes/YYYY-MM.markdown` (copy the front matter of the newest file there and change
+the month), and add it to the list under **Earlier**. Cutting from the bottom keeps branches that
+add notes at the top free of conflicts.
+
+Check all of this after building:
+
+```
+bundle exec jekyll build
+ruby scripts/check-links.rb
+```
+
+It fails on a link, image or `#section` that is not in the built site, a link to a redirected
+address, a title that differs from the heading, a page without a description, a `nav_order`
+used twice, and a `parent` that matches no page or several. `.github/workflows/check.yml` runs it, and the help map check
+below, on every pull request.
 
 ## In-app help map
 
@@ -85,4 +160,19 @@ ruby scripts/check-help.rb
 It fails on a malformed or duplicate key, and on a key whose page or section is not in
 the built site.
 
+## Search engines and AI agents
+
+Three files tell a crawler or an AI agent what is on the site. All three are built on every
+build, so there is nothing to keep up to date by hand:
+
+- **`/sitemap.xml`** lists every page (the `jekyll-sitemap` plugin). Addresses that only
+  redirect are left out.
+- **`/robots.txt`** lets every crawler read everything and points at the sitemap. The docs are
+  public help text; if that ever changes for some crawler, this file is where to say so.
+- **`/llms.txt`** is the site as one Markdown list for AI agents ([llmstxt.org]): every page
+  with its address and its `description`, in sidebar order, one section per top-level page.
+  `llms.txt` and `_includes/llms_children.txt` are Liquid templates that read the front
+  matter, like `help.json`.
+
 [just-the-docs]: https://just-the-docs.com
+[llmstxt.org]: https://llmstxt.org

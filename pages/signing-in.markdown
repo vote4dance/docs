@@ -1,9 +1,10 @@
 ---
 layout: page
 title: Signing in
+description: Sign in to Vote4Dance with a code sent to your e-mail or with a passkey, create an account, and manage how you sign in.
 permalink: /signing-in/
-parent: Getting Started
-nav_order: 4
+parent: Start here
+nav_order: 1
 help:
   base.sign-in: ""
   public.account.sign-in-methods: manage-how-you-sign-in
@@ -21,7 +22,7 @@ This is the same for everybody: dancers, parents, judges, organizers, desk staff
 
 Use this the first time, on a new device, or whenever you have no passkey.
 
-1. Go to [vote4dance.com](https://vote4dance.com) and choose **Sign in**.
+1. Go to [vote4dance.com](https://vote4dance.com) and choose **Sign in / Create account** at the top of the page.
 2. Type your e-mail address and press **Continue**.
 
    ![The sign-in screen asking for an e-mail address](/assets/images/sign-in/sign-in-email.png)
@@ -30,10 +31,12 @@ Use this the first time, on a new device, or whenever you have no passkey.
 
    ![The sign-in screen on a phone](/assets/images/sign-in/sign-in-email-phone.png)
 
-3. Open your e-mail. Vote4Dance has sent you a 6-digit code. It works for 10 minutes. On a phone, Mail often offers the code above the keyboard, so you only tap it. The code is also in the subject line of the e-mail, so you can read it in the notification without opening the e-mail.
+3. Open your e-mail. Vote4Dance has sent you a 6-digit code. It works for 10 minutes. On a phone, Mail often offers the code above the keyboard, so you only tap it. The code is also in the subject line of the e-mail, so you can read it in the notification without opening the e-mail. In the e-mail itself, it stands alone in a grey box under **Your code is:**.
 4. Type the code and press **Continue**.
 
    ![The screen where you type the 6-digit code](/assets/images/sign-in/sign-in-code.png)
+
+Under the code boxes the screen says **The code works for 10 minutes.** That is how long you have to type it. **Send again in 0:30** further down counts something else: the half minute before you can ask for another code.
 
 If the code is late, press **Send again** after 30 seconds. The code in the first e-mail keeps working for 10 minutes, so it is not wasted if that e-mail turns up late. Use whichever code you have: either one signs you in, and then both stop working.
 
@@ -57,7 +60,7 @@ You do not need a separate step to sign up. Use the same screen as for signing i
 
 In the app, choose **Join Vote4Dance** on the first screen; the steps are the same. There is no password to invent. Use the name your federation and organizers know you by, not a nickname: it is how you are found in entry lists. What to do next, for example filling in your profile and joining a club, is described for each role, for example [Dancer account creation](/dancer/account-creation/).
 
-**One account per person.** If you already have an account, use the same e-mail address and you are signed in to it. Do not create a second account with another address: your results, licences and registrations would be split across two accounts. Children need their own accounts too, see [Children's accounts on a parent's phone](#childrens-accounts-on-a-parents-phone).
+**One account per person.** If you already have an account, use the same e-mail address and you are signed in to it. Do not create a second account with another address: your results, licenses and registrations would be split across two accounts. Children need their own accounts too, see [Children's accounts on a parent's phone](#childrens-accounts-on-a-parents-phone).
 
 **Accounts made for you at the check-in desk.** When the desk creates an account for you on the spot, it does not get a password. You sign in with your e-mail address and a code, exactly as above.
 
@@ -128,7 +131,7 @@ To read more about passkeys, choose **What is a passkey?** on the sign-in screen
 
 Once a passkey is saved, signing in takes a few seconds.
 
-1. Go to [vote4dance.com](https://vote4dance.com) and choose **Sign in**.
+1. Go to [vote4dance.com](https://vote4dance.com) and choose **Sign in / Create account**.
 2. Tap in the e-mail field. Your device offers your passkey.
 3. Choose it and confirm with your face, fingerprint or phone code.
 
@@ -140,7 +143,7 @@ You are signed in, with no code and no password.
 
 You can use the passkey on your phone to sign in on a computer that is not yours. Nothing is saved on that computer. This choice is shown on computers and tablets, not on phones.
 
-1. On the computer, go to [vote4dance.com](https://vote4dance.com) and choose **Sign in**.
+1. On the computer, go to [vote4dance.com](https://vote4dance.com) and choose **Sign in / Create account**.
 2. Choose **Use a passkey from your phone**.
 3. A code appears on the screen. Point your phone's camera at it and confirm on the phone.
 
@@ -177,6 +180,48 @@ It has three parts:
 
 ![How you sign in in the app](/assets/images/sign-in/app-how-you-sign-in.png)
 
+## Change your e-mail address
+
+Your e-mail address is your sign-in name, and the sign-in code is sent to it. You change it yourself.
+
+On the website:
+
+1. Sign in, open your name at the top right and choose **My account**, then **Settings**.
+2. Under **User details**, type the new address in **Email**.
+3. Press **Save changes**.
+
+In the app, open the **Profile** tab, choose **Settings**, then **Account**. Change **Email** and press **Save**.
+
+Good to know:
+
+- **Check the spelling before you save.** Vote4Dance does not send a mail to check the new address. From then on you sign in with the new address, and the code goes there.
+- **The address cannot be used by another account.** If it is, you are told "Email already exists" (in the app: "An account already exists with that email."). Do not create a second account to get around it: see [Create an account](#create-an-account).
+- **Your passkeys keep working**, and you stay signed in on your devices.
+- **A parent cannot change a child's address from the parent's own login.** See [Let your child take over](/dancer/family/#let-your-child-take-over) for moving a child's account to an address of their own.
+
+## Delete your account
+
+You can delete your own account. It cannot be undone.
+
+- **On the website:** open **My account**, then **Settings**, and press **Delete my account** at the bottom of the page. You are asked to confirm: "WARNING! This action cannot be undone. Be careful."
+- **In the app:** open the **Profile** tab, choose **Settings**, and tap **Delete my account**. Confirm with **Delete my account**.
+
+What deleting does:
+
+- You are signed out on all your devices, and the e-mail address can no longer sign in to the account.
+- Your passkeys, your ID photo and your club memberships are removed.
+- If you are in a [family](/dancer/family/), the links to your children or parents are removed. Your children's accounts stay.
+- Your name and e-mail address are removed from your ticket orders. Nothing is refunded.
+- Your public dancer page is no longer shown.
+
+What it does not do:
+
+- It does not cancel your registrations. Cancel them first: see [Cancelling a registration](/dancer/registration-for-event/#cancelling-a-registration).
+- It does not remove the results of competitions you have danced.
+- It does not cancel a paid Premium subscription. Cancel that first: see [Cancel Premium](/dancer/following-in-the-app/#cancel-premium).
+
+If you only want to stop competing, keep the account: see [If you stop competing](/dancer/#if-you-stop-competing).
+
 ## If something goes wrong
 
 **The code does not arrive.**
@@ -192,4 +237,12 @@ It has three parts:
 
 **The device does not offer a passkey.** Not every browser or device supports them. Sign in with a code. Nothing else is lost.
 
-**"This account has been disabled."** Contact Vote4Dance support.
+**You no longer have access to your e-mail address.** An account has one e-mail address: there is no second, recovery address. What still works:
+
+- **You are still signed in on a phone or computer.** [Change your e-mail address](#change-your-e-mail-address) there. No code is sent to the old address.
+- **You have a passkey or a password.** [Sign in with the passkey](#sign-in-with-a-passkey) or [your password](#use-your-password), then change the address. **Forgot your password?** does not help: its link is mailed to the old address.
+- **It is your child's account, and you added the child under Family yourself.** In your own account, open **Family**, press **···** on the child's card, choose **Let Anna take over** (with your child's name) and **At an address of their own**. The code goes to the new address. See [Let your child take over](/dancer/family/#let-your-child-take-over). For an account you brought in with **My child already has an account**, the code goes to the old address, so this does not work.
+
+If none of these works, Vote4Dance has no way for you to change the address yourself: [write to Vote4Dance](/getting-help/#writing-to-vote4dance) from an address you can read, and say which address the account has.
+
+**"This account has been disabled."** [Write to Vote4Dance](/getting-help/#writing-to-vote4dance).

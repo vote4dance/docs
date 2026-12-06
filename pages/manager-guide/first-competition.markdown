@@ -1,9 +1,10 @@
 ---
 layout: page
 title: Planning your first competition
+description: "What running a competition with Vote4Dance requires of a first-time organizer: who does what, what to decide and enter, and a timeline."
 permalink: /manager-guide/first-competition/
-parent: Manager Guide
-nav_order: 0.5
+parent: Plan your competition
+nav_order: 1
 ---
 
 # Planning your first competition
@@ -17,8 +18,8 @@ Read it once from top to bottom. Every step links to the page with the details.
 
 | Question | Answer |
 |---|---|
-| **Do we create the competition ourselves in Vote4Dance?** | Yes. You create the event and the competition in [Manager](/understanding-vote4dance/manager-intro/) yourself, and you keep control of it the whole way. Nobody does it for you. |
-| **Do we need permission first?** | Not in Vote4Dance. Choosing the federation when you create the event is what puts the competition under it; there is no approval step. Your federation may still have its own requirements, such as sanctioning the date, so ask them. Its dancers need active licences, and a club the federation has not approved cannot hold licences for them. |
+| **Do we create the competition ourselves in Vote4Dance?** | Yes. You create the event and the competition in [Manager](/organizer/) yourself, and you keep control of it the whole way. Nobody does it for you. |
+| **Do we need permission first?** | Not in Vote4Dance. Choosing the federation when you create the event is what puts the competition under it; there is no approval step. Your federation may still have its own requirements, such as sanctioning the date, so ask them. Its dancers need active licenses, and a club the federation has not approved cannot hold licenses for them. |
 | **Who enters the dancers?** | The dancers and their clubs, through registration on the public event page. You approve the registrations and import them. You can also enter and add walk-ins yourself at the desk. |
 | **What does Vote4Dance handle on the day?** | Start numbers, check-in, heats and lineup, judge marks, results, screens, speaker, diplomas and exports. |
 | **What does Vote4Dance *not* handle?** | Playing the music, microphones and lighting. Those stay with your DJ and the venue's technician. See [Screens, projectors and venue technology](/manager-guide/screens/). When a class dances to its own music, Vote4Dance does collect the dancers' tracks for the DJ: see [Music from the dancers](/manager-guide/music/). |
@@ -29,7 +30,7 @@ Read it once from top to bottom. Every step links to the page with the details.
 | Who | Responsibility |
 |---|---|
 | **You (organizer)** | Creates the event and the competition, sets classes, rounds, schedule, judges, registration and prices, staffs the functionary positions, runs the day. |
-| **Federation** (if any) | Approves clubs and licences, and owns the rules: licenses, age and level rules, ranking points. See [Federation](/federation/). |
+| **Federation** (if any) | Approves clubs and licenses, and owns the rules: licenses, age and level rules, ranking points. See [Federation](/federation/). |
 | **Clubs and dancers** | Register themselves, pay, hold valid licenses, confirm their roster at check-in. |
 | **Judges** | Open the Judging app on their own device and mark. They need an invitation from you, a device and Wi-Fi; the PIN they set themselves. |
 | **Venue** | Projector, sound, light, power and internet. Your Vote4Dance display computer plugs into their projector — nothing more. |
@@ -54,9 +55,9 @@ This is the minimum. Everything else is optional polish.
 
 | # | What | Where | Why it must be there |
 |---|---|---|---|
-| 1 | Event (name, dates, location, description) | `Manager → Events → Create event` | Holds everything else. See [Event setup](/manager-guide/event-setup/). |
-| 2 | How you start, and the event mode | Event creation | The first question is **How do you want to start?** — `Training competition with default settings` ("Best for your first event") or `Competition for a specific federation`. Further in, **Event mode** is `Practice event` or `Live competition`; live competitions enable reusable competition profiles and billing. Both shape everything after them. |
-| 3 | Event image | `Manager → Event → Overview` | The event **cannot be made public without it**. 1600 × 900 JPG/PNG, not HEIC. See [Event image](/manager-guide/event-image/). |
+| 1 | Event (name, dates, location, description) | **Create a competition** on the **My competitions** tab of the Vote4Dance home page | Holds everything else. See [Event setup](/manager-guide/event-setup/). |
+| 2 | The kind of event, and the federation | Event creation | **What kind of event?** is `Practice event` or `Live competition`; live competitions enable reusable competition profiles and billing. **Federation** is the federation whose classes and rules apply: optional for a practice event, required for a live competition. Both shape everything after them. |
+| 3 | Event image | `Manager → Event overview` | The event **cannot be published without it**. 1600 × 900 JPG/PNG, not HEIC. See [Event image](/manager-guide/event-image/). |
 | 4 | Floor | `Manager → Event → Floor` | A round can be placed on a floor, so the Speaker, the Supervisor and each screen can follow one floor. A new event already has a **Main floor**, which is enough for most competitions. See [Floors](/manager-guide/floors/). |
 | 5 | Competition and classes | `Manager → Event → Competitions`, then `Competition → Classes` | What dancers register into. Each class maps to a Federation Class, which carries its age and level rules. See [Competition setup](/manager-guide/competition-setup/). |
 | 6 | Rounds per class | Inside each class, under `Manager → Competition → Classes` | What you actually run on the day. Use the **Round guide** to generate them rather than building each one by hand. |
@@ -65,8 +66,8 @@ This is the minimum. Everything else is optional polish.
 | 9 | Judge invitations | `Manager → Competition → Judges` | Judges are invited by email and show as `Not invited`, `Invited` or `Active`. Each judge sets their own PIN on their own device the first time they open the Judging app — there is no event-wide code for you to hand out, and you can reset a forgotten PIN from the judge's row. |
 | 10 | Registration period | `Manager → Competition → Registration → Registration period` | Without an open period nobody can register. See [Registration and check-in](/manager-guide/registration-checkin/). |
 | 11 | Users and stations | `Manager → Event → Users` and `→ Stations` | Each functionary gets exactly the apps they need; shared devices join as stations. See [Users, apps and stations](/manager-guide/users-and-stations/). |
-| 12 | Screens | `Manager → Event → Screens` | One screen per projector or TV, each with a label, a floor and what it shows. One device drives one screen, so count your displays. See [Screens, projectors and venue technology](/manager-guide/screens/). |
-| 13 | Event status | `Manager → Event → Overview` | An event starts **Hidden**. **Publish competition** makes it public — which needs the event image, and billing information for a live competition. See [Event setup](/manager-guide/event-setup/). |
+| 12 | Screens | `Manager → Audience → Screens` | One screen per projector or TV, each with a label, a floor and what it shows. One device drives one screen, so count your displays. See [Screens, projectors and venue technology](/manager-guide/screens/). |
+| 13 | Event status | `Manager → Event overview` | An event starts **Hidden**. **Publish competition** makes it **Published**, which needs the event image and, for a live competition, billing information. See [Event status](/manager-guide/event-setup/#step-2-event-status). |
 
 Before the day, open [**Problems**](/manager-guide/validator/) in Manager and resolve everything it flags. Problems runs a
 set of automatic tests over your setup — start-number conflicts, participants scheduled in two
@@ -78,13 +79,13 @@ conflicts — and re-runs them whenever you change something.
 | When | Do this |
 |---|---|
 | **8–10 weeks before** | Create the event, under your federation if it has one. Ask the federation whether it needs anything from you. Upload the event image. Decide classes. |
-| **6–8 weeks before** | Build classes, rounds and the schedule. Set prices and the registration period. Make the event public and announce it. |
+| **6–8 weeks before** | Build classes, rounds and the schedule. Set prices and the registration period. Publish the event with **Publish competition** and announce it. |
 | **4 weeks before** | Book functionaries and judges. Count the devices you need and borrow what is missing. Send the [venue questions](/manager-guide/screens/#what-to-ask-the-venue-technician) to the venue's technician. |
 | **2–3 weeks before** | Add judges and panels. Do a desk rehearsal on your own computer with a practice event. See [Test run and venue rehearsal](/manager-guide/test-run/). |
 | **1–2 weeks before** | Book the venue rehearsal: projector, Wi-Fi and the real devices. Registration closes. |
 | **Registration closed** | Approve registrations, import participants, assign start numbers, check licenses. |
 | **2–3 days before** | Final schedule. Print heat lists and judging sheets as backup. Charge every tablet. Create the stations — the devices scan their QR codes off your screen on the day, so there is nothing to print. |
-| **Day before / morning** | Set up screens and devices, run one live round with test data if you still can, clear **Problems**, then set the event to its live status. |
+| **Day before / morning** | Set up screens and devices, run one live round with test data if you still can, clear **Problems**, and check that the event is **Published**. |
 | **On the day** | Follow [Live operations](/manager-guide/live-operations/). |
 | **After** | Confirm and publish all rounds, then [Post-event and exports](/manager-guide/post-event/). |
 
@@ -105,10 +106,13 @@ Vote4Dance gives access per app, so decide who gets what before the day.
 
 Full detail, including the naming traps: [Users, apps and stations](/manager-guide/users-and-stations/).
 
-## Next steps
+## The rest of the way
 
-1. [Event setup](/manager-guide/event-setup/) — create the event
-2. [Competition setup](/manager-guide/competition-setup/) — classes, rounds, judges
-3. [Registration and check-in](/manager-guide/registration-checkin/)
-4. [Test run and venue rehearsal](/manager-guide/test-run/) — prove it works before the day
-5. [Live operations](/manager-guide/live-operations/) — the event-day runbook
+The work, in the order most organizers do it. Each is a group of pages in the
+[Organizer](/organizer/) section.
+
+1. [Set up the event](/organizer/event/): create the event, give people their apps, floors and screens
+2. [Classes, rounds and judges](/organizer/classes-rounds-judges/): what is danced, who judges it, the schedule
+3. [Registration and sales](/organizer/registration-and-sales/): entries, e-mails, tickets and the door
+4. [Rehearsal and event day](/organizer/event-day/): prove it works before the day, then run it
+5. [After the event](/organizer/after/): results, points, exports and diplomas

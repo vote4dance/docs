@@ -1,36 +1,30 @@
 ---
 layout: page
-title: Applying for a school/club
+title: How members join
+description: How dancers and staff find and join your club, and how you approve the people who apply.
 permalink: /school-club/applying-for-a-school-club/
 parent: School/Club
-nav_order: 2
+nav_order: 3
 ---
 
-# Applying for a school or club
+# How members join
 
-At organization level, this step means making your school/club profile clear, searchable, and ready for members to join without confusion.
+Dancers and staff join your club themselves. Your part is to make the club easy to find, and to approve the people who apply.
 
 ## The mechanics on your side
 
-**Member approval** is a switch on the club: "New users need to be approved before becoming
-members". With it on, applications queue on the members list as **Requires your action**, and you
-approve them one by one or with **Approve all**. With it off, anybody who applies is in.
+**Member approval** is a setting in the club's details: "New users need to be approved before
+becoming members". With it on, the people who ask to join wait under **Members** as **Requires
+your action**, and you approve them one by one or with **Approve all**. With it off, anybody who
+asks is a member at once. You change it with **Edit organization** on the club's **Home** page.
 
-Approving takes at least the **Manager** role. What you give people afterwards matters more than
-the approval itself:
-
-| Role | Give it to |
-|---|---|
-| **Member** | Dancers. They represent the club and coaches can enter them; they cannot register on the club's behalf or manage members. |
-| **Coach** | Whoever creates competitors, registers them and pays for the club's registrations. |
-| **Manager** | Whoever approves memberships and handles the club's federation licences. |
-| **Administrator** | Whoever runs the club: invites people, sets roles below administrator, applies to federations, edits or deletes the club. |
-
-A dancer left on **Member** is correct, not a mistake to fix.
+Approving takes at least the **Manager** role. Everyone joins as a **Member**. That is the right
+role for a dancer. Give **Coach**, **Manager** or **Administrator** only to the people who do
+that work: what each role can do is listed under [Roles](/school-club/club-admin/#roles).
 
 ## How members find and join the club
 
-1. The dancer creates their own personal account. See [Account creation](/dancer/account-creation/).
+1. The dancer creates their own personal account. See [Creating your account](/dancer/account-creation/).
 2. They find the club and press **Join organization**.
 3. With **Member approval** on, they wait under **Members** until a manager or administrator
    approves them. With it off, they are members at once.
@@ -49,8 +43,8 @@ role under **Permissions**.
 
 ## Before you tell members to join
 
-- At least two people have the **Administrator** role. Only Vote4Dance support can add the
-  second one, so ask early.
+- At least two people have the **Administrator** role. Only Vote4Dance can add the
+  second one, so [ask early](/getting-help/#writing-to-vote4dance).
 - Someone with **Manager** or higher will approve applications, if **Member approval** is on.
 - The club's details are complete.
 
@@ -58,11 +52,7 @@ role under **Permissions**.
 
 | Problem | Fix |
 |---|---|
-| A member joined the wrong club | They leave it and join yours. Check their licence names your club too: an active licence's club can only be changed by the federation, by reissuing it. |
+| A member joined the wrong club | They leave it and join yours. Check their license names your club too: an active license's club can only be changed by the federation, by reissuing it. |
 | Applications are waiting and nobody approves them | Only managers and administrators can approve. Coaches do not see the waiting list. There is no reminder. |
-| There are two profiles for your club | Do not add members to both. Ask your federation which one is the real club; moving competitors and licences between clubs is done by the federation. See [Club transfers](/federation/club-transfers/). |
-| **Add** does nothing | Only an administrator can add people, the search needs at least three letters, and the person needs an account. |
-
-## Next step
-
-Continue to [Joining a federation](/school-club/joining-a-federation/).
+| There are two profiles for your club | Do not add members to both. Ask your federation which one is the real club; moving competitors and licenses between clubs is done by the federation. See [Club transfers](/federation/club-transfers/). |
+| You cannot find a way to add someone | Nobody is added from the club's side. Send them the club's page and ask them to press **Join organization**. |

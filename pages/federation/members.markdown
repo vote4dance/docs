@@ -1,9 +1,10 @@
 ---
 layout: page
 title: Members
+description: "The federation's Members screen: which competitors are in which class, the dancers and clubs behind them, class history and the rule-check log."
 permalink: /federation/members/
-parent: Federation
-nav_order: 5
+parent: Clubs and people
+nav_order: 1
 help:
   federation.state: competitors
   federation.state.dancers: dancers
@@ -17,6 +18,8 @@ help:
 # Members
 
 **Members** is where federation staff answer "who belongs here": which competitors are in which class, the dancers behind them, the clubs, how classes changed over time, and what the automatic rule checks decided. Open it from `Federation → Members`.
+
+A competitor is whoever enters a class together: a couple, a solo dancer, a duo or a group. A club is called an **Organization** on these screens.
 
 The page has five tabs. Each one has its own address, so you can bookmark or share a tab:
 
@@ -45,9 +48,9 @@ Every change on this page is checked by the server. Class memberships and club a
 | **Sync federation progress** | Competitors | Administrator |
 | Preview and run the **Age-up batch transition** | Competitors | Administrator |
 | Search for a dancer | Dancers | Administrator |
-| Approve an organization or mark it pending, allow or revoke license issuing | Organization page | Manager |
-| Remove an organization from the federation | Organization page | Administrator |
-| Assign or change a competitor's organization, rename a competitor | Organization page, **Transfers** tab | Administrator |
+| Approve a club or mark it pending, allow or revoke license issuing | The club's page | Manager |
+| Remove a club from the federation | The club's page | Administrator |
+| Assign or change a competitor's club, rename a competitor | The club's page, **Transfers** tab | Administrator |
 
 The History and Enforcement log tabs are read-only for everyone.
 
@@ -124,6 +127,8 @@ Use this for a manual promotion, demotion, correction or class move.
    A **Carryover preview** line shows the points the new class will start with.
 4. Press **Save changes**.
 
+If the competitor had an earlier membership in the class you move them to, for example a retired one from an earlier season, that membership becomes the current one with your changes, and the one you edited is retired. If they are still active in that class, you see "This competitor already has an active membership in that class": edit or remove that membership instead.
+
 The change is written to the competitor's class history (see [History](#history)): as an **age move** when the new class is in a different age group, otherwise as **manual**. Promotion points and how they are earned are explained in [Promotion points](/federation/progression/).
 
 ### Removing a membership
@@ -146,7 +151,7 @@ Below the roster is the **Age-up batch transition**: set an **Effective date**, 
 
 ### Organization changes
 
-Do not use the roster to change which club a competitor represents. Use the organization's page, reached from the [Organizations](#organizations) tab, so the transfer history stays in one place. See [Club transfers](/federation/club-transfers/).
+Do not use the roster to change which club a competitor represents. Use the club's page, reached from the [Organizations](#organizations) tab, so the transfer history stays in one place. See [Club transfers](/federation/club-transfers/).
 
 ---
 
@@ -170,6 +175,20 @@ The summary has four parts:
 
 This tab only reads. To act on a license, use the license pages; see [Federation admin licenses](/federation-licenses/federation-admin/).
 
+### When a dancer deletes their account
+
+A dancer can delete their own account ([Delete your account](/signing-in/#delete-your-account)). The federation's own records stay as they are:
+
+| What | After the account is deleted |
+|---|---|
+| The account | It can no longer be signed in to. Its email address and ID photo are removed; the name stays. The dancer no longer comes up in the search on this tab, and their summary no longer opens. Their public dancer page is gone. |
+| Licenses | Unchanged. They stay in `Federation → Licenses` with the dancer's name and the status they had, so an **active** license stays **active** until you change it. |
+| Club memberships | Removed: the dancer is taken off every club's member list. |
+| Competitors and class memberships | Unchanged. The couples and teams the dancer was in keep the dancer as a member, and keep their class memberships, points and history. |
+| Results and rankings | Unchanged. |
+
+A deleted account cannot be brought back. If the dancer later makes a new account, it starts without the old one's licenses and competitors.
+
 ---
 
 ## Organizations
@@ -183,7 +202,7 @@ Click a club to open its page. There:
 - an Administrator can also **Remove from federation**, and on the **Transfers** tab use
   **Assign organization**, **Change organization** and **Rename competitor**
 
-What each of these does to licences, teams and representation is covered in [Club transfers](/federation/club-transfers/) and [Federation admin licenses](/federation-licenses/federation-admin/).
+What each of these does to licenses, competitors and representation is covered in [Club transfers](/federation/club-transfers/) and [Federation admin licenses](/federation-licenses/federation-admin/).
 
 ---
 
