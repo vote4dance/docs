@@ -230,7 +230,9 @@ made fresh each time.
 
 ![Confirming that you withdraw from a class](/assets/images/my-registration/withdraw.png)
 
-Everyone on the entry is taken off the class, and each of you gets an email confirming it.
+Everyone on the entry is taken off the class, and each of you gets an email confirming it. If the
+organizer has already made the start list, your name stays on it until the organizer updates the
+start list from the registrations.
 
 - You can withdraw while the class's registration period is open. After it closes the class says
   **Registration has closed: changes only at the desk**: ask the organizer.
