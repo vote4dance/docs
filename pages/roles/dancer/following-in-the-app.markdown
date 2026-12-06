@@ -32,13 +32,21 @@ Following a dancer is free. Follow them once and you see them at every event the
 
 - **On a dancer's profile:** tap **Follow**. If the dancer approves new followers, the button says **Ask to follow** and your request waits for a yes.
 - **On an entry:** tap the heart. On a couple's entry this follows both dancers at every event. **Only this event** in the message that follows keeps it to this event.
-- **A club:** open the competition's **Competitors** tab, unfold **Organizations at this event** and tap the heart next to the club. [Find your club's rounds](/spectator/following-the-schedule/#find-your-clubs-rounds) shows how to pick out their rounds in the schedule.
+- **A club:** open the competition's **Competitors** tab, unfold **Organizations at this event** and tap the heart next to the club. This follows the club at every event of the same federation (see [Follow a club](/dancer/following-dancers/#follow-a-club)). [Find your club's rounds](/spectator/following-the-schedule/#find-your-clubs-rounds) shows how to pick out their rounds in the schedule.
 
-The **Following** tab collects what you follow. **My dancers** and **Clubs** at the top list the dancers and clubs you follow at every event; a request still waiting says **Waiting for approval**, or **Waiting for a guardian** for a young dancer. Below them, the dancers and clubs you follow are grouped by competition. For each followed competitor you see the class, when they dance, and whether they got through. **Clear** removes everything you follow in that competition.
+The **Following** tab collects what you follow. **My dancers** at the top lists the dancers and clubs you follow at every event. Tap a dancer to open their profile, or the heart to stop following. A line under a name tells you more:
+
+- **Waiting for approval**: your request has not been answered yet.
+- **Not getting updates**: the dancer has turned following off, so you hear nothing about them for now.
+- **Clubs**: a club you follow.
+
+![My dancers on the Following tab: two followed dancers, a request waiting for approval and a club](/assets/images/following/app-my-dancers-waiting.png)
+
+Below them, the dancers and clubs you follow are grouped by competition. For each followed competitor you see the class, when they dance, and whether they got through. **Clear** removes everything you follow in that competition.
 
 Competitions that are over and archived move to **Earlier events** at the bottom of the tab, folded away. Tap the heading to unfold it. Each competition there is one line with its date and how many dancers and clubs you follow at it. Tap the line to open the competition and see its results, or tap **Clear** to stop following them. What you follow there stays followed until you clear it.
 
-![Earlier events on the Favorites tab, unfolded, with two competitions](/assets/images/app/favorites-earlier-events.png)
+![Earlier events on the Following tab, unfolded, with two competitions](/assets/images/app/favorites-earlier-events.png)
 
 In app versions from before **Earlier events**, archived competitions are no longer listed on the tab. What you follow there is kept and shows again under **Earlier events** once you update the app.
 
@@ -46,7 +54,7 @@ In app versions from before **Earlier events**, archived competitions are no lon
 
 Premium adds what happens while it happens: a notification the moment a dancer you follow goes through a round or gets their placing, and the **Favorites** view of the schedule and the results (**Following** in the app), which picks out the rounds and places of everyone you follow. Without Premium you still follow dancers and clubs, see their entries with a heart and get the summary after each event.
 
-![Favorites tab with an example of followed dancers and a club](/assets/images/app/favorites-example.png)
+![Following tab with an example of followed dancers and a club](/assets/images/app/favorites-example.png)
 
 *The example card shown on the tab before you have Premium. The names are made up.*
 

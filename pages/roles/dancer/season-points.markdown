@@ -35,7 +35,7 @@ The bar under each row fills towards the next limit. The line under the bar says
 | **2 points to go · from 18 you dance Ultimate Talent** | The team is close to the limit. |
 | **From the next competition you dance Rising Talent.** New Talent closed at 7 points. | The team has reached the limit. From its next competition it dances the level above. |
 
-A team's own screen, under **Teams**, shows the same card for that team.
+On your **Profile** tab, tap a team under **Dancers** to open its own screen, which shows the same card for that team. A couple or group on a public profile opens its [team page](/school-club/team-pages/) instead, which has no points card.
 
 If you also dance in a federation that moves dancers up at a points total, such as a West Coast Swing registry, that row shows under **Other federation**. It reads, for example, **May move up to Intermediate · moves up at 16 points**: you may already enter the higher level, and at 16 points you must.
 

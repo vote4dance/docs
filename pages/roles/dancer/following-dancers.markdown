@@ -42,9 +42,13 @@ Each result opens its class at that event. A dancer's page only shows events tha
    You can change this later: click **Following** on their page and pick again.
 4. If they dance with a partner, Vote4Dance offers **Follow (partner) too?**. Each dancer is followed on their own, so following one never follows the other for you. Click **Follow** or **Not now**.
 
+   ![The app asks whether to follow the dancer's partner too, with Follow and Not now](/assets/images/following/app-follow-partner-too.png)
+
 ![The choice of what to hear about a dancer you follow](/assets/images/following/web-follow-notify.png)
 
-In the app you can also tap the heart on an entry. On a couple's entry, the heart follows both dancers at every event. Tap **Only this event** in the message that follows if you only want them at this competition.
+In the app you can also tap the heart on an entry. On a couple's entry, the heart follows both dancers at every event. Tap **Only this event** in the message that follows if you only want them at this competition. A group or formation, or an entry whose dancers have no account, is followed at this event only.
+
+![After tapping the heart on an entry: Following and the dancers' names, with Only this event](/assets/images/following/app-entry-heart-only-this-event.png)
 
 To stop following, click **Following** and then **Unfollow**. You stop hearing about them at every event.
 
@@ -53,11 +57,18 @@ To stop following, click **Following** and then **Unfollow**. You stop hearing a
 Some dancers want to know who follows them. Their page then shows **Ask to follow** instead of **Follow**:
 
 - A dancer under 16 always approves through a parent: a guardian linked to their account says yes or no.
-- A dancer who shows their profile to **My followers** only approves each new follower themselves (from 16).
+- A dancer who shows their profile to **My followers** only approves each new follower themselves (from 16). Until the dancer turns 18, a guardian can approve too.
 
 1. Click **Ask to follow**. The button changes to **Requested**.
-2. You follow them once the request is approved. Until then, they show on your list as **Waiting for approval**.
-3. Click **Requested** to withdraw your request.
+2. You follow them once the request is approved. Until then, they show on your list as **Waiting for approval**. If the profile is for followers only, it still says "This dancer has no public profile." while you wait.
+
+   ![A dancer's profile while the follow request waits: the profile is not shown and the button says Requested](/assets/images/following/app-profile-requested.png)
+
+   When the request is approved, the profile opens with the dancer's name, results and teams, and the button says **Following**.
+
+   ![The same profile after the request was approved: the dancer's name, Following with a bell, and Share profile link](/assets/images/following/app-profile-following.png)
+
+3. To withdraw your request, click **Requested** and then **Unfollow**.
 
 ![Ask to follow on a young dancer's page, on a phone](/assets/images/following/web-ask-to-follow-phone.png)
 
@@ -69,14 +80,22 @@ If a dancer has turned off **Let people follow me**, nobody new can follow them,
 
 Follow a club to see all its dancers at every event, for example as a coach or a team leader.
 
-1. Open a competition the club is at and go to the **Competitors** tab.
-2. Unfold **Organizations** and click the heart next to the club.
+1. In the app, open a competition the club is at and go to the **Competitors** tab.
+2. Unfold **Organizations at this event** and tap the heart next to the club. The heart fills.
 
-The club is then followed at every event. [Find your club's rounds](/spectator/following-the-schedule/#find-your-clubs-rounds) shows how to see when its dancers are on.
+![Organizations at this event, with the heart filled next to STHLM DanceCrew (SDC)](/assets/images/following/app-club-followed.png)
+
+The club is then followed at every event of the same federation as the competition where you tapped the heart. Clubs in different federations can use the same short letters, so at an event of another federation a club with the same letters is a different club, and its heart stays empty. Follow it there too if it is the club you mean.
+
+![An event of another federation: Starlight Dance Company, also SDC, with an empty heart](/assets/images/following/app-club-other-federation.png)
+
+*At an event of another federation, a club with the same letters (SDC) is not followed.*
+
+To stop following the club, tap the filled heart again. On the website, the heart next to a club on the event's **Competitors** tab follows the club at that event only, and needs Premium. [Find your club's rounds](/spectator/following-the-schedule/#find-your-clubs-rounds) shows how to see when its dancers are on.
 
 ## See everyone you follow
 
-**In the app**, open the **Following** tab. **My dancers** and **Clubs** list everyone you follow at every event. See [Following results in the app](/dancer/following-in-the-app/#follow-dancers-and-clubs).
+**In the app**, open the **Following** tab. **My dancers** lists the dancers and clubs you follow at every event. See [Following results in the app](/dancer/following-in-the-app/#follow-dancers-and-clubs).
 
 **On the website**, the **My Favorites** page lists them under **Dancers and clubs you follow**. Click a name to open their page, or **Unfollow** to stop.
 

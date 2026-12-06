@@ -213,6 +213,8 @@ What deleting does:
 - If you are in a [family](/dancer/family/), the links to your children or parents are removed. Your children's accounts stay.
 - Your name and e-mail address are removed from your ticket orders. Nothing is refunded.
 - Your public dancer page is no longer shown.
+- Your name on your entries in start lists and results shows as **Unknown dancer**. The results stay, and so do your club's totals.
+- The dancers and clubs you follow are no longer followed, nobody follows you any more, and your profile photo is removed.
 
 What it does not do:
 

@@ -16,10 +16,10 @@ You decide who sees it and who may follow you. These settings are in the Vote4Da
 ## See your own profile
 
 1. Open the **Profile** tab in the app.
-2. Tap the card with your name at the top. Your profile opens, with **This is how other dancers see you** at the top.
-3. Tap **Share profile** to send the link to someone. On the website the same link opens your page.
+2. Tap the card with your name at the top, **View your public profile**. Your profile opens, with **This is how other dancers see you** at the top.
+3. Tap **Share profile link** to send the link to someone, for example a relative who wants to follow you. On the website the same link opens your page.
 
-Your followers are under your name: **Followers**, or how many follow you, with **Follow requests** when someone is waiting for your answer. Tap it to open your settings.
+Your followers are under your name, on the line with a heart: how many follow you, or **Followers**, followed by **· Follow requests** when someone is waiting for your answer. Only you see that number. Tap the line to open your settings.
 
 ## Choose who sees your profile
 
@@ -30,9 +30,12 @@ Your followers are under your name: **Followers**, or how many follow you, with 
    - **My followers**: only the followers you approve. Each new follower asks first, and you answer under **Follow requests**.
    - **My family only**: you, your guardians and your children linked under [Family](/dancer/family/).
    - **Only me**
+
+   ![Followers in the app: the number of followers, Let people follow me, and the choices under Who sees my profile](/assets/images/following/app-followers-settings.png)
+
 3. With **Everyone**, you also choose **Show my profile in search engines**. It is off unless you turn it on: Google and other search engines then leave your profile out of their results, while people with the link can still open it.
 
-A profile shown to fewer people also changes start lists and results: your name stays on them, but it no longer leads to your profile for people who may not see it.
+You and your family always see your profile, whatever you choose. Someone who may not see it gets "This dancer has no public profile.". A profile shown to fewer people also changes start lists and results: your name stays on them, but it no longer leads to your profile for people who may not see it.
 
 ### Turn following off
 
@@ -54,6 +57,8 @@ A profile photo is optional, and shows on your profile to everyone who can see i
 1. Open your profile and tap **Followers**.
 2. Under **Profile photo**, tap **Choose photo** and pick one. **Change** replaces it and **Remove** takes it away.
 
+   ![The end of Followers: Only me, Show my profile in search engines, and Profile photo with Choose photo](/assets/images/following/app-followers-search-photo.png)
+
 A dancer under 13 cannot have a profile photo.
 
 ## Children and young dancers
@@ -66,7 +71,7 @@ A young dancer's profile is kept to fewer people, whatever is chosen:
 | 13 to 15 | **Signed-in users** | A guardian approves each one |
 | 16 and over | **Everyone** | Anyone may follow, unless the dancer picks **My followers** |
 
-The choices above that limit are not offered. On the day a dancer turns 13 or 16, the limit moves with them.
+The choices above that limit are not offered. On the day a dancer turns 13 or 16, the limit moves with them. From 16 the dancer approves their own followers; until they turn 18, a guardian can approve them too.
 
 Dancers aged 13 to 15 show with the first letter of their last name, such as **Ella N.**, on their profile, start lists and team pages. Their family and the people in their own club see the whole name.
 
@@ -74,11 +79,15 @@ Dancers aged 13 to 15 show with the first letter of their last name, such as **E
 
 When someone asks to follow your child, you get a notification, or an e-mail if you do not have the app, and answer it on your child's profile:
 
-1. Open your child's profile. You can open it from their name in a start list, or switch to their account under [Family](/dancer/family/) and open the **Profile** tab.
-2. Tap **Followers**.
+1. Tap the notification in the app: it opens your child's **Followers**. Or open your child's profile yourself, from their name in a start list or a team's list of dancers, or by switching to their account under [Family](/dancer/family/) and opening the **Profile** tab.
+2. Tap **Followers · Follow requests** under your child's name.
 3. Under **Follow requests**, tap **Approve** or **Remove**.
 
-You can change your child's settings from the same screen. Turn off **Requests to follow my child** in the app's notification settings if you would rather not get the notification.
+   ![A child's Follow requests, opened by a guardian, with Approve and Remove](/assets/images/following/app-follow-requests.png)
+
+Follow requests are answered in the app; the website has no **Followers** page.
+
+You can change your child's settings from the same screen. Your child sees **Waiting for a guardian** next to a request, as only a guardian can answer it. Turn off **Requests to follow my child** in the app's notification settings if you would rather not get the notification.
 
 If no guardian is linked to a child's account, nobody can approve their followers yet, and the **Followers** screen says so. Link your account to your child's under [Family](/dancer/family/).
 
@@ -90,6 +99,10 @@ When a club puts up a [team picture](/school-club/team-pages/#the-team-picture) 
 - **18 and over:** the picture shows straight away, and you can ask for it to come down.
 
 The question is under **Team pictures to approve**, on the app's **Profile** tab and on your account page on the website. Tap **Yes, show it** or **No**; as an adult, **Fine by me** or **Take it down**.
+
+![Team pictures to approve on the Profile tab in the app](/assets/images/following/app-team-pictures-to-approve.png)
+
+![Team pictures to approve under My account on the website, with Yes, show it and No for each child](/assets/images/following/web-team-pictures-to-approve.png)
 
 ## When an account is deleted
 
