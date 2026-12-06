@@ -120,6 +120,25 @@ If the event you are at started from a start list the organizer imported, instea
 registrations in Vote4Dance, your entries are found by the Federation ID on your license, so they
 are listed here too.
 
+### When the organizer changes your entry
+
+The organizer builds the start list from the registrations, and can still change your entry there:
+move it to another class, for example when two small classes are danced together, or withdraw it.
+Your class shows what is actually danced:
+
+- **You dance in** and a class: the organizer has put your entry in another class. The class you
+  registered for stays as the title, and the rounds and times shown are those of the class you
+  dance in.
+- **Withdrawn by the organizer** and the reason, for example **Withdrawn by the organizer:
+  Sickness**, in place of the rounds: the organizer has taken your entry off the start list. When
+  the reason is private or "other", it just says **Withdrawn by the organizer**.
+- **Disqualified by the organizer**: the organizer has disqualified your entry.
+
+Your payment is not changed by any of these. If you think something is wrong, or want to ask about
+a refund, [contact the organizer](/getting-help/#reaching-the-organizer).
+
+![A class on My registration that says You dance in another class, and one withdrawn by the organizer](/assets/images/my-registration/my-registration-entry-lines.png)
+
 ### The buttons at the top
 
 - **Add a class** opens the event's registration with your competitor already picked.
