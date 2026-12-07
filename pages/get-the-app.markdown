@@ -34,3 +34,27 @@ Vote4Dance? Choose **Join Vote4Dance** on the first screen. See [Signing in](/si
 
 Working at a competition? Desk staff can also take card payments in the app, with
 [Tap to Pay on iPhone](/manager-guide/tap-to-pay/).
+
+## Usage statistics
+
+The first time you open the app, it asks whether we may collect usage statistics: how the app is used, such as which screens
+are opened, so we can see what works and improve the app. Nothing is
+collected until you answer, and nothing is collected if you choose **Decline**. The statistics are
+never used for advertising.
+
+![The Usage statistics question at the bottom of the screen, with Decline and Accept](/assets/images/app-usage-statistics/consent-prompt.png)
+
+Tap **Accept** to allow it or **Decline** to say no. The app remembers your answer on this phone
+and does not ask again.
+
+For a dancer under 18, the statistics are never linked to their account, even when the answer
+is yes.
+
+### Change your answer
+
+1. Open the **Profile** tab and tap **Settings**. If your app shows a **Settings** tab instead of **Profile**, open that.
+2. Turn **Usage statistics** on or off. The change applies straight away.
+
+![Usage statistics switched on in Settings](/assets/images/app-usage-statistics/settings-switch.png)
+
+When you turn it off, the statistics already collected from this phone are cleared from it too.
