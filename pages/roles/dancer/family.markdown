@@ -144,6 +144,7 @@ Vote4Dance (see [If something does not work](#if-something-does-not-work)).
 Some things cannot be done from your own login while you are in your child's account, so a parent can never lock a child out or change what belongs to the child alone:
 
 - changing the **password**, or the **email address**
+- changing the **birth date** of a child who is 18 or older
 - deleting the account
 - creating API keys
 - saving or removing a **passkey**
