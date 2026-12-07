@@ -207,6 +207,28 @@ was the next time the page loads. Start again with **Let Anna take over**.
 
 Your child's account, registrations and results stay. You can add them again later with their email.
 
+## When your child turns 18
+
+From their 18th birthday your child decides for themselves. You stay in their family, but you can no
+longer open their account, register them as their parent, show their ID or get their registration
+mails, until they say you may.
+
+On your child's card the **Open … account** button is gone, and the card says that only they can let
+you keep opening it. **Let … take over** and **Remove from my family** are still under **···**.
+
+![A grown child's card: 19 years, no Open button, and the note that only they can let you keep opening the account](/assets/images/family/turned-18-card.png)
+
+If your child wants you to keep helping, for example with registrations and payments:
+
+1. Your child signs in with their own login and opens **Family**.
+2. Under **Who can open your account**, next to your name, they press **Let them keep helping**.
+3. They press **Let them keep helping** again to confirm.
+
+![Who can open your account, with the note "You're 18" and the Let them keep helping button](/assets/images/family/turned-18-adult.png)
+
+From then on you open their account as before. Your child can take this back at any time with
+**Remove**.
+
 ## Who can open your account
 
 If a parent has added you to their family, you see this when you sign in with your own login and open
@@ -249,6 +271,8 @@ Season points have their own rules: see [Who can see your points](/dancer/season
 | **This address already has an account. Use My child already has an account instead.** | Your child already has an account. [Bring it in](#my-child-already-has-an-account) instead of creating a second one. |
 | **Yahoo and AOL can't receive your address with a name added. Use your child's own address, or a second one you read.** | Your own address is at Yahoo or AOL, which do not deliver an address with a name added. Type another address for your child. |
 | **Adults manage their own accounts.** | Family is for children under 18. |
+| **They are 18 now. Only they can let you open their account, from Family in their own account.** | Your child has turned 18. Ask them to press **Let them keep helping** (see [When your child turns 18](#when-your-child-turns-18)). |
+| **This is for when you are 18. Until then your parent can help you anyway.** | Only someone who is 18 or older needs to say yes. |
 | **You're signed in as a child's account. Create your own first.** | You are signed in to an account whose birth date makes it under 18. [Create an account](/dancer/account-creation/) of your own. |
 | **Wrong email or password. Use the code instead.** | Use the code at the top of the dialog. |
 | **Ten children is the most one account can manage. Write to us if you need more.** | [Write to Vote4Dance](/getting-help/#writing-to-vote4dance). |
