@@ -37,10 +37,11 @@ Working at a competition? Desk staff can also take card payments in the app, wit
 
 ## Usage statistics
 
-The first time you open the app, it asks whether we may collect usage statistics: how the app is used, such as which screens
-are opened, so we can see what works and improve the app. Nothing is
-collected until you answer, and nothing is collected if you choose **Decline**. The statistics are
-never used for advertising.
+The first time you open the app, it asks whether we may collect usage statistics with Google
+Analytics for Firebase: how the app is used, such as which screens are opened, so we can see what
+works and improve the app. Nothing is collected until you answer, and nothing is collected if you
+choose **Decline**. The statistics are never used for advertising. **Privacy Policy** under the
+question opens our privacy policy.
 
 ![The Usage statistics question at the bottom of the screen, with Decline and Accept](/assets/images/app-usage-statistics/consent-prompt.png)
 
@@ -48,7 +49,8 @@ Tap **Accept** to allow it or **Decline** to say no. The app remembers your answ
 and does not ask again.
 
 For a dancer under 18, the statistics are never linked to their account, even when the answer
-is yes.
+is yes. When a child under 13 is signed in, nothing is collected at all: the app does not ask, and
+**Usage statistics** in **Settings** stays off.
 
 ### Change your answer
 
