@@ -12,6 +12,7 @@ child_nav_order: reversed
 ## 2026-12-07
  🛠️ **Improvements**
 * Public: With **Show registrations** on, a couple or team that is already on the start list is no longer also listed under another class from a registration the import did not bring in. The **Competitors** tab now shows them once, from the start list; the registration stays flagged on **Sign-ups** (see [Show registrations before the start list is in](/manager-guide/live-operations/#show-registrations-before-the-start-list-is-in))
+* Scrutineer (Beta): On a day's **Results online** page, **Judges' marks** and **Live placings in the app** now show the event's setting, and grey out the choices it rules out. The public page always used the stricter of the day and the event, so a day set to **All rounds** under an event set to **Before the final** showed placings only before the final, without saying why. **Change it on the event** opens the event's setting (see [A day shows no more than its event](/manager-guide/live-operations/#a-day-shows-no-more-than-its-event))
 
 ## 2026-12-06
  ⭐ **New**
