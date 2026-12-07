@@ -209,6 +209,10 @@ There is no shared judge PIN. Each judge sets their own four-digit PIN on their 
 
 Closing the app or restarting the device does not sign the judge out. The Judging app opens on **Judge screen locked** again, and the PIN is all the judge needs. A tablet you handed out goes back to the Judging app by itself; see [When a judge tablet restarts](/manager-guide/users-and-stations/#when-a-judge-tablet-restarts).
 
+While the app checks the PIN, **Checking PIN…** shows under the boxes. A tablet that has been asleep sometimes wakes up without a working connection. The app then says "The server did not answer. Check the network and enter your PIN again." within a few seconds. The judge waits a moment for the tablet to reconnect and enters the PIN again; it was not wrong. A wrong PIN says "Incorrect PIN. Please try again." instead.
+
+![The lock screen when the server did not answer](/assets/images/judges/pin-server-did-not-answer.png)
+
 A judge has **one PIN for the whole event**. If they judge in several competitions of the same event, the same PIN works in all of them.
 
 If a judge forgets their PIN, press **Reset PIN** on their row and confirm. The PIN is cleared for every competition in the event, and the next time the judge opens the Judging app they set a new one. **Reset PIN** is greyed out until the judge has set a PIN.

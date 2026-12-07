@@ -747,7 +747,9 @@ submitted: their padlock is open. Then check, in this order:
    [A judge's tablet loses the network](#a-judges-tablet-loses-the-network).
 4. **Is the judge stuck at the PIN?** The Judging app locks itself after 10 minutes without use.
    If the judge has forgotten the PIN, press **Reset PIN** on their row in
-   `Manager → Competition → Judges`. See [PIN](/manager-guide/judges/#pin).
+   `Manager → Competition → Judges`. If the app says "The server did not answer", the PIN is
+   fine: the tablet has no connection yet, so the judge waits a moment and enters it again.
+   See [PIN](/manager-guide/judges/#pin).
 5. **Does the app refuse to submit?** The Judging app says why, for example "Must have results
    on all participants". The judge completes the marks and presses **Submit results** again.
 
