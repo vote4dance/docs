@@ -11,6 +11,7 @@ help:
   public.account.family.confirm: first-confirm-your-own-address
   public.account.family.bring-in: my-child-already-has-an-account
   public.account.family.take-over: let-your-child-take-over
+  public.account.family.delete: delete-your-childs-account
   public.account.family-ids: show-your-childrens-ids-at-the-entrance
 ---
 
@@ -113,7 +114,19 @@ A child under 16 whose account has no parent linked yet sees a prompt that expla
 ## Your children
 
 Each child has a card with their age, their club and where their mail goes. Press the **···** button
-on a card to let your child take over or to remove them from your family.
+on a card to let your child take over, to remove them from your family or to delete their account.
+
+### When your child has another parent
+
+A child can be in more than one parent's family, for example when both parents register them. The
+card then says who else is in your child's family, for example **Also in Anna's family: Peter
+Lindgren**. They can open your child's account just like you.
+
+When someone else adds your child to their family, every parent already in it gets an e-mail saying
+who was added. Open **Family** to see them on your child's card. If that is not right, write to
+Vote4Dance (see [If something does not work](#if-something-does-not-work)).
+
+![A child's card saying Also in Anna's family, with the other parent's name](/assets/images/family/other-parent.png)
 
 ![The Family page with three children. One card says Waiting for Maja to accept](/assets/images/family/your-children.png)
 
@@ -131,6 +144,7 @@ on a card to let your child take over or to remove them from your family.
 Some things cannot be done from your own login while you are in your child's account, so a parent can never lock a child out or change what belongs to the child alone:
 
 - changing the **password**, or the **email address**
+- changing the **birth date** of a child who is 18 or older
 - deleting the account
 - creating API keys
 - saving or removing a **passkey**
@@ -206,6 +220,31 @@ was the next time the page loads. Start again with **Let Anna take over**.
 2. Press **Remove** to confirm.
 
 Your child's account, registrations and results stay. You can add them again later with their email.
+
+## Delete your child's account
+
+You can delete the account of a child under 18 in your family, whether you created it or brought it
+in. You do not need your child's password. Do this from your own login: it is not offered while you
+are in your child's account.
+
+1. On your child's card, press **···** and choose **Delete Anna's account**.
+2. Read what goes and what stays, and press **Delete account**.
+
+   ![The dialog Delete Anna's account?, listing what is deleted and what stays](/assets/images/family/delete-child.png)
+
+What is deleted, for good:
+
+- the sign-in, so nobody can sign in to the account again
+- your child's name, address, ID photo and profile photo
+- club memberships, follows and the links to you and any other parent
+
+What stays: results your child danced, shown as "Unknown dancer", so a club's and a country's totals
+still add up, and payments already made.
+
+If your child has another parent in Vote4Dance, that parent gets an e-mail saying who deleted the
+account. Deleting cannot be undone.
+
+From 18 only your child can delete their own account, from their own login under **My account**.
 
 ## When your child turns 18
 
