@@ -21,7 +21,7 @@ On Android, the same feature is called **Card payments on this phone**.
 
 - **Stripe connected** for the event. Set this up on the event's Shop page, see [Before you sell](/manager-guide/shop/#before-you-sell).
 - **Something to sell at the desk**: an active product in the [Shop](/manager-guide/shop/#products) with a price.
-- **A staff member with desk rights** on the event — **Check-in**, **Sales** or **Manager** — signed in to the Vote4Dance app. Give them these rights under [Users, apps and stations](/manager-guide/users-and-stations/).
+- **A staff member with desk rights** on the event — **Check-in**, **Sales** or **Manager** — signed in to the Vote4Dance app. Give them these rights under [Users, apps and devices](/manager-guide/users-and-stations/).
 - **The Vote4Dance app, version 1.13.0 or later.** If the event's **Overview** has no **Tap to Pay on iPhone** card, update the app from the App Store or Google Play.
 - **An iPhone XS or later** with a current version of iOS, or an Android phone with Android 13 or later and contactless (NFC). On Android, **developer options** must be turned off; see [On an Android phone](#on-an-android-phone).
 - **Mobile data** on the phone. Without a connection, take cash.
@@ -65,7 +65,7 @@ If this phone has not turned Tap to Pay on yet, tapping **Tap to Pay on iPhone**
 
 ## Taking a card from the web till
 
-The check-in station's till — `Check-in → Sell` on a laptop or tablet — can hand a card payment to a staff member's phone:
+The check-in desk's till — `Check-in → Sell` on a laptop or tablet — can hand a card payment to a staff member's phone:
 
 1. Build the sale as usual, and tap **Take a card**.
 
@@ -118,4 +118,4 @@ Tap to Pay on iPhone works like the rest of the shop:
 
 - [Shop — tickets, meals and merch](/manager-guide/shop/): the products you sell, the orders and connecting Stripe
 - [At the door](/manager-guide/the-door/): scanning tickets and selling at the desk
-- [Users, apps and stations](/manager-guide/users-and-stations/): giving your desk staff access
+- [Users, apps and devices](/manager-guide/users-and-stations/): giving your desk staff access

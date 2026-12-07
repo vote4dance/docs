@@ -10,7 +10,11 @@ child_nav_order: reversed
 
 # Release notes
 ## 2026-12-07
+ ⭐ **New**
+* Scrutineer (Beta): **Screens & devices** is one place to set up every shared device at an event: TVs and projectors, judge tablets, line-up and speaker tablets, café tills and check-in desks. The device opens vote4dance.com/setup and shows a code; you approve it by scanning the code with your phone or by typing it under **Connect a device**, choose what it should be, and it sets itself up. **Set up the next one the same way** connects many devices quickly, and **This computer** hands a signed-in computer over to the event. A device works until the night after the event, and a judge tablet that drops out shows why and its setup code. It replaces the Stations and Screens pages, the printed judge-tablet code sheet and full-screen screens on a signed-in computer (see [Screens and devices](/manager-guide/screens-and-devices/))
+
  🛠️ **Improvements**
+* Scrutineer (Beta): **Screens** is no longer something you give to a person under **Users**: a TV is connected under **Screens & devices**, and only managers do that. Speakers still choose what a screen shows with **Show on screen** (see [Screens and devices](/manager-guide/screens-and-devices/#tvs-and-screens))
 * Public: With **Show registrations** on, a couple or team that is already on the start list is no longer also listed under another class from a registration the import did not bring in. The **Competitors** tab now shows them once, from the start list; the registration stays flagged on **Sign-ups** (see [Show registrations before the start list is in](/manager-guide/live-operations/#show-registrations-before-the-start-list-is-in))
 * Scrutineer (Beta): On a day's **Results online** page, **Judges' marks** and **Live placings in the app** now show the event's setting, and grey out the choices it rules out. The public page always used the stricter of the day and the event, so a day set to **All rounds** under an event set to **Before the final** showed placings only before the final, without saying why. **Change it on the event** opens the event's setting (see [A day shows no more than its event](/manager-guide/live-operations/#a-day-shows-no-more-than-its-event))
 
@@ -395,7 +399,7 @@ child_nav_order: reversed
  🛠️ **Improvements**
 * Federation: On/off rules now have three choices, **Inherit** (or **Default**), **On** and **Off**, with a line under each that says what applies now and where it comes from, so you can see an inherited value and go back to it ([guide](/federation/divisions/#onoff-rules))
 * Registration: Custom competitor names are now off unless the federation allows them or the registration form asks for a team name; federations choose where they apply, such as formations and breaking
-* Speaker, Lineup, Supervisor: An empty heat now says why it has no dancers: they show once the results of the previous round are published. Before, it only said **Results not published**, which looked like it was about the round on screen (see [Users, apps and stations](/manager-guide/users-and-stations/))
+* Speaker, Lineup, Supervisor: An empty heat now says why it has no dancers: they show once the results of the previous round are published. Before, it only said **Results not published**, which looked like it was about the round on screen (see [Users, apps and devices](/manager-guide/users-and-stations/))
 
 ## 2026-11-06
  ⭐ **New**

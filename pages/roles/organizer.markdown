@@ -16,7 +16,7 @@ This section is for the person or team that sets up and runs a competition. You 
 **Manager**, the app where you create the event, build its classes and rounds, take
 registrations, run the rounds on the day and publish the results. The judges, the speaker, the
 check-in desk and the screens each have their own app, which you hand out from Manager: see
-[Users, apps and stations](/manager-guide/users-and-stations/).
+[Users, apps and devices](/manager-guide/users-and-stations/).
 
 Follow the groups in order for a new event, or jump to the part you are working on.
 
@@ -43,7 +43,7 @@ event with the [Quickstart](/quickstart/).
 |---|---|
 | [Event setup](/manager-guide/event-setup/) | Creating the event: details, status, visibility. |
 | [Event image](/manager-guide/event-image/) | The one picture every event needs. |
-| [Users, apps and stations](/manager-guide/users-and-stations/) | Which app each functionary gets, and shared devices. |
+| [Users, apps and devices](/manager-guide/users-and-stations/) | Which app each functionary gets, and shared devices. |
 | [Floors](/manager-guide/floors/) | The places rounds are danced, and running several at once. |
 | [Screens, projectors and venue technology](/manager-guide/screens/) | Projectors, TVs, screen views and the venue's equipment. |
 | [Sponsors](/manager-guide/sponsors/) | Sponsor offers and sales. |

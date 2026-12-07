@@ -1,22 +1,20 @@
 ---
 layout: page
-title: Users, apps and stations
-description: Give each person who works at a competition access to the apps they need, and set up shared devices as stations, including tablets for the judges.
+title: Users, apps and devices
+description: Give each person who works at a competition access to the apps they need, and see how shared devices and tablets for the judges fit in.
 permalink: /manager-guide/users-and-stations/
 parent: Set up the event
 nav_order: 3
 help:
   manager.event.users: the-apps
   manager.event.users.registration-email: the-registration-email
-  manager.event.stations: stations-shared-devices
-  public.station.activate: stations-shared-devices
   manager.comp.judges.tablets: judge-tablets
   supervisor.judges.tablets: judge-tablets
 ---
 
-# Users, apps and stations
+# Users, apps and devices
 
-Everyone who works at a competition uses one of the Vote4Dance apps. Access is given **per app**: a person is added under `Manager → Event → Users` and ticked for exactly the apps they need. A shared device that runs one app without a personal login is a **station** (`Manager → Event → Stations`). Judges are neither: they are set up under `Manager → Competition → Judges`.
+Everyone who works at a competition uses one of the Vote4Dance apps. Access is given **per app**: a person is added under `Manager → Event → Users` and ticked for exactly the apps they need. A shared device that runs one app without a personal login, such as a TV or a judge tablet, is set up under **Screens & devices**, see [Screens and devices](/manager-guide/screens-and-devices/). Judges are neither: they are set up under `Manager → Competition → Judges`.
 
 The classic Manager calls the page **Users**; Scrutineer (Beta) calls the same page **People & access** (on the overview, under **Everything else**), and its tick box for the Manager app reads **Runs the event**.
 
@@ -27,7 +25,7 @@ The classic Manager calls the page **Users**; Scrutineer (Beta) calls the same p
 | **Manager** | "Scrutineer" in Users and on the tile in English, "Sekretariat" in Swedish | The organizer and the scrutineering desk | Everything: event and competition setup, registration, participants, judges, running rounds, results, publishing. A Manager can also open every other app's data on the server, but see the note below. |
 | **Supervisor** | "Kontrollant" in Swedish | Chief scrutineer, chairperson of adjudicators, federation observer | Results oversight: judge marks and result analysis per round, including results that are not yet published, choose the floor, control the screens. Cannot publish results or change the setup, with one exception: on its **Judges** tab a Supervisor can add and remove judges, seat them on panels and choose the panel of a class or a round, as on the [Judges](/manager-guide/judges/) page in Manager. |
 | **Speaker** | | The MC or floor manager | The floor console: current round, lineup and heats, live status of the judges, result reveal for the prize ceremony, the schedule, and what the screens show. |
-| **Screens** | | Whoever runs the TVs and projectors | The fullscreen displays for the audience and the floor: lineups, heats, results, schedule, sponsors and so on. Display only. |
+| **Screens** | | A TV or projector in the hall | The fullscreen displays for the audience and the floor: lineups, heats, results, schedule, sponsors and so on. Display only. It is not ticked for a person: a TV is connected under **Screens & devices**, and only a manager does that. See [Screens and devices](/manager-guide/screens-and-devices/#tvs-and-screens). |
 | **Lineup** | "Uppställning" in Swedish | The person at the floor entrance | Calls the next heat, marks who is on the floor, keeps the running order. |
 | **Check-in** | "Avprickning" in Swedish; the tile reads "Registration" and the event name ("Anmälan" in Swedish) | The check-in desk | Finds dancers (by name, or by scanning a [Vote4Dance ID](/dancer/vote4dance-id/) or a ticket), assigns and prints start numbers, marks arrivals, uses tickets, takes walk-in registrations and sells for cash. See [At the door](/manager-guide/the-door/). |
 | **Cafe** | | The cafe counter | Products and the live order queue. |
@@ -39,7 +37,7 @@ The event overview page shows one tile per app the signed-in person has access t
 Two naming traps:
 
 - **"Scrutineer" is the Manager app.** The tick box under Users and the tile on the event page are both labelled Scrutineer in English; this page calls it Manager. The federation-level [Scrutineer](/scrutineer/) role in this documentation is a description of a job, not a tick box in the competition.
-- **Manager does not automatically open the other apps.** A person with only Manager can do everything from the Manager app, but the Speaker, Screens, Lineup, Check-in and Cafe apps each check for their own tick. The Organizer app is the exception: Manager opens it too. Give the head of scrutineering Manager plus the apps they will actually open. The last Scrutineer (Manager) on a competition cannot be removed.
+- **Manager does not automatically open the other apps.** A person with only Manager can do everything from the Manager app, but the Speaker, Lineup, Check-in and Cafe apps each check for their own tick. The Organizer app is the exception: Manager opens it too. Give the head of scrutineering Manager plus the apps they will actually open. The last Scrutineer (Manager) on a competition cannot be removed.
 
 ## Classic Manager and the new Manager
 
@@ -103,72 +101,31 @@ A judge does not need a device of their own. You can hand out tablets instead, a
 
 The invitation email also contains a **demo link** to the Judging app, so a judge can try the marking interface before the competition. The demo needs a signed-in Vote4Dance account; any signed-in account can open it, which is also how a manager sees what the judges see.
 
-## Stations: shared devices
+## Shared devices
 
-A station is a **device**, not a person. Use it for tablets and screens that stay in one place all weekend and should not be tied to anyone's personal login: the TV in the hall, the check-in tablet, the lineup phone at the floor entrance, the cafe till.
+A shared device is a **device**, not a person. Use it for tablets and screens that stay in one place all weekend and should not be tied to anyone's personal login: the TV in the hall, the check-in tablet, the line-up tablet at the floor entrance, the café till.
 
-- A station runs **exactly one** app: Cafe, Lineup, Check-in, Screens or Speaker. Manager and Supervisor cannot be stations; a person who wears several hats signs in as a user. A tablet for a judge is a station too, set up in its own way; see [Judge tablets](#judge-tablets).
-- Create the station under `Manager → Event → Stations` with a name and the app. The manager shows a **QR code** and a join link. Scan it with the device (or open the link, or type the six-character code) and the device becomes that station. No account, no password.
-- Several devices can join the same station.
-- A Screens station is display-only.
-- **Revoke** disconnects the device; it can no longer be used until it joins a station again. Stations can also be given an expiry.
-- The Stations page shows which devices are connected, and their battery level.
+- A device runs **exactly one** thing: a judge tablet, a screen in the hall, a café till, a check-in desk, the speaker or the line-up. Manager and Supervisor cannot be devices; a person who wears several hats signs in as a user.
+- You set a device up on **Screens & devices**: the device shows a code, and you approve it by scanning the code with your phone or typing it in Manager. No account, no password. See [Screens and devices](/manager-guide/screens-and-devices/).
+- You can hand a computer you are signed in on over to the event as a device. You are signed out on it, so your login is not left behind.
 
-### Turning a signed-in device into a station
-
-Often the screen laptop or check-in tablet is already signed in as a Manager, because that is how you set things up. You don't need to sign out first:
-
-1. Create the station under `Manager → Event → Stations` if you haven't already.
-2. On that device, open the event page and tap the **Stations** tile. Only Managers see it.
-3. Choose **Activate** next to the station.
-
-The device signs out of your personal account and opens the station's app, straight into the event. Your Manager login is not left behind on the shared device.
-
-The device stays a station through restarts and new tabs. It stops being one when someone chooses **Leave station** in the app's menu, or when you revoke the station. On a revoked station the device goes back to the join screen within about 20 seconds.
-
-Rule of thumb: people get users, devices get stations.
+Rule of thumb: people get users, devices get **Screens & devices**.
 
 ## Judge tablets
 
 A judge tablet is a tablet you hand to a judge, for a judge who does not mark on a device of their own. Nobody is signed in on it: the judge picks their name on the tablet and proves it with their PIN.
 
-The event has **one code** for all its judge tablets. Every tablet scans the same code, and each one that does gets a name of its own: "Judge tablet 1", "Judge tablet 2" and so on. You don't need to know beforehand how many tablets you will use.
+Every tablet gets a name of its own, "Judge tablet 1", "Judge tablet 2" and so on. You don't need to know beforehand how many tablets you will use.
 
 You need the **Manager** app on the event to set up or remove judge tablets, and the event must not be **Closed** or **Archived**.
 
-### Make the code
-
-1. Open `Manager → Competition → Judges` and the **Tablets** tab.
-2. Press **Make the code**.
-
-![The Tablets tab before the event has a code](/assets/images/judge-tablets/no-code-yet.png)
-
-The tab now shows the code as a QR code and as six characters, with the day it works until.
-
-- **Print** opens a page to print with the code and three short steps for setting a tablet up. Keep it with the scrutineers. In Scrutineer (Beta) the button is **Print the code ↗**.
-- **Show large** shows the QR code over the whole screen, for scanning straight off your own screen.
-
-![The printed page with the event's code](/assets/images/judge-tablets/print-sheet.png)
-
-The code only lets a tablet join the event. To mark, a judge still needs their own PIN, so a code in the wrong hands cannot hand in marks.
-
 ### Set a tablet up
 
-There are two ways, and you can mix them.
+Set each tablet up the same way as any other device: open **vote4dance.com/setup** on the tablet, scan its code with your phone or type it under **Screens & devices** → **Connect a device**, and choose **Judge tablet**. To connect several tablets quickly, tick **Set up the next one the same way**. The steps, with screenshots, are on [Screens and devices](/manager-guide/screens-and-devices/#set-up-a-device).
 
-**With the code.** Point the tablet's camera at the QR code and open the link. Do this once on each tablet.
+The tablet then shows its own name above **Choose your name**, such as "Judge tablet 5". Write that number on a sticker on the tablet: it is how you find the tablet in the list.
 
-**On the tablet itself.** Nothing to scan and no code to type, so this also works on a tablet without a camera.
-
-1. On the tablet, sign in with your own account.
-2. Open the event page and tap the **Judges** tile. The Judging app opens on **Set this tablet up for a judge**. If you are also a judge at this event, the tile opens your own rounds instead: choose **Set up tablet** in the app's menu.
-3. Press **Set up this tablet**.
-
-![Setting a tablet up on the tablet itself](/assets/images/judge-tablets/set-up-this-tablet.png)
-
-You are signed out on the tablet, so your login is not left behind on it. If the event has no code yet, this makes it.
-
-Either way, the tablet shows its own name above **Choose your name**, such as "Judge tablet 5". Write that number on a sticker on the tablet: it is how you find the tablet in the list.
+The **Tablets** tab under `Manager → Competition → Judges` also shows the event's code as a QR code and as six characters, with the day it works until. If the event has no code yet, press **Make the code**. **Show large** shows the QR code over the whole screen. The code only lets a tablet join the event. To mark, a judge still needs their own PIN, so a code in the wrong hands cannot hand in marks.
 
 ### What the judge does
 
@@ -182,7 +139,7 @@ Another judge takes the tablet over with **Switch judge** in the app's menu, the
 
 ### Wrong PINs
 
-- **Five wrong PINs within five minutes on one tablet** remove that tablet. After the fifth, the tablet shows "This tablet has been removed" and that too many wrong PINs were entered on it. The other tablets go on. To use the tablet again, scan the event's code with it: it comes back as a new tablet with a new number, and the judge picks their name again.
+- **Five wrong PINs within five minutes on one tablet** remove that tablet. After the fifth, the tablet shows "This tablet has been removed" and that too many wrong PINs were entered on it. The other tablets go on. The tablet shows why and its setup code. An organizer approves it again under **Screens & devices** → **Connect a device**, and the judge picks their name again; see [When a device stops working](/manager-guide/screens-and-devices/#when-a-device-stops-working).
 - **Ten wrong PINs for one judge within 15 minutes**, on any of the tablets, lock that judge's PIN. On **Choose your name** the judge is greyed out with "PIN locked. Ask the organizer to reset it." A judge already marking on a tablet goes on. Press **Reset PIN** on the judge's row under `Manager → Competition → Judges`; the judge then chooses a new PIN on the tablet. Without a reset, the lock ends after two days.
 - **Many wrong PINs on the event's code in a few minutes**, across its tablets, pause picking a name on every tablet for a few minutes. A tablet that tries shows "Too many wrong PINs on the judge tablets. Picking a name is paused for a few minutes; try again then." Judges already on a tablet keep judging. Scrutineer (Beta) shows "Picking a name is paused on all tablets until" and the time.
 
@@ -194,9 +151,9 @@ A judge tablet stays a judge tablet, and stays with the judge who took it, when 
 2. The app opens on **Judge screen locked**: "Enter your PIN to continue." The judge enters their PIN.
 3. The judge is back in the round. The marks they had saved are still there.
 
-If the tablet still does not reach the Judging app, scan the event's code again, from the **Tablets** tab or your printed page. The tablet keeps its name and its judge, and opens on the same locked screen.
+If the tablet still does not reach the Judging app, scan the event's code again from the **Tablets** tab. The tablet keeps its name and its judge, and opens on the same locked screen.
 
-A judge tablet has to be set up from the start only when the browser's data was cleared on it, when the page is opened in a private window or in another browser, or when the tablet was removed. It then comes back with a new number. A judge who moves to another judge tablet picks their name there and enters the same PIN.
+A judge tablet has to be set up from the start only when the browser's data was cleared on it, when the page is opened in a private window or in another browser, or when the tablet was removed. It is then connected again under **Screens & devices**. A judge who moves to another judge tablet picks their name there and enters the same PIN.
 
 ### Keeping track of the tablets
 
@@ -204,8 +161,8 @@ Under the code, the **Tablets** tab lists every tablet that has joined: its name
 
 ![The Tablets tab with the event's code and four tablets](/assets/images/judge-tablets/tablets-tab.png)
 
-- **Remove** takes one tablet out of use. The other tablets keep working, and anything already saved from it is kept. If the tablet is in use, the judge on it is disconnected at once. To use the tablet again, scan the event's code with it: it comes back as a new tablet.
-- **Replace code…** makes a new code and stops the old one, printed pages too. Every tablet stops at once and has to scan the new code, and each judge picks their name and enters their PIN again. Marks already saved are kept. Use it only if the code itself got out, and print the new page. If just one tablet is in the wrong hands, remove that tablet instead.
+- **Remove** takes one tablet out of use. The other tablets keep working, and anything already saved from it is kept. If the tablet is in use, the judge on it is disconnected at once. The tablet shows why and its setup code, and an organizer can connect it again under **Screens & devices**.
+- **Replace code…** makes a new code and stops the old one. Every tablet stops at once and has to scan the new code, and each judge picks their name and enters their PIN again. Marks already saved are kept. Use it only if the code itself got out. If just one tablet is in the wrong hands, remove that tablet instead.
 
   ![Replace the code for all judge tablets](/assets/images/judge-tablets/replace-code.png)
 
@@ -221,6 +178,7 @@ To have one code for all, press **Move them to this code…** and confirm. Their
 
 ## Related pages
 
+- [Screens and devices](/manager-guide/screens-and-devices/) — connect, change and disconnect every shared device
 - [Screens, projectors and venue technology](/manager-guide/screens/) — what the screen devices plug into, and what each display shows
 - [Test run and venue rehearsal](/manager-guide/test-run/) — join every device once, before the day
 - [Planning your first competition](/manager-guide/first-competition/) — which positions to staff

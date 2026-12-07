@@ -43,7 +43,7 @@ Go through this list 30 to 60 minutes before the first round.
 |---|---|
 | The setup has no failed checks | [**Problems**](/manager-guide/validator/), at the top of the Manager sidebar. The link is only there while a check fails. |
 | The judges are in the Judging app | `Manager → Competition → Judges`. The dot on a judge's row is green when the judge has the Judging app open and connected. Hover over it for the battery level. Each judge sets their own PIN the first time. See [Judge list](/manager-guide/judges/#judge-list). |
-| The shared devices are connected | `Manager → Event → Stations`. The **Devices** column shows each connected device with its battery level, or **Online**, and **Offline** for a device that is not connected. See [Stations](/manager-guide/users-and-stations/#stations-shared-devices). |
+| The shared devices are connected | `Manager → Screens & devices`. Each screen shows its TVs and whether they are online, and each device row shows whether it is online. See [Screens and devices](/manager-guide/screens-and-devices/). |
 | The screens and the speaker show the event | On the devices themselves: the projector picture fills the display, and Speaker opens the event. See [Screens, projectors and venue technology](/manager-guide/screens/). |
 | Check-in has been applied, if the clubs check in their dancers | `Manager → Competition → Check-in`. Applying cancels every participant that an organization marked **Cancelled** when it signed, so read [What organization check-in changes](/manager-guide/organization-check-in/#what-organization-check-in-changes) first. |
 | The first rounds are on the schedule | `Manager → Event → Schedule`. Open the first schedule item and check **Number**, **Floor**, **Start** and **Participants** on each round. A round without a schedule item is on the **Unscheduled** page. See [Schedule and conflicts](/manager-guide/schedule/). |
@@ -800,8 +800,8 @@ from a paper judging sheet. Marks are only given in the Judging app, by the judg
 tablet fails:
 
 1. Give the judge another phone or tablet. The judge signs in there, opens the Judging app and
-   goes on. If you hand out judge tablets, nobody signs in: set the new tablet up as a
-   [judge tablet](/manager-guide/users-and-stations/#judge-tablets), and the judge picks their
+   goes on. If you hand out judge tablets, nobody signs in: connect the new tablet under
+   [Screens & devices](/manager-guide/screens-and-devices/#set-up-a-device) as a judge tablet, and the judge picks their
    name on it and enters the same PIN. The marks the judge had saved before the tablet failed are
    still there. If the judge has forgotten the PIN, press **Reset PIN** on their row in
    `Manager → Competition → Judges`.

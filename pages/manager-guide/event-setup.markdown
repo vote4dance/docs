@@ -195,7 +195,8 @@ The other items in Manager's left menu each have their own page in this guide:
 |---|---|---|
 | `Event → Competitions` | Split the event into several competitions, when each part has its own classes, judges and results. | [Competition setup](/manager-guide/competition-setup/) |
 | `Event → Floor` | Add floors when you run rounds in parallel. | [Floors](/manager-guide/floors/) |
-| `Event → Users` and `Event → Stations` | Decide who works the competition and which app each of them gets, and set up the shared devices. | [Users, apps and stations](/manager-guide/users-and-stations/) |
+| `Event → Users` | Decide who works the competition and which app each of them gets. | [Users, apps and devices](/manager-guide/users-and-stations/) |
+| `Event → Screens & devices` | Connect the TVs, judge tablets, tills and other shared devices. | [Screens and devices](/manager-guide/screens-and-devices/) |
 | `Event → Schedule` | Build the day. Each round is placed on a **schedule item** and, if you use them, a [**floor**](/manager-guide/floors/). That is what gives the public schedule, the speaker and the screens their times. | [Schedule and conflicts](/manager-guide/schedule/) |
 | `Competition → Classes` | Create classes and their rounds. Classes belong to a competition, not to the event, and each one maps to a **Federation Class** that carries its age and level rules. Rounds live inside a class. | [Competition setup](/manager-guide/competition-setup/) |
 | `Competition → Registration` | Set up registration periods. Fees are not set on the event: they belong to the **registration period**, which also decides the payment mode (free of charge, manual, or online through Stripe), the currency and the price ladder. | [Registration and check-in](/manager-guide/registration-checkin/) |

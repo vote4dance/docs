@@ -23,7 +23,7 @@ apps by the organizer.
 ## For the people working at a competition
 
 The organizer gives each person exactly the apps they need. How that is done, and the shared
-devices called stations, is on [Users, apps and stations](/manager-guide/users-and-stations/).
+shared devices such as TVs and tablets, is on [Users, apps and devices](/manager-guide/users-and-stations/) and [Screens and devices](/manager-guide/screens-and-devices/).
 
 | App | Who uses it | What it is for | Read more |
 |---|---|---|---|
@@ -32,7 +32,7 @@ devices called stations, is on [Users, apps and stations](/manager-guide/users-a
 | **Supervisor** | Chief scrutineer, chairperson of adjudicators, federation observer | Looking at the judges' marks and the results of each round, also before they are published. | [Scrutineer](/scrutineer/) |
 | **Speaker** | The MC or floor manager | The current round, lineups and heats, the judges' status, the prize ceremony, and what the screens show. | [Screens, projectors and venue technology](/manager-guide/screens/) |
 | **Screens** | Whoever runs the TVs and projectors | The displays in the hall: lineups, heats, results, schedule, sponsors. | [Screens, projectors and venue technology](/manager-guide/screens/) |
-| **Lineup** | The person at the floor entrance | Calling the next heat and marking who is on the floor. | [Users, apps and stations](/manager-guide/users-and-stations/) |
+| **Lineup** | The person at the floor entrance | Calling the next heat and marking who is on the floor. | [Users, apps and devices](/manager-guide/users-and-stations/) |
 | **Check-in** | The check-in desk and the door | Finding dancers, scanning Vote4Dance IDs and tickets, start numbers, arrivals, selling at the desk. | [At the door](/manager-guide/the-door/) |
 | **Organizer** | The person who sells to the audience | The event's shop: products, orders and admission. | [Shop](/manager-guide/shop/) |
 | **Cafe** | The cafe counter | Products and the live order queue. | [Shop](/manager-guide/shop/#the-café) |

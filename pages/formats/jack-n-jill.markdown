@@ -20,7 +20,7 @@ choice **Jack & Jill**.
 ## Prerequisites
 
 - The event and the competition are created. See [Competition setup](/manager-guide/competition-setup/).
-- You have Manager access to the event. See [Users, apps and stations](/manager-guide/users-and-stations/).
+- You have Manager access to the event. See [Users, apps and devices](/manager-guide/users-and-stations/).
 - You know how a round is run: started, closed, confirmed and published. See [Run a round](/manager-guide/live-operations/#run-a-round).
 
 ## 1. Create class triplet per category

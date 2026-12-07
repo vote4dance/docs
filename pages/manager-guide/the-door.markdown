@@ -21,11 +21,11 @@ Selling the tickets is on [Shop](/manager-guide/shop/). The organization check-i
 
 ## What the desk needs
 
-- A **check-in station** for the event, or a user with the **Check-in** app ticked. Create stations under [Users, apps and stations](/manager-guide/users-and-stations/) before the day — a station signs in by opening its QR, with no password, and the device can scan that QR straight off the screen you opened it on.
+- A **check-in desk** device for the event, or a user with the **Check-in** app ticked. Connect the device under [Screens and devices](/manager-guide/screens-and-devices/) before the day — it opens **vote4dance.com/setup**, you approve it with your phone or in Manager, and no password is needed.
 - A phone, tablet or laptop with a camera, or a USB barcode scanner (which behaves as a keyboard).
 - A dated schedule, if you sell day tickets or admit dancers only on the days they dance.
 
-The station's sign-in survives a new tab, so a QR opened with the phone's camera app lands on the same station instead of a login screen.
+A connected device stays connected through a new tab, so a QR opened with the phone's camera app lands on the same desk instead of a login screen.
 
 ## When someone arrives
 
@@ -80,7 +80,7 @@ When a registration period is paid manually — at the door, by Swish or in cash
 - Entries whose online checkout is in progress are left out: the dancer is paying for them by card right now, and collecting cash as well would charge them twice.
 - **Payment collected** asks the desk to confirm the amount, then marks all of the person's unpaid registrations paid. The amount disappears and the tags turn green.
 
-The amount covers the whole entry, so for a couple or a group it includes the partners' share, and scanning either dancer shows it; one payment settles it. Rejected registrations are not charged. A check-in station can mark payment as well as a staff login on the event. A station can only mark entries paid, never unmark them, and it cannot mark entries that are being paid online, rejected or cancelled; undoing a payment is for staff.
+The amount covers the whole entry, so for a couple or a group it includes the partners' share, and scanning either dancer shows it; one payment settles it. Rejected registrations are not charged. A check-in desk device can mark payment as well as a staff login on the event. A device can only mark entries paid, never unmark them, and it cannot mark entries that are being paid online, rejected or cancelled; undoing a payment is for staff.
 
 ## Adding classes at the door
 
@@ -94,7 +94,7 @@ A dancer who wants to dance one more class can be entered at the desk. **Add cla
 
 ## Arrivals
 
-**Arrived** is recorded per person and per day, so a two-day event is marked each morning; earlier days are shown as history. Each arrival records who marked it — the staff member by name, or the station.
+**Arrived** is recorded per person and per day, so a two-day event is marked each morning; earlier days are shown as history. Each arrival records who marked it — the staff member by name, or the device.
 
 The Manager's registration list gains an **Arrived** column once anybody has arrived, showing `n/m` members per registration with a filter for everyone, some or nobody. That is the list to watch from the office while the desk works.
 
@@ -159,4 +159,4 @@ The check-in screen fits a phone held upright. **Scan** is a camera icon beside 
 
 ## Before the day
 
-Work through **The door** card on the Shop page: Stripe connected, admission products on sale, the schedule's days, stations created, and how many registered dancers still have no photo on their ID. Everything the desk needs is on that card.
+Work through **The door** card on the Shop page: Stripe connected, admission products on sale, the schedule's days, check-in desks connected, and how many registered dancers still have no photo on their ID. Everything the desk needs is on that card.

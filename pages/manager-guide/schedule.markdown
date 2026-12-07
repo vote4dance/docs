@@ -240,7 +240,7 @@ What each audience sees:
 
 | Who | Sees |
 |---|---|
-| Staff of the event (anyone on `Event → Users`) and stations signed in to the event, such as Speaker and Screens | The whole schedule, published or not, including staff-only items |
+| Staff of the event (anyone on `Event → Users`) and shared devices connected to the event, such as Speaker and Screens | The whole schedule, published or not, including staff-only items |
 | The public event page and anyone else | Nothing until published; after that, everything except staff-only items |
 
 So the Speaker and the screens work while the schedule is still hidden. Publish when the running order is ready for dancers and audience.
@@ -273,7 +273,7 @@ Each page of the schedule starts on a new sheet, with its date when the event sp
 
 **Open conflicts page** at the top of the schedule page opens **Schedule conflicts**. It lists every dancer who is due in two rounds at the same time, or with very little time between them, across all competitions in the event.
 
-Opening it needs the **Supervisor** app on `Event → Users`; see [Users, apps and stations](/manager-guide/users-and-stations/).
+Opening it needs the **Supervisor** app on `Event → Users`; see [Users, apps and devices](/manager-guide/users-and-stations/).
 
 ### What counts as a conflict
 

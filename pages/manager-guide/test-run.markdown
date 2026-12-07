@@ -121,11 +121,11 @@ in advance, so cables and network access exist when you arrive.
 
 **Set up before you go:**
 
-1. In the practice event, create the **stations** you will use — one per shared device: screen,
-   check-in, lineup, speaker, cafe. See [Users, apps and stations](/manager-guide/users-and-stations/).
-2. Nothing to print: you join a device by opening the station in Manager and letting the
-   device's camera scan the QR **straight off your screen**. (The join link and the
-   six-character code work too, if a camera will not cooperate.)
+1. Plan the shared devices you will connect in the practice event: screen,
+   check-in, lineup, speaker, cafe, judge tablets. See [Screens and devices](/manager-guide/screens-and-devices/).
+2. Nothing to print: each device shows its own code on **vote4dance.com/setup**, and you
+   connect it with your phone's camera or by typing the code under **Screens & devices** →
+   **Connect a device**.
 3. Add the functionaries who are coming as **users** with the apps they need.
 4. Invite the judges who are coming, so their accounts are `Active` before you arrive.
    Each judge sets their own PIN on their own device the first time they open the Judging
@@ -163,8 +163,7 @@ If the network fails here, stop and solve it with the venue. Nothing downstream 
 
 1. Connect your display computer to the venue's input and get a picture.
 2. Set the output to a 16:9 resolution — 1920 × 1080 is a safe choice for a modern projector.
-3. Join the device to the **Screens** station — open the station in Manager on your laptop and
-   scan its QR from the screen — then press **Show** on the card for this screen. The floor and what it shows come from `Manager → Audience → Screens`.
+3. Connect the device as a **Screen in the hall** — open **vote4dance.com/setup** on it and approve it from your phone or from **Screens & devices** in Manager — and choose the screen it shows. The floor and what it shows come from that screen's settings. See [Screens and devices](/manager-guide/screens-and-devices/#tvs-and-screens).
 4. Go fullscreen, and use the **browser zoom hotkey (Ctrl +/-)** to fit the picture — nothing
    cut off at the edges.
 5. **Walk to the back row and read it.** Start numbers and names must be legible from the
@@ -178,9 +177,9 @@ If the network fails here, stop and solve it with the venue. Nothing downstream 
 
 1. Judges' tablets: open the Judging app and let each judge set or enter their own PIN,
    then leave the tablets on the judges' table.
-2. Lineup tablet (*insläpp/infösare*): join the Lineup station at the floor entrance.
-3. Speaker tablet: join the Speaker station where the MC will stand.
-4. Check-in tablet: join the Check-in station at the desk and test scanning a QR code.
+2. Lineup tablet (*insläpp/infösare*): connect it as **Line-up** at the floor entrance.
+3. Speaker tablet: connect it as **Speaker** where the MC will stand.
+4. Check-in tablet: connect it as **Check-in desk** at the desk and test scanning a QR code.
 5. In Manager, check the connectivity of judges and screens — every device should be visible.
 
 ### D. Run a full round for real (30 min)
@@ -232,10 +231,10 @@ network each used, and how long the setup took. That note is your event-morning 
 If the rehearsal went well, the morning is short. This sequence takes about 45 minutes:
 
 1. Power and network for the desk computer; open Manager and check **Problems** (5 min).
-2. Display computer to the projector; Screens station, the right screen card, fullscreen,
+2. Display computer to the projector; connected as a **Screen in the hall** on the right screen, fullscreen,
    browser zoom as noted (10 min).
 3. Judges' tablets out, each judge enters their own PIN (5 min).
-4. Lineup, speaker, check-in and cafe devices join their stations (5 min).
+4. Lineup, speaker, check-in and cafe devices are connected under **Screens & devices** (5 min).
 5. Check-in opens; confirm organization check-in status is being applied (10 min).
 6. First rounds: confirm schedule, floor and teams are in place (5 min).
 7. One dry heat on the floor before doors open, if you can (5 min).
@@ -252,7 +251,7 @@ Then follow [Live operations](/manager-guide/live-operations/).
 - Judges who were never invited, never activated their account, or were never added to the
   panel for a class.
 - Functionaries who were given Manager access but not the app they actually need — a very
-  common one, see [Users, apps and stations](/manager-guide/users-and-stations/).
+  common one, see [Users, apps and devices](/manager-guide/users-and-stations/).
 - A round where **Start judging** is refused because of a missing schedule item or panel.
 - Too few power outlets at the desk.
 
@@ -260,6 +259,6 @@ Then follow [Live operations](/manager-guide/live-operations/).
 
 - [Planning your first competition](/manager-guide/first-competition/)
 - [Screens, projectors and venue technology](/manager-guide/screens/)
-- [Users, apps and stations](/manager-guide/users-and-stations/)
+- [Users, apps and devices](/manager-guide/users-and-stations/)
 - [Technical requirements](/requirements/)
 - [Live operations](/manager-guide/live-operations/)

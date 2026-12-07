@@ -37,7 +37,7 @@ There are two ways in:
 - In Manager, open `Audience → Shop`. In Scrutineer (Beta), press **Shop** on the overview, under **Everything else**.
 - On your event page, tap the **Organizer** tile under **Functions**.
 
-The shop is part of the Organizer app, so the person opening it needs **Organizer** or Manager ticked — see [Users, apps and stations](/manager-guide/users-and-stations/).
+The shop is part of the Organizer app, so the person opening it needs **Organizer** or Manager ticked — see [Users, apps and devices](/manager-guide/users-and-stations/).
 
 The page has two tabs, **Products** and **Orders**. Above the product list sit two cards that belong to the day itself: **Dancer admission** and **The door**.
 

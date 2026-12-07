@@ -34,7 +34,7 @@ To work at an event, somebody with Manager on it has to add you. See
 ## Your app is Supervisor
 
 In Swedish it is called **Kontrollant**. Somebody has to tick **Supervisor** for you under
-`Manager → Event → Users` — see [Users, apps and stations](/manager-guide/users-and-stations/).
+`Manager → Event → Users` — see [Users, apps and devices](/manager-guide/users-and-stations/).
 
 What it gives you, and what it deliberately does not:
 
@@ -253,7 +253,7 @@ Check whether your license has a season:
 
 ## Related pages
 
-- [Users, apps and stations](/manager-guide/users-and-stations/): how you get Supervisor access
+- [Users, apps and devices](/manager-guide/users-and-stations/): how you get Supervisor access
 - [Live operations](/manager-guide/live-operations/): the event-day runbook you are overseeing
 - [Classes, rounds and judges](/organizer/classes-rounds-judges/): the formats that change the normal flow
 - [Manual Workflows](/federation-rankings/manual-workflows/): federation-approved exceptions to a published outcome

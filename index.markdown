@@ -34,7 +34,7 @@ New to Vote4Dance? [Start here](/getting-started/) explains how the pieces fit t
 | **Organize my first competition** and know what is required of me | [Planning your first competition](/manager-guide/first-competition/) |
 | **Test everything before the event**, at the venue, with projector and tablets | [Test run and venue rehearsal](/manager-guide/test-run/) |
 | Connect a **projector or TV**, and know what to ask the venue | [Screens, projectors and venue technology](/manager-guide/screens/) |
-| Work out **which app each functionary needs** | [Users, apps and stations](/manager-guide/users-and-stations/) |
+| Work out **which app each functionary needs** | [Users, apps and devices](/manager-guide/users-and-stations/) |
 | Set up **registration and check-in** | [Registration and check-in](/manager-guide/registration-checkin/) |
 | Have a **runbook for the competition day** | [Live operations](/manager-guide/live-operations/) |
 | Sell **tickets, meals or merch** | [Shop](/manager-guide/shop/) |
