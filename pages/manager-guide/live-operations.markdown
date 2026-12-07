@@ -15,6 +15,7 @@ help:
   manager.comp.live.heats-after-cut: when-the-cut-puts-more-on-the-floor-than-allowed
   manager.comp.live.round-passes: a-class-danced-in-passes
   manager.comp.live.withdrawals: withdrawals-the-clubs-report-during-the-day
+  manager.comp.live.day-limited-by-event: a-day-shows-no-more-than-its-event
   manager.live.programme-items: programme-items-on-the-run-sheet
   manager.live.ceremony.item: prize-giving-items
 ---
@@ -1015,6 +1016,30 @@ Publishing the results and ending the item are two separate steps:
 
 - **Screens** show the hall what is on the floor, and the **Speaker** app is what the speaker
   runs the floor from. See [Screens, projectors and venue technology](/manager-guide/screens/).
+
+### A day shows no more than its event
+
+An event with several days, such as one competition per day, has **Judges' marks** and **Live
+placings in the app** both on the event and on each day. The public page, the app and the
+screens use the stricter of the two: a day can show less than its event, never more. New events
+start with **Live placings in the app** set to **Before the final**, so choosing **All rounds**
+on a day changes nothing until the event allows it too.
+
+On a day's **Results online** page, each of the two settings shows the event's choice, such as
+**Event setting: Before the final**, and the choices the event rules out are greyed out. If the
+day already has such a choice saved, the page says that the public page uses the event's
+setting instead.
+
+To show more on a day:
+
+1. Open the day's **Results online** page.
+2. Under the setting, click **Change it on the event**. This opens the event's own
+   **Results online** page.
+3. Choose the setting you want for the event and click **Save changes**. Every day of the event
+   can now use it.
+4. If a day should show less, go back to that day and choose a stricter setting there.
+
+![A day's Results online page with the event setting under Live placings in the app](/assets/images/results-online/day-limited-by-event.png)
 
 ### Show registrations before the start list is in
 
