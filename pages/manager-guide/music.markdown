@@ -122,4 +122,4 @@ After that, the entry says **Deleted after the competition**, with the date, and
 - [Your music](/dancer/my-registration/#your-music): how a dancer uploads their track
 - [Own music](/federation-rules/own-music/): how a federation decides which classes ask for own music, and the limits
 - [Start numbers](/manager-guide/start-numbers/): assigning start numbers
-- [Users, apps and stations](/manager-guide/users-and-stations/): access for the people who work at your event
+- [Users, apps and devices](/manager-guide/users-and-stations/): access for the people who work at your event

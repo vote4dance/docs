@@ -37,9 +37,9 @@ Manager's sidebar is grouped the way the work is:
 | Group | Contains |
 |---|---|
 | **Event overview** | The event's start page, and **Problems** (the automatic checks of your setup) while any check fails. See [Problems](/manager-guide/validator/). |
-| **Event** | Competitions, Floor, Users, Stations, Café, Schedule |
+| **Event** | Competitions, Floor, Users, Screens & devices, Café, Schedule |
 | **Competition** | Registration, Classes, Participants, Judges, Check-in, Statistics |
-| **Audience** | Notifications, Screens, Sponsors, Live results, Shop |
+| **Audience** | Notifications, Sponsors, Live results, Shop |
 
 All four steps are done in the **Competition** group. Rounds have no sidebar item of their own: you find them inside their class, on `Competition → Classes`.
 

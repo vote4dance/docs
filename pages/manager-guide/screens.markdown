@@ -1,12 +1,11 @@
 ---
 layout: page
 title: Screens, projectors and venue technology
-description: How projectors and TVs at the venue get their picture from the Screens app, what they can show, who controls them and what to ask the venue.
+description: What projectors and TVs at the venue can show, who controls them, the practical things that go wrong in a hall and what to ask the venue.
 permalink: /manager-guide/screens/
 parent: Set up the event
 nav_order: 5
 help:
-  manager.event.screens: ""
   screens.event: ""
   screens.event.quiz: quiz-screens
   speaker.event.results.battles: battles-in-the-speaker-app
@@ -15,9 +14,10 @@ help:
 # Screens, projectors and venue technology
 
 Everything the audience and the floor see — lineups, heats, live results, the prize
-ceremony, the schedule, sponsors — comes out of the **Screens** app. This page covers how
-a projector or TV gets its picture, what it can show, who controls it, and what to agree with
-the venue's technician before the day. Two sections near the end are for the day itself:
+ceremony, the schedule, sponsors — comes out of the **Screens** app. This page covers what a
+projector or TV can show, who controls it, and what to agree with
+the venue's technician before the day. How a TV or projector is connected to the event is on
+[Screens and devices](/manager-guide/screens-and-devices/). Two sections near the end are for the day itself:
 how the speaker follows a round of [battles](#battles-in-the-speaker-app), and what a screen
 shows during a [quiz](#quiz-screens).
 
@@ -25,7 +25,7 @@ shows during a [quiz](#quiz-screens).
 
 | The venue's equipment | Does Vote4Dance drive it? |
 |---|---|
-| Projector, LED wall, TVs | **Yes** — through a computer or tablet running the Screens app, connected like any other picture source. |
+| Projector, LED wall, TVs | **Yes** — through a computer, TV or tablet showing the Screens app, connected like any other picture source. |
 | Sound system and microphones | No. Your DJ and the speaker use the venue's sound. Vote4Dance shows the running order; it does not play music or route audio. It can collect the dancers' own tracks for the DJ to download: see [Music from the dancers](/manager-guide/music/). |
 | Stage lighting | No. |
 | Streaming / camera mixer | No, but a screen output can be fed into a mixer like any other HDMI source, and the blank/green-screen views exist for exactly that. |
@@ -35,58 +35,46 @@ venue's picture input.
 
 ## How a screen gets its picture
 
-A "screen" in Vote4Dance is two things: a **screen record in Manager** (`Manager → Audience →
-Screens`), and **a device showing the Screens app in fullscreen**, plugged into the projector
-or TV. There is no separate box and nothing to install. In Scrutineer (Beta), **Screens** is
-on the overview under **Everything else**.
+A "screen" in Vote4Dance is two things: a **screen** you make in Manager, and **a device showing it** full screen, plugged into the projector or TV. There is no separate box and nothing to install.
 
-### In Manager: create the screen
+### In Manager: make the screen
 
-`Manager → Audience → Screens` → **Create screen**. Each screen has:
+Open **Screens & devices** in the event and press **New screen** (or choose **New screen** while you connect a TV). Open **Screen settings**, the gear on a screen's card, to change it. Each screen has:
 
 | Field | What it does |
 |---|---|
-| **Label** | The screen's name, for example "Main projector" or "Foyer TV". This is how the device and the speaker identify it, so name it after where it hangs. |
+| **Label** | The screen's name, for example "Main projector" or "Foyer TV". This is how the speaker identifies it, so name it after where it hangs. |
 | **Background** | `Normal background`, `Green screen (TV)`, `Custom background` or an animated background (`V4D` or `Blue`). Green screen is for streaming and camera mixers; on green screen and blank, the federation/branding image is hidden. |
 | **Floor** | `All floors`, or one specific floor. A screen in a hall with two floors should be set to its own floor. See [Floors](/manager-guide/floors/). |
 | **Show** | What the screen starts on — see [the Show options](#what-a-screen-can-show) below. |
 | **Settings** | `Hide name before finals`, `Spotlight duration (podium)` (default 5s), `Spotlight duration (outside podium)` (default 3s), `Winner flag only`. |
 
-Each screen card also has a **connection dot**, so the desk can see at a glance whether that
-screen is still alive.
+Each screen's card shows what it is showing now, its TVs and whether they are online, so the desk can see at a glance whether a screen is still alive.
 
-### On the device: point it at the screen
+### On the device: connect it to the screen
 
 1. Decide which device drives each display. A laptop or a small computer with an HDMI output
-   is the reliable choice for the main projector. A tablet can drive a TV, but a computer is
+   is the reliable choice for the main projector. A smart TV or a tablet can drive a TV too, but a computer is
    easier to keep awake and in fullscreen.
 2. Connect the device to the venue's input (usually HDMI; bring a USB-C or Mini-DisplayPort
    adapter if your laptop has no HDMI port).
-3. Give the device access to the Screens app — either sign in as a user who has **Screens**
-   ticked, or let the device join a **Screens station** by scanning its QR code. A station is
-   the better choice for a machine that stays in the hall all weekend: no personal login, and
-   you can revoke it afterwards. See [Users, apps and stations](/manager-guide/users-and-stations/).
-4. The Screens app shows **one card per screen you created in Manager**. Press **Show** on the
-   card for this display. That is the device's only choice — the floor, the background and
-   what is shown all come from Manager and from what the speaker pushes.
-5. Put the browser in **fullscreen**.
-6. If the text is too large or too small, use the **browser zoom hotkey, usually Ctrl +/-**.
-   The screen layouts are built for a resolution of **1280 × 720** and scale from there; the
-   app states all three of these hints on its own start page.
+3. Open **vote4dance.com/setup** on it and connect it as a **Screen in the hall**, choosing which screen it shows. See [Screens and devices](/manager-guide/screens-and-devices/#tvs-and-screens). A person does not sign in on it and no **Screens** permission is needed. Only a manager connects a TV.
+4. The device opens straight on its screen, full screen. The floor, the background and what is shown all come from Manager and from what the speaker pushes.
+5. If the text is too large or too small, use the **browser zoom hotkey, usually Ctrl +/-**.
+   The screen layouts are built for a resolution of **1280 × 720** and scale from there.
 
-Several devices can join the same station and open the same screen — that is how you get the
-same picture on several TVs.
+Several TVs can show the same screen — that is how you get the same picture on several TVs.
 
 **One screen device shows one thing at a time.** For two displays showing different content,
-create two screens in Manager and use two devices — or, on a computer with two picture
-outputs, two browser windows, each opened on its own screen card and dragged onto its own
+make two screens in Manager and use two devices — or, on a computer with two picture
+outputs, two browser windows, each opened on its own screen with **Open in a window** and dragged onto its own
 display. A single window cannot feed two projectors with different content.
 
 ## What a screen can show
 
 ### The Show setting in Manager
 
-`Manager → Audience → Screens → Show` has seven options. Six of them the screen displays on its
+The **Show** setting in a screen's **Screen settings** has seven options. Six of them the screen displays on its
 own, without anyone touching it. **Result (sent by the speaker)** is the exception:
 
 | Show | Shows |
@@ -145,10 +133,10 @@ as battles has its own view in the Speaker app: see
 
 | Who | What they can do |
 |---|---|
-| **Screens** (the screen device itself) | Nothing beyond choosing which screen it is. It is display only. |
+| **A TV or projector** | Nothing. It shows its screen and is display only. |
 | **Speaker** | The floor console. Has **Show on screen** buttons — a team, a judge, a schedule item, the result reveal for the prize ceremony. This is the app your MC drives the hall from. |
 | **Supervisor** | Chooses the floor and controls the screens, without being able to change the setup. |
-| **Manager** | The screens themselves: label, background, floor, the `Show` setting and the spotlight/name settings. |
+| **Manager** | The screens themselves: label, background, floor, the `Show` setting and the spotlight/name settings, and which TV shows which screen. Only a manager connects a TV. |
 
 Agree before the day who has the screens: normally the speaker, with the desk as backup.
 
@@ -310,8 +298,8 @@ With no quiz on, a screen that was sent to the quiz says **No quiz on right now*
 ### The screen shows the wrong floor or the wrong content
 
 The floor and the `Show` setting belong to the screen record in Manager, not to the device.
-Open `Manager → Audience → Screens`, check the screen's **Floor** and **Show**, and confirm the
-device opened the right screen card. If the speaker has pushed something onto it, the speaker
+Open **Screens & devices**, check the screen's **Floor** and **Show**, and confirm the
+TV is on the right screen (**Change what it shows** on its card). If the speaker has pushed something onto it, the speaker
 decides what it shows until they send it something else.
 
 ### Edges are cut off, or content looks too small
@@ -341,7 +329,8 @@ when you run a live competition — see [Test run and venue rehearsal](/manager-
 
 ## Related pages
 
-- [Users, apps and stations](/manager-guide/users-and-stations/) — access per app and shared devices
+- [Screens and devices](/manager-guide/screens-and-devices/) — connect a TV or projector to a screen
+- [Users, apps and devices](/manager-guide/users-and-stations/) — access per app
 - [Test run and venue rehearsal](/manager-guide/test-run/) — prove the whole chain at the venue
 - [Technical requirements](/requirements/) — devices, network, browser
 - [Live operations](/manager-guide/live-operations/) — the event-day runbook

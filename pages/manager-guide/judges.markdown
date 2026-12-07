@@ -37,13 +37,13 @@ The page has four tabs:
 | **Judges** | Add and invite judges, give them letters, reset PINs, see each judge's needs, and, in Scrutineer (Beta), print each judge's schedule. |
 | **Judging panels** | Seat judges on panels in one grid, let Vote4Dance suggest seats, and handle a judge who can't come. See [Panels](/manager-guide/judge-panels/#panels). |
 | **Classes** | Choose the panel for each class, and give single rounds a panel of their own. See [Classes](/manager-guide/judge-panels/#classes). |
-| **Tablets** | The event's one code for the tablets you hand out to the judges, and the tablets that have joined. See [Judge tablets](/manager-guide/users-and-stations/#judge-tablets). |
+| **Tablets** | The tablets you hand out to the judges, who is on each, and their PINs. See [Judge tablets](/manager-guide/users-and-stations/#judge-tablets). |
 
 Above the tabs, the page lists any [problems with the judging panels](/manager-guide/judge-panels/#problems-with-the-panels).
 
 In an event with several competitions, each competition has its own judges and panels. In Manager you are already in one competition; in the Supervisor app, pick it under **Competition** at the top of the page. See [Events with several competitions](#events-with-several-competitions).
 
-Judges are not users in `Manager → Event → Users`, and they need no app tick there. Being on the judge list is what gives a person the Judging app for this event. See [Users, apps and stations](/manager-guide/users-and-stations/).
+Judges are not users in `Manager → Event → Users`, and they need no app tick there. Being on the judge list is what gives a person the Judging app for this event. See [Users, apps and devices](/manager-guide/users-and-stations/).
 
 ## Who can change judges
 
@@ -357,6 +357,6 @@ On some rounds the judge can switch between **Start number** and **Ranked** abov
 ## Related pages
 
 - [Competition setup](/manager-guide/competition-setup/): where judges and panels fit in the setup order
-- [Users, apps and stations](/manager-guide/users-and-stations/): staff access, and why judges are separate
+- [Users, apps and devices](/manager-guide/users-and-stations/): staff access, and why judges are separate
 - [Emails and the check-in QR code](/manager-guide/emails/): the other emails Vote4Dance sends
 - [Test run and venue rehearsal](/manager-guide/test-run/): let every judge set their PIN before the day

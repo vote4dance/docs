@@ -141,7 +141,7 @@ account** for both.
 - **Club work** (members, competitors, licenses) is done in the club, with a club role.
 - **Event work** (classes, judges, rounds) is done in the Manager app, with access to that app on
   that event. In the list of apps a person can be given, it is labelled **Scrutineer**. See
-  [Users, apps and stations](/manager-guide/users-and-stations/).
+  [Users, apps and devices](/manager-guide/users-and-stations/).
 
 A club role gives you nothing in Manager, and Manager on an event gives you nothing in the club.
 See [Organizer](/organizer/).

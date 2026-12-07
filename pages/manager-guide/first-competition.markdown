@@ -65,8 +65,8 @@ This is the minimum. Everything else is optional polish.
 | 8 | Judges and panels | `Manager → Competition → Judges` | Without a panel, **Start judging** is refused: "Assign a judging panel to this class or round before starting judging." |
 | 9 | Judge invitations | `Manager → Competition → Judges` | Judges are invited by email and show as `Not invited`, `Invited` or `Active`. Each judge sets their own PIN on their own device the first time they open the Judging app — there is no event-wide code for you to hand out, and you can reset a forgotten PIN from the judge's row. |
 | 10 | Registration period | `Manager → Competition → Registration → Registration period` | Without an open period nobody can register. See [Registration and check-in](/manager-guide/registration-checkin/). |
-| 11 | Users and stations | `Manager → Event → Users` and `→ Stations` | Each functionary gets exactly the apps they need; shared devices join as stations. See [Users, apps and stations](/manager-guide/users-and-stations/). |
-| 12 | Screens | `Manager → Audience → Screens` | One screen per projector or TV, each with a label, a floor and what it shows. One device drives one screen, so count your displays. See [Screens, projectors and venue technology](/manager-guide/screens/). |
+| 11 | Users and devices | `Manager → Event → Users` and `→ Screens & devices` | Each functionary gets exactly the apps they need; shared devices are connected under Screens & devices. See [Users, apps and devices](/manager-guide/users-and-stations/) and [Screens and devices](/manager-guide/screens-and-devices/). |
+| 12 | Screens | `Manager → Screens & devices` | One screen per place, each with a label, a floor and what it shows, and the TVs that show it. One device drives one screen, so count your displays. See [Screens, projectors and venue technology](/manager-guide/screens/). |
 | 13 | Event status | `Manager → Event overview` | An event starts **Hidden**. **Publish competition** makes it **Published**, which needs the event image and, for a live competition, billing information. See [Event status](/manager-guide/event-setup/#step-2-event-status). |
 
 Before the day, open [**Problems**](/manager-guide/validator/) in Manager and resolve everything it flags. Problems runs a
@@ -84,7 +84,7 @@ conflicts — and re-runs them whenever you change something.
 | **2–3 weeks before** | Add judges and panels. Do a desk rehearsal on your own computer with a practice event. See [Test run and venue rehearsal](/manager-guide/test-run/). |
 | **1–2 weeks before** | Book the venue rehearsal: projector, Wi-Fi and the real devices. Registration closes. |
 | **Registration closed** | Approve registrations, import participants, assign start numbers, check licenses. |
-| **2–3 days before** | Final schedule. Print heat lists and judging sheets as backup. Charge every tablet. Create the stations — the devices scan their QR codes off your screen on the day, so there is nothing to print. |
+| **2–3 days before** | Final schedule. Print heat lists and judging sheets as backup. Charge every tablet. Nothing to print for the devices: on the day each one shows a code and you connect it under Screens & devices. |
 | **Day before / morning** | Set up screens and devices, run one live round with test data if you still can, clear **Problems**, and check that the event is **Published**. |
 | **On the day** | Follow [Live operations](/manager-guide/live-operations/). |
 | **After** | Confirm and publish all rounds, then [Post-event and exports](/manager-guide/post-event/). |
@@ -104,7 +104,7 @@ Vote4Dance gives access per app, so decide who gets what before the day.
 | Cafe | Cafe | Tablet or phone |
 | Judges | Judging | One tablet per judge |
 
-Full detail, including the naming traps: [Users, apps and stations](/manager-guide/users-and-stations/).
+Full detail, including the naming traps: [Users, apps and devices](/manager-guide/users-and-stations/).
 
 ## The rest of the way
 

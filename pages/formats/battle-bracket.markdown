@@ -11,7 +11,7 @@ help:
 
 # Battle bracket
 
-How to run **battle rounds** in Manager: 1‑vs‑1 elimination battles and trios, where the competitors are seeded from the result of a qualifying round. You need Manager access to the event. Where access is given, the Manager app is labelled **Scrutineer**: see [Users, apps and stations](/manager-guide/users-and-stations/).
+How to run **battle rounds** in Manager: 1‑vs‑1 elimination battles and trios, where the competitors are seeded from the result of a qualifying round. You need Manager access to the event. Where access is given, the Manager app is labelled **Scrutineer**: see [Users, apps and devices](/manager-guide/users-and-stations/).
 
 When the federation has made a battle round setup, the **Round guide** creates the whole skeleton (placing round, all battle layers, B‑final) for any number of competitors. For a class in **brackets mode** the federation needs only four or five rules, and the skeleton follows the number of competitors that turn up on the day. Without a round setup, you build the skeleton by hand. Either way, the seeding steps below are the same.
 

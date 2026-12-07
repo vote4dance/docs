@@ -75,10 +75,10 @@ Two things worth knowing:
 
 - Access is **per app**, not one level: Manager, Supervisor, Speaker, Screens, Lineup,
   Check-in, Cafe and Organizer (the Shop) are ticked individually. Having Manager does not open
-  the others. See [Users, apps and stations](/manager-guide/users-and-stations/).
+  the others. See [Users, apps and devices](/manager-guide/users-and-stations/).
 - For a shared device that nobody signs into personally — a check-in tablet, the cafe till, a
-  hall screen — the answer is a **station**, not a user account. Manager says so on the Users
-  page itself.
+  hall screen — the answer is a connected device, not a user account. Set it up under
+  **Screens & devices**, see [Screens and devices](/manager-guide/screens-and-devices/).
 
 ### Part 3: Verify you have access
 

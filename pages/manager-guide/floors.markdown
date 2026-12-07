@@ -136,7 +136,7 @@ So to run two floors in parallel, give the parallel rounds the same **Round numb
 
 **Judges.** A judge can only be at one floor. [Problems](/manager-guide/validator/#judges-on-two-floors) lists judges who are on the panels of two rounds that run at the same time on different floors.
 
-**People and devices.** Each floor needs its own Lineup, Speaker and screens. Set each Speaker and screen to its own floor. See [Users, apps and stations](/manager-guide/users-and-stations/).
+**People and devices.** Each floor needs its own Lineup, Speaker and screens. Set each Speaker and screen to its own floor. See [Users, apps and devices](/manager-guide/users-and-stations/).
 
 ## Who can change floors
 
@@ -171,7 +171,7 @@ Check two things. The round may have no floor, and rounds with no floor show on 
 ## Related pages
 
 - [Screens, projectors and venue technology](/manager-guide/screens/): the screen **Floor** setting
-- [Users, apps and stations](/manager-guide/users-and-stations/): who gets Speaker, Supervisor and Lineup
+- [Users, apps and devices](/manager-guide/users-and-stations/): who gets Speaker, Supervisor and Lineup
 - [Competition setup](/manager-guide/competition-setup/): building rounds
 - [Problems](/manager-guide/validator/): checks your setup, including schedule conflicts
 - [Planning your first competition](/manager-guide/first-competition/)

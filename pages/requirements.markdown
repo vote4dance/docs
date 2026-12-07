@@ -26,7 +26,7 @@ Optional but recommended:
 - Chargers for every tablet, and a power strip for the desk
 
 Which app each device runs, and how shared devices join without a personal login:
-[Users, apps and stations](/manager-guide/users-and-stations/).
+[Users, apps and devices](/manager-guide/users-and-stations/).
 
 ## Projectors and TVs
 

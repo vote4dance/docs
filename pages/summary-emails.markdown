@@ -87,7 +87,7 @@ As soon as the organization has a manager or an administrator, the summary goes 
 
 ## Related pages
 
-- [Users, apps and stations](/manager-guide/users-and-stations/)
+- [Users, apps and devices](/manager-guide/users-and-stations/)
 - [Club admin screens](/school-club/club-admin/)
 - [Emails and the check-in QR code](/manager-guide/emails/)
 - [Judges](/manager-guide/judges/)

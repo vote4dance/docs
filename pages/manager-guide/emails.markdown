@@ -59,13 +59,13 @@ How it reaches the dancer:
 
 What happens when it is scanned:
 
-- The code is meant to be scanned by **check-in desk staff**, using the phone camera on a device that is signed in to the Check-in app (as a user with the Check-in app, or as a Check-in station, see [Users, apps and stations](/manager-guide/users-and-stations/)).
+- The code is meant to be scanned by **check-in desk staff**, using the phone camera on a device that is signed in to the Check-in app (as a user with the Check-in app, or as a connected check-in desk, see [Users, apps and devices](/manager-guide/users-and-stations/)).
 - The desk sees the dancer's photo and name, whether their registration admits them today, their organization check-in, any tickets on their account, and their registrations for the event with status and payment; start numbers are assigned and printed from there, and the person is marked **Arrived**. See [At the door](/manager-guide/the-door/).
 - A dancer scanning their own code lands on a login page. The code identifies the dancer to the desk; it is not a ticket.
 
 The QR code does not replace [organization check-in](/manager-guide/organization-check-in/). The club still confirms its roster; the QR code speeds up the desk.
 
-Do not confuse it with the two other QR codes in the product: the **registration poster** QR on the Registration page ("Scan to register", it opens the public registration form), and the **station** QR that connects a shared device.
+Do not confuse it with the two other QR codes in the product: the **registration poster** QR on the Registration page ("Scan to register", it opens the public registration form), and the **setup** code on **vote4dance.com/setup** that connects a shared device.
 
 ## If an email does not arrive
 

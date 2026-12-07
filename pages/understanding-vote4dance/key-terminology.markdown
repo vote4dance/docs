@@ -44,7 +44,7 @@ The words these pages and the apps use, grouped by where you meet them.
 | **Vote4Dance ID** | Your account shown as a QR code, scanned at the entrance. See [Your Vote4Dance ID](/dancer/vote4dance-id/). |
 | **Check-in** | Confirming at the event that a dancer or a club has arrived, and the app the desk does it in. |
 | **Start number** | The number a competitor wears and is judged by. |
-| **Station** | A shared device that runs one app without a personal sign-in. See [Users, apps and stations](/manager-guide/users-and-stations/#stations-shared-devices). |
+| **Shared device** | A TV, tablet or till that runs one thing at the event without a personal sign-in. You connect it under Screens & devices. See [Screens and devices](/manager-guide/screens-and-devices/). |
 | **Shop** | Tickets, meals and merchandise sold for an event, online and at the desk. See [Shop](/manager-guide/shop/). |
 
 ## Federation structure
