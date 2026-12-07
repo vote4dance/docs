@@ -9,6 +9,10 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-07
+ 🛠️ **Improvements**
+* Public: With **Show registrations** on, a couple or team that is already on the start list is no longer also listed under another class from a registration the import did not bring in. The **Competitors** tab now shows them once, from the start list; the registration stays flagged on **Sign-ups** (see [Show registrations before the start list is in](/manager-guide/live-operations/#show-registrations-before-the-start-list-is-in))
+
 ## 2026-12-06
  ⭐ **New**
 * Public and App: Follow a dancer once and see them at every event they dance. **Follow** is on every dancer's page, and the heart on a couple's entry follows both dancers. You hear when they are entered at an event and get a summary of their results after it, by e-mail if you do not use the app. Following is now free; Premium adds the live alerts. The app's **Favorites** tab is now **Following**, with **My dancers** at the top, and in the app following a club now works at every event of the same federation too (see [Following dancers and clubs](/dancer/following-dancers/))
