@@ -15,6 +15,7 @@ child_nav_order: reversed
 * Scrutineer (Beta) and Speaker: In Swedish and Spanish, the results view is now called "last 6" results, as many as the screen shows. It said 5
 * Judging: After the competition, a judge tablet can be taken out of the event from its lock screen with **Reset this tablet**, without anyone's PIN. Before, the lock screen covered the menu with **Leave station**, so a locked tablet had no way out (see [After the competition](/manager-guide/users-and-stations/#after-the-competition))
 * Judging: **Log out** on the lock screen of a judge signed in on their own device now shows its confirmation. Before, it opened behind the lock screen, so pressing it seemed to do nothing (see [PIN](/manager-guide/judges/#pin))
+* Manager: When you change an event's federation under **Event details**, its classes now move to the new federation's class with the same short letter. A class with no match is cleared, so you can pick the new federation's division and discipline in **Edit class**, and changing back puts the classes back. Before, the classes stayed linked to the old federation and gave no promotion points (see [When you change the event's federation](/manager-guide/competition-setup/#when-you-change-the-events-federation))
 
 ## 2026-12-07
  ⭐ **New**
