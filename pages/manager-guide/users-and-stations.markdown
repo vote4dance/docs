@@ -155,6 +155,23 @@ If the tablet still does not reach the Judging app, scan the event's code again 
 
 A judge tablet has to be set up from the start only when the browser's data was cleared on it, when the page is opened in a private window or in another browser, or when the tablet was removed. It is then connected again under **Screens & devices**. A judge who moves to another judge tablet picks their name there and enters the same PIN.
 
+### After the competition
+
+When the competition is over, take each judge tablet out of the event so the next person who picks it up does not land on a judge's lock screen. Nobody's PIN is needed for this.
+
+![The lock screen on a judge tablet, with Reset this tablet at the bottom](/assets/images/judge-tablets/lock-screen-reset.png)
+
+1. On the tablet's **Judge screen locked**, press **Reset this tablet** at the bottom.
+2. The tablet asks "Reset this tablet?". Press **Reset this tablet** again to confirm.
+
+   ![Reset this tablet? confirmation](/assets/images/judge-tablets/reset-tablet-confirm.png)
+
+3. The tablet leaves the event and opens the start page of vote4dance.com. Marks already saved are kept.
+
+The tablet still shows on the **Tablets** tab until you **Remove** it there. If you scan the event's code on it again, it comes back under the same name, on the lock screen of the judge who last used it; another judge takes it over with **Switch judge**.
+
+Don't use **Reset this tablet** during the competition: the judge would have to scan the code and enter their PIN again. To hand the tablet to another judge, use **Switch judge** instead.
+
 ### Keeping track of the tablets
 
 Under the code, the **Tablets** tab lists every tablet that has joined: its name, the judge on it and since when, and whether it is **Online** or **Offline**, with its battery level. A tablet on **Choose your name** shows **Picking a name**.
