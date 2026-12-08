@@ -84,6 +84,21 @@ Good to know:
 - In a competition that follows a federation's rules, use the federation's names.
 - Pick the Federation Class with care. The rules follow from it.
 
+### When you change the event's federation
+
+Each class is linked to a **Federation Class** of the event's federation. When you change the federation, the classes move with it, so their age and level rules and their promotion points come from the new federation.
+
+1. Open **Event details** and choose the new federation in **Federation**.
+2. Click **Save changes**.
+3. Open **Classes** and check them:
+   - A class whose short letter is one of the new federation's class codes, such as `BJITT`, is now linked to that **Federation Class**. Its division, discipline and category come from the new federation.
+   - Any other class that was linked to the old federation loses its **Federation Class**, **Division**, **Discipline** and category. Click **Edit class** and choose the new federation's ones.
+   - A class that was not linked to a Federation Class is left as it is.
+
+Changing back to the federation you had before puts the classes back as they were before the last change, also a Federation Class you had chosen yourself. A class you edited after the change keeps your edit.
+
+Promotion points already given in the competition are calculated again for the new links. If the event has rounds, **Save changes** may also ask about their judging types: see [Rounds that show "Judging type not active"](#rounds-that-show-judging-type-not-active).
+
 ### Join classes with few entries
 
 When few have registered in a class, it can dance together with another class, usually one in the same discipline. Open the class, press **Merge class**, pick the other class in **Merge with**, and press **Save**.
