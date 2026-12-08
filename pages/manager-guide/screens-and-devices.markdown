@@ -89,15 +89,18 @@ To put a screen on a TV:
 1. Open **vote4dance.com/setup** on the TV and approve it as above, with **Connect a device**.
 2. Choose **Screen in the hall**.
 3. Under **Which screen should it show?** pick one of the screens, or **New screen** to make one on the spot. The list shows how many TVs each one already has.
-4. Press **Connect**.
+4. Under **What should it show?** pick the view: **Heat**, **Lineup**, **Schedule (no heats)**, **Results (last 6)**, **Round number** or **Judge presentation**. It starts on what the screen shows now (a new screen starts on **Heat**), so leave it as it is to keep that.
+5. Press **Connect**.
 
-![Choosing Screen in the hall and which screen it shows](/assets/images/screens-and-devices/manager-choose-screen.png)
+![Choosing Screen in the hall, which screen it shows and what it should show](/assets/images/screens-and-devices/manager-choose-screen.png)
 
 The TV opens straight on that screen, full screen, and the venue's picture is on.
 
 ![The TV showing its screen](/assets/images/screens-and-devices/tv-showing-screen.png)
 
-**What the screen shows** is not decided on the TV. The speaker sends what goes on a screen with **Show on screen**, and the screen follows the floor you set for it. What each view shows, and the screen's background, floor and settings, are on [Screens, projectors and venue technology](/manager-guide/screens/).
+**What you pick is for the whole screen, not just this TV.** Every TV on the screen changes with it, and the window says so when other TVs already show it. A result the speaker had put on the screen is replaced at once. The screen keeps the floor it follows.
+
+**After that, the speaker still decides.** The speaker can send a result to the screen with **Show on screen**, and you can change what it shows at any time with **Change what it shows** on the screen's card. What each view shows, and the screen's background, floor and settings, are on [Screens, projectors and venue technology](/manager-guide/screens/).
 
 **Only managers connect TVs.** Staff who are not managers cannot give a device the role of a screen, and **Screens** is no longer something you tick for a person under **Users**. Speakers still choose what a screen shows with **Show on screen**.
 

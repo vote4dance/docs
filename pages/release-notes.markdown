@@ -11,6 +11,8 @@ child_nav_order: reversed
 # Release notes
 ## 2026-12-08
  🛠️ **Improvements**
+* Scrutineer (Beta): When you connect a TV under **Screens & devices**, you now also choose what its screen should show: heat, lineup, schedule, the last 6 results, round number or judge presentation. It starts on what the screen shows now; every TV on that screen changes with it, and the window says so (see [TVs and screens](/manager-guide/screens-and-devices/#tvs-and-screens))
+* Scrutineer (Beta) and Speaker: In Swedish and Spanish, the results view is now called "last 6" results, as many as the screen shows. It said 5
 * Judging: After the competition, a judge tablet can be taken out of the event from its lock screen with **Reset this tablet**, without anyone's PIN. Before, the lock screen covered the menu with **Leave station**, so a locked tablet had no way out (see [After the competition](/manager-guide/users-and-stations/#after-the-competition))
 * Judging: **Log out** on the lock screen of a judge signed in on their own device now shows its confirmation. Before, it opened behind the lock screen, so pressing it seemed to do nothing (see [PIN](/manager-guide/judges/#pin))
 
