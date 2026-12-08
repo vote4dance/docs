@@ -239,6 +239,8 @@ If you only want to stop competing, keep the account: see [If you stop competing
 
 **The device does not offer a passkey.** Not every browser or device supports them. Sign in with a code. Nothing else is lost.
 
+**"Passkeys need a screen lock on your phone."** On Android, a passkey is kept behind the phone's screen lock, so the phone cannot save one without it. Set a PIN, pattern, password or fingerprint in the phone's settings and try again, or keep signing in with a code to your e-mail.
+
 **You no longer have access to your e-mail address.** An account has one e-mail address: there is no second, recovery address. What still works:
 
 - **You are still signed in on a phone or computer.** [Change your e-mail address](#change-your-e-mail-address) there. No code is sent to the old address.
