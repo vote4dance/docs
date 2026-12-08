@@ -41,12 +41,18 @@ Two naming traps:
 
 ## Classic Manager and the new Manager
 
-There are two versions of Manager, and everyone with Manager on the event sees both. On the event page they are two tiles, both labelled **Scrutineer**:
+There are two versions of Manager, and everyone with Manager on the event sees both. On the event page, under **Functions**, they are two tiles:
 
-- the tile with a blue **Beta** tag opens the new version. These pages call it Scrutineer (Beta), or the new Manager. Its address starts with `/manager/`.
-- the other tile opens the classic Manager. Its address starts with `/manager-react/`.
+- **Scrutineer** opens the new version. These pages call it Scrutineer (Beta), or the new Manager. Its address starts with `/manager/`.
+- **Scrutineer - old** opens the classic Manager. Its address starts with `/manager-react/`.
 
-Both open the same event, so you can move between them: **Try new version** at the top of the classic Manager, and **Classic manager** in the new one's menu. Creating a new event opens in the new version.
+![The two Manager tiles on the event page: Scrutineer - old and Scrutineer](/assets/images/manager-versions/scrutineer-tiles.png)
+
+The classic Manager will be retired, so start using the new version. Every page of the classic Manager says so at the top, with **Open in new Scrutineer**, which opens the same page in the new version:
+
+![The warning at the top of the classic Manager, with Open in new Scrutineer](/assets/images/manager-versions/old-scrutineer-warning.png)
+
+Both open the same event, with the same entries and results, so you can move between them: **Open in new Scrutineer** or **Switch to new version** at the top of the classic Manager, and **Classic manager** in the new one's menu. Creating a new event opens in the new version.
 
 This guide describes the classic Manager unless a sentence names Scrutineer (Beta). Menus and tabs are sometimes named differently in the two, and a few features exist only in the new one.
 

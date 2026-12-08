@@ -11,6 +11,7 @@ child_nav_order: reversed
 # Release notes
 ## 2026-12-08
  🛠️ **Improvements**
+* Public and Manager: On the event page, the new version of Manager is now the **Scrutineer** tile, without the **Beta** tag, and the classic one is **Scrutineer - old**. The classic Manager shows a warning at the top of every page that it will be retired, with **Open in new Scrutineer**, which opens the same page in the new version (see [Classic Manager and the new Manager](/manager-guide/users-and-stations/#classic-manager-and-the-new-manager))
 * Scrutineer (Beta): When you connect a TV under **Screens & devices**, you now also choose what its screen should show: heat, lineup, schedule, the last 6 results, round number or judge presentation. It starts on what the screen shows now; every TV on that screen changes with it, and the window says so (see [TVs and screens](/manager-guide/screens-and-devices/#tvs-and-screens))
 * Scrutineer (Beta) and Speaker: In Swedish and Spanish, the results view is now called "last 6" results, as many as the screen shows. It said 5
 * Judging: After the competition, a judge tablet can be taken out of the event from its lock screen with **Reset this tablet**, without anyone's PIN. Before, the lock screen covered the menu with **Leave station**, so a locked tablet had no way out (see [After the competition](/manager-guide/users-and-stations/#after-the-competition))
