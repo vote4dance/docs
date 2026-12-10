@@ -21,6 +21,7 @@ child_nav_order: reversed
 * Federation: Deleting a class that competitions use, that dancers are placed in or have results in, or that licences are linked to, is now refused with the reason, and asks you to set the class to **Retired** instead. Before, the class was deleted, and the events, dancers' points and licence links that used it lost it (see [Classes](/federation/divisions/#classes))
 * Federation: A personal configuration key's **Expires** date can now be cleared, which gives the key the longest time allowed. A Vote4Dance system administrator's keys start at 365 days (see [Personal configuration keys](/federation/settings/#personal-configuration-keys))
 * Manager: **Create classes from federation** now lists only the federation's active classes. Before, retired and draft classes were listed too
+* Public: Any dancer in an entry can register it and pay again, also a dancer under 18, and an adult can register a partner under 18 who is not their own child. A parent can still do it from **Family**, and the club or the organizer can enter it (see [When someone under 18 dances in the entry](/dancer/registration-for-event/#when-someone-under-18-dances-in-the-entry))
 
 ## 2026-12-08
  🛠️ **Improvements**
