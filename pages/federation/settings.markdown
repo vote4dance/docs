@@ -200,7 +200,7 @@ To create a key:
 1. Open `Federation → Settings → API keys` and go to **Personal configuration keys**.
 2. Press **Create configuration key**.
 3. Under **Label**, write what the key is for, for example "Import 2027 round setup".
-4. Under **Expires**, choose the last day the key should work. It is 7 days ahead to begin with, and can be at most 30 days from today. The key works until the end of that day (UTC).
+4. Under **Expires**, choose the last day the key should work. It is 7 days ahead to begin with, and can be at most 30 days from today. The key works until the end of that day (UTC). Clear the date to give the key the longest time allowed. A Vote4Dance system administrator can choose up to 365 days, and their keys start at 365 days.
 
    ![The Create configuration key dialog with a label and an expiry date](/assets/images/federation-settings/config-key-create.png)
 
