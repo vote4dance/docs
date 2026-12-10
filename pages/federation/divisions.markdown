@@ -218,7 +218,7 @@ The discipline's **Classes** section is a table of its classes: **Name**, **Code
 - **Add class**: create one class. Pick its **Category**, **Class Level** and **Age Group**, give it a **Name** and **Code**, and set **Advance By**, **Target Class** and **State**. A new class starts as **Active**.
 - **Add many**: a grid of categories against class levels. Click the age group codes to select the combinations you want and press **Save changes**. Each class is created active, named from the discipline, category, class level and age group, and coded from their codes.
 - **Link Class Levels**: select classes and confirm. Within each category and age group, the selected classes are put in class level order, and each one gets the next one as its **Target Class**.
-- Select classes and use the delete button to delete them.
+- Select classes and use the delete button to delete them. A class that competitions use, that dancers are placed in or have results in, or that licences are linked to, can't be deleted: set its **State** to **Retired** instead. A retired class keeps its history but is no longer offered for new events. See [Troubleshooting](#troubleshooting).
 - Drag rows to reorder.
 
 Promotion settings on a class (**Advance By**, **Target Class** and the threshold) are explained in [Promotion points](/federation/progression/).
@@ -316,6 +316,11 @@ Only active license items that match the class's division and discipline are off
 | **This division has classes** / **Discipline has classes** | Delete the classes first. |
 | **This division is used by competition classes** / **Discipline is used by competition classes** | Competitions have classes in it. It cannot be deleted; set its **State** to **Retired** instead. |
 | **Category has classes** / **Age Group has classes** | Delete the classes that use it first. |
+| **Competitions use this class. Set it to Retired instead of deleting it.** | Events have classes made from it. Set the class's **State** to **Retired**. |
+| **Dancers are placed in this class or have results history in it. Set it to Retired instead of deleting it.** | Dancers' promotion points or results are kept in it. Set the class's **State** to **Retired**. |
+| **Licences are linked to this class. Remove the licence links first, or set the class to Retired.** | Remove the class from the licences under **Licenses**, or set its **State** to **Retired**. |
+
+![A class that competitions use can't be deleted](/assets/images/federation-structure/class-delete-refused.png)
 
 ---
 
