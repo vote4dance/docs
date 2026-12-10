@@ -161,15 +161,6 @@ When it's busy, the desk can scan the next dancer as soon as it has pressed **Ar
 2. Press **Arrived**.
 3. Scan the next dancer straight away. The arrival you just pressed is still saved, and a short message confirms it with the dancer's name, for example *Emma Janssens – arrived*.
 
-The camera keeps reading while a dancer's screen is open. If the next code opens before you pressed **Arrived**, the desk gets a warning naming the dancer you skipped:
-
-![The warning that a dancer was not marked arrived, with the buttons Mark arrived and Open](/assets/images/door/arrival-left-unmarked.png)
-
-- **Mark arrived** marks them without going back.
-- **Open** goes back to their screen.
-
-The warning only comes for a dancer who was **Admitted**. Moving on from someone who needs a ticket, isn't on the event or has already arrived gives no warning.
-
 If an arrival can't be saved, for example because the hall's Wi-Fi dropped for a moment, a message with the dancer's name stays on screen until you deal with it. Press **Try again** once the connection is back.
 
 ![The message that a dancer's arrival was not saved, with the Try again button](/assets/images/door/arrival-save-failed.png)

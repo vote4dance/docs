@@ -9,6 +9,10 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-11
+ 🛠️ **Improvements**
+* Check-in: Going back from a dancer's screen, or scanning the next dancer, no longer shows a warning that the dancer was not marked arrived (see [Working through a queue](/manager-guide/the-door/#working-through-a-queue))
+
 ## 2026-12-10
  ⭐ **New**
 * Check-in: **Classes**, next to **People**, shows each class with its places, how many are approved and who is waiting, in the order they registered. The desk sees who fits and presses **Take in**, **No room** or **Change class**; a Jack & Jill shows leaders and followers and keeps them balanced. The person screen shows a dancer's place in the queue (see [Places and the waiting list](/manager-guide/the-door/#places-and-the-waiting-list))
