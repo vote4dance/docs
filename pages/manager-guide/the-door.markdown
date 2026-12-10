@@ -7,6 +7,7 @@ parent: Registration and sales
 nav_order: 11
 help:
   checkin.event: ""
+  checkin.event.classes: places-and-the-waiting-list
   checkin.redeem: tickets
   checkin.sell: selling-at-the-desk
   checkin.user: the-person-screen
@@ -80,7 +81,7 @@ When a registration period is paid manually — at the door, by Swish or in cash
 - Entries whose online checkout is in progress are left out: the dancer is paying for them by card right now, and collecting cash as well would charge them twice.
 - **Payment collected** asks the desk to confirm the amount, then marks all of the person's unpaid registrations paid. The amount disappears and the tags turn green.
 
-The amount covers the whole entry, so for a couple or a group it includes the partners' share, and scanning either dancer shows it; one payment settles it. Rejected registrations are not charged. A check-in desk device can mark payment as well as a staff login on the event. A device can only mark entries paid, never unmark them, and it cannot mark entries that are being paid online, rejected or cancelled; undoing a payment is for staff.
+The amount covers the whole entry, so for a couple or a group it includes the partners' share, and scanning either dancer shows it; one payment settles it. Rejected registrations are not charged. A check-in desk device does everything at this desk that a helper signed in with the **Check-in** app does: it marks an entry paid and undoes it, takes a waiting entry in or sets it to **Rejected**, and changes its class. What a device does is recorded as done by the device.
 
 ## Adding classes at the door
 
@@ -91,6 +92,58 @@ A dancer who wants to dance one more class can be entered at the desk. **Add cla
 - **A missing birth date warns but does not block.** Every dancer needs a birth date to register online. At the desk, the review names any dancer in the entry who has none: "No birthdate for …". You can register them anyway, so a walk-up is not held up. Ask for the birth date and press **Add birthdate** to enter it.
 - If the earlier entries cannot be marked paid, the new classes are still registered and paid, and the desk goes back to the dancer with a warning; what is still owed shows on the person screen as before.
 - The desk's registration does not reach the start lists by itself. On the person screen an approved entry is tagged **Not imported** once that competition's participants have been imported but this entry has not; the organizer runs **Update/import participants** again (see [Update/import participants](/manager-guide/entries-and-participants/#updateimport-participants)).
+
+## Places and the waiting list
+
+When a class has a limited number of places, the desk decides on the day who on the waiting list gets in. **Classes**, next to **People** under the search box, shows every class of the event's registration periods with its places, and who is waiting in each.
+
+![The Classes view: a table of classes with places, approved, waiting and arrived, and the queue of Lindy Hop Open with Take in, No room and Change class on each entry](/assets/images/door/class-places.png)
+
+*Lindy Hop Open has 4 places, 3 approved and 4 waiting. The first in the queue fits; the others do not until a place is free.*
+
+The places come from the registration rules: the organizer sets **Places** on a registration period or on a class (see [What each condition checks](/manager-guide/registration-periods/#what-each-condition-checks)). A class with no places set shows **No limit**. Places never close registration, so more dancers can be registered than there are places; the ones who are not approved yet are the waiting list.
+
+Who is waiting: entries that are **Preliminary** or **Signed**. They wait when the registration period uses **Manual** acceptance, while an entry is unpaid, or while it waits for its club to sign. An entry that is paid online, or registered in a period with **Direct** acceptance, is approved at once, whatever the places.
+
+**To take dancers in:**
+
+1. Open the Check-in app for the event and press **Classes**.
+2. Press a class. Its queue opens beside the table, or from the bottom of the screen on a phone. The queue is in the order the entries were registered; an entry moved here from another class counts from the move.
+3. Read the tag on each entry: **Fits**, or **No room** with the reason (**class full**, **role full**, **would unbalance the roles**).
+4. Press **Take in** on an entry to approve it. **Take in the first 3** takes in everyone who fits, in queue order, one at a time.
+5. Press **No room** to set an entry to **Rejected**. The desk is asked first. Nothing is refunded or e-mailed from here, so tell the dancer.
+
+Taking in someone who does not fit is allowed: the desk is asked first, and told how far over the places the class goes. If someone else changes the list while you work, the app stops and says how many were taken in.
+
+The person screen shows the same thing for one dancer: under a waiting registration, the line reads for example **1 of 3 waiting**, with the tag and a **Take in** button. Scanning a dancer's check-in QR code asks first when the entry does not fit.
+
+### Jack & Jill
+
+A Jack & Jill is one row, with a bar for leaders and one for followers. Besides the places of each role, the organizer can set the **Largest difference between roles**: how many more leaders than followers, or the other way round, the desk takes in.
+
+![The queue of a Jack & Jill: places for leaders and followers, 1 more leader than followers, the button Take in leaders: 2, followers: 2, and a queue for each role](/assets/images/door/class-places-jack-and-jill.png)
+
+*Three leaders and two followers are approved, with a largest difference of 1. Two leaders fit once a follower has been taken in; the third would unbalance the roles.*
+
+- The line above the queues says how the roles stand, for example **1 more leader than followers**.
+- A leader who fits only after a follower is tagged **Fits once a follower has been taken in**.
+- **Take in leaders: 2, followers: 2** takes in as many as fit, alternating so the roles stay within the difference.
+
+### Changing class at the desk
+
+A dancer who is late for one class, or cannot get a place, can be moved to another class of the same registration period.
+
+1. Press **Change class** on the entry, in a queue or on the person screen.
+2. Choose the class under **Move to**. Each class shows its places and how many are waiting. Only classes of the same kind are listed: a couple moves between couple classes, a leader between leader classes and a follower between follower classes.
+3. Read the box under the list, then press **Move**.
+
+![The Change class dialog for a waiting couple: Lindy Hop Open is chosen, and the box says Placed last in the queue: 3 waiting](/assets/images/door/change-class-desk.png)
+
+What happens depends on the entry's status:
+
+- **A waiting entry stays waiting**, and is placed last in the new class's queue.
+- **An approved entry stays approved** when the new class has room. When it has none, the desk is asked "Move … although there is no room?" before the entry moves.
+- **An entry on the start list** of a class that has started, or whose heats are drawn, is not moved here: the dialog says "Moved in Scrutineer", and the organizer moves it. A class you move *to* that has started or has its heats drawn carries a warning; the organizer adds the entry to its start list by hand.
 
 ## Arrivals
 

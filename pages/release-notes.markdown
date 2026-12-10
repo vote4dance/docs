@@ -9,6 +9,16 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-10
+ ⭐ **New**
+* Check-in: **Classes**, next to **People**, shows each class with its places, how many are approved and who is waiting, in the order they registered. The desk sees who fits and presses **Take in**, **No room** or **Change class**; a Jack & Jill shows leaders and followers and keeps them balanced. The person screen shows a dancer's place in the queue (see [Places and the waiting list](/manager-guide/the-door/#places-and-the-waiting-list))
+* Scrutineer: The registration rules have two new conditions for the check-in desk, **Places** and **Largest difference between roles**, on a period or on a class. They do not close registration (see [Places for the check-in desk](/manager-guide/registration-periods/#places-for-the-check-in-desk))
+
+ 🛠️ **Improvements**
+* Check-in: **Change class** on the person screen and in a queue moves an entry to another class of the same kind. A waiting entry is placed last in the new class's queue; an approved one stays approved when there is room, and the desk is asked first when there is none (see [Changing class at the desk](/manager-guide/the-door/#changing-class-at-the-desk))
+* Check-in: A check-in desk device now does everything at the desk that a helper signed in with the **Check-in** app does, such as undoing a payment mark, rejecting an entry or changing its class. Before, a device could only approve and mark paid. A device that has been disconnected or has expired stops working at once (see [Registrations paid at the door](/manager-guide/the-door/#registrations-paid-at-the-door))
+* Public: On **My registration**, a class with a limited number of places says **Waiting for a place** while your entry waits and nothing is left to pay. In **Change class**, a class with no free place is marked **Full**, and only classes of the same kind are offered: a couple no longer sees the leader and follower classes of a Jack & Jill (see [Changing class](/dancer/my-registration/#changing-class))
+
 ## 2026-12-08
  🛠️ **Improvements**
 * Public and Manager: On the event page, the new version of Manager is now the **Scrutineer** tile, without the **Beta** tag, and the classic one is **Scrutineer - old**. The classic Manager shows a warning at the top of every page that it will be retired, with **Open in new Scrutineer**, which opens the same page in the new version (see [Classic Manager and the new Manager](/manager-guide/users-and-stations/#classic-manager-and-the-new-manager))
