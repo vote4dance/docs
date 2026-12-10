@@ -9,6 +9,12 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-10
+ 🛠️ **Improvements**
+* Federation: Deleting a class that competitions use, that dancers are placed in or have results in, or that licences are linked to, is now refused with the reason, and asks you to set the class to **Retired** instead. Before, the class was deleted, and the events, dancers' points and licence links that used it lost it (see [Classes](/federation/divisions/#classes))
+* Federation: A personal configuration key's **Expires** date can now be cleared, which gives the key the longest time allowed. A Vote4Dance system administrator's keys start at 365 days (see [Personal configuration keys](/federation/settings/#personal-configuration-keys))
+* Manager: **Create classes from federation** now lists only the federation's active classes. Before, retired and draft classes were listed too
+
 ## 2026-12-08
  🛠️ **Improvements**
 * Public and Manager: On the event page, the new version of Manager is now the **Scrutineer** tile, without the **Beta** tag, and the classic one is **Scrutineer - old**. The classic Manager shows a warning at the top of every page that it will be retired, with **Open in new Scrutineer**, which opens the same page in the new version (see [Classic Manager and the new Manager](/manager-guide/users-and-stations/#classic-manager-and-the-new-manager))
