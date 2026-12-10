@@ -107,7 +107,9 @@ If you have no organization, your entry skips signing and you pay yourself. The 
   (**Number 123**).
 - **Its status** (**Approved**, **Preliminary**, **Waiting for the organization** and so on, see
   [What your status means](/dancer/registration-for-event/#what-your-status-means)) and whether it
-  is **Paid** or **Not paid**.
+  is **Paid** or **Not paid**. **Waiting for a place** next to the status means the class has a
+  limited number of places and you have nothing left to pay: the organizer takes entries in when
+  there is room, usually at the check-in desk on the day.
 - **Its rounds**, once the organizer has set them up and published the schedule: the time, the
   round, and your heat and floor. Before that it says **Your dance time is announced after registration closes**.
 - **How it went**, round by round, as soon as the results are published: **Through**,
@@ -182,6 +184,11 @@ What you can move to:
   already dance another level of the same category is greyed out too, when the federation allows
   only one class per category.
 - **Not the classes you are already in**, and not a class you withdrew from earlier.
+- **Only classes of the same kind.** A couple moves between couple classes. In a Jack & Jill, a
+  leader moves between leader classes and a follower between follower classes.
+- **A class marked Full has no place for you right now.** If your entry is approved, you cannot
+  pick it. If your entry is still waiting to be approved, you can: you are placed last on that
+  class's waiting list.
 
 A duo or team moves as one: everyone on the entry moves to the new class.
 

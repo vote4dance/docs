@@ -64,7 +64,7 @@ The classes are listed under **Select classes**, each with its own rules. The pe
 
 **Registration rules** on a period opens the rules for all its classes. The pen on a class under **Select classes** opens the rules of that one class. The dialog has two parts:
 
-- **Registration rules**: conditions an entry must meet. The conditions are **Age**, **Birth year**, **Age span in years**, **Registration count**, **Competitor size**, **Country**, **Level**, **Dance role** and **Organization selection**.
+- **Registration rules**: conditions an entry must meet. The conditions are **Age**, **Birth year**, **Age span in years**, **Registration count**, **Competitor size**, **Country**, **Level**, **Dance role**, **Organization selection**, **Places** and **Largest difference between roles**.
 - **Requested information**: questions the dancer answers when registering. A question is a **Text**, **Textarea**, **Number** or **Checkbox** field with a label you write, or one of the **Participants** fields: **Participant name**, **Name of show** and the two **Organizations** fields. Each is **Required** or **Optional**.
 
 Press **OK** to save the period's rules, or **Save changes** when you edit one class.
@@ -84,8 +84,23 @@ A condition is one of the names below, a comparison such as **Less Than** or **E
 | **Level** | The level the class is for, written as the federation's own registry writes it. The registration page looks the dancer up in that registry, for example WSDC's, and does not let a dancer enter whose level there requires or allows another level. |
 | **Dance role** | With **All have a role**: every dancer of the entry has a dance role. With **Leader and follower**: the entry has both a leader and a follower. |
 | **Organization selection** | With **Required**: each dancer has to choose the organization they represent in the class, among the organizations where they are an approved member. |
+| **Places** | Nothing about the entry: it is the number of places the class has, for the check-in desk. It does not close registration. See [Places for the check-in desk](#places-for-the-check-in-desk). |
+| **Largest difference between roles** | Nothing about the entry: for a Jack & Jill, it is how many more leaders than followers, or followers than leaders, the check-in desk takes in. The smallest value is 1. It does not close registration. |
 
 An entry has to pass every condition, also the ones you add with **+ OR**. An entry that does not pass is refused, and nothing is saved. The dancer reads why, for example "A dancer in this lineup doesn't meet the class's age requirements. Edit the lineup to skip or replace them.", "This lineup has more dancers than the class allows. Edit the lineup to skip dancers for this competition." or "This team doesn't meet the organizer's requirements for this class."
+
+### Places for the check-in desk
+
+**Places** and **Largest difference between roles** are not requirements on an entry. Nobody is refused because of them, and registration stays open when the places are taken. They tell the check-in desk how many dancers a class has room for, so the desk can see who on the waiting list fits and take them in (see [Places and the waiting list](/manager-guide/the-door/#places-and-the-waiting-list)).
+
+1. Open **Registration rules** on the period, or the pen on a class under **Select classes**.
+2. Press **+ AND**, choose **Places**, and type the number of places. The comparison is always **Less Than Or Equal To**.
+3. For a Jack & Jill, set **Places** on the leader class and on the follower class, and add **Largest difference between roles** on the period.
+4. Press **OK**, or **Save changes** for a class.
+
+![The Registration rules dialog with Largest difference between roles, Less Than Or Equal To and 1](/assets/images/registration/rules-places.png)
+
+Places on a class replace the places on its period. A waiting list only forms when entries are not approved at once: use **Manual** acceptance for a period whose classes have places. Set the two conditions in Scrutineer, not in Scrutineer - old.
 
 ## Team names
 
