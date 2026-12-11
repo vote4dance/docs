@@ -41,6 +41,14 @@ That writes `.bundle/config`, which is local to your checkout and not committed.
   `{{ site.baseurl }}/...` — `baseurl` is `/` and would double the slash.
 - Screenshots live in `assets/images/<area>/` and are referenced as
   `/assets/images/<area>/<name>.png`.
+- Videos live in `assets/videos/<area>/` as MP4, each with a poster image, and are listed in
+  `_data/videos.yml`. A page embeds one by its key: `{% include video.html key="checkin-scan" %}`.
+  They are recorded from the test stack with made-up people and events only. Keep a clip short
+  and small (the first five are 100 to 570 KB each).
+- A **staff card** (`pages/staff/`) is one page for a helper at a station. Its body sits in
+  `<div class="staff-card" markdown="1">` and prints on one sheet of A4; a part wrapped in
+  `<div class="staff-card-web" markdown="1">` (videos, what to do before the day) is left off
+  the paper. Check the print preview after changing one.
 - **SCSS under `_sass/` must be plain ASCII.** The Pages build pins
   `jekyll-sass-converter 1.5.2`, whose libsass reads SCSS as US-ASCII and fails the
   whole build on a typographic dash or a curly quote in a comment.

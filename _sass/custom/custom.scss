@@ -239,3 +239,99 @@ $v4d-tint: #faf7fb;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.32);
   }
 }
+
+// ---------------------------------------------------------------- staff cards
+//
+// A staff card (pages/staff/) is printed and kept at the station, so on paper
+// it is set tighter than a guide page and fits one sheet of A4. The page wraps
+// its body in <div class="staff-card">. Every rule here is print-only and
+// applies only to a page that has that wrapper. A part wrapped in
+// <div class="staff-card-web"> is for reading before the day and is left off
+// the paper.
+
+@media print {
+  body:has(.staff-card) .side-bar,
+  .main:has(.staff-card) .main-header,
+  .main:has(.staff-card) .breadcrumb-nav,
+  .main-content:has(.staff-card) hr,
+  .main-content:has(.staff-card) footer,
+  .staff-card .staff-card-web {
+    display: none;
+  }
+
+  .main:has(.staff-card) .main-content-wrap {
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+
+  // The theme sets its type sizes with !important, so these have to as well.
+  .main-content:has(.staff-card) h1 {
+    font-size: 18pt !important;
+    margin: 0 0 4pt;
+  }
+
+  .main-content .staff-card {
+    font-size: 9.5pt;
+    line-height: 1.3;
+
+    h2 {
+      font-size: 11.5pt;
+      margin: 7pt 0 2pt;
+    }
+
+    p,
+    ul,
+    ol {
+      margin-top: 0;
+      margin-bottom: 3pt;
+    }
+
+    li {
+      margin: 0;
+    }
+
+    .table-wrapper {
+      margin: 2pt 0 4pt;
+      box-shadow: none;
+      break-inside: avoid;
+    }
+
+    table th,
+    table td {
+      min-width: 0;
+      padding: 2pt 6pt;
+      font-size: 9pt !important;
+      line-height: 1.25;
+    }
+
+    // The table the organizer fills in by hand needs room to write.
+    table.staff-card-fill td {
+      height: 19pt;
+    }
+  }
+}
+
+// ---------------------------------------------------------------- videos
+//
+// A video from _includes/video.html. The clips are recorded upright, as on a
+// tablet at the desk, so the player is kept narrow on a wide screen.
+
+.video {
+  max-width: 360px;
+  margin: 1rem 0 1.5rem;
+
+  video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid $border-color;
+    border-radius: 8px;
+    background: #1a1a2e;
+  }
+
+  figcaption {
+    margin-top: 0.35rem;
+    font-size: 0.85rem;
+    color: $grey-dk-000;
+  }
+}

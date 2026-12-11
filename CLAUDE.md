@@ -21,6 +21,8 @@ in the monorepo):
 
 - `/dancer/registration-for-event/`, `#registering-with-a-partner` and `#if-you-cannot-register`
 - `/dancer/vote4dance-id/`, `/manager-guide/shop/` and `/manager-guide/diploma-customization/`
+- `/staff/check-in/` and the picture `/assets/videos/checkin/scan-email.jpg`, from the staff
+  invitation e-mail (`apps/judging-server/src/schema/staffInvitationTemplates.ts`)
 
 Search the monorepo for `docs.vote4dance.com` to find the current list.
 
