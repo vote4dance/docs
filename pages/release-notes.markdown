@@ -14,6 +14,7 @@ child_nav_order: reversed
 * Check-in: Going back from a dancer's screen, or scanning the next dancer, no longer shows a warning that the dancer was not marked arrived (see [Working through a queue](/manager-guide/the-door/#working-through-a-queue))
 * Check-in, Judging, Café and Screens: When the hall's Wi-Fi drops for a moment, a check-in desk, judge tablet, till or TV keeps the screen it was on, with a message at the top that it is reconnecting. Before, the whole screen went blank until the connection was back (see [Working through a queue](/manager-guide/the-door/#working-through-a-queue))
 * Check-in: An arrival pressed while the hall's Wi-Fi is down now waits on the desk and is sent by itself when the connection is back, with the time you pressed **Arrived**. The dancer shows as **Arrived** with *Waiting to send*, and a message says how many arrivals are waiting. Before, it failed and had to be saved again with **Try again** (see [Working through a queue](/manager-guide/the-door/#working-through-a-queue))
+* Check-in: On a tablet or phone, the **Checkout** bar on **Sell** now sits above the scanner while the desk is scanning. Before, the scanner covered it, and you had to press **Stop** before you could check out (see [Selling at the desk](/manager-guide/the-door/#selling-at-the-desk))
 
 ## 2026-12-10
  ⭐ **New**
