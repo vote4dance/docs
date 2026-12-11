@@ -161,9 +161,11 @@ When it's busy, the desk can scan the next dancer as soon as it has pressed **Ar
 2. Press **Arrived**.
 3. Scan the next dancer straight away. The arrival you just pressed is still saved, and a short message confirms it with the dancer's name, for example *Emma Janssens – arrived*.
 
-If an arrival can't be saved, for example because the hall's Wi-Fi dropped for a moment, a message with the dancer's name stays on screen until you deal with it. Press **Try again** once the connection is back. While the connection is gone the desk keeps the screen it was on, and a message at the top says it is reconnecting.
+If the hall's Wi-Fi drops, keep going. An arrival pressed without a connection waits on the desk: the dancer shows as **Arrived** with *Waiting to send*, and a message under the menu says how many arrivals are waiting. They are sent by themselves, with the time you pressed **Arrived**, as soon as the connection is back. Keep the check-in page open until the message is gone. **Undo** takes back an arrival that is still waiting. While the connection is gone the desk keeps the screen it was on, and a message at the top says it is reconnecting. Looking up a new dancer still needs the connection.
 
-![The message that a dancer's arrival was not saved, with the Try again button](/assets/images/door/arrival-save-failed.png)
+![An arrival waiting to send: the dancer shows as Arrived, and a message says one arrival is waiting](/assets/images/door/arrival-waiting.png)
+
+If an arrival is refused, for example because the dancer is not on this event, a message with the dancer's name stays on screen with **Try again** until you deal with it.
 
 Families who show every child's ID on one phone (**My family's IDs**) work the same way: scan a child, press **Arrived**, then scan the next child.
 
