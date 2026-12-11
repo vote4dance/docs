@@ -12,6 +12,7 @@ child_nav_order: reversed
 ## 2026-12-11
  🛠️ **Improvements**
 * Check-in: Going back from a dancer's screen, or scanning the next dancer, no longer shows a warning that the dancer was not marked arrived (see [Working through a queue](/manager-guide/the-door/#working-through-a-queue))
+* Check-in, Judging, Café and Screens: When the hall's Wi-Fi drops for a moment, a check-in desk, judge tablet, till or TV keeps the screen it was on, with a message at the top that it is reconnecting. Before, the whole screen went blank until the connection was back (see [Working through a queue](/manager-guide/the-door/#working-through-a-queue))
 
 ## 2026-12-10
  ⭐ **New**

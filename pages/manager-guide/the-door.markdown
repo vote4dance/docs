@@ -161,7 +161,7 @@ When it's busy, the desk can scan the next dancer as soon as it has pressed **Ar
 2. Press **Arrived**.
 3. Scan the next dancer straight away. The arrival you just pressed is still saved, and a short message confirms it with the dancer's name, for example *Emma Janssens – arrived*.
 
-If an arrival can't be saved, for example because the hall's Wi-Fi dropped for a moment, a message with the dancer's name stays on screen until you deal with it. Press **Try again** once the connection is back.
+If an arrival can't be saved, for example because the hall's Wi-Fi dropped for a moment, a message with the dancer's name stays on screen until you deal with it. Press **Try again** once the connection is back. While the connection is gone the desk keeps the screen it was on, and a message at the top says it is reconnecting.
 
 ![The message that a dancer's arrival was not saved, with the Try again button](/assets/images/door/arrival-save-failed.png)
 
