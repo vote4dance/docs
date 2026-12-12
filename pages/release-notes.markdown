@@ -9,6 +9,13 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-12
+ ⭐ **New**
+* Scrutineer: **Send invitation** on a person's row under **People & access** e-mails a helper which event and function they have, with a link that opens their app. You can add a note of your own, and the e-mail is in the helper's language. A check-in helper also gets a short video and a one-page staff card (see [Sending a helper their invitation](/manager-guide/users-and-stations/#sending-a-helper-their-invitation))
+
+ 🛠️ **Improvements**
+* Public: When you open a link to an event app without being signed in, the sign-in page now says where you are going, for example "Sign in to open Check-in at" and the event's name
+
 ## 2026-12-11
  🛠️ **Improvements**
 * Check-in: Going back from a dancer's screen, or scanning the next dancer, no longer shows a warning that the dancer was not marked arrived (see [Working through a queue](/manager-guide/the-door/#working-through-a-queue))
