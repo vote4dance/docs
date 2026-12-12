@@ -56,8 +56,9 @@ That writes `.bundle/config`, which is local to your checkout and not committed.
   `_sass/custom/custom.scss` (everything else). No theme file is forked.
 - Spell it **license**, also as a noun. Quote a label or a message from the app exactly as
   the app shows it, in bold or in quotation marks, whatever its spelling.
-- The guide describes the **classic Manager**. Where the new Manager (Scrutineer Beta) differs,
-  say so in a sentence that names it, so it can be found and removed later.
+- The guide describes the new Manager, which the app calls **Scrutineer** (the event page's
+  "Scrutineer" tile). The classic one ("Scrutineer - old") is being retired: do not describe it,
+  except where a feature exists only there, in one sentence that names it.
 - No "Next step: continue to…" at the end of a page. Link to a related page where the reader
   needs it.
 
