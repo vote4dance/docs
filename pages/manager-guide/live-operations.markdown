@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Live operations
-description: "The competition-day runbook for Manager: checks before the first round, the steps for every round, and what to do when something goes wrong."
+description: "The competition-day runbook for Scrutineer: checks before the first round, the steps for every round, and what to do when something goes wrong."
 permalink: /manager-guide/live-operations/
 parent: Rehearsal and event day
 nav_order: 3
@@ -23,17 +23,19 @@ help:
 # Live operations
 
 This is the runbook for the competition day, for the organizer and the scrutineer who run the
-rounds in Manager. It covers the checks before the first round, the steps for every round, the
+rounds in Scrutineer. It covers the checks before the first round, the steps for every round, the
 rounds that need something extra, and what to do when something goes wrong.
 
 It assumes the setup is done and tested. If you have not yet rehearsed with the real devices in
 the real hall, do that first: [Test run and venue rehearsal](/manager-guide/test-run/).
 
-A **participant** here is one row on Manager's **Participants** page: a solo dancer, a couple or
-a group. Some screens call the same thing a competitor, a couple, a starter or a team.
+On the day you work in **Live**: switch from **Setup** to **Live** at the top of Scrutineer. Live
+has the tabs **Schedule**, **Classes** and **Participants**, and **Autopilot** where autopilot is
+available. The other pages, such as **Check-in**, **Results online** and **Notifications**, are in
+the **Menu**.
 
-The steps describe the classic Manager. In Scrutineer (Beta), the new version of the Manager app,
-the rounds are run under **Live**, and this page says where that version differs.
+A **participant** here is one entry on the **Participants** page: a solo dancer, a couple or
+a group. Some screens call the same thing a dancer, a couple, a starter or an entry.
 
 ## Before the first round
 
@@ -41,19 +43,19 @@ Go through this list 30 to 60 minutes before the first round.
 
 | Check | Where to look |
 |---|---|
-| The setup has no failed checks | [**Problems**](/manager-guide/validator/), at the top of the Manager sidebar. The link is only there while a check fails. |
-| The judges are in the Judging app | `Manager → Competition → Judges`. The dot on a judge's row is green when the judge has the Judging app open and connected. Hover over it for the battery level. Each judge sets their own PIN the first time. See [Judge list](/manager-guide/judges/#judge-list). |
-| The shared devices are connected | `Manager → Screens & devices`. Each screen shows its TVs and whether they are online, and each device row shows whether it is online. See [Screens and devices](/manager-guide/screens-and-devices/). |
+| The setup has no failed checks | [**Problems**](/manager-guide/validator/), in the bar at the top. It says how many there are, such as **2 to fix**. |
+| The judges are in the Judging app | **All judges →** on a round page in **Live** lists every judge with **Signed in** or **Not signed in**. Each judge sets their own PIN the first time. See [Judge list](/manager-guide/judges/#judge-list). |
+| The shared devices are connected | **Screens & devices**, in the menu under your name. Each screen shows its TVs and whether they are online, and each device row shows whether it is online. See [Screens and devices](/manager-guide/screens-and-devices/). |
 | The screens and the speaker show the event | On the devices themselves: the projector picture fills the display, and Speaker opens the event. See [Screens, projectors and venue technology](/manager-guide/screens/). |
-| Check-in has been applied, if the clubs check in their dancers | `Manager → Competition → Check-in`. Applying cancels every participant that an organization marked **Cancelled** when it signed, so read [What organization check-in changes](/manager-guide/organization-check-in/#what-organization-check-in-changes) first. |
-| The first rounds are on the schedule | `Manager → Event → Schedule`. Open the first schedule item and check **Number**, **Floor**, **Start** and **Participants** on each round. A round without a schedule item is on the **Unscheduled** page. See [Schedule and conflicts](/manager-guide/schedule/). |
-| The first rounds have participants and a judging panel | Open the first round (see [The round page](#the-round-page)). **Start judging** is not shown while the round has no participants, and is greyed out while the round has no panel. |
-| What the public may see is set | `Manager → Audience → Live results`. See [What the audience sees](#what-the-audience-sees). |
-| You have paper to fall back on | Printed heat lists and judging sheets from the round page (see [The round page](#the-round-page)), and the clubs' dancer lists from **Print dancer lists** on the Check-in page. |
+| Check-in has been applied, if the clubs check in their dancers | **Check-in** in the **Menu**. Applying withdraws every participant that a club marked as cancelled when it signed, so read [What organization check-in changes](/manager-guide/organization-check-in/#what-organization-check-in-changes) first. |
+| The first rounds are on the schedule | **Schedule** in **Live** lists the rounds in their running order, with their times. A round without a place in the schedule is on the **Unscheduled** page of **Schedule** in **Setup**. See [Schedule and conflicts](/manager-guide/schedule/). |
+| The first rounds have participants and a judging panel | Open the first round (see [The round page](#the-round-page)). Its status card says **Ready to start**, or **Can't start yet** with the reason and a button to put it right, such as **Choose judges**. |
+| What the public may see is set | **Results online** in the **Menu**. See [What the audience sees](#what-the-audience-sees). |
+| You have paper to fall back on | Heat lists and judging sheets from **Print** in the round's **⋯** menu, and the clubs' dancer lists from **Print dancer lists** on the **Check-in** page. |
 
 ## The run sheet
 
-In Scrutineer (Beta), **Live** → **Schedule**, and the column on the right of every round page, is the run sheet. It
+**Schedule** in **Live**, and the column on the right of every round page, is the run sheet. It
 answers one question: what needs me now? It has these cards, from the top:
 
 - **Now** shows the rounds on the floor, with how many judges have handed in. A round where every
@@ -86,50 +88,44 @@ When the day runs late, a small **N min behind** pill stands next to the title. 
 
 ## The round page
 
-Everything you do to a round, you do on its page. There are two ways to open it:
+Everything you do to a round on the day, you do on its page in **Live**. Open it from the run
+sheet (**Open** on **Up next**, or a button under **Needs you**), or click the round on
+**Schedule** or **Classes** in **Live**.
 
-- **The list on the right side of Manager.** It shows the rounds of one schedule page that are
-  not yet confirmed. Choose the schedule page at the top of the list, then click a round. The
-  list is not shown on a phone.
-- **`Manager → Event → Schedule`**, or `Manager → Competition → Classes`: click the round's name.
-
-In Scrutineer (Beta), a round danced as several dances, such as a bugg final in Slow and Quick,
-is one line in that list when its dances follow each other. When other rounds are danced
-between its dances, each part has its own line in its place in the schedule, named after the
-round and its dances, such as **Final – Slow** and **Final – Quick**. An earlier part is done
-once the judges have handed in its dances, and the round is closed and confirmed on its last
-part. Every line opens the same round page, and **You're on it** is shown on the part being
-danced.
+A round danced as several dances, such as a bugg final in Slow and Quick, is one line on the
+schedule when its dances follow each other. When other rounds are danced between its dances, each
+part has its own line in its place, named after the round and its dances, such as **Final – Slow**
+and **Final – Quick**. An earlier part is done once the judges have handed in its dances, and the
+round is closed and confirmed on its last part. Every line opens the same round page, and
+**You're on it** is shown on the part being danced.
 
 The round page has these parts, from the top:
 
 | Part | What it is for |
 |---|---|
-| **Round status** | The five statuses of the round, and the buttons that move it from one to the next. |
-| **Round information** | The round's settings. They can be changed while the round is **Not started** or **In progress**. After that the card says "Round can not be edited when closed". |
-| **Qualified participants** | Who goes on, and to which round. Shown only while the round is **Closed**, and not in a final. |
-| **Judge results** | The participants heat by heat, with every judge's marks. Its buttons change the order and the heats, remove participants and print. To read the marks, see [Reading the marks](/manager-guide/reading-the-marks/). |
+| The class's rounds | A strip with every round of the class, the one you are on highlighted. Click one to open it. |
+| The round's facts | How many start, how many go **Through**, **Previous on the schedule** and **Next on the schedule**, and the **Round comment**. |
+| The status card | Where the round is now, and the button for the next step. |
+| **Round settings** | The round's settings, each with **Change**. Before the start they are listed in the status card; after that they fold to one line under it. |
+| **Heats**, **Judges** and **Marks** | Who dances in which heat, how far each judge has come, and the judges' marks. To read the marks, see [Reading the marks](/manager-guide/reading-the-marks/). |
+| **⋯** | **Print** (heat lists, judging sheets, results, diplomas), **Re-open round**, **Take results offline…**, **Round settings in Setup** and more. |
 
-A round has one status at a time:
+Before the start the page shows the heats. While the round is judged, the judges stand beside
+the heats and the marks under them. Once every judge is in, the marks come first, and the heats
+and judges fold into **Heats and judges** under them.
 
-| Status | Manager says | What it means |
-|---|---|---|
-| **Not started** | "Round settings" | The round is being prepared. |
-| **In progress** | "Ready for judging" | The judges on the round's panel have the round in the Judging app. They only have it while it is **In progress**. |
-| **Closed** | "Results and placements overview" | Judging is over. You decide who goes on. |
-| **Confirmed** | "Approved for presentation" | The participants have been sent to their next round. |
-| **Published** | "Available online" | The results are public. |
+The status card has a small line at the top that says where the round is, and a title that says
+what is true now:
 
-In Scrutineer (Beta), the top of the round page is one status card that changes with the status of
-the round. It says what is true now and what you can do:
+| The round is | The top line says | The title says | The button |
+|---|---|---|---|
+| Not started | **Not started**, or **Cannot start yet** | **Ready to start**, or **Can't start yet** with the reason, and the list of the round's settings | **Start judging** |
+| Being judged | **Being judged**, with the heat on the floor, such as **heat 2 of 3 on the floor** | **Waiting for 2 of 5 judges**, then **All 5 judges handed in**, and how many go through | **Close judging…**, or **Close & confirm**, **Close & decide** or **Close & settle the tie** once every judge is in |
+| Judging closed | **Judging closed** | Who goes through if you confirm now, such as **If you confirm now, these 6 go through to Semifinal** | **Confirm 6 to Semifinal**, or **Settle the tie** or **Decide** when something is left to settle |
+| Confirmed | **Confirmed · not online yet** | Who went through, and to which round | **Publish results…**, and **Start** with the class's next round |
+| Published | **Published** | **Results are online**, and in a final the places | |
 
-| Status | The card says | Buttons |
-|---|---|---|
-| **Not started** | **Ready to start**, or **Can't start yet** with the reason. Under it, "Check the settings before you start. Judges see them as soon as you start." and the list of the round's settings. | **Start judging** |
-| **In progress** | **Being judged**, how many judges have handed in, how many go through and, with a tie at the cut, which start numbers share the place. | **Close judging…**, or **Close & confirm** or **Close & decide** or **Close & settle the tie** when every judge is in |
-| **Closed** | **Judging closed**, and who is through. With a tie at the cut: "Tie at the cut", with the start numbers. | **Confirm**, or **Decide** when something is left to settle |
-| **Confirmed** | **Confirmed**, who went through and to which round, and whether the result is online yet. | **Publish results…** and the next round |
-| **Published** | **Results are online**, and the final result with its places. | |
+Under the button, a line says what it does, such as "Sends them on to the next round."
 
 ![Before the start: the status card lists the settings, each with Change](/assets/images/manager-live/round-not-started.png)
 
@@ -145,6 +141,9 @@ it cannot be changed:
 - **confirmed**: the round is confirmed. Use **Re-open** first, see
   [A round was closed, confirmed or published too early](#a-round-was-closed-confirmed-or-published-too-early).
 
+What is not in the list, such as the rules or the panel, is under **Round settings in Setup** in
+the **⋯** menu.
+
 ![A closed round with a tie at the cut: Round settings folded under the status card](/assets/images/manager-live/round-tie-at-cut.png)
 
 ![A confirmed round, with Publish results… and Start for the next round](/assets/images/manager-live/round-confirmed.png)
@@ -154,72 +153,57 @@ tab of a final danced as several dances.
 
 ![The Result tab of a multi-dance final, with Place first](/assets/images/manager-live/result-tab-place-first.png)
 
-Above the status card, the class chain shows the rounds of the class, with the round you are on
-highlighted. Click one to open it.
-
-The printer button in the **Judge results** card prints the heat list, the judging sheets, the
-diplomas and the result.
-
 ## Run a round
 
-Do these steps for every round. The buttons are in the **Round status** card.
+{% include video.html key="manager-run-a-round" %}
 
-1. **Open the round** from the list on the right side of Manager.
-2. **Check the participants and the heats.** The **Judge results** card has one table for each
-   heat, headed **Heat 1**, **Heat 2** and so on, with the number of participants in the heat.
-   - If participants of the class are waiting to be put into the round, **Round status** has an
-     **Add participants** button. Press it.
-   - To change the order, use the buttons at the top of the card: **Randomize participants**,
-     **Sort participant order** or **Reverse participants order**. **Number of heats** adds or
-     removes a heat. Hover over a button to see its name. They work while the round is
-     **Not started** or **In progress**.
-   - To move one participant, open the menu at the start of its row and choose **Change heat**.
-3. **Press Start judging.** The round goes to **In progress** and the judges get it on their
-   tablets.
-4. **Watch the judges submit.** In **Judge results**, every judge has a button with their letter
-   at the top of a column. An open padlock means the judge is still marking. A closed padlock on
-   a filled button means the judge has submitted. On a narrow screen only the letters are shown.
-   In the list on the right, the round gets a check mark, **All results submitted**, when every
-   judge has.
-5. **Press Close round** when every judge has submitted. The round goes to **Closed**. If a judge
-   has not submitted, Manager asks first: "Warning! All judges have not submitted their
-   results!!"
-6. **Set who goes on.** Not in a final. Under **Qualified participants**:
-   - Set **Number to advance**. The slider only stops at numbers the result allows: it does not
-     cut between participants that share a place. If the planned number falls between
-     participants that share a place, the slider starts at the number that takes all of them.
-     Move it down to leave them out. Under it you see the **Position** and the **Result average**
-     at the line.
-   - Check **Round for those that qualify**: see
-     [Check where the round sends its participants](#check-where-the-round-sends-its-participants).
-   - If the others go to a second chance round or a B-final, choose it under **Round for
-     non-qualified participants**.
-   - Click **Save changes**. Every row in **Judge results** now shows the round it goes to, under
-     **Advance to**.
-7. **Press Confirm round.** This sends the participants to the rounds you chose, and the round
-   goes to **Confirmed**.
-   - "Are you sure? No targets have been set from the round result." means nobody has a round to
-     go to. Cancel, and do step 6 first.
-   - "You have unsaved changes. Leave without saving?" means you changed **Qualified
-     participants** without saving. Cancel, and click **Save changes** first.
-8. **Press Publish results online** when the results may be public. The round goes to
-   **Published**. Only a main round and a chance round have this button. A sub-round, such as
-   one dance of a round, has none.
+Do these steps for every round. The buttons are in the status card.
 
-**Previous status** takes the round one status back. See
-[A round was closed, confirmed or published too early](#a-round-was-closed-confirmed-or-published-too-early).
+1. **Open the round**, for example with **Open** on the **Up next** card of the run sheet.
+2. **Check the participants, the heats and the settings.** The **Heats** card shows every heat
+   with its start numbers.
+   - If participants of the class are still waiting to be put into the round, the status card
+     says so, such as **2 entries waiting**. Press **Add participants**.
+   - To change the order, use **Rearrange**: **Draw heats again at random**, **Sort by**,
+     **Reverse the order** or **Arrange by dragging**.
+   - To move one participant, click its start number and choose another heat.
+   - Read the settings in the status card. Judges see them as soon as you start.
+3. **Press Start judging.** The judges get the round on their tablets.
+4. **Watch the judges hand in.** The **Judges** card shows each judge with **Handed in** and the
+   time, or how far they have come, such as **Marking · 2 min behind**. The status card counts:
+   **Waiting for 2 of 5 judges**.
+5. **Close judging** when every judge is in. The status card then offers **Close & confirm**, which
+   closes and confirms in one go, or **Close & decide** (or **Close & settle the tie**) when
+   something is left to settle. If you press **Close judging…** before every judge is in,
+   Scrutineer names the judges who have not handed in and asks first.
+6. **Check who goes through.** Not in a final. The status card says it, such as **If you confirm
+   now, these 6 go through to Semifinal**, and the **Marks** card marks each participant
+   **Through** or **Out**. To change the number, see
+   [Change how many go through](#change-how-many-go-through). Check where they go: see
+   [Check where the round sends its participants](#check-where-the-round-sends-its-participants).
+7. **Confirm.** The button says what it does, such as **Confirm 6 to Semifinal**. The participants
+   are sent on to their next round.
+8. **Publish the results** when they may be public: press **Publish results…**, read **Who will see
+   them**, and press **Publish results**. A result held for a prize ceremony goes online when you
+   publish the ceremony instead.
 
-In Scrutineer (Beta), steps 3 to 8 are the buttons in the status card, and the settings you check
-in step 2 are the list in the card before the start. **Confirm…**, **Settle…** and **Publish…** in
-the **Needs you** card of the [run sheet](#the-run-sheet) open the round at the right step. A
-round goes back with **Re-open round**, and published results are taken
-offline with **Take results offline…** in the round's **⋯** menu.
+After step 7, the card also offers to start the class's next round: see
+[Start the class's next round](#start-the-classs-next-round).
+
+**Confirm…**, **Settle…** and **Publish…** in the **Needs you** card of the
+[run sheet](#the-run-sheet) open the round at the right step. A round goes back with **Re-open
+round** in its **⋯** menu, and published results are taken offline with **Take results
+offline…** in the same menu.
 
 ### Check where the round sends its participants
 
-Before you press **Confirm round**, check **Round for those that qualify** under **Qualified
-participants**. It is filled in from the class setup, but you can change it, and a slip there
-sends the participants past a round. A round can only be chosen while it is **Not started**.
+The round the participants go to is filled in from the class setup, but it can be changed, and a
+slip there sends them past a round. Before you confirm, read the status card: **If you confirm
+now, these 6 go through to Semifinal** names the round.
+
+To change it, open **Round settings in Setup** in the round's **⋯** menu and choose **Round for
+those that qualify**. While judging is closed, the same choice is under **Qualified
+participants** on that page.
 
 The field warns you when the round you picked skips a round:
 
@@ -234,35 +218,23 @@ participants came than planned, save as usual.
 
 ![A warning under Round for those that qualify when a second chance round sends its qualifiers past the next round](/assets/images/round-guide/send-through-warning.png)
 
-When you choose a round under **Round for non-qualified participants**, and it is not a chance
+The participants who do not go through can go to a second chance round or a B-final. Choose it
+under **Round for non-qualified participants** in **How many go through?** (see
+[Change how many go through](#change-how-many-go-through)). When that round is not a chance
 round, **Best placement** is shown under it. It offers to set that round's best placement to the
 first place after those who went through, for example "Update best placement to 13", or to keep
 the **Previous** value. When the round you are confirming is itself a second chance, the places of
 those who went straight on from the round before count too: an extra chance placed from 5 that
-sends 2 on offers 7. When the round you chose is also the **Round for those that qualify**,
+sends 2 on offers 7. When the round you chose is also the round for those that qualify,
 **Best placement** is not shown and that round keeps its own.
 
 ### Changing who goes through by hand
 
 When the result alone doesn't decide who goes on, for example to settle a tie at the line, you
-can set the round for a single participant yourself.
+can set the round for a single participant yourself. You do this on the **Result** tab of the
+round's **Marks** card:
 
-1. Close the round, and save **Qualified participants** as in step 6 above.
-2. In **Judge results**, find the participant's row. In the **Advance to** column, choose the
-   round to send it to, or **Not advanced** to keep it out. The column is not shown on a narrow
-   screen.
-3. The row gets a warning icon. Hover over it: **Manually changed**.
-4. Press **Confirm round**.
-
-Change the number first and the single participants after. When you click **Save changes** under
-**Qualified participants** again, every participant is set from the result again.
-
-A participant that has already been sent on cannot be changed here. See
-[Wrong teams in round](#wrong-teams-in-round).
-
-In Scrutineer (Beta), you do this on the **Result** tab of the round's **Marks** card:
-
-1. Close the round. The status can be changed while the round is closed, before you confirm it.
+1. Close judging. The status can be changed while judging is closed, before you confirm.
 2. On the **Result** tab, click the participant's **Status**.
 3. Choose **Advance to** and the round to send the participant to, or **Not going through** to
    keep it out.
@@ -272,23 +244,28 @@ participants you changed go as you set them, and the others go by their place an
 going through. If you change the number going through afterwards, every participant is set from
 the result again.
 
+A participant that has already been sent on cannot be changed here. See
+[Wrong teams in round](#wrong-teams-in-round).
+
 ## Rounds that need something extra
 
 ### A tie at the line, or in a final
 
-When participants share a place in a closed round, the **Judge results** card offers **Redance**,
-**Side skating**, **Chief judge** or **Paper redance**, depending on the round and its panel. See
+When participants share a place in a final, Scrutineer stops before the round is confirmed and
+opens **Shared places in the final**. A shared place is a valid result, so you choose it on
+purpose for each shared place: **Keep shared**, or separate it with a redance, by skating them
+separately, by the chief judge or with a paper redance, depending on the round and its panel. See
 [Separating tied positions](/manager-guide/judges-on-the-day/#separating-tied-positions).
 
-In a closed final, a participant that shares a place has a warning icon next to the place:
-**Shared placement**. If you press **Confirm round** while places are still shared, Manager asks
-first: "Warning! Some participants share a placement."
+A tie at the line between those who go through and those who don't is settled as described
+below.
 
-### A tie at the cut in Scrutineer (Beta)
+### A tie at the cut
 
-When the number going through falls among participants who share a place, Scrutineer (Beta)
-stops before the round is confirmed and opens **Settle the tie at the cut**. Each way says what
-it leads to:
+<span id="a-tie-at-the-cut-in-scrutineer-beta"></span>
+
+When the number going through falls among participants who share a place, Scrutineer stops before
+the round is confirmed and opens **Settle the tie at the cut**. Each way says what it leads to:
 
 - **A lower number**, such as **3 to Final**: everyone who shares the place is out, and nobody
   dances again. The round is confirmed with that number at once.
@@ -307,7 +284,7 @@ waits until the redance is confirmed; then 5 go to Final." To let the 7 dance fo
 
 1. Under **Settle the tie at the cut**, choose **Dance again**.
 2. **Where it dances** shows where the redance goes in the running order. Drag it, or use ↑ ↓,
-   to move it.
+   to move it. See [Where a redance dances](#where-a-redance-dances).
 3. Press **Confirm: dance again**. The redance is on the run sheet, and the round waits for it.
 4. Start, judge and confirm the redance like any other round.
 5. Go back to the round and confirm it. The redance's places now separate the 7, so the planned
@@ -315,7 +292,7 @@ waits until the redance is confirmed; then 5 go to Final." To let the 7 dance fo
 
 **If you chose the lower number by mistake**, re-open the round and settle the tie again:
 
-1. On the round's page, open **···** and choose **Re-open round**.
+1. On the round's page, open **⋯** and choose **Re-open round**.
 2. Under **What needs fixing?**, choose **Something else**, then **Judging closed — keep the
    marks, decide the cut again**. Leave **Take those it sent on back out of the next round**
    ticked.
@@ -323,13 +300,13 @@ waits until the redance is confirmed; then 5 go to Final." To let the 7 dance fo
 
 ### Participants left out with a majority of the crosses
 
-In Scrutineer (Beta), a round judged with crosses can stop when the number going through leaves
-out participants who have more than half of the judges' crosses. Leaving them out is then a
-choice you make, not something that passes unnoticed.
+A round judged with crosses can stop when the number going through leaves out participants who
+have more than half of the judges' crosses. Leaving them out is then a choice you make, not
+something that passes unnoticed.
 
 It is on in events of Norges Danseforbund, whose rules send everyone with a majority through. In
 other events it is off until you turn it on (see below). It only applies to a round with crosses
-that sends participants on to a next round. Manager does not ask.
+that sends participants on to a next round.
 
 When it applies, the round can't be confirmed until you have chosen:
 
@@ -368,16 +345,12 @@ hand follows the event's choice. A final has no such choice, since nobody is lef
 ### Rounds that use priority
 
 A round can give its participants a priority instead of only sending them on. This is the
-**Round priority setting** in the round's settings. While such a round is **Closed**:
+**Round priority setting** in the round's settings in **Setup**. Once every judge is in, the
+status card of such a round offers **Close & set priorities**, and once judging is closed,
+**Set priorities**. Set them, then confirm the round as usual.
 
-- With **Alternates**, the **Qualified participants** card also has **Number of alternates**, and
-  its button is called **Update priority** instead of **Save changes**.
-- With **Groups**, the round has an **Update priority** card instead of **Qualified
-  participants**. Click **Update priority**. Manager answers "Priorities updated, please
-  confirm!". **Reset priority** resets them.
-
-Every row in **Judge results** then shows its **Priority**, which you can change for a single
-participant. Then press **Confirm round**.
+A round split into groups by place has **Confirm groups** instead. Once it is confirmed, the card
+offers to send the groups on to their classes.
 
 ### Classes in a group
 
@@ -395,47 +368,39 @@ read its result.
 
 ### A dancer withdraws before the first round
 
-When you withdraw a participant in its own form, with check-in, or with **Withdraw…** in the
-**⋮** menu of its entry on **Participants** under **Live**, while it is only in the first round of
-its class and no judge has marked it there yet, it is taken out of that round as well. This works
-while the round is not started or is being judged. It gets no place in the result, and the
-results file shows it as withdrawn (**S**). The **Withdraw** dialog on **Participants** says when
-this will happen.
+When you withdraw a participant with **Withdraw…** on **Participants** in **Live**, with
+check-in, or in its own form, while it is only in the first round of its class and no judge has
+marked it there yet, it is taken out of that round as well. This works while the round is not
+started or is being judged. It gets no place in the result, and the results file shows it as
+withdrawn (**S**). The **Withdraw** dialog says when this will happen.
 
 Take the withdrawal back with **Undo** in the message that confirms it, with **Undo withdraw** on
-the entry, or in the participant's form. The participant goes back into the same heat, in the same
-place, as long as the round is still not closed. A participant you took out of a round yourself
-is not put back.
+**Participants**, or in the participant's form. The participant goes back into the same heat, in
+the same place, as long as judging of the round is not closed. A participant you took out of a
+round yourself is not put back.
 
-A participant you withdraw from the round itself, from the menu on its row (**Cancel
-competitor**) or from the lineup, stays in the round, struck through, so you can take the
-withdrawal back with **Undo cancel**. So does a participant that has already been marked, or
-that is in a round that is closed or confirmed. Such a participant is placed last. To leave it
-out of the result, take it out of the round before judging starts.
+A participant you withdraw on the round page itself (click its start number in **Heats** and
+choose **Withdraw from the class…**) stays in the round, struck through, so you can take the
+withdrawal back from the same menu. So does a participant that has already been marked, or that
+is in a round whose judging is closed or confirmed. Such a participant is placed last. To leave it
+out of the heats, choose **Take out of this round** in the same menu.
 
 If you withdrew the wrong participant after its round was closed, take back the withdrawal and
 add the participant to the round again.
 
 ### Withdrawals the clubs report during the day
 
-In Scrutineer (Beta), a club that has signed its check-in can report a participant withdrawn
-later, one at a time (see
+A club that has signed its check-in can report a participant withdrawn later, one at a time (see
 [Withdrawals after signing](/manager-guide/organization-check-in/#withdrawals-after-signing)).
 Nothing is withdrawn until you apply it: until then the couple is still drawn to dance, and
-nothing stops you from starting its round. So Vote4Dance shows a waiting withdrawal in red in
-three places:
+nothing stops you from starting its round. So a waiting withdrawal shows in red in three places:
 
-- At the top of the run sheet under **Live**, **Withdrawals to apply** lists every withdrawal
-  waiting in the event, with the number in the header. Each line names the participant, class,
-  club, reason and time; **Reported after signing** marks a report the club made after it signed.
-  Under a class's first line, a warning says what its withdrawals change in the class's next
-  round that has participants and is not judged yet, also once the class is under way: fewer
-  heats are enough, such as "Kvartfinale: 2 heats are enough for the 14 left (now 3)", or a
-  selection round would leave out at most one, such as "Semifinale: 7 left and 6 go through, so
-  the round may not be needed". Nothing changes by itself: change the heats or take out the round
-  as you otherwise would.
-- In the **Now** and **Up next** cards on the run sheet, when the round's class has a withdrawal
-  waiting, such as "1 withdrawal to apply in this class: the couple is still drawn to dance".
+- At the top of the run sheet, **Withdrawals to apply** lists every withdrawal waiting in the
+  event. **Reported after signing** marks a report the club made after it signed. Under a class's
+  first line, a warning says what its withdrawals change in the class's next round that is not
+  judged yet, such as fewer heats being enough, or a selection round that may not be needed.
+  Nothing changes by itself: change the heats or take out the round as you otherwise would.
+- In the **Now** and **Up next** cards, when the round's class has a withdrawal waiting.
 - On the round page, above the round's status, for its own class.
 
 ![Withdrawals to apply at the top of the run sheet, with three couples and Apply all 3](/assets/images/live-operations/withdrawals-to-apply-card.png)
@@ -444,50 +409,35 @@ three places:
 
 ![The round page with a withdrawal waiting, above Ready to start](/assets/images/live-operations/withdrawals-round-page.png)
 
-To apply them:
+To apply them, check with the club if you are unsure, then press **Apply** to withdraw that
+participant, or **Apply all** for every one listed. In the **Now** and **Up next** cards and on the
+round page, the button applies only that class's withdrawals.
 
-1. Check the withdrawal with the club if you are unsure.
-2. Press **Apply** to withdraw that participant, or **Apply all** for every one listed. In the
-   **Now** and **Up next** cards and on the round page, the button applies only that class's
-   withdrawals.
-
-When you apply:
-
-- The withdrawal disappears from all three places.
-- A participant already drawn in a round stays there struck through, and the round is worked out
-  again; one only in its first round and not yet marked there is taken out of it, as described
-  above.
-- On the schedule and the run sheet, a round still to be danced shows **1 withdrawn** (or more)
-  when a participant drawn in it has been withdrawn.
-
-In the classic Manager, apply them with **Import check-in** on the Check-in page.
+The withdrawal then disappears from all three places, and the participant is withdrawn as
+described under [A dancer withdraws before the first round](#a-dancer-withdraws-before-the-first-round).
+On the schedule and the run sheet, a round still to be danced shows **1 withdrawn** (or more).
 
 ### Round comment
 
 A round comment is a short note about the round, such as "Presentation dance 1 min" or "Final
 dances solo first". It is shown on the judging sheets and in the public app, and under the
-round's name on the round page.
+round's name on the round page. You can change it right on the round's page, for example while
+you walk through the rounds before the event:
 
-To change it, type it under **Round comment** in the **Round information** card and click **Save
-changes**. This works while the round is **Not started** or **In progress**.
-
-In Scrutineer (Beta), you change it right on the round's page in **Live**, for example while you
-walk through the rounds before the event:
-
-1. Open the round in **Live**. The comment is the last row of the box with the round's facts,
-   under **Round comment**.
+1. Open the round in **Live**. The comment is the last row of the round's facts, under
+   **Round comment**.
 2. Click the comment. With no comment yet, click **Add round comment**.
 3. Type the new comment and press **Enter**, or click somewhere else, to save it. Press **Esc**
    to leave it as it was. On a phone, tap **Save** or **Cancel**.
 
 ![The round comment as the last row of the round facts](/assets/images/live-round/round-comment.png)
 
-There, once a round is confirmed and published, its comment is still shown but can't be changed.
+Once a round is confirmed and published, its comment is still shown but can't be changed.
 
 ### Start the class's next round
 
-In Scrutineer (Beta), once a round is confirmed you usually start the next round of the same
-class straight away, so its judges have it. The confirmed round's card leads with that:
+Once a round is confirmed you usually start the next round of the same class straight away, so
+its judges have it. The confirmed round's card leads with that:
 
 1. Confirm the round. Its card now shows **Start** and the name of the class's next round, for
    example **Start Second chance**: the class's second chance round while it is still to be
@@ -499,21 +449,22 @@ class straight away, so its judges have it. The confirmed round's card leads wit
 If that round can't start yet, for example nobody is in it or it has no judging panel, the
 button is greyed out and the card says why, with a link to open the round and put it right. If
 you want to change how many go through to it first, open it from the class's rounds and start it
-there. The **Previous on the schedule** and **Next on the schedule** boxes under the round's facts follow the running
-order of the event, whatever class comes next.
+there. **Previous on the schedule** and **Next on the schedule** in the round's facts follow the
+running order of the event, whatever class comes next.
 
 ### Change how many go through
 
-In Scrutineer (Beta), on a round's page in **Live**:
+On a round's page in **Live**:
 
 1. Click **Through** in the round's facts, at the top of the page.
-2. While the round is **Not started** or **In progress**, a box opens with the number. Use
-   **−** and **+**, or type it, and click **Save** (or press **Enter**). On a round being judged,
-   the box warns you first.
+2. While the round is not started or being judged, a box opens with the number. Use **−** and
+   **+**, or type it, and click **Save** (or press **Enter**). On a round being judged, the box
+   warns you first.
 3. Once judging is closed, **Through** opens **How many go through?** instead, where you pick the
-   number from the result.
+   number from the result. **Choose how many go through…** in the status card opens it too.
 
-On a confirmed round the number can't be changed there: see
+On a confirmed round, **Change how many go through…** in the **⋯** menu says who comes out of the
+next round or joins it. See also
 [A round was closed, confirmed or published too early](#a-round-was-closed-confirmed-or-published-too-early).
 
 ### When the cut puts more on the floor than allowed
@@ -521,25 +472,24 @@ On a confirmed round the number can't be changed there: see
 When fewer participants go through than planned, the rest go to the second chance round, so it
 gets bigger. A tie can also send more to the next round. Each round keeps the number of heats it
 was planned with, so a heat can end up with more on the floor than the rules allow, for example
-11 in one heat where the floor takes 10. In Scrutineer (Beta), **How many go through?** warns you
-before you confirm:
+11 in one heat where the floor takes 10. **How many go through?** warns you before you confirm:
 
 1. Pick how many go through. If a round that gets participants from this one would have a heat
    that is too big, a warning shows above **Round for non-qualified participants**, for example
-   "Andra Chansen: 11 in 1 heat — max 10 on the floor". You see it with the section closed too.
+   "Second chance: 11 in 1 heat — max 10 on the floor". You see it with the section closed too.
 
-   ![The warning in How many go through? when Andra Chansen would get 12 in one heat](/assets/images/heats-after-cut/warning-collapsed.png)
+   ![The warning in How many go through? when the second chance round would get too many in one heat](/assets/images/heats-after-cut/warning-collapsed.png)
 
 2. Open **Round for non-qualified participants**. Under **How many go through from** the round,
    **Number of heats in** the round shows its heats and how the participants are split over them,
    for example "1 heat: 11".
 
-   ![Number of heats in Andra Chansen, with 11 participants in 1 heat](/assets/images/heats-after-cut/heats-field.png)
+   ![Number of heats in the second chance round, with 11 participants in 1 heat](/assets/images/heats-after-cut/heats-field.png)
 
 3. Raise the number of heats until the warning goes away. The split shows what each heat gets,
    for example "2 heats: 6 + 5".
 
-   ![Andra Chansen with 2 heats: 6 + 5, and the warning gone](/assets/images/heats-after-cut/heats-field-after.png)
+   ![The second chance round with 2 heats: 6 + 5, and the warning gone](/assets/images/heats-after-cut/heats-field-after.png)
 
 4. Press **Confirm**. The new number of heats is saved with it, and the participants are spread
    evenly over the heats.
@@ -555,9 +505,9 @@ one more participant after a tie is a final as usual.
 
 If you confirm without changing the heats, the round is marked in the class's rounds at the top
 of the page. Point at it to see the warning, and click **Change heats in** the round to open it
-and change the number of **Heats** there.
+and change the number of heats there.
 
-![The class's rounds with Andra Chansen marked, and the warning when you point at it](/assets/images/heats-after-cut/strip-mark.png)
+![The class's rounds with the second chance round marked, and the warning when you point at it](/assets/images/heats-after-cut/strip-mark.png)
 
 When there are more heats than needed, the **Classes** page says so: see
 [Heats not needed](/manager-guide/competition-setup/#heats-not-needed).
@@ -573,7 +523,7 @@ The parts of a round are set up in its settings: see
 [Dance a round in parts](/manager-guide/rounds-by-hand/#dance-a-round-in-parts).
 
 Such a round shows its parts above its heats: in the **Speaker** app's lineup and in the
-**Heats** card in Scrutineer (Beta). The part being danced is highlighted, a part danced after the
+**Heats** card of the round page. The part being danced is highlighted, a part danced after the
 other classes says **After the other classes**, and a part that is over has a tick. The **Lineup**
 app shows the parts and the same button too; it does not mark heats as danced.
 
@@ -588,37 +538,37 @@ When the last heat of Runde 1 has been danced, the bar says **Every heat of Rund
 to send the next class on.** and the button turns from grey to coloured:
 
 1. Press **Runde 1 over, next class** above the class on the floor, in the Speaker app, in the
-   Lineup app or in the **Heats** card in Scrutineer (Beta).
+   Lineup app or in the **Heats** card of the round page.
 2. You are asked **End Runde 1 for …?**, with the name of the class, and told that the class comes
    back for Runde 2 after the other classes in the block. Press **End Runde 1**. A message confirms
    **Runde 1 ended for …**.
 
    ![The question before Runde 1 ends](/assets/images/round-parts/end-runde-1.png)
 
-3. The class moves to the end of its schedule item, so the next class there is on the floor. When
-   the class comes back for Runde 2, its heats start again from heat 1. The judges keep the marks
+3. The class moves to the end of its block, so the next class there is on the floor. When the
+   class comes back for Runde 2, its heats start again from heat 1. The judges keep the marks
    they have given.
 
-   In Scrutineer (Beta) the round page you are on now says which class is on the floor, for example
+   The round page you are on now says which class is on the floor, for example
    **Freestyle U11 dobbel is on the floor now**, with a button to open it. Until the classes ahead
    of it have danced their Runde 1, the round you ended says **Runde 2 waits until these classes
    have danced**, has no button and marks no heat as dancing. A class that has danced and only
    waits for its last judges or for judging to close no longer holds it back, and neither does a
-   prize ceremony, show or pause run as a round in the same schedule item. On the **Schedule** in Live and on the run sheet,
-   the class says **Runde 1 danced · Runde 2 after the other classes**, with the time it is about
-   back on the floor. The Lineup app says the same, such as **Runde 2 after Freestyle U11 dobbel ·
-   about 10:04**.
+   prize ceremony, show or pause run as a round in the same block. On the **Schedule** in **Live**
+   and on the run sheet, the class says **Runde 1 danced · Runde 2 after the other classes**, with
+   the time it is about back on the floor. The Lineup app says the same, such as **Runde 2 after
+   Freestyle U11 dobbel · about 10:04**.
 
    ![After Runde 1: the next dobbel class is on the floor, the first waits with Runde 1 ticked](/assets/images/round-parts/speaker-next-class.png)
 
-   ![After Runde 1, the round page in Scrutineer (Beta) names the class on the floor now](/assets/images/round-parts/runde-2-next.png)
+   ![After Runde 1, the round page names the class on the floor now](/assets/images/round-parts/runde-2-next.png)
 
 4. When the class is back on the floor, it shows Runde 1 with a tick and offers **Runde 2 over**.
    The Speaker and Lineup cards say **Same heats and order as Runde 1.**
-   Close the round as usual once the judges have handed in. If you press **Close round…** while a
-   part is still to dance, also while the class is waiting for Runde 2 or before every heat of
-   Runde 2 is marked done, you are asked first: **Runde 2 has not been danced yet. Close judging
-   anyway?** Press **Keep dancing** unless you really mean to end the round there.
+   Close judging as usual once the judges have handed in. If you close judging while a part is
+   still to dance, also while the class is waiting for Runde 2 or before every heat of Runde 2 is
+   marked done, you are asked first: **Runde 2 has not been danced yet. Close judging anyway?**
+   Press **Keep dancing** unless you really mean to end the round there.
 
 Pressing the button twice does not move the class twice. The scrutineer, the speaker and the
 line-up staff may all end a pass, the same people who mark heats as danced.
@@ -628,16 +578,12 @@ passes together in a block of their own. If doubles dance both passes before the
 make one block for the dobbel classes and one for the singel classes. A class alone in its block
 dances Runde 2 straight after Runde 1.
 
-Closing judging in the classic Manager asks first too when a part has not been danced, from
-**Close round** and from the **Closed** step.
-
 ### A round with an opening and a closing
 
 Many disco rounds open with the dancers on the floor together, dance a spot in the round's own
 heats, and close together again. When the floor holds fewer dancers than the class has, the opening
 and the closing are danced in heats of their own: heats of up to 12 with **Opening, spot,
-closing**, or fewer on a small floor. Set this up in
-the round's parts: see
+closing**, or fewer on a small floor. Set this up in the round's parts: see
 [Dance a round in parts](/manager-guide/rounds-by-hand/#dance-a-round-in-parts).
 
 The judges keep the round's own heats and fill in one judging sheet for the whole round. The
@@ -648,12 +594,12 @@ evenly over as few heats as the size allows. They are titled by their part, such
 Until a part starts, its heats are cut from the participants still in: a participant withdrawn in
 the morning leaves no empty place, and 13 dancers in heats of up to 12 dance 7 + 6. Once the first
 heat of the part is done, the heats stay as they are: a participant withdrawn later keeps a place.
-In Scrutineer (Beta) you can change the number per heat on the floor card, which shows what it
+You can change the number per heat on the floor card of the round page, which shows what it
 makes, such as **= 2 heats: 7 + 6**. The Lineup app and the hall screen show the big heat on the
 floor, such as **Opening · heat 1 of 2**.
 
 While the opening or the closing is on the floor, the **Speaker** app's lineup shows its heats in
-place of the round's heats, with who dances in each. Scrutineer (Beta) shows them above the round's
+place of the round's heats, with who dances in each. The round page shows them above the round's
 heats in the **Heats** card, and says that the round's own heats below are danced in a later part:
 none of them is marked as dancing until the spot. The **Lineup** app shows the opening heats and
 the **Opening over** button too, without **Done** on the heats.
@@ -671,7 +617,7 @@ the **Opening over** button too, without **Done** on the heats.
    heat is marked.
 3. After the spot, press **Spot over**. The closing shows its heats the same way.
 
-   ![The closing heats in Scrutineer (Beta), above the round's own heats](/assets/images/round-parts/manager-closing.png)
+   ![The closing heats on the round page, above the round's own heats](/assets/images/round-parts/manager-closing.png)
 
 ### What the judges see in a round danced in parts
 
@@ -701,11 +647,11 @@ followed dancer **Your next heat: …**.
 
 ### Where a redance dances
 
-When you settle a tie at the line with **Redance** in Scrutineer (Beta), **Where it dances**
-lists the run sheet from the tied round on. Each round has its number from the run sheet, such as
-**#12**, and on a hall with several floors also the floor, such as **#12 · B**, so you can find it on
-a printed run sheet. The redance starts **Up next**, right after the tied round, and can be dragged, or moved with the arrows, to any place before the class's next round,
-which waits for it.
+When you settle a tie with **Dance again**, **Where it dances** lists the run sheet from the tied
+round on. Each round has its number from the run sheet, such as **#12**, and on a hall with
+several floors also the floor, such as **#12 · B**, so you can find it on a printed run sheet. The
+redance starts **Up next**, right after the tied round, and can be dragged, or moved with the
+arrows, to any place before the class's next round, which waits for it.
 
 It can go before any round that hasn't been danced yet, even when a round further down the run
 sheet was danced earlier than planned. It can't stand before a round that is being danced or is
@@ -716,10 +662,12 @@ can go before it. If the redance has only one place, the list says why instead o
 
 ## Let autopilot run a round
 
-In Scrutineer (Beta), autopilot can take the routine steps of a round off your hands: starting
-it, closing judging, confirming who goes through and publishing the results. You don't have to
-switch it on for the whole event to try it. Start with one round, see how it goes, and let it
-run more rounds once you trust it.
+{% include video.html key="manager-autopilot" %}
+
+Autopilot can take the routine steps of a round off your hands: starting it, closing judging,
+confirming who goes through and publishing the results. You don't have to switch it on for the
+whole event to try it. Start with one round, see how it goes, and let it run more rounds once you
+trust it.
 
 1. Open the round in **Live**. Under the round's buttons, where the round page says what comes
    next, press **Let autopilot do it**.
@@ -797,50 +745,51 @@ Good to know:
 
 ## When things go wrong
 
-While a round is **In progress**, the **Round status** card has a **Stuck?** link next to the
-buttons. It opens **Common problems during a round**, with three links to this page: **Judges
-not finishing** opens [Judges not finishing](#judges-not-finishing), **Wrong participants in the
-round** opens [Wrong teams in round](#wrong-teams-in-round), and **Schedule running late** opens
+When judges are late handing in a round being judged, the status card has a **Stuck?** link. It
+opens **Common problems during a round**, with three links to this page: **Judges not finishing**
+opens [Judges not finishing](#judges-not-finishing), **Wrong participants in the round** opens
+[Wrong teams in round](#wrong-teams-in-round), and **Schedule running late** opens
 [Schedule drift](#schedule-drift).
 
 ### Judges not finishing
 
-Look at the judges' letters at the top of the **Judge results** card to see who has not
-submitted: their padlock is open. Then check, in this order:
+The **Judges** card on the round page shows who has not handed in: **Not submitted**, or how far
+behind the judge is, such as **Marking · 3 min behind**. Point at a judge at the top of the
+**Marks** card to see **Online** or **Offline** and the battery. Then check, in this order:
 
-1. **Is the round In progress?** The judges only have a round on their tablets while it is
-   **In progress**.
+1. **Has the round started?** The judges only have a round on their tablets while it is being
+   judged.
 2. **Is the judge on the round's panel?** A judge only gets the rounds of the panels they sit
-   on. If the round has no panel at all, **Start judging** is greyed out and Manager says
-   "Assign a judging panel to this class or round before starting judging." The warning links to
-   **Judges**. See [Classes](/manager-guide/judge-panels/#classes) on the Judges page.
-3. **Is the judge's tablet connected?** The small dot, or battery, next to the padlock shows it.
-   Hover over it: **Connected**, **Connected, battery 80%** (with the tablet's own level) or
-   **Disconnected**. See
+   on. If the round has no panel at all, it can't start: the status card says "Assign a judging
+   panel to this class or round before starting judging." and offers **Choose judges**. See
+   [Classes](/manager-guide/judge-panels/#classes) on the Judges page.
+3. **Is the judge's tablet connected?** If the judge shows **Offline**, see
    [A judge's tablet loses the network](#a-judges-tablet-loses-the-network).
 4. **Is the judge stuck at the PIN?** The Judging app locks itself after 10 minutes without use.
-   If the judge has forgotten the PIN, press **Reset PIN** on their row in
-   `Manager → Competition → Judges`. If the app says "The server did not answer", the PIN is
-   fine: the tablet has no connection yet, so the judge waits a moment and enters it again.
+   If the judge has forgotten the PIN, press **Reset PIN** for the judge on **All judges →** in
+   **Live**, or on **Judges** in **Setup**. If the app says "The server did not answer", the PIN
+   is fine: the tablet has no connection yet, so the judge waits a moment and enters it again.
    See [PIN](/manager-guide/judges/#pin).
 5. **Does the app refuse to submit?** The Judging app says why, for example "Must have results
    on all participants". The judge completes the marks and presses **Submit results** again.
 
 Other cases:
 
-- **A judge submitted too early and needs to change a mark.** Hover over the judge's letter and
-  click the judge's name. The padlock opens, and the judge has the round on the tablet again.
-  This works while the round is **In progress**.
-- **A judge cannot submit on the tablet.** The same click on a judge with an open padlock marks
-  the judge as submitted, with the marks the judge has given so far. Manager does not check that
-  the marks are complete.
+- **A judge submitted too early and needs to change a mark.** Click the judge at the top of the
+  **Marks** card and press **Unlock marks**. The judge's sheet opens again on their tablet, and the
+  round goes back to being judged until they submit; everyone else's marks stay. This works until
+  the round is confirmed.
+- **A judge cannot submit on the tablet.** Open the judge's menu in the **Judges** card and choose
+  to submit the judge's sheet (**Submit A's sheet?**, with the judge's letter). The marks the judge
+  has given so far count, as if they had submitted. Scrutineer does not check that they are
+  complete. **Phone problem?** in the same menu lists the other ways out.
 - **A judge has to leave.** See
   [Replacing a judge who has already given marks](/manager-guide/judges-on-the-day/#replacing-a-judge-who-has-already-given-marks).
-- **You close the round although a judge has not submitted.** Manager asks first: "Warning! All
-  judges have not submitted their results!!" Avoid going on from here. Get the judge to submit, or
-  mark the judge as submitted yourself, as described under
-  [Judges not finishing](#judges-not-finishing), so that it is clear which marks the result is
-  built on. If you closed too early, set the round back with **Previous status**.
+- **You close judging although a judge has not submitted.** Scrutineer asks first and names the
+  judge. The result then counts only the marks that were handed in. Avoid going on from here: get
+  the judge to submit, or submit the judge's sheet yourself as described above, so that it is clear
+  which marks the result is built on. If you closed too early, see
+  [A round was closed, confirmed or published too early](#a-round-was-closed-confirmed-or-published-too-early).
 
 ### A judge's tablet loses the network
 
@@ -870,62 +819,60 @@ public site takes the tablet back to the Judging app. See
 
 ### A judge's tablet stops working
 
-Neither the classic Manager nor Scrutineer (Beta) lets you type in marks for a judge, for example
-from a paper judging sheet. Marks are only given in the Judging app, by the judge. So when a
-tablet fails:
+Scrutineer does not let you type in marks for a judge, for example from a paper judging sheet.
+Marks are only given in the Judging app, by the judge. So when a tablet fails:
 
-1. Give the judge another phone or tablet. The judge signs in there, opens the Judging app and
-   goes on. If you hand out judge tablets, nobody signs in: connect the new tablet under
-   [Screens & devices](/manager-guide/screens-and-devices/#set-up-a-device) as a judge tablet, and the judge picks their
-   name on it and enters the same PIN. The marks the judge had saved before the tablet failed are
-   still there. If the judge has forgotten the PIN, press **Reset PIN** on their row in
-   `Manager → Competition → Judges`.
+1. Give the judge another phone or tablet. On a judge tablet you hand out, the judge taps
+   **Choose your name** and enters the same PIN; connect the new tablet first under
+   [Screens & devices](/manager-guide/screens-and-devices/#set-up-a-device). On a borrowed phone,
+   the judge signs in. The marks the judge had saved before the tablet failed are still there. If
+   the judge has forgotten the PIN, press **Reset PIN**.
 2. If the judge went on marking on paper meanwhile, the judge enters those marks in the Judging
    app on the new device and presses **Submit results**.
-3. If the judge cannot go on at all, mark the judge as submitted with the marks given so far, as
+3. If the judge cannot go on at all, submit the judge's sheet with the marks given so far, as
    described under [Judges not finishing](#judges-not-finishing), or replace the judge: see
    [Replacing a judge who has already given marks](/manager-guide/judges-on-the-day/#replacing-a-judge-who-has-already-given-marks).
 
-In Scrutineer (Beta), the judge's row on the round's page in **Live** has **Phone problem?**,
-which lists the same ways out.
+**Phone problem?** in the judge's menu in the **Judges** card of the round page lists the same
+ways out.
 
 ### Wrong teams in round
 
-The tools are in the **Judge results** card on the round page. The menu at the start of a
-participant's row works while the round is **Not started** or **In progress**.
+The tools are in the **Heats** card on the round page. Click a participant's start number to
+move it to another heat, take it out of the round or withdraw it.
 
 | What is wrong | What to do |
 |---|---|
-| A participant is missing | Press **Add participants** in **Round status**. It is shown while participants of the class who start in this round are not in it yet. If it is not shown, check the participant's class and **First round** on `Manager → Competition → Participants`. |
-| A participant withdrew | In the menu on its row, choose **Cancel competitor**. See [A dancer withdraws before the first round](#a-dancer-withdraws-before-the-first-round). |
-| A participant should not be in the round | In the menu on its row, choose the delete item at the bottom, and confirm. |
-| A participant is in the wrong heat | In the menu on its row, choose **Change heat**. |
-| A participant is in the wrong class | In the menu on its row, choose **Change class**. This works in a main round, for a participant that has not come from an earlier round and has no round to go on to yet. |
-| The whole round is wrong | Click **Remove participants** at the top of the card. It only works while the round is **Not started**. Then press **Add participants** for those who start in this round. Those who came from the round before are sent again from that round, as described below. |
+| A participant is missing | Press **Add participants** in the status card. It is shown while participants of the class who start in this round are not in it yet. If it is not shown, check the participant's class and first round on **Participants**. |
+| A participant withdrew | Click its start number and choose **Withdraw from the class…**. See [A dancer withdraws before the first round](#a-dancer-withdraws-before-the-first-round). |
+| A participant should not be in the round | Click its start number and choose **Remove from this round…**. It stays in the class. To remove several, use **Remove from this round…** in the round's **⋯** menu and tick them. |
+| A participant is in the wrong heat | Click its start number and choose another heat, or use **Arrange by dragging** under **Rearrange**. |
+| A participant is in the wrong class | Click its start number and choose **Change class**. This works for a participant that has not come from an earlier round and has no round to go on to yet. |
+| The whole round is wrong | Use **Remove from this round…** in the **⋯** menu with **Select all**, then **Add participants** for those who start in this round. Those who came from the round before are sent again from that round, as described below. |
 
-If the mistake was made in the round before, correct it there: set that round back to
-**Closed** with **Previous status**, save **Qualified participants** and press **Confirm round**
-again. Participants that were already sent on are not sent twice.
+Removing is refused for a participant a judge has marked or who has been sent on.
+
+If the mistake was made in the round before, correct it there. On a confirmed round, **Change how
+many go through…** in the **⋯** menu says who comes out of the next round and who joins it. To
+decide the cut again, re-open the round before with **Re-open round** in its **⋯** menu, choose
+**Something else** and **Judging closed — keep the marks, decide the cut again**, leave **Take
+those it sent on back out of the next round** ticked, and confirm it again.
 
 If a round sent its participants to the wrong round, for example a second chance round that sent
-them to the semifinal instead of the quarterfinal:
-
-1. In the round they went to by mistake, use **Remove participants** while it is **Not started**.
-2. Set the round that sent them back with **Previous status** until it is **Closed**.
-3. Under **Qualified participants**, choose the right **Round for those that qualify**, then
-   click **Save changes** and **Confirm round** again.
+them to the semifinal instead of the quarterfinal, re-open it the same way, change **Round for
+those that qualify** (see
+[Check where the round sends its participants](#check-where-the-round-sends-its-participants)),
+and confirm again.
 
 ### Wrong judging type on a round in progress
 
-You can change a round's judging type while it is **In progress** until the first judge gives a
+You can change a round's judging type while it is being judged until the first judge gives a
 mark. After that the type is locked, so marks are never counted under a type they weren't given
 for.
 
 If you notice the type is wrong once judging has begun, for example a chance round set to 1–5
-marks that should have been judged by placement, clear the marks and change the type. This is
-done in Scrutineer (Beta): the classic Manager has no **Clear marks**. To get there from the
-classic Manager, press **Try new version** at the top. The participants, their heats and their
-starting order stay as they are, including a drawn order.
+marks that should have been judged by placement, clear the marks and change the type. The
+participants, their heats and their starting order stay as they are, including a drawn order.
 
 1. Open the round in **Live** and choose **Edit round…**.
 2. Click the **Judging type** button. Under the type it says **Locked by the marks given.**
@@ -936,62 +883,53 @@ starting order stay as they are, including a drawn order.
 
 ![The judging type locked by the marks given, with Clear marks under it](/assets/images/live-marks/clear-marks-judging-type.png)
 
-**Clear marks** also shows under **Judging type** in the round's settings in Setup. It is only
-there while the round is **In progress**. To change a round whose judging is closed, open it
-again first.
-
-In the classic Manager, **Judging type** in **Round information** is greyed out as long as the
-round has marks. Setting the round back to **Not started** does not remove them. The only way to
-remove the marks of one round there is to empty the round, which also loses its heats and
-starting order:
-
-1. Press **Previous status** until the round is **Not started**.
-2. Click **Remove participants** at the top of the **Judge results** card and confirm. The
-   participants are taken out of the round, and their marks in it are deleted. This is refused
-   once the round has sent participants on to another round.
-3. Change **Judging type** in **Round information** and click **Save changes**.
-4. Put the participants back, as described for a whole round under
-   [Wrong teams in round](#wrong-teams-in-round), then press **Start judging**. The judges mark
-   the round again.
+**Clear marks** also shows under **Judging type** in the round's settings in **Setup**. It is only
+there while the round is being judged. To change a round whose judging is closed, re-open it
+first.
 
 ### A round was closed, confirmed or published too early
 
-**Previous status** in the **Round status** card takes the round one status back each time you
-press it:
+**Re-open round** in the round's **⋯** menu takes a round back. It asks **What needs fixing?**:
 
-| From | To | What to know |
-|---|---|---|
-| **Published** | **Confirmed** | The results are taken offline. |
-| **Confirmed** | **Closed** | The participants that were sent on stay in their next round. To move them, see [Wrong teams in round](#wrong-teams-in-round). |
-| **Closed** | **In progress** | The judges that had submitted are still locked. Open the padlock of each judge who needs to change a mark: hover over the judge's letter and click the judge's name. |
-| **In progress** | **Not started** | The judges no longer have the round on their tablets. |
+- **One judge's marks**: choose the judge and press **Unlock marks**. Only that judge's sheet
+  opens again; the round goes back to being judged until they submit. This is not possible once
+  the round is confirmed.
+- **Something else**: choose where the round goes back to:
+  - **In progress — judges can mark and submit again**.
+  - **Judging closed — keep the marks, decide the cut again**. On a confirmed round, **Take those
+    it sent on back out of the next round** takes back the participants it sent on, and published
+    results are taken offline.
+
+Then press **Re-open round**.
+
+To take only the results offline, use **Take results offline…** in the **⋯** menu. To take a round
+that is being judged back to the start, use **Back to Not started…** in the same menu: the judges'
+sheets are taken back, and the dialog says what happens to the marks already given.
 
 ### Schedule drift
 
-Open `Manager → Event → Schedule` to see how late the day is running. Under the rounds of a
-schedule item you see **Planned end** and, once the day runs late or early, **Estimated end**
-and **Total delay**. The **Offset** column shows how far each round ran over its plan.
+The **Schedule** in **Live** shows the delay in whole minutes as a small pill next to the title
+once it is 5 minutes or more, for example **42 min behind** or **7 min ahead**. Next to the pill,
+**Move start times…** moves the start times of what follows. Each round on the **Live** schedule
+shows how many start in it and, when it is danced in two or more heats, how many heats, such as
+**15 starters** and **2 heats** under it.
 
-In Scrutineer (Beta) the same figures are under **Setup** → **Schedule** for every schedule item
-where a round has started. Its **Live** schedule shows the delay in whole minutes as a small pill next to the title once
-it is 5 minutes or more, for example **42 min behind** or **7 min ahead**. Next to the pill,
-**Move start times…** moves the start times of the items that follow. There is no banner for the
-delay any more.
-Each round on the **Live** schedule shows how many start in it and, when it is danced in two or
-more heats, how many heats, such as **15 starters** and **2 heats** under it.
+For the figures, open **Schedule** in **Setup**: under the rounds of a block where a round has
+started you see **Planned end** and, once the day runs late or early, **Estimated end** and
+**Total delay**. The **Offset** column shows how far each round ran over its plan.
 
 The estimated start of the rounds that follow moves by itself, and the Speaker, the screens and
 the public page show the new times. You do not have to change anything for that.
 
 To win time back, or to change the plan:
 
-- **Change the order.** Drag a round to another place, or select rounds and use **Move to
-  other**. See [Moving and ordering rounds](/manager-guide/schedule/#moving-and-ordering-rounds).
-- **Change how long a round takes.** A round takes **Heat length** × **Number of heats**, both
-  in the round's settings. See [Times](/manager-guide/schedule/#times).
-- **Change when a block starts.** Each schedule item has its own **Time**. Edit the item to
-  change it. See [Schedule items](/manager-guide/schedule/#schedule-items).
-- **Tell people.** Send a notification from `Manager → Audience → Notifications`. See
+- **Change the order.** Drag a round to another place, or select rounds and use **Move to…**.
+  See [Moving and ordering rounds](/manager-guide/schedule/#moving-and-ordering-rounds).
+- **Change how long a round takes.** A round takes its heat length times its number of heats,
+  both in the round's settings. See [Times](/manager-guide/schedule/#times).
+- **Change when a block starts.** Each block has its own start time. See
+  [Schedule items](/manager-guide/schedule/#schedule-items).
+- **Tell people.** Send a notification from **Notifications** in the **Menu**. See
   [Notifications](/manager-guide/notifications/).
 
 If a screen does not follow the schedule, the speaker may have put something else on it. See
@@ -1000,10 +938,9 @@ If a screen does not follow the schedule, the speaker may have put something els
 ### Programme items on the run sheet
 
 Pauses, lunches, prize-givings, shows and information slots added as
-[programme items](/manager-guide/schedule/#programme-items) appear in Scrutineer (Beta) under
-**Live**, on the **Schedule** and on the run sheet beside it, in their place among the rounds.
-An item has no judges, heats or participants. It only needs one thing from you: **Done** when it
-is over.
+[programme items](/manager-guide/schedule/#programme-items) appear on the **Schedule** in **Live**
+and on the run sheet beside it, in their place among the rounds. An item has no judges, heats or
+participants. It only needs one thing from you: **Done** when it is over.
 
 An item goes through these steps:
 
@@ -1023,8 +960,8 @@ Done when the floor is ready again".
 When the floor is ready again:
 
 1. Press **Done** on the **Now** card, or on the item's row on the run sheet or the **Schedule**.
-2. A message confirms it, such as **Paus is done**. Pressed by mistake? Press **Undo** in the
-   message, and the item is on again.
+2. A message confirms it with the item's name, such as **Pause is done**. Pressed by mistake?
+   Press **Undo** in the message, and the item is on again.
 3. Open and start the next round as usual. **Done** does not start it for you.
 
 **Done** moves the estimated times of the rounds after the item by how much the item ran over or
@@ -1064,23 +1001,17 @@ Publishing the results and ending the item are two separate steps:
 
 ## What the audience sees
 
-- **Results** are public once the round is **Published**.
-- **`Manager → Audience → Live results`** decides what the public sees while a round is still
-  going on. Manager describes it like this: "Live results will allow the audience to follow
-  judge results live while dancers are still on the floor." **Show live placement on web** can be
-  **Disabled**, **Show only rounds before final** or **Show all rounds**. **Show judges marks on
-  web** can be **Disabled**, **Show all marks** or **Only show marks after competition is
-  closed**.
+- **Results** are public once the round is published.
+- **Results online**, in the **Menu**, decides what the public sees while a round is still going
+  on: **Judges' marks**, **Live placings in the app** and **Audience voting**. It also has
+  switches for the public page of the whole event: **Show exact times in the schedule**, **Show
+  the list of entries**, **Show registrations** and **Show who judges each class**. See
+  [Show registrations before the start list is in](#show-registrations-before-the-start-list-is-in).
 - **The same everywhere.** The public site, the app, the hall screens and the results on
-  club websites all follow these settings, and the event's hidden competitors, schedule times
+  club websites all follow these settings, and the event's hidden entries, schedule times
   and judges, the same way. A round that hides results from a position says so above its
   results, such as "Judge marks are hidden from place 4." Private and practice events are not
   shown to the public.
-- In Scrutineer (Beta), the same settings are on the **Results online** page. Besides
-  **Judges' marks**, **Live placings in the app** and **Audience voting**, it has switches for
-  the public page of the whole event: **Show exact times in the schedule**, **Show the list of
-  entries**, **Show registrations** and **Show who judges each class**. See
-  [Show registrations before the start list is in](#show-registrations-before-the-start-list-is-in).
 - **Notifications** send official updates to the event's followers. See
   [Notifications](/manager-guide/notifications/).
 - **Programme items** such as a pause or a prize-giving show in the public schedule on the
@@ -1129,14 +1060,14 @@ everyone can check for themselves that they are registered.
 hidden, the switch is greyed out and the page says "Turn on Show the list of entries to use
 this."
 
-To turn it on, in Scrutineer (Beta):
+To turn it on:
 
-1. Open **Results online** from the menu.
+1. Open **Results online** from the **Menu**.
 2. Make sure **Show the list of entries** is on.
-3. Turn on **Show registrations**, just below it. Manager describes it like this: "Approved
+3. Turn on **Show registrations**, just below it. Scrutineer describes it like this: "Approved
    registrations that aren't on the start list yet are listed under each class on the public
    Competitors tab."
-4. Press **Save changes**. When the event is already public, Manager first lists what will
+4. Press **Save changes**. When the event is already public, Scrutineer first lists what will
    change; press **Save and update the public page**.
 
 ![Results online with Show the list of entries and Show registrations on](/assets/images/public-registrations/manager-show-registrations.png)
@@ -1150,8 +1081,8 @@ What the public then sees:
   number of entries, such as **+3 registered**.
 - Opening the class lists them under **Registered, not on the start list yet**, without a start
   number.
-- Once you bring them onto the start list with **Update/import participants** (**Bring in** in
-  Scrutineer (Beta)), they move to the ordinary list of the class.
+- Once you bring them onto the start list with **Bring in**, they move to the ordinary list of
+  the class.
 - The organization filter and the search on the **Competitors** tab find them too.
 - A registration in a class that you later joined with another class is shown under the joined
   class.
@@ -1165,8 +1096,8 @@ For how this looks to the public, see
 
 ## After the last round
 
-1. On `Manager → Event → Schedule`, check that every round you want public is published: a
-   published round has a trophy icon next to its status. Hover over it: **Published**.
+1. Check that every round you want public is published: the **Needs you** card of the run sheet
+   lists every round still **to publish**, with **Publish…**.
 2. Send the last notifications.
-3. Print the results and the diplomas you need, from the printer button on each round page.
+3. Print the results and the diplomas you need, from **Print** in each round's **⋯** menu.
 4. Close the day as described in [Post-event and exports](/manager-guide/post-event/).
