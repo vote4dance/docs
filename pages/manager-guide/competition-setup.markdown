@@ -9,6 +9,7 @@ help:
   manager.event.competitions: ""
   manager.comp.classes: step-1-create-classes
   manager.comp.classes.round: step-2-build-rounds-from-classes
+  manager.comp.classes.round.second-chance: a-second-chance-in-the-first-round
   manager.comp.classes.heats-not-needed: heats-not-needed
   manager.comp.classes.plan-rounds: plan-the-rounds-of-many-classes-at-once
   manager.comp.classes.plan-blocks: choose-what-goes-in-each-of-your-blocks
@@ -157,6 +158,18 @@ The Round guide also fills in each round's **Round for those that qualify** and 
 For battle disciplines, the Round guide creates the whole structure: the placing round, the bracket layers and the B-final. See [Battle bracket](/battle-bracket/) for the seeding steps that follow.
 
 In Scrutineer (Beta), the new version of the Manager app, the button is **Create rounds**, or **Create rounds again…** when the class already has rounds.
+
+### A second chance in the first round
+
+Some federations' setups add a second chance to the first round, for example **Extrachans** under **Setup**. The dancers who don't go straight through dance it, and the best of them join the next round. The Round guide shares the next round's places between the two: when the next round has 12 places and the second chance sends 2 on, the first round sends 10 straight through, and the other 10 dance the second chance and are placed from 11th.
+
+In the preview, the second chance is listed under the first round's name, and **Go through** shows how many the first round sends straight through.
+
+![The Round guide preview: the quarterfinal with Extrachans sends 10 straight through to a semifinal of 12](/assets/images/round-guide/round-guide-second-chance.png)
+
+If your federation's setup doesn't say how many the second chance sends on, the Round guide says so under the round: "No number through is set for the second chance…". The first round then sends the next round's full number straight through, and the second chance sends nobody on. After you click **Create rounds**, open the second chance round and set **How many go through**, then lower the first round's own **How many go through** by the same number, so the two together fill the next round.
+
+![The Round guide warning that no number through is set for the second chance Extrachans](/assets/images/round-guide/round-guide-second-chance-missing.png)
 
 ### Run the Round guide again
 
