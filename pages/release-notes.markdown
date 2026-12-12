@@ -21,6 +21,7 @@ child_nav_order: reversed
 * All apps: Warnings are amber instead of orange
 * Screens: When a programme item such as a lunch or a pause is on, the **Heat** screen shows its text large with **Back at ~12:30** under it, the estimated time the competition starts again. Before, it showed "Lunch - Programme" at the top and an otherwise empty screen (see [What a screen can show](/manager-guide/screens/#the-show-setting-in-manager))
 * Public: When you open a link to an event app without being signed in, the sign-in page now says where you are going, for example "Sign in to open Check-in at" and the event's name
+* Public: At an event that charges per person, the payment page starts each dancer's line with the dancer's name and **(per person)**, then the period and the class, such as *Anna Andersson (per person): E-klass Par — Standard & Latin Par E-klass U13 (Erik Berg)*. Before, the line started with the event's name and was cut off before the dancer, so a couple's two lines looked like the same entry charged twice (see [Following up and paying](/school-club/registration-for-event/#following-up-and-paying))
 
 ## 2026-12-11
  🛠️ **Improvements**
