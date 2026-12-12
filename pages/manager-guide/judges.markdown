@@ -19,7 +19,7 @@ help:
 
 For organizers and scrutineers who set up the judging of a competition. On the Judges page you decide who judges, which panel each judge sits on, and which panel judges each class and round.
 
-Open it from `Manager → Competition → Judges`. People with the **Supervisor** app get the same page as the **Judges** tab of the Supervisor app.
+In Scrutineer, open **Judges** in **Setup**. People with the **Supervisor** app get the same page as the **Judges** tab of the Supervisor app.
 
 The guide to it is on four pages:
 
@@ -34,16 +34,18 @@ The page has four tabs:
 
 | Tab | What you do there |
 |---|---|
-| **Judges** | Add and invite judges, give them letters, reset PINs, see each judge's needs, and, in Scrutineer (Beta), print each judge's schedule. |
+| **Judges** | Add and invite judges, give them letters, reset PINs, see each judge's needs, and print each judge's schedule. |
 | **Judging panels** | Seat judges on panels in one grid, let Vote4Dance suggest seats, and handle a judge who can't come. See [Panels](/manager-guide/judge-panels/#panels). |
 | **Classes** | Choose the panel for each class, and give single rounds a panel of their own. See [Classes](/manager-guide/judge-panels/#classes). |
 | **Tablets** | The tablets you hand out to the judges, who is on each, and their PINs. See [Judge tablets](/manager-guide/users-and-stations/#judge-tablets). |
 
 Above the tabs, the page lists any [problems with the judging panels](/manager-guide/judge-panels/#problems-with-the-panels).
 
-In an event with several competitions, each competition has its own judges and panels. In Manager you are already in one competition; in the Supervisor app, pick it under **Competition** at the top of the page. See [Events with several competitions](#events-with-several-competitions).
+Until the competition has judges and a panel, **Get the judging ready** above the tabs takes you through it in four steps: **How many judges per class?**, **Add the judges**, **Seat them on a judging panel** (with **Put everyone on one panel** for a small event, or **Set up panels myself**) and **Give each class its panel**. In a practice event, **Judge it myself** adds you as the only judge and sets up a panel for your classes in one click.
 
-Judges are not users in `Manager → Event → Users`, and they need no app tick there. Being on the judge list is what gives a person the Judging app for this event. See [Users, apps and devices](/manager-guide/users-and-stations/).
+In an event with several competitions, each competition has its own judges and panels. In Scrutineer you are already in one competition; in the Supervisor app, pick it under **Competition** at the top of the page. See [Events with several competitions](#events-with-several-competitions).
+
+Judges are not added under **People & access**, and they need no app tick there. Being on the judge list is what gives a person the Judging app for this event. See [Users, apps and devices](/manager-guide/users-and-stations/).
 
 ## Who can change judges
 
@@ -51,24 +53,26 @@ You need the **Manager** or **Supervisor** app on the event. Either one lets you
 
 ## Adding judges
 
-There are two ways to add a judge. Both are at the bottom of the judge list. In [Scrutineer (Beta)](#judges-from-earlier-events) there is a third: pick the judges of your earlier events from a list.
+**Add judges** under the judge list (on an empty list, in the middle of it) opens the **Add judges** dialog. There you tick the judges of your earlier events, or find anyone who has a Vote4Dance account. **Invite new judge** under the list is for someone who has no account yet.
+
+Adding a judge sends nothing. A judge gets an email only when you press **Send invitation** or **Notify**; see [Invitations](#invitations).
 
 ### An existing account
 
-Type at least three letters of the judge's name in the **Search users** box, or their whole email address. The search starts when you stop typing. Matching accounts appear with a shortened email address, such as j•••@g•••.com, and a count, such as `3x`, that shows how many competitions they have judged before. Searching by email needs the whole address. Pick one and press **Add**. The judge is added at once; no email is sent. See [Invitations](#invitations).
+At the bottom of the **Add judges** dialog, under **Not listed? Find them by name or e-mail**, type at least three letters of the judge's name, or their whole email address, in **Find a person by name or e-mail**. The search starts when you stop typing. Matching accounts appear with a shortened email address, such as j•••@g•••.com, and a count, such as `3x`, that shows how many competitions they have judged before. Searching by email needs the whole address.
 
-Disabled accounts are not listed.
+Pick one: they join the selection, as if you had ticked them. People already on the judge list are marked **Already added**. Disabled accounts are not listed.
 
 ### Invite by email
 
-Use **Invite new judge** for someone who has no Vote4Dance account. The **Invite a new judge** dialog asks for:
+Use **Invite new judge** under the judge list, or **Invite a new judge** at the bottom of the **Add judges** dialog, for someone who has no Vote4Dance account. The **Invite a new judge** dialog asks for:
 
 | Field | Notes |
 |---|---|
 | **Email** | Required. Becomes the judge's username. |
 | **First name**, **Last name** | Required. |
 | **Nationality** | Required. Pre-filled with a guess from your browser. |
-| **Language** | The language of the new account and of the invitation. Starts on your own Manager language. |
+| **Language** | The language of the new account and of the invitation. Starts on your own language. |
 
 While you type, the dialog searches for existing accounts by email and by name under **Possible existing accounts**. This is to stop you creating the same person twice:
 
@@ -80,20 +84,20 @@ While you type, the dialog searches for existing accounts by email and by name u
 
 ### Judges from earlier events
 
-In Scrutineer (Beta), the new version of the Manager app, you can add the judges you usually work with without searching for them one by one. Press **Add earlier judges** at the bottom of the judge list.
+You can add the judges you usually work with without searching for them one by one. Press **Add judges** under the judge list.
 
-![Add earlier judges at the bottom of the judge list](/assets/images/judges/add-earlier-judges-button.png)
+![Add judges under the judge list](/assets/images/judges/add-earlier-judges-button.png)
 
-The **Add judges from earlier events** dialog lists people who have judged before:
+The **Add judges** dialog lists people who have judged before:
 
 | Group | Who is in it |
 |---|---|
 | **Judged at your events** | Judges of earlier events where you have the **Manager** or **Supervisor** app. Those who judged at the most of your events come first, with how many and the last one, such as "4 of your events · last Spring Open 2026, Apr 2026". |
 | **Judged in** your federation | Judges of the federation's other events, such as **Judged in Norges Danseforbund**. Only for events that belong to a federation, and only once you have run an event in that federation before, as **Manager** or **Supervisor**, or if you work for the federation. |
 
-The first time you organize an event in a federation, you see only **Judged at your events**, or nothing yet; find your judges with the search below the judge list instead. Only names are shown, never email addresses. People who already judge in this competition are ticked and marked **Already added**.
+The first time you organize an event in a federation, you see only **Judged at your events**, or "No judges from earlier events yet. Find them by name or e-mail below."; find your judges with the search at the bottom of the dialog instead. Only names are shown, never email addresses. People who already judge in this competition are ticked and marked **Already added**.
 
-![The Add judges from earlier events dialog](/assets/images/judges/add-earlier-judges-dialog.png)
+![The Add judges dialog](/assets/images/judges/add-earlier-judges-dialog.png)
 
 To add judges:
 
@@ -101,13 +105,11 @@ To add judges:
 2. To find someone, type part of their name in **Filter by name**. The lists are filtered while you type; this is not a search, so you can use it as much as you like.
 3. To use a whole panel again, press one of your recent events under **Add a panel from an earlier event**, such as "Winter Trophy 2026 · Feb 2026 · 7". Everyone who judged that event and is not added yet is ticked. The six most recent of your events are offered.
 4. Check the names next to **Selected:**. Press the × on a name to leave that person out.
-5. Press **Add 5 judges** (the button counts the people you ticked). The button shows "Adding 2 of 5…" while it works. The dialog can't be closed until it is done, and closes by itself when everyone is added.
+5. Press **Add 5 judges** (the button counts the people you ticked). The dialog can't be closed while it works, and closes by itself when everyone is added.
 
 ![A panel from an earlier event selected](/assets/images/judges/add-earlier-judges-panel.png)
 
-The judges get the next free [letters](#letters), as when you add an existing account, and no email is sent; see [Invitations](#invitations). If someone could not be added, the dialog stays open, names them with the reason, and keeps them ticked so you can try again.
-
-Someone who is not in the lists, such as a judge new to your events, is found with the search below the judge list, or invited with **Invite new judge**.
+The judges get the next free [letters](#letters), and no email is sent. If someone could not be added, the dialog stays open, names them under **Not added**, and keeps them ticked so you can try again.
 
 ## Judge list
 
@@ -115,16 +117,15 @@ Each row has:
 
 | Column | What it shows |
 |---|---|
-| Dot | Green when the judge has the Judging app open and connected; hover for battery level. |
-| **Name** | The judge's name. Hover over the info icon after it to see a shortened email address, such as j•••@g•••.com, so you can tell judges with the same name apart. The full address stays private to the judge; invitations still reach it. |
-| **Photo** | A photo used for this competition only, shown for the judge on screens and in judge lists. A judge without one shows a placeholder; their Vote4Dance ID photo is never shown here. |
-| **Status** | See [Statuses](#statuses). |
-| **Needs** | **None**, or **Set by supervisor** when the judge has [needs](/manager-guide/judge-panels/#judge-needs). Click it to open them. |
 | **Letter** | The judge's letter. Type it in; it saves when you leave the field or press Enter. |
+| Dot | Green when the judge has the Judging app open and connected; hover for battery level. |
+| **Judge** | The judge's name, with a shortened email address under it, such as j•••@g•••.com, so you can tell judges with the same name apart. The full address stays private to the judge; invitations still reach it. |
+| **Photo** | A photo used for this competition only, shown for the judge on screens and in judge lists. A judge without one shows a placeholder; their Vote4Dance ID photo is never shown here. |
+| **Account** | See [Statuses](#statuses). |
+| **Needs** | **None**, or **Set by supervisor**, **Sent by judge** or **New from judge** when the judge has [needs](/manager-guide/judge-panels/#judge-needs). Click it to open them. |
 | **WDSF MIN** | Only in WDSF competitions. The judge's WDSF MIN, with a lookup button. |
-| Delete | Removes the judge. See [Removing a judge](#removing-a-judge). |
-| **Reset PIN** | See [PIN](#pin). |
-| **Send invitation**, **Resend invitation** or **Notify** | See [Invitations](#invitations). |
+| **⋯** | **Print schedule**, **Reset PIN** and **Remove from this competition**. See [Judge schedules](/manager-guide/judge-schedules/), [PIN](#pin) and [Removing a judge](#removing-a-judge). |
+| Last | **Send invitation**, **Resend invitation**, **Notify** or **Notify again**, with the date of the last email under it. See [Invitations](#invitations). |
 
 ### Letters
 
@@ -134,12 +135,12 @@ How a new judge gets a letter depends on how you add them:
 
 | You add the judge | Letter |
 |---|---|
-| From an existing account: with **Search users**, with **Use this account**, or from earlier events | The first letter from A to Z that no judge in the competition has. After Z it goes on with AA, AB, AC… |
+| From an existing account: in **Add judges**, or with **Use this account** | The first letter from A to Z that no judge in the competition has. After Z it goes on with AA, AB, AC… |
 | With **Create new judge account** | **A**, even when another judge already has it. |
 
 So after you create new accounts, check that no two judges share a letter. Type a letter in the **Letter** column, or set them all at once.
 
-**Set letters A, B, C…** under the judge list sets every judge's letter in one go:
+**Set letters A, B, C…** under the judge list sets every judge's letter in one go. You are asked first: "This replaces the letters of all judges."
 
 | Option | What it does |
 |---|---|
@@ -147,15 +148,16 @@ So after you create new accounts, check that no two judges share a letter. Type 
 | **By lastname** | The same, sorted by last name first. |
 | **Use as firstname** | Sets each judge's letter to their first name. |
 
-In Scrutineer (Beta) you are asked first: "This replaces the letters of all judges."
-
 ## Statuses
+
+The **Account** column shows:
 
 | Status | Meaning |
 |---|---|
 | **Not invited** | The account has no password yet, and no invitation has been sent. |
 | **Invited** | The account has no password yet, and an invitation has been sent. Hover to see the date. |
 | **Active** | The account has a password, so the person can sign in. |
+| **No email** | The account has no email address, so no invitation can be sent. |
 
 The status describes the person's account, not this competition. A judge you add from an existing account is usually **Active** at once, even if you have never sent them anything.
 
@@ -170,17 +172,21 @@ There is nothing for a judge to accept. An **Invited** judge is on the judge lis
 
 If all your judges will mark on judge tablets, **Invited** judges need nothing more from you. If some will use their own devices, make sure those judges are **Active** before the day, and press **Resend invitation** for a judge whose link has expired.
 
-In Scrutineer (Beta), the event's overview has a checklist item **Check the judges are Active**. It counts **Invited** judges as not done ("still Invited: they have not set a password yet"), even when they will mark on judge tablets, because Vote4Dance can't tell which judges will use one. For a judge who will use a judge tablet, you can leave it as it is.
+The event's overview has a checklist item **Check the judges are Active**. It counts **Invited** judges as not done, even when they will mark on judge tablets, because Vote4Dance can't tell which judges will use one. For a judge who will use a judge tablet, you can leave it as it is.
 
 ## Invitations
 
-The button at the end of each row opens the invitation dialog. Its label depends on the status:
+<span id="in-scrutineer-beta"></span>Every judge with an email address has a button at the end of their row that opens the invitation dialog. Its label depends on the status, and on whether an email has gone out before:
 
 | Status | Button | Email the judge gets |
 |---|---|---|
 | **Not invited** | **Send invitation** | "You have been invited to judge", with a **Set your password** button. The link expires after 7 days. |
 | **Invited** | **Resend invitation** | The same email with a new link, valid for another 7 days. |
-| **Active** | **Notify** | "You have been added as a judge", with a **Sign in** button and a reminder about "Forgot password". When the judge has classes to judge, the button reads **Open my schedule** and opens the Judging app. |
+| **Active** | **Notify**, or **Notify again** once one has gone out | "You have been added as a judge", with a **Sign in** button and a reminder about "Forgot password". When the judge has classes to judge, the button reads **Open my schedule** and opens the Judging app. |
+
+Once an email has gone out, its date shows under the button: **Invited** and the date for a judge who has not set a password yet, **Emailed** and the date for an **Active** judge.
+
+![Notify and Notify again at the end of each judge's row](/assets/images/judges/judge-list-notify.png)
 
 Once a judge has classes to judge, every invitation also lists **Your classes**: each class they judge, with the estimated time of its first round and its number of starters. See [Judge schedules](/manager-guide/judge-schedules/).
 
@@ -191,17 +197,7 @@ In the dialog:
 - **Language** chooses the language of the email. It starts on the judge's own account language, or English. You can choose English, Svenska, Español, Suomi, Norsk, Nederlands, Deutsch or Français.
 - **Email preview** shows the subject and text exactly as they will be sent, with the competition name and picture as the heading.
 
-Every invitation also contains the [demo link](#demo). The email comes from the same sender as other Vote4Dance emails; see [Emails and the check-in QR code](/manager-guide/emails/).
-
-After sending, the row shows **Invited** (or stays **Active**). Send again as often as you need to; each send updates the date.
-
-### In Scrutineer (Beta)
-
-In Scrutineer (Beta), every judge with an email address has this button at the end of their row, **Active** judges too, so you can always email a judge from the list. Once an email has gone out, its date shows under the button: **Invited** and the date for a judge who has not set a password yet, **Emailed** and the date for an **Active** judge. An **Active** judge's button then reads **Notify again**.
-
-![Notify and Notify again at the end of each judge's row](/assets/images/judges/judge-list-notify.png)
-
-**Print schedule**, **Reset PIN** and **Remove from this competition** are in the row's **⋯** menu.
+Every invitation also contains the [demo link](#demo). The email comes from the same sender as other Vote4Dance emails; see [Emails and the check-in QR code](/manager-guide/emails/). Send again as often as you need to; each send updates the date.
 
 ## PIN
 
@@ -215,7 +211,7 @@ While the app checks the PIN, **Checking PIN…** shows under the boxes. A table
 
 A judge has **one PIN for the whole event**. If they judge in several competitions of the same event, the same PIN works in all of them.
 
-If a judge forgets their PIN, press **Reset PIN** on their row and confirm. The PIN is cleared for every competition in the event, and the next time the judge opens the Judging app they set a new one. **Reset PIN** is greyed out until the judge has set a PIN.
+If a judge forgets their PIN, choose **Reset PIN** in the **⋯** menu on their row and confirm. The PIN is cleared for every competition in the event, and the next time the judge opens the Judging app they set a new one. **Reset PIN** is greyed out until the judge has set a PIN.
 
 **Reset PIN** also unlocks a judge whose PIN was locked on the judge tablets after ten wrong PINs within 15 minutes. On the tablets, a locked judge shows greyed out with "PIN locked. Ask the organizer to reset it." See [Wrong PINs](/manager-guide/users-and-stations/#wrong-pins).
 
@@ -265,9 +261,9 @@ When the same person judges in more than one competition of the event (the same 
 
 ## Removing a judge
 
-The delete icon on a judge's row removes them from the competition. In Scrutineer (Beta) it is **Remove from this competition** in the row's **⋯** menu, on the **Judges** page in both **Setup** and **Live**.
+**Remove from this competition** in the **⋯** menu on a judge's row removes them from the competition. It is on the **Judges** page in both **Setup** and **Live**.
 
-1. Click the delete icon on the judge's row.
+1. Open the **⋯** menu on the judge's row and choose **Remove from this competition**.
 2. **Remove … from this competition?** opens. It names the panels the judge sits on, for example "They also leave their seats on 2 panels: Panel 1, Final. If you add them again later, the seats are not put back." For a judge without a seat it says "They are not on any panel. They can be added again later."
 3. Choose **Remove from this competition**, or **Cancel** to keep the judge.
 
@@ -284,7 +280,7 @@ A judge can't be removed from the competition in two cases:
 - **They have given marks.** Their marks count in the results of those rounds, so a judge who has marked stays in the competition. This holds also after you have taken them off the panel.
 - **They sit on a panel that already has scores**, also when they have given no marks themselves while others on the panel have.
 
-**… can't be removed** then opens and says which case it is. For marks it names the rounds, for example "They have given marks in Bugg Grand Senior – Kvalrunda. Their marks count in the results of that round, so a judge who has marked stays in the competition." For a panel it names the panel, for example "They sit on Panel 1, which already has scores, and a panel with scores keeps its judges." **How it works** in the message opens this section.
+**… can't be removed** then opens and says which case it is. For marks it names the rounds, for example "They have given marks in Solo Jazz Open – First round. Their marks count in the results of that round, so a judge who has marked stays in the competition." For a panel it names the panel, for example "They sit on Panel 1, which already has scores, and a panel with scores keeps its judges." **How it works** in the message opens this section.
 
 ![A judge with marks can't be removed](/assets/images/judges/cant-remove-marks.jpg)
 
@@ -340,7 +336,7 @@ On some rounds the judge can switch between **Start number** and **Ranked** abov
 ### Who sees them
 
 - The colors, the pattern and the note icons are only shown to the judge who set them.
-- The count is saved with the mark. In Scrutineer (Beta), **Changes this judge saved** shows it as stars, for example "2 stars".
+- The count is saved with the mark. **Changes this judge saved**, with the round's marks in **Live**, shows it as stars, for example "2 stars".
 - A warning goes to the scrutineer and the supervisor; see [Warnings from the judges](/scrutineer/#warnings-from-the-judges).
 
 ## Troubleshooting
@@ -350,7 +346,6 @@ On some rounds the judge can switch between **Start number** and **Ranked** abov
 | "A user with this email already exists — pick them from the list." | You tried to create a new account with an email that already has one. | Press the name under the message, or pick them under **Possible existing accounts**. |
 | "Already a judge in this competition" | You tried to add someone who is on the judge list already. | Nothing; find them in the list. |
 | "This judge has no email address on file." | The judge's account has no email. | Invitations cannot be sent; give the judge the link yourself. |
-| "This judge has given marks, and their marks count in the results, so they stay in the competition." | You removed a judge who has given marks (the classic manager shows this message). | The judge stays on the list; see [When a judge can't be removed](#when-a-judge-cant-be-removed). To keep them out of the rounds still to come, see [Judges on the day](/manager-guide/judges-on-the-day/). |
 | "This judge sits on a panel that already has scores, so they can't be removed from the competition." | You confirmed removing a judge whose panel has scores, on a page that had not shown the scores yet. | The judge stays on the list. Reload the page, and see [When a judge can't be removed](#when-a-judge-cant-be-removed). |
 
 ## Not in this version

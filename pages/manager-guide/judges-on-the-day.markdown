@@ -14,25 +14,39 @@ help:
 
 For the organizer or scrutineer at the desk while the competition runs. This page covers a judge who is ill, delayed or has to leave, a judge who can't judge one class, replacing a judge who has already given marks, and separating competitors who share a position.
 
-Replacing a judge is done on `Manager → Competition → Judges`, or on the **Judges** tab of the Supervisor app; ties are separated on the round. A judge who has forgotten their PIN gets a new one with [Reset PIN](/manager-guide/judges/#pin).
+Replacing a judge is done on **Judges** in **Setup**, on the **Judges** page in **Live**, or on the **Judges** tab of the Supervisor app; ties are separated on the round. A judge who has forgotten their PIN gets a new one with [Reset PIN](/manager-guide/judges/#pin).
+
+The **Judges** page in **Live** is made for the day: who is signed in, each judge's next round, rest and waiting time, and **Next rounds** with who judges and who rests. Open it by typing "judges" in the search at the top and choosing **Live judges**. The **⋮** menu on a judge's row has **Judge absent**, **Replace for the rest of the day**, **Reset PIN** and **Remove from this competition**, and **Swap who rests** in **Next rounds** lets a resting judge take a seat.
 
 ## A judge who can't come
 
-When a judge is ill, delayed or has to leave:
+When a judge is ill, delayed or has to leave, click the **Judge absent** button on the judge's row on the **Judging panels** tab, or choose **Judge absent** in the judge's menu in **Live**. The dialog asks how long the judge is away:
 
-1. On the **Judging panels** tab, click the **Judge absent** button on the judge's row.
-2. Set **Absent from**. It starts at the current time, or at the first round if the event hasn't started yet.
-3. Set **Back at**, or leave it empty for the rest of the event. Add a **Reason** if you like.
-4. The dialog lists each of the judge's seats in rounds from then on and who would take it: the best free judge for the same seat. "nobody is free" means you'll have to find someone yourself.
-5. Choose **Save and preview replacements**. The time away is saved to the judge's needs, and the replacements are shown as a [preview](/manager-guide/judge-panels/#letting-vote4dance-suggest-seats) to apply or discard.
+**A time window**, for a judge who is away for a while:
+
+1. Set **Absent from**. It starts at the current time, or at the first round if the event hasn't started yet.
+2. Set **Back at**, or leave it empty for the **Rest of the event**. Add a **Reason** if you like.
+3. The dialog lists each of the judge's seats in rounds from then on and who would take it under **Goes to**: the best free judge for the same seat. "nobody is free" means you'll have to find someone yourself.
+4. Choose **Save and preview replacements**. The time away is saved to the judge's needs, and the replacements are shown as a [preview](/manager-guide/judge-panels/#letting-vote4dance-suggest-seats) to apply or discard.
 
 ![Replacing a judge who can't come](/assets/images/judges/judge-absent.png)
 
-A panel that already has scores keeps the judge; the dialog lists those panels. It also lists panels whose rounds have no time yet, since Vote4Dance can't tell whether they fall in the time away; check those yourself. To change who judges the rounds still to come, give those rounds a panel of their own on the [Classes](/manager-guide/judge-panels/#classes) tab.
+A panel that already has scores keeps the judge; the dialog lists those panels. It also lists panels whose rounds have no time yet, since Vote4Dance can't tell whether they fall in the time away; check those yourself.
+
+**This round on**, for a judge who has to stop from a certain round (the choice the dialog starts on in **Live**):
+
+1. Choose the round under **From round**.
+2. Under **Replaced by**, choose who takes over, or **Nobody**. Add a **Reason** if you like.
+3. The dialog says how many rounds get a panel without the judge, in this class and in the event's other competitions.
+4. Choose **Hand over from this round**.
+
+Rounds with scores in and rounds already closed are left as they are, and the panels you have set up are not changed: the rounds get a panel of their own, as with [a judge who can't judge one class](#a-judge-who-cant-judge-one-class).
 
 ## A judge who can't judge one class
 
-Sometimes a judge can still judge, just not one class, for example because their own student dances in it. In Scrutineer (Beta), the new version of the Manager app, you can swap the judge out of that class's rounds and leave everything else as it is:
+{% include video.html key="manager-swap-judge" %}
+
+Sometimes a judge can still judge, just not one class, for example because their own student dances in it. You can swap the judge out of that class's rounds and leave everything else as it is:
 
 1. On the **Judging panels** tab, click the **Can't judge a class…** button on the judge's row, the circle with a line through it next to **Judge absent**. If the problems list already says the judge **Must not judge** a class in a round still to come, you can also click **Swap out…** on that problem; the judge and the class are then filled in for you.
 2. Choose the **Class**. Only classes where the judge has rounds still to come are listed.
@@ -47,29 +61,24 @@ When every round of the class already has scores or is closed, nothing can be sw
 
 Your panels are not changed. Each panel the judge sits on in those rounds gets a copy named after it with **(substitute)** at the end, with the replacement in the judge's seat, and the class's rounds are given that copy as their own panel. Other classes that use the same panel, and the judge's rounds in other classes and competitions, keep the judge. On the [Classes](/manager-guide/judge-panels/#classes) tab the rounds are then tagged **Own panel**. To undo it for a round that has no scores yet, choose **Class panel** for it again.
 
-The classic Manager and the Supervisor app do not have this button. There, add the replacement to a new panel yourself and give the class's rounds that panel in the **Rounds** column of the **Classes** tab.
+The Supervisor app does not have this button. There, add the replacement to a new panel yourself and give the class's rounds that panel in the **Rounds** column of the **Classes** tab.
 
 ## Replacing a judge who has already given marks
 
-Sometimes a judge has to leave after judging has started, for example because they fall ill. Once a round of the class has started, the class's own **Judging panel** is greyed out, and a panel with scores keeps its seats. What you can still change is the panel of each round, on the **Classes** tab of the Judges page. This works the same in Manager, in Scrutineer (Beta) and in the Supervisor app.
+Once a round of the class has started, the class's own **Judging panel** is greyed out, and a panel with scores keeps its seats. What you can still change is the panel of each round, in the **Rounds** column of the **Classes** tab; see [Round override](/manager-guide/judge-panels/#round-override). When the change means that a judge who has already given marks leaves the round, Vote4Dance asks first:
 
-When the change means that a judge who has already given marks leaves the round, Vote4Dance asks first:
-
-1. On the **Classes** tab, find the class and choose the new panel for the round in the **Rounds** column. The new panel must be another panel than the one the round has now, with the replacement seated on it; add one with **New panel** on the **Judging panels** tab if you need to.
+1. On the **Classes** tab, choose the new panel for the round in the **Rounds** column. It must be another panel than the one the round has now, with the replacement seated on it; add one with **New panel** on the **Judging panels** tab if you need to.
 2. **Remove the leaving judge's marks?** opens. It names the judge and how many marks they have in the round.
 
    ![Asked whether to remove the leaving judge's marks](/assets/images/judges/remove-leaving-marks.png)
 
-3. Choose **Remove marks and change** to remove that judge's marks and change the panel. The marks can't be restored. The other judges' marks stay, and the round's result is worked out again without the removed marks.
-4. Choose **Cancel** to keep the panel and the marks as they are.
+3. Choose **Remove marks and change** to remove that judge's marks and change the panel. The marks can't be restored. The other judges' marks stay, and the round's result is worked out again without the removed marks. **Cancel** keeps the panel and the marks as they are.
 
 A judge who sits on both the old and the new panel stays in the round and keeps their marks. Rounds of the class that have not been judged yet change the same way, without the question.
 
-The round's own **Judging panel** setting, in the round's settings, is greyed out once the round has marks, so use the **Classes** tab.
-
 ## Separating tied positions
 
-When a closed round has competitors sharing a position, the round's toolbar offers ways to separate them. Each one adds a round under the main round, and the placements it decides come back to the main round with a letter showing how they were decided.
+When a closed round has competitors sharing a position, the toolbar of the round's page in **Setup** (under **Classes**, open the class and then the round) offers ways to separate them. Each one adds a round under the main round, and the placements it decides come back to the main round with a letter showing how they were decided.
 
 | Button | When it is shown | What happens | Letter |
 |---|---|---|---|
@@ -103,7 +112,7 @@ Which chief judge type to use depends on the rules:
 - **Chief judge (out)** does not count in the result; only their marks break ties. Use it when the chief judge sits outside the panel, as in WSDC Jack & Jill, where the chief judge gives every competitor a raw score in prelims. See [Jack & Jill](/jack-n-jill/#5-judges-and-run-time-execution).
 - Where the rules settle a tie by dancing again, as in Norwegian (ND) semifinals, use **Redance** instead.
 
-**To redo a chief judge decision**, open the **Chief judge** round. If it is **Closed**, use **Previous status** until it is **Not started**. Click **Remove participants**, then **Delete round**, and click **Chief judge** on the main round again. A tie separated before the fix in the [2026-10-03 release](/release-notes/2026-10/#2026-10-03) keeps the order it got then, which could rank the chief judge's lower mark first, so redo those.
+**To redo a chief judge decision**, open the **Chief judge** round. If it is **Closed**, re-open it on its round page in **Live** and set it back to **Not started**. Then, on its page in **Setup**, choose **Take all entries out…** and **Delete this round**, and click **Chief judge** on the main round again. A tie separated before the fix in the [2026-10-03 release](/release-notes/2026-10/#2026-10-03) keeps the order it got then, which could rank the chief judge's lower mark first, so redo those.
 
 ## Troubleshooting
 
