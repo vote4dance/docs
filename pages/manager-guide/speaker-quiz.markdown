@@ -106,6 +106,7 @@ If you expected the quiz to be on, ask Vote4Dance: see [Getting help](/getting-h
 - Every competition day has its own Call it, named after the day, for example **Call it · Saturday 7 Nov**. It appears once the schedule is published, from 18:00 the evening before the day.
 - It has a call on each of the day's finals with at least four couples, a few questions about the day in numbers, and a call on every other round of the day as it goes on the floor.
 - A round's calls open while the round is on the floor and lock when the judges are done. They are settled when the round's results are published, and the players get their points then.
+- A round with **Hide results from position** set in its **Results** settings gets no call, whatever **What to hide** is. These are often children's rounds, and the audience is not asked to call who goes through or wins them. If you hide a final's results after its call is made, the call is taken off within the hour; calls already made on it score nothing.
 - The day's Call it ends when that day's last final is published. If that never happens, it ends at 12:00 the next day.
 
 On the **Quiz** tab, Call it shows as an **ALL DAY** quiz. Like any all-day quiz, you can put its standings or its join QR code on a screen.
