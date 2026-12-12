@@ -2,33 +2,59 @@
 #   {% include video.html key="checkin-scan" %}
 # The files live under assets/videos/. They are recorded from the test stack
 # with made-up people and events only.
+#
+# scene:    the monorepo scene that records the clip, tests/e2e/video/<scene>.scene.ts;
+#           what it shows is in its catalogue entry, tests/e2e/video/entries/<scene>.ts.
+# recorded: the date and monorepo commit of the take this file is, as in the scene's
+#           receipt (tests/e2e/video/entries/<scene>.receipt.json). `video:check` in the
+#           monorepo says when a clip needs recording again; see "Videos" in the README.
 
 checkin-scan:
   title: "One arrival, from scan to green"
-  length: "14 seconds"
+  length: "13 seconds"
   file: /assets/videos/checkin/scan.mp4
   poster: /assets/videos/checkin/scan.jpg
+  scene: checkin-scan
+  recorded:
+    date: 2026-12-12
+    commit: f9a3287e3
 
 checkin-find-by-name:
   title: "Somebody without their code: find them by name"
-  length: "15 seconds"
+  length: "14 seconds"
   file: /assets/videos/checkin/find-by-name.mp4
   poster: /assets/videos/checkin/find-by-name.jpg
+  scene: checkin-find-by-name
+  recorded:
+    date: 2026-12-12
+    commit: f9a3287e3
 
 checkin-already-arrived:
   title: "Somebody who is already marked as arrived"
   length: "17 seconds"
   file: /assets/videos/checkin/already-arrived.mp4
   poster: /assets/videos/checkin/already-arrived.jpg
+  scene: checkin-already-arrived
+  recorded:
+    date: 2026-12-12
+    commit: f9a3287e3
 
 checkin-rush:
   title: "The network drops in the middle of a rush"
-  length: "25 seconds"
+  length: "24 seconds"
   file: /assets/videos/checkin/rush.mp4
   poster: /assets/videos/checkin/rush.jpg
+  scene: checkin-rush
+  recorded:
+    date: 2026-12-12
+    commit: f9a3287e3
 
 checkin-tickets:
   title: "Somebody without a ticket: sell one at the desk"
   length: "40 seconds"
   file: /assets/videos/checkin/tickets.mp4
   poster: /assets/videos/checkin/tickets.jpg
+  scene: checkin-tickets
+  recorded:
+    date: 2026-12-12
+    commit: f9a3287e3
