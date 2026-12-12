@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Emails and the check-in QR code
-description: The emails Vote4Dance sends around registration, how to email participants, and the check-in QR code.
+description: "The emails Vote4Dance sends around registration, choosing whether a status change emails the dancers, emailing them yourself, and the check-in QR code."
 permalink: /manager-guide/emails/
 parent: Registration and sales
 nav_order: 8
@@ -19,9 +19,9 @@ A dancer gets **one registration email per event**, not one per class. Every ema
 |---|---|---|
 | A registration is created and lands on **Preliminary** or **Approved** | Every dancer on the registered team | The registration summary, sent at once. |
 | An online payment is completed | Every dancer on the team | The summary, now as Approved. The person who paid also gets the card **receipt** link, and when a club paid, a link to the **invoice** made out to the club. |
-| A manager changes the status to Approved, Rejected or Cancelled | Every dancer on the team | The summary with the change highlighted. Sent only if **Send email on status change** is ticked. Changes are gathered for about a minute, so approving several classes for the same dancer sends one email. |
+| A manager changes the status to Approved, Rejected or Cancelled | Every dancer on the team | The summary with the change highlighted. Sent only when the manager chooses **Change and email** (see [Email dancers when you change a status](#email-dancers-when-you-change-a-status)). Changes are gathered for about a minute, so approving several classes for the same dancer sends one email. |
 | A dancer or club coach cancels a class from their registrations | Every dancer on the team | The summary with the class crossed out. If the class was paid, an **About your payment** note says that cancelling does not refund the payment and how to reach the organizer. |
-| A manager sends payment invitations | The club, or the dancers, that pay later | Link to pay the outstanding registrations. |
+| A manager sends a reminder from the **Organizations** tab | The club, the dancers or both, as the manager chooses | What is still owed, with a link to pay. When the club signs its dancers' entries, also what is left to sign. |
 
 Every registration email also contains:
 
@@ -31,19 +31,26 @@ Every registration email also contains:
 - a button that opens the dancer's registrations for this event on their account page;
 - a **Questions?** box: replies go to the competition's **contact email** when one is set, a link to the event info when the event has a description, and a link to the [registration guide](/dancer/registration-for-event/). Use the event description for an FAQ; it is what the email links to.
 
-Not sent: nothing goes out for **Signed**, nothing is sent when you run **Update/import participants**, and there is no reminder before the event. A team with no linked user accounts (a name-only entry) gets no email at all. The registration code is not shown in the emails.
+Not sent: nothing goes out for **Signed**, nothing is sent when you bring sign-ups into Participants, and there is no reminder before the event. A team with no linked user accounts (a name-only entry) gets no email at all. The registration code is not shown in the emails.
 
 Stripe no longer sends its own receipt for a registration paid by card, since the receipt link is in the registration email. Your connected Stripe account's own setting for emailing customers about successful payments can still send one.
 
-## Send email on status change
+## Email dancers when you change a status
 
-The checkbox at the bottom of `Registration → Registrations`. It is ticked by default every time you open the page and it is not saved per competition. Untick it while you tidy up statuses in bulk and do not want dancers notified about every step; tick it again before the final approval so the QR codes go out.
+Below the list on the **Sign-ups** tab of the **Registration** page is the box **Email dancers when I change a status**. It is unticked every time you open the page, and it is not saved per competition.
+
+- **Unticked:** a status change sends no email.
+- **Ticked:** each status change asks, for example, "Email Mia Lund that the sign-up is approved?". Press **Change and email** to send the email, or **Change only** to change the status without one. **Cancel** changes nothing.
+
+Leave it unticked while you tidy up statuses and do not want dancers told about every step. Tick it for the final approval, so the dancers get their QR code.
+
+When you approve the queue of a class with places on the **Sign-ups by entry** tab, the dialog has its own box: **Email the dancers that their sign-up is approved**.
 
 ## Email participants
 
-The **Email participants** button on the same tab sends a free-text message to the dancers of the **ticked rows**. It is greyed out until at least one row is ticked. Tick the header checkbox to select every row in the current filter.
+The **Email participants** button below the list on the **Sign-ups** tab sends a free-text message to the dancers of the **ticked rows**. It is greyed out until at least one row is ticked. Tick the header checkbox to select every row in the current filter.
 
-- You write a subject and a message. The email uses the standard Vote4Dance layout with the competition name as heading.
+- You write a **Subject** and a **Message**. The email uses the standard Vote4Dance layout with the competition name as heading.
 - Recipients are hidden from each other (BCC). Replies are not delivered anywhere, so put a contact address in the message if you want answers.
 - The QR code is **not** attached to this email. Use it for practical information; use the status email for the QR code.
 - Each send is logged on the registration.
@@ -59,19 +66,19 @@ How it reaches the dancer:
 
 What happens when it is scanned:
 
-- The code is meant to be scanned by **check-in desk staff**, using the phone camera on a device that is signed in to the Check-in app (as a user with the Check-in app, or as a connected check-in desk, see [Users, apps and devices](/manager-guide/users-and-stations/)).
-- The desk sees the dancer's photo and name, whether their registration admits them today, their organization check-in, any tickets on their account, and their registrations for the event with status and payment; start numbers are assigned and printed from there, and the person is marked **Arrived**. See [At the door](/manager-guide/the-door/).
+- The code is meant to be scanned by **door staff**, using the camera of a device that is signed in to the Check-in app (as a person with check-in access, or as a connected check-in desk, see [Users, apps and devices](/manager-guide/users-and-stations/)).
+- The desk sees the dancer's photo and name, whether their registration admits them today, their club's check-in, any tickets on their account, and their registrations for the event with status and payment; start numbers are assigned and printed from there, and the person is marked **Arrived**. See [At the door](/manager-guide/the-door/).
 - A dancer scanning their own code lands on a login page. The code identifies the dancer to the desk; it is not a ticket.
 
-The QR code does not replace [organization check-in](/manager-guide/organization-check-in/). The club still confirms its roster; the QR code speeds up the desk.
+Scanning the QR code is arrival at the door. It does not replace [club check-in](/manager-guide/organization-check-in/), where the club confirms which of its entries dance: the QR code only speeds up the desk.
 
-Do not confuse it with the two other QR codes in the product: the **registration poster** QR on the Registration page ("Scan to register", it opens the public registration form), and the **setup** code on **vote4dance.com/setup** that connects a shared device.
+Do not confuse it with the two other QR codes in the product: the **registration poster** QR under the periods on the **Registration periods** tab ("Scan to register", it opens the public registration form), and the **setup** code on **vote4dance.com/setup** that connects a shared device.
 
 ## If an email does not arrive
 
 - Check that the dancer's account has an email address. A team with no linked user accounts gets no email.
 - Ask the dancer to look in their spam folder. Emails come from `noreply@vote4dance.com`.
 - Wait a minute or two. A status change is sent about a minute after the last change to that dancer.
-- Check that **Send email on status change** was ticked when you changed the status. If it was not, no email was sent.
+- Check that you pressed **Change and email** when you changed the status. With **Change only**, or with **Email dancers when I change a status** unticked, no email was sent.
 
 The dancer does not need the email to check in: their QR code is also in the app under **Profile → Vote4Dance ID**, and on their account page on the website.

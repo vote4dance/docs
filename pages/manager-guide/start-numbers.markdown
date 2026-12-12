@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Start numbers
-description: "Give participants their start numbers: number one class or the whole competition, choose how the series runs, and print the numbers."
+description: "Give the entries their start numbers: number one class or the whole competition, choose how the series runs, skip numbers, and print them."
 permalink: /manager-guide/start-numbers/
 parent: Registration and sales
 nav_order: 5
@@ -9,57 +9,60 @@ nav_order: 5
 
 # Start numbers
 
-For organizers and their helpers who give the participants their start numbers. Here you number one class or the whole competition, choose how the series runs, and print the numbers.
+For organizers and their helpers who give the entries their start numbers. Here you number one class or the whole competition, choose how the series runs, and print the numbers.
 
-Assign start numbers after [the import](/manager-guide/entries-and-participants/#updateimport-participants) and **before** you add participants to rounds. Once a participant of the class is in a round (for the whole competition: any participant), numbering is refused with the message "Cannot delete participant - it has already been added to the competition. Please delete participants from the rounds in question first."
+Assign start numbers after you have [brought the sign-ups into Participants](/manager-guide/entries-and-participants/#updateimport-participants) and **before** you put the entries in rounds. Once an entry of the class is in a round (for the whole competition: any entry), numbering is refused with "This can't be done while competitors are in rounds. Take them out of the rounds first."
 
-1. Open `Manager → Competition → Participants`.
-2. Press **Assign start numbers** at the top of the page to number the whole competition, or **Assign start numbers** in the footer of a class to number that class only. The button in a class is greyed out while participants are ticked.
-3. Set the options.
-4. Press **Apply**.
-5. Press **Print start number** at the top of the page. The print page opens in a new tab.
+1. Open **Participants** (from the **Menu**, under **Competition**). The **Assign start numbers** step of the overview checklist opens the same dialog.
+2. Press **Assign start numbers** at the top of the page to number the whole competition, or **Number this class** under a class's list to number that class only. **Number this class** is greyed out while entries in the class are ticked.
+3. Under **Who gets a new number**, choose **Only entries without a number** or **Everyone, from scratch** (see [Numbering one class at a time](#numbering-one-class-at-a-time)).
+4. Set the options. The **Numbers:** line at the bottom of the dialog shows the numbers each class will get, before you confirm.
+5. Press the button at the bottom, for example **Number 24 entries**. With **Everyone, from scratch** it is **Renumber all 24 entries…**, and you confirm once more.
+6. Press **Print start numbers** at the top of the page. The print page opens in a new tab.
 
 | Option | What it does |
 |---|---|
-| **Start with number** | The first number given out. 10 by default. It can be as low as 1; below 10 the dialog warns that single-digit numbers can be mistaken for placements at the prize ceremony. |
-| **Start each class on an even ten** | **Enable** by default: every class after the first jumps up to the next ten. |
+| **Start with number** | The first number given out. It is filled in with the number after the highest one already in use (1 when no entry has a number yet); with **Everyone, from scratch**, 101. Below 10 the dialog warns that single-digit numbers can be mistaken for placements at the prize ceremony. |
+| **Numbers to skip** | Numbers that are never given out, for example numbers a club keeps for its own dancers. See below. |
+| **Start each class on a round ten** | On by default: every class after the first jumps up to the next ten. |
 | **Free numbers between classes** | Numbers left unused before the next class starts. 3 by default; 0 to 100. |
-| **Reuse numbers** | **Enable** by default: a dancer keeps the same number across classes, also when you number one class at a time. |
-| **Randomize order** | **Enable** by default: the participants of a class get their numbers in a random order. |
+| **Keep a dancer's number across classes** | On by default: a dancer keeps the same number in every class, also when you number one class at a time. |
+| **Shuffle the order within each class** | On by default: the entries of a class get their numbers in a random order. |
 
-To number the whole competition in one unbroken series, set **Start each class on an even ten** to **Disabled** and **Free numbers between classes** to 0. With **Reuse numbers** still on **Enable**, participants who already have a number keep it, so the series will not be continuous; the dialog warns about this. Delete the start numbers first, or set **Reuse numbers** to **Disabled**. The red **Delete** button in the dialog deletes the start numbers of the class, or of the whole competition.
+![Assign start numbers with numbers to skip](/assets/images/start-numbers/numbers-to-skip.png)
 
-A cancelled participant gets no start number. If it had one, numbering takes it away.
+**One unbroken series.** Press **Continuous numbering (1, 2, 3 …)**: it turns **Start each class on a round ten** off and sets **Free numbers between classes** to 0. Entries that already have a number keep it, so the series will not be continuous; the dialog warns about this. Choose **Everyone, from scratch** to number every entry in one series.
+
+**Numbers to skip.** Separate them with commas; a range such as `100-104` skips every number in it, so `13, 66, 100-104` leaves out 13, 66 and 100 to 104. An entry that already has one of these numbers keeps it. If the round ten a class would start on is in the list, the class starts on the next round ten that isn't. The field is empty each time you open the dialog, so type the list again for every competition in the event.
+
+**Remove all numbers…** at the bottom of the dialog clears the start numbers of the class, or of the whole competition. A withdrawn entry gets no start number; if it had one, numbering takes it away.
 
 ## Printing one number again
 
-When a participant has lost a number or it is damaged, print that one number again:
+When a dancer has lost a number or it is damaged, print that one number again:
 
-- **In Manager:** open the participant on `Manager → Competition → Participants` and press the printer button at the top of the panel.
-- **In Scrutineer (Beta), during the event:** open **Participants** under **Live** and search for the participant by name or start number. In the **⋮** menu of the entry, choose **Print start number**. The print page opens in a new tab with that number, and **Live** stays open where you were. A withdrawn entry, or one without a number, has no **Print start number**.
+- **Before the event:** open the entry on the **Participants** page and press the printer button at the top of the panel (**Print start number**).
+- **During the event:** open **Participants** under **Live** and search for the entry by name or start number. In the **⋮** menu of the entry, choose **Print start number**. The print page opens in a new tab with that number, and **Live** stays open where you were. A withdrawn entry, or one without a number, has no **Print start number**.
 
 ## Numbering one class at a time
 
 When you number one class, the numbers in the other classes stay as they are, and the class is numbered around them:
 
-- With **Reuse numbers** on **Enable**, a couple that already has a number in another class gets the same number in this class. A couple with 16 in Juniors gets 16 in Juniors Slow too.
+- With **Keep a dancer's number across classes** on, a couple that already has a number in another class gets the same number in this class. A couple with 16 in Juniors gets 16 in Juniors Slow too.
 - A number another couple holds in another class is never given out as a new number.
-- With **Reuse numbers** on **Enable**, a participant who holds a number that belongs to another couple gets a new number, so two couples don't share one.
+- With **Keep a dancer's number across classes** on, an entry that holds a number belonging to another couple gets a new number, so two couples don't share one.
 
 A couple is recognised as the same in two classes by the leader of its dance team, or by the person ID of its first dancer.
 
-In Scrutineer (Beta), the options have other names: **Start each class on a round ten** and **Keep a dancer's number across classes**. The dialog also asks **Who gets a new number**:
+**Who gets a new number:**
 
-- **Only entries without a number** gives numbers only to the participants who have none. Everyone else keeps their number, whatever **Keep a dancer's number across classes** is set to.
-- **Everyone, from scratch** gives every participant in the class, or in the competition, a number again in one step. With **Keep a dancer's number across classes** on, a couple still gets the number it has in another class. Use it to correct a class that was numbered before its couples had numbers in their other classes.
-
-In Scrutineer (Beta), **Assign start numbers** also has **Numbers to skip**: numbers that are never given out, for example numbers a club keeps for its own dancers. Separate them with commas; a range such as `100-104` skips every number in it, so `13, 66, 100-104` leaves out 13, 66 and 100 to 104. The numbers line at the bottom of the dialog shows the result before you confirm. A participant who already has one of these numbers keeps it. If the round ten a class would start on is in the list, the class starts on the next round ten that isn't. The field is empty each time you open the dialog, so type the list again for every competition in the event. The classic Manager has no such field.
-
-![Assign start numbers with numbers to skip](/assets/images/start-numbers/numbers-to-skip.png)
+- **Only entries without a number** gives numbers only to the entries that have none. Everyone else keeps their number, whatever **Keep a dancer's number across classes** is set to.
+- **Everyone, from scratch** gives every entry in the class, or in the competition, a number again in one step. With **Keep a dancer's number across classes** on, a couple still gets the number it has in another class. Use it to correct a class that was numbered before its couples had numbers in their other classes. The dialog warns that printed start numbers and heat lists will then be wrong.
 
 ## Troubleshooting
 
 | What you see | What it means | What to do |
 |---|---|---|
-| "Cannot delete participant - it has already been added to the competition. Please delete participants from the rounds in question first." when you assign start numbers | Participants are already in a round. | Assign start numbers before you add participants to rounds. For a late participant, type the **Start number** on the participant itself. |
-| A couple has one number in one class and another number in the next class | The class was numbered with **Reuse numbers** on **Disabled**, or before November 2026, when numbering one class did not look at the other classes. | Before anyone is in a round: open **Assign start numbers** in the class, press the red **Delete** button, and assign the class again with **Reuse numbers** on **Enable**. In Scrutineer (Beta), choose **Everyone, from scratch** with **Keep a dancer's number across classes** on. |
+| "This can't be done while competitors are in rounds. Take them out of the rounds first." when you assign start numbers | Entries are already in a round. | Assign start numbers before you put entries in rounds. For a late entry, type the **Start number** on the entry itself. |
+| "Every entry already has a number." and the button is greyed out | **Only entries without a number** is chosen, and nobody is missing one. | Choose **Everyone, from scratch** to renumber. |
+| A couple has one number in one class and another number in the next class | The class was numbered with **Keep a dancer's number across classes** off, or before November 2026, when numbering one class did not look at the other classes. | Before anyone is in a round: open **Number this class**, choose **Everyone, from scratch** with **Keep a dancer's number across classes** on. |
