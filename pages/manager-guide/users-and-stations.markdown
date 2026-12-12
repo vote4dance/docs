@@ -8,6 +8,7 @@ nav_order: 3
 help:
   manager.event.users: the-apps
   manager.event.users.registration-email: the-registration-email
+  manager.event.users.invitation: sending-a-helper-their-invitation
   manager.comp.judges.tablets: judge-tablets
   supervisor.judges.tablets: judge-tablets
 ---
@@ -82,6 +83,43 @@ A helper at the check-in desk or the cafe counter does not need the Manager app,
 ![The helper's event page, with the Registration and Café & sales tiles](/assets/images/helpers/event-page-helper-tiles.jpg)
 
 The helper can open the app and look around before the day. Marking people as arrived, and the other desk actions, start working once the event is open.
+
+In Scrutineer (Beta) you do not have to write to the helper yourself: see [Sending a helper their invitation](#sending-a-helper-their-invitation).
+
+## Sending a helper their invitation
+
+In Scrutineer (Beta), **Send invitation** e-mails a helper what they need before the day: which event it is, which function they have, and a link that opens their app. The classic Manager does not have the button.
+
+The helper needs a Vote4Dance account and at least one app ticked. Until they have an app, the button is greyed out and says **Give them an app first**.
+
+1. Open **People & access** and press **Send invitation** on the person's row.
+
+   ![Two people under People & access: one with Check-in and the Send invitation button, one with no app and the button greyed out](/assets/images/helpers/send-invitation-rows.png)
+
+2. The e-mail starts in the helper's own language. Choose another under **Language** if you need to.
+3. To add something of your own, such as when and where to meet, write it under **Add a note (optional)**. It is shown in the e-mail as a note from the organizer.
+4. Read the e-mail under **Preview** and press **Send**.
+
+   ![The Invite dialog with the language, a note and the preview of the e-mail](/assets/images/helpers/send-invitation-dialog.png)
+
+The helper gets an e-mail from your event with:
+
+- the event's name, dates and place, and your note
+- each function they have, with one sentence about the job and a link that opens the app, such as **Open Check-in**
+- for the check-in desk, a short video and the [check-in desk staff card](/staff/check-in/), ahead of the link
+- the address they sign in with
+
+A reply to the e-mail goes to the event's contact address, when the event has one.
+
+![The invitation e-mail for a check-in helper, with the video picture, the staff card link and the Open Check-in button](/assets/images/helpers/send-invitation-email.png)
+
+A helper who is not signed in is asked to sign in first, and the sign-in page says where they are going, for example "Sign in to open Check-in at" and the event's name. After signing in they are in their app.
+
+Good to know:
+
+- You can send the invitation again, for example after ticking another app. One person can be sent three invitations for an event in a day, and an event can send 200 in a day.
+- A shared device, such as a desk tablet or a TV connected under **Screens & devices**, has no person behind it and gets no invitation.
+- Judges have an invitation of their own: see [Judges](/manager-guide/judges/).
 
 ## The registration email
 

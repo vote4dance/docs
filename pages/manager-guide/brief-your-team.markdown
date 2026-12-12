@@ -26,14 +26,14 @@ Give each helper access first, so the app opens when they try it: see [Getting a
 
 ## The staff card
 
-A staff card is one page written for the helper, not for you. Send the helper the link two or three days before, and print a copy for the station: it fits one sheet of A4.
+A staff card is one page written for the helper, not for you. In Scrutineer (Beta), **Send invitation** e-mails the helper the link to their app together with the card and its video: see [Sending a helper their invitation](/manager-guide/users-and-stations/#sending-a-helper-their-invitation). In the classic Manager, send the helper the link to the card yourself. Print a copy for the station: it fits one sheet of A4.
 
-On the web the card starts with a short video of the job. On paper the videos are left off, and the last table, **At this event**, has room to write who to call and what you have decided, such as whether the desk takes payment or sells tickets.
+On the web the card starts with a short video of the job. On paper the videos are left off.
 
 ## When to brief
 
 1. **At the venue rehearsal:** the person in charge of each station tries their app on the real device.
-2. **Two or three days before:** every helper gets the link to their card.
+2. **Two or three days before:** every helper gets their invitation, or the link to their card.
 3. **On the morning:** fifteen minutes together before the doors open.
 
 ## Fifteen minutes before the doors open
