@@ -9,6 +9,16 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-12
+ ⭐ **New**
+* Scrutineer (Beta): A Jack & Jill round page has a **pair header** with the leaders' and the followers' round together: both states, which judge still has to hand in which role, a warning when the heats do not match with **Match the followers to the leaders**, how the heats pair up, and the couples the cuts will make before you confirm. **Start both**, **Close both…**, **Confirm both**, **Publish both…** and **Draw partners →** act on both rounds (see [The prelims](/jack-n-jill/#the-prelims))
+
+ 🛠️ **Improvements**
+* Scrutineer (Beta): The run sheet in **Live** has a **Needs you** card with the rounds to confirm, ties to settle and results to publish, each with a button, and a **Later** card with what is coming, including prize-givings. The delay is a small **N min behind** pill next to the title with **Move start times…**, instead of a banner (see [The run sheet](/manager-guide/live-operations/#the-run-sheet) and [Schedule drift](/manager-guide/live-operations/#schedule-drift))
+* Scrutineer (Beta): A round page has one status card that changes with the round: before the start it lists the settings with **Change** on each row, then it shows the judging, the close and the result. From the start on, the settings are in a **Round settings** card, folded to one line, and each row says why it cannot change, such as **judges have marked** or **confirmed** (see [The round page](/manager-guide/live-operations/#the-round-page))
+* Scrutineer (Beta): The marks table of a final judged by placing starts with **Place**, also on the **Result** tab of a final danced as several dances (see [The round page](/manager-guide/live-operations/#the-round-page))
+* All apps: Warnings are amber instead of orange
+
 ## 2026-12-11
  🛠️ **Improvements**
 * Check-in: Going back from a dancer's screen, or scanning the next dancer, no longer shows a warning that the dancer was not marked arrived (see [Working through a queue](/manager-guide/the-door/#working-through-a-queue))
