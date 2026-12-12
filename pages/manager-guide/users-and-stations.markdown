@@ -156,6 +156,8 @@ Rule of thumb: people go on **People & access**, devices on **Screens & devices*
 
 ## Judge tablets
 
+{% include video.html key="manager-judge-tablet" %}
+
 A judge tablet is a tablet you hand to a judge, for a judge who does not mark on a device of their own. Nobody is signed in on it: the judge picks their name on the tablet and proves it with their PIN.
 
 Every tablet gets a name of its own, "Judge tablet 1", "Judge tablet 2" and so on. You don't need to know beforehand how many tablets you will use.

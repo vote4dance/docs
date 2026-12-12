@@ -32,3 +32,43 @@ checkin-tickets:
   length: "40 seconds"
   file: /assets/videos/checkin/tickets.mp4
   poster: /assets/videos/checkin/tickets.jpg
+
+checkin-morning:
+  title: "A morning at the door: scan, find by name, already arrived"
+  length: "31 seconds"
+  file: /assets/videos/checkin/morning.mp4
+  poster: /assets/videos/checkin/morning.jpg
+  scene: checkin-morning
+  recorded:
+    date: "2026-12-12"
+    commit: "f9a3287e3"
+
+checkin-walkup:
+  title: "A walk-up dancer: pay at the door, add a class, get a start number"
+  length: "33 seconds"
+  file: /assets/videos/checkin/walkup.mp4
+  poster: /assets/videos/checkin/walkup.jpg
+  scene: checkin-walkup
+  recorded:
+    date: "2026-12-12"
+    commit: "f9a3287e3"
+
+checkin-mixups:
+  title: "Mix-ups at the desk: not on this event, change class"
+  length: "33 seconds"
+  file: /assets/videos/checkin/mixups.mp4
+  poster: /assets/videos/checkin/mixups.jpg
+  scene: checkin-mixups
+  recorded:
+    date: "2026-12-12"
+    commit: "f9a3287e3"
+
+checkin-places:
+  title: "A full class: move a dancer to a class with room"
+  length: "48 seconds"
+  file: /assets/videos/checkin/places.mp4
+  poster: /assets/videos/checkin/places.jpg
+  scene: checkin-places
+  recorded:
+    date: "2026-12-12"
+    commit: "f9a3287e3"
