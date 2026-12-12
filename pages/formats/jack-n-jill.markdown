@@ -5,6 +5,8 @@ description: "Set up and run a Jack'n'Jill competition: dancers enter alone as l
 permalink: /jack-n-jill/
 parent: Classes, rounds and judges
 nav_order: 10
+help:
+  manager.comp.classes.jnj: in-scrutineer-beta-add-a-jack--jill
 ---
 
 # Jack'n'Jill
@@ -47,8 +49,40 @@ If the classes already exist, open each leader and follower class with **Edit**,
 choose the final class under **Group under** and set its **Class role**. See
 [Step 1: Create classes](/manager-guide/competition-setup/#step-1-create-classes).
 
-In Scrutineer (Beta), the new version of the Manager app, the three classes are made with
-**Add a Jack & Jill**.
+### In Scrutineer (Beta): Add a Jack & Jill
+
+In Scrutineer (Beta), the new version of the Manager app, you don't pick the three classes
+yourself. **Add a Jack & Jill** makes them and links them for you, based on your federation's
+ready-made Jack & Jill when it has one.
+
+1. On a new event's overview, the **Classes** step asks **What will dancers compete in?**
+   Click **Jack & Jill**. You can also click **Add a Jack & Jill** on `Classes` at any time.
+
+   ![The Classes step of the overview, with Federation classes, Jack & Jill and My own classes, or a file](/assets/images/jack-n-jill/scrutineer-checklist-choice.png)
+
+2. Tick the Jack & Jills you want, for example **Jack & Jill** and **Jack & Jill Senior**.
+   **What gets made** lists the classes, who signs up to each, and the federation's class it
+   is linked to.
+
+   ![Add a Jack & Jill with one ticked, and the three classes it makes](/assets/images/jack-n-jill/scrutineer-add-dialog.png)
+
+3. Click **Add the Jack & Jill**. Then plan the rounds with **Plan rounds…** on `Classes`.
+
+You can mix: a Jack & Jill can sit next to the federation's couple classes in the same event.
+
+Don't use a couple class, such as a federation's adult couple class, for a Jack & Jill: its
+rounds and rules are made for fixed couples. Scrutineer helps you here:
+
+- If you search the federation's list for "jack", "jnj" or "mix & match" and nothing matches,
+  the list explains this and offers **Add a Jack & Jill instead**.
+
+  ![The federation's class list after a search for mix & match, offering Add a Jack & Jill instead](/assets/images/jack-n-jill/scrutineer-picker-search.png)
+
+- If you name a class like a Jack & Jill, for example "Jack N Jill", the class dialog and the
+  class list show **Looks like a Jack & Jill. Make it one?** Click the button next to it to add
+  a Jack & Jill instead, or to make the class you have into one.
+
+  ![The Add class dialog with Jack N Jill typed as the name, and the suggestion to add a Jack & Jill instead](/assets/images/jack-n-jill/scrutineer-name-nudge.png)
 
 ## 2. Run Round guide
 

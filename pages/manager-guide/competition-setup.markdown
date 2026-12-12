@@ -58,6 +58,12 @@ A class is what participants enter. Create every class of the competition before
 
 To change a class, click the pencil next to its name.
 
+In Scrutineer (Beta), the new version of the Manager app, a new event's overview asks
+**What will dancers compete in?** in its **Classes** step: **Federation classes** opens the same
+list of your federation's classes, **Jack & Jill** adds a Jack & Jill (see
+[Jack'n'Jill](/jack-n-jill/#in-scrutineer-beta-add-a-jack--jill)), and **My own classes, or a
+file** lets you add a class by hand or import a file. You can mix them.
+
 A class has these fields:
 
 | Field | What it means |
