@@ -44,7 +44,7 @@ That writes `.bundle/config`, which is local to your checkout and not committed.
 - Videos live in `assets/videos/<area>/` as MP4, each with a poster image, and are listed in
   `_data/videos.yml`. A page embeds one by its key: `{% include video.html key="checkin-scan" %}`.
   They are recorded from the test stack with made-up people and events only. Keep a clip short
-  and small (the first five are 100 to 570 KB each).
+  and small (the first five are 100 to 590 KB each). How they are kept current: [Videos](#videos).
 - A **staff card** (`pages/staff/`) is one page for a helper at a station. Its body sits in
   `<div class="staff-card" markdown="1">` and prints on one sheet of A4; a part wrapped in
   `<div class="staff-card-web" markdown="1">` (videos, what to do before the day) is left off
@@ -60,6 +60,28 @@ That writes `.bundle/config`, which is local to your checkout and not committed.
   say so in a sentence that names it, so it can be found and removed later.
 - No "Next step: continue to…" at the end of a page. Link to a related page where the reader
   needs it.
+
+## Videos
+
+Every clip is recorded by a scene in the monorepo, `tests/e2e/video/<scene>.scene.ts`, never filmed
+by hand. The scene's catalogue entry (`tests/e2e/video/entries/<scene>.ts`) says what the clip shows,
+step by step, and which labels are on screen; each recording leaves a receipt next to it with the
+commit, the date, the label texts and a still of every step. In `_data/videos.yml` each clip names
+its `scene` and the take it is (`recorded`: date and monorepo commit, from the receipt).
+
+After a visible change to a screen a clip shows, and before a production release:
+
+1. In the monorepo, run the check. `pnpm --filter @vote4dance/e2e video:check` compares today's label
+   texts with each receipt; add `--full` to replay every scene and compare its stills (run it through
+   `v4d-heavy.sh`, about 15 minutes). It prints one line per video, current or "RECORD AGAIN" with
+   the reason, and lists the pages here that embed a clip to record again (it reads this checkout
+   when it sits next to the monorepo, or `V4D_DOCS_DIR`). It is a report: it blocks nothing.
+2. Record again what it names: `pnpm --filter @vote4dance/e2e video:record <scene>` (details in the
+   monorepo's `tests/e2e/video/README.md`).
+3. Look at the new clip.
+4. Publish it: copy the MP4 from the monorepo's `tests/e2e/video-output/<project>/` over the file
+   here (a new poster too when the frame it shows changed), update `length` and `recorded` from the
+   receipt, and merge it together with the monorepo change that holds the new receipt.
 
 ## Where a page goes
 
