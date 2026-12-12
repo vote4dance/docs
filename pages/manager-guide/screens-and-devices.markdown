@@ -19,7 +19,7 @@ help:
 
 Some devices stay in the hall all weekend and belong to nobody: the TV by the entrance, the tablet each judge marks on, the line-up tablet at the floor entrance, the café till, the check-in desk. This page shows how to set them up, all in the same way, and how to change or disconnect them afterwards.
 
-**Screens & devices** is in Scrutineer (Beta), the new Manager. Open the event and choose **Screens & devices**, or search for "screens", "tablets" or "stations". In the classic Manager, press **Try new version** at the top first.
+**Screens & devices** is in the **Menu**, and under **Everything else** on the overview. You can also press ⌘K / Ctrl+K and search for "screens", "tablets" or "stations".
 
 ## What a device is for
 
@@ -40,6 +40,8 @@ A device works until the night after the event ends, then stops by itself. You c
 
 ## Set up a device
 
+{% include video.html key="manager-connect-device" %}
+
 Setup always starts on the device, and you approve it from the organizer's side. There are two ways to approve it, and both end the same way.
 
 1. On the device, open **vote4dance.com/setup** in the browser. It shows **Set up this device** with a QR code and a short code of six characters.
@@ -48,7 +50,7 @@ Setup always starts on the device, and you approve it from the organizer's side.
 
 2. Approve it, in one of two ways:
    - **Scan it with your phone.** Point your phone's own camera at the QR code and open the link. Sign in to Vote4Dance on the phone if it asks.
-   - **Type the code in Manager.** On any computer, open Manager and go to **Screens & devices**, press **Connect a device**, choose **Another device** and type the code the device shows.
+   - **Type the code in Scrutineer.** On any computer, open Scrutineer and go to **Screens & devices**, press **Connect a device**, choose **Another device** and type the code the device shows under **Code shown on the device**.
 
 3. Choose the event and **What should this device be?** The sheet tells you what the device is, such as "iPad", so you can check it is the one in front of you. Under the choices it says what the device will be called, for example "It will be called Judge tablet 1 · iPad".
 
@@ -60,9 +62,9 @@ The device changes by itself. It shows **Connected as** its name, who connected 
 
 ![The device after it is connected, with its name and the day it works until](/assets/images/screens-and-devices/device-connected.png)
 
-If you type the code in Manager, the window shows what is waiting, for example "Samsung TV is waiting. Check that it is the one in front of you." Check it before you press **Connect**.
+If you type the code in Scrutineer, the window shows what is waiting, for example "Samsung TV is waiting. Check that it is the one in front of you." Check it before you press **Connect**.
 
-![Connect a device in Manager, with the code typed in](/assets/images/screens-and-devices/manager-type-code.png)
+![Connect a device in Scrutineer, with the code typed in](/assets/images/screens-and-devices/manager-type-code.png)
 
 The code works once and for a few minutes. The device renews it by itself while it waits, so a code you are typing stays good until you press **Connect**. If the sheet says "This code does not work", look at the device for its new code.
 
@@ -102,7 +104,7 @@ The TV opens straight on that screen, full screen, and the venue's picture is on
 
 **After that, the speaker still decides.** The speaker can send a result to the screen with **Show on screen**, and you can change what it shows at any time with **Change what it shows** on the screen's card. What each view shows, and the screen's background, floor and settings, are on [Screens, projectors and venue technology](/manager-guide/screens/).
 
-**Only managers connect TVs.** Staff who are not managers cannot give a device the role of a screen, and **Screens** is no longer something you tick for a person under **Users**. Speakers still choose what a screen shows with **Show on screen**.
+**Only managers connect TVs.** Staff who are not managers cannot give a device the role of a screen, and **Screens** is not something you tick for a person under **People & access**. Speakers still choose what a screen shows with **Show on screen**.
 
 **Preview a screen on your computer.** **Open in a window** shows a screen in a browser window while you stay signed in, so you can check it. A signed-in computer no longer runs a screen full screen on a projector: for that, hand the computer over (see [Hand over this computer](#hand-over-this-computer)) or set up another device.
 
@@ -129,7 +131,7 @@ Each device gets the next number: Line-up 1, Line-up 2.
 
 A computer you are signed in on, such as the laptop you set the event up on, can become a device itself.
 
-1. In Manager, go to **Screens & devices** and press **Connect a device**.
+1. In Scrutineer, go to **Screens & devices** and press **Connect a device**.
 2. Under **Which device?**, choose **This computer**. It says "You will be signed out here."
 3. Choose what it should be and its details, and press **Continue**.
 4. Read the question "Hand this computer over to …?" It tells you what the computer will show and until when. Press **Sign out and connect**.
@@ -142,8 +144,8 @@ Any staff app also has **Set up this device as a shared device** in its menu, fo
 
 Open **Screens & devices** and press a device's row. Its own page shows what it is, who connected it, and "works until" the night it expires.
 
-- **Rename** it. This is the only place to rename a device.
-- **Change** what it is: a TV can show another screen, a till can show other sections. A change reaches the device at once.
+- **Rename** it: type the new name under **Name** and press Enter or click outside the field. This is the only place to rename a device.
+- **Change** what it is under **What it is**, **Which screen** or **What does it sell?**: a TV can show another screen, a till can show other sections. A change reaches the device at once.
 - **Disconnect** removes the device. It goes back to showing its setup code, and you can connect it again as anything. For a judge tablet the button is **Remove**.
 
 **Judge tablets keep their PINs under Judges → Tablets.** The page lists each tablet there, who is on it, whether it is online, and lets you **Reset PIN** or **Remove**. Setting a tablet up is done as described above. See [Judge tablets](/manager-guide/users-and-stations/#judge-tablets).

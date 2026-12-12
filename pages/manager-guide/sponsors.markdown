@@ -13,16 +13,18 @@ help:
 
 On the **Sponsors** page of an event you set up what companies can buy as sponsors, and you follow who has bought. A sponsor pays by card through Vote4Dance. After the payment, the sponsor's name and logo are shown on the event page, in the Vote4Dance app and on the venue screens.
 
-One thing a company can buy is called a **sponsor offer**, for example **Main Sponsor**. Some buttons in Manager call it a sponsor item. It is the same thing.
+One thing a company can buy is called a **sponsor offer**, for example **Main Sponsor**. Some buttons in Scrutineer call it a sponsor item. It is the same thing.
+
+Sponsors are for live competitions. On a practice event the page says **Sponsors are for live competitions**, because selling needs billing information, which a practice event does not have.
 
 ## How sponsors work
 
-1. You create the sponsor offers in Manager and set a price for each.
+1. You create the sponsor offers in Scrutineer and set a price for each.
 2. You send a company the link to the sponsor page, or to one offer.
 3. The company fills in its details and pays by card.
 4. The sponsor is shown in the places that belong to the offer it bought. You do not place sponsors by hand.
 
-A sponsor is shown only when the sponsorship was bought through Vote4Dance. You cannot add a sponsor yourself without a purchase. The **Offers** tab repeats this in the box **Important sponsor rules**.
+A sponsor is shown only when the sponsorship was bought through Vote4Dance. You cannot add a sponsor yourself without a purchase. The **Offers** tab repeats this under **How sponsoring works**.
 
 ## Before you start
 
@@ -36,11 +38,11 @@ A sponsor is shown only when the sponsorship was bought through Vote4Dance. You 
 
 ## Create the sponsor offers
 
-1. In Manager, open **Sponsors**. It is under **Audience** in the menu.
-2. On the **Offers** tab, if you see **Connect Stripe account**, click it and finish the steps at Stripe. If the tab says **Your event need billing information to connect**, the event has no billing details yet, and they must be added before Stripe can be connected. Add them on the event's details page, in the **Finalize** step, under **Billing information**: see [Step 3: Event details page](/manager-guide/event-setup/#step-3-event-details-page). The step only asks for them on a live competition, not on a practice event. When they are saved, the **Offers** tab shows **Connect Stripe account**.
+1. In Scrutineer, open **Sponsors**. It is in the **Menu**, and under **Everything else** on the overview.
+2. On the **Offers** tab, if you see **Connect Stripe account**, click it and finish the steps at Stripe. If the tab says **Your event needs billing information to connect**, the event has no billing details yet, and they must be added before Stripe can be connected. Add them in **Event details**, in the **Billing** part, under **Billing information**: see [Step 3: Event details page](/manager-guide/event-setup/#step-3-event-details-page). When they are saved, the **Offers** tab shows **Connect Stripe account**. If you left Stripe half way, the tab says **Stripe onboarding incomplete** and the button is **Resume Stripe onboarding**.
 3. Click **Create sponsor items**. You see the message **Default sponsor items created**.
 
-Manager creates these four offers. Each one is created **Active**, which means it can be bought at once.
+Scrutineer creates eight offers: four for the event page and the app, and four for the venue screens (see [What the venue screens show for sponsors](#what-the-venue-screens-show-for-sponsors)). Each one is created **Active**, which means it can be bought at once.
 
 | Offer | Total slots | Starting price |
 |---|---|---|
@@ -48,18 +50,20 @@ Manager creates these four offers. Each one is created **Active**, which means i
 | **Featured Sponsor** | 2 | 4000 SEK |
 | **Competition Sponsor** | 99 | 1000 SEK |
 | **Bonus Sponsor** | 99 | 500 SEK |
+| **Results presented by** | 1 | 4000 SEK |
+| **Final intro** | 1 | 2000 SEK |
+| **Break screen** | 99 | 1000 SEK |
+| **Speaker spot** | 99 | 2000 SEK |
 
 **Total slots** is how many sponsors can buy the offer.
 
 The starting prices are only a suggestion. Change them to fit your event, for example higher for a large event with many screens and lower for a small local one. If you are not ready to sell an offer yet, switch **Active** off on it, as described under [Hide or delete an offer](#hide-or-delete-an-offer).
 
-In Scrutineer (Beta), **Create sponsor items** creates four more offers for the venue screens. See [What the venue screens show for sponsors](#what-the-venue-screens-show-for-sponsors).
-
 ## Edit an offer
 
 1. On the **Offers** tab, click **Edit** on the offer. The **Edit offer** window opens.
 2. Change the fields in the table below.
-3. Click **OK**. You see the message **Offer updated**. In Scrutineer (Beta) the button is **Save changes**.
+3. Click **Save changes**. You see the message **Offer updated**.
 
 | Field | What to fill in |
 |---|---|
@@ -81,25 +85,25 @@ A class sponsor is shown together with one or more classes, for example on the c
 1. On the **Offers** tab, find the **Class sponsors** box and click **Add class sponsor**.
 2. In **Classes**, choose the classes this offer is for. You must choose at least one.
 3. Set **Title**, **Description**, **Currency** and **Amount**. The starting price is 2000 SEK.
-4. Click **OK**. You see the message **Offer created**.
-5. To add a picture, click **Edit** on the new offer and upload it under **Offer image**. A new offer has to be saved before it can have a picture.
+4. Click **Create offer**. You see the message **Offer created**.
+5. To add a picture, click **Edit** on the new offer and upload it under **Offer image**. A new offer has to be saved before it can have a picture: the window says **Save the offer first, then upload an image.**
 
-Add as many class sponsor offers as you need. One offer has 2 slots, and a class can have at most 2 class sponsors in total. If you put a class in a second class sponsor offer, Manager does not save it and shows **Slot Class Sponsor only allows 2 sponsors for class** followed by the name of the class.
+Add as many class sponsor offers as you need. One offer has 2 slots, and a class can have at most 2 class sponsors in total. If you put a class in more than two class sponsor offers, Scrutineer does not save it and shows **Slot Class Sponsor only allows 2 sponsors for class** followed by the name of the class.
 
 ## Hide or delete an offer
 
 | You want to | Do this | What happens |
 |---|---|---|
-| Stop selling an offer | Click **Edit**, switch **Active** off and click **OK**. | The offer gets the tag **Inactive**. It leaves the sponsor page and cannot be bought. |
+| Stop selling an offer | Click **Edit**, switch **Active** off and click **Save changes**. | The offer gets the tag **Inactive**. It leaves the sponsor page and cannot be bought. |
 | Remove an offer nobody has bought | Click **Delete offer** and confirm. | The offer is deleted. |
 | Remove an offer that has been bought | Click **Delete offer** and confirm. | The offer is not deleted. It becomes **Inactive**, and its purchases stay on the **Purchases** tab. |
-| Get a deleted standard offer back | Choose it in **Select sponsor item to add back** and click **Add back sponsor item**. | The offer is created again with its starting price. |
+| Get a deleted standard offer back | Under **Add a standard item**, choose it in **Select a standard sponsor item** and click **Add sponsor item**. | The offer is created again with its starting price. |
 
 Sponsors of an inactive offer are no longer shown on the event page, with their classes or as sponsor cards on the heat, result and schedule screens. Keep an offer **Active** for as long as its sponsors should be shown. When all slots of an offer are bought, the offer gets the tag **Sold out** and stays on the sponsor page, where it can no longer be bought.
 
 ## What the sponsor sees and buys
 
-The sponsor page lists all active offers. To open it, click **Open public sponsor site** at the top of the **Sponsors** page. In Scrutineer (Beta) the button is called **Open sponsor page**. The page has the heading **Sponsor Opportunities**.
+The sponsor page lists all active offers. To open it, click **Open sponsor page ↗** at the top of the **Sponsors** page. The page has the heading **Sponsor Opportunities**.
 
 Each offer on the sponsor page shows:
 
@@ -107,7 +111,7 @@ Each offer on the sponsor page shows:
 - **Price**
 - **Available slots**, as the number left and the total, for example 1 / 2
 - the sponsors who have already bought it, with logo and company name
-- **See coverage**, which opens drawings of where the sponsor is shown. They are the same drawings as under [Where each sponsor is shown](#where-each-sponsor-is-shown). The four extra offers in Scrutineer (Beta) have no drawings.
+- **See coverage**, which opens drawings of where the sponsor is shown. They are the same drawings as under [Where each sponsor is shown](#where-each-sponsor-is-shown). The four offers for the venue screens have no drawings.
 
 A sold-out offer shows **This sponsor offer is sold out.**
 
@@ -120,7 +124,7 @@ This is how a sponsor buys:
 
 Ask the sponsor to save the address of the **Sponsor Profile** page, for example as a bookmark. It is the sponsor's own page for changing the logo and the details later. If the sponsor cannot do it, you can fill in the details yourself, as described under [After a purchase](#after-a-purchase).
 
-A sponsor who has lost the address cannot get it back from Vote4Dance. The sponsor is sent to the page once, right after the payment. Vote4Dance sends no e-mail with the address, the page has no sign-in, and Manager does not show the address to you either. Change the sponsor's details and logo yourself with **Edit sponsor info** instead.
+A sponsor who has lost the address cannot get it back from Vote4Dance. The sponsor is sent to the page once, right after the payment. Vote4Dance sends no e-mail with the address, the page has no sign-in, and Scrutineer does not show the address to you either. Change the sponsor's details and logo yourself with **Edit sponsor info** instead.
 
 A sponsor's video has to be approved before the screens play it. See [Sponsor videos and spots](/manager-guide/sponsor-videos/).
 
@@ -128,7 +132,7 @@ A sponsor's video has to be approved before the screens play it. See [Sponsor vi
 
 You and your staff can send one offer straight to a company, or let the company pay on its own phone at the venue.
 
-1. Open the sponsor page. From Manager, click **Open public sponsor site**. Staff who are signed in also find it as the **Sponsors** tile under **Functions** on the event's page, when there is at least one offer to buy.
+1. Open the sponsor page. From Scrutineer, click **Open sponsor page ↗** on the **Sponsors** page. Staff who are signed in also find it as the **Sponsors** tile under **Functions** on the event's page, when there is at least one offer to buy.
 2. Find the offer and click **Send information**. The window **Sell sponsor package** opens. It shows the payment link for this offer and a QR code with the heading **Scan to pay**.
 3. Choose how the sponsor gets the link:
 
@@ -136,13 +140,13 @@ You and your staff can send one offer straight to a company, or let the company 
 |---|---|
 | Send the link yourself, for example in a chat | Click **Copy payment link** and paste it into your message. |
 | Let the sponsor pay on their own phone | Let them scan the QR code in the window. For a large QR code, close the window and click the QR icon next to the offer's title. |
-| Let Vote4Dance send an e-mail | Type the address in **Recipient email**, read the text under **Email preview** and click **Send offer email**. The e-mail has the event name, the name of the offer and the payment link. Only people with Manager access to the event see this part of the window. |
+| Let Vote4Dance send an e-mail | Type the address in **Recipient email**, read the text under **Email preview** and click **Send offer email**. The e-mail has the event name, the name of the offer and the payment link. Only people who run the event see this part of the window. |
 
 The link opens **Sponsor Signup** for that offer, and the sponsor continues from step 2 under [What the sponsor sees and buys](#what-the-sponsor-sees-and-buys).
 
 ## After a purchase
 
-Open **Sponsors** in Manager and go to the **Purchases** tab. Each purchase is one row.
+Open **Sponsors** in Scrutineer and go to the **Purchases** tab. Each purchase is one row.
 
 | Column | What it shows |
 |---|---|
@@ -150,6 +154,7 @@ Open **Sponsors** in Manager and go to the **Purchases** tab. Each purchase is o
 | **Image** | The sponsor's logo, or a dash if the sponsor has not uploaded one. |
 | **Offer** | The offer the sponsor bought. |
 | **Amount** | The amount of the purchase. The **Total** row at the bottom adds up all purchases, one sum for each currency. |
+| **Sponsor info** | **Filled in** when the sponsor has given their details, or **Waiting for sponsor**. |
 | **Actions** | **Edit sponsor info** and **Delete purchase**. |
 
 A sponsor is shown with the company name and the logo. On the event page, a sponsor with a link also gets a button that opens the company's website. Check before the event day that every sponsor has a correct name, link and logo.
@@ -158,12 +163,11 @@ A sponsor is shown with the company name and the logo. On the event page, a spon
 |---|---|
 | Correct a sponsor's name, e-mail or link | Click **Edit sponsor info**, change **Company name**, **Contact email** or **Company link** and click **Save changes**. |
 | Upload or change the logo for a sponsor | Click **Edit sponsor info** and upload the picture under **Company image**. |
+| Approve the sponsor's video | Click **Edit sponsor info** and look under **Sponsor video**. See [Approving a sponsor's video](/manager-guide/sponsor-videos/#approving-a-sponsors-video). |
 | Move a sponsor to another offer | Click **Edit sponsor info** and choose the other offer in **Sponsor offer**. The other offer must be active and have a free slot. The amount of the purchase does not change. |
 | Remove a sponsor | Click **Delete purchase** and confirm. The sponsor is no longer shown anywhere, and the slot is free again. This cannot be undone. |
 
-**Delete purchase** does not pay the money back. Manager has no refund button for sponsor purchases. The payment is in your own Stripe account, so make the refund there.
-
-In Scrutineer (Beta), the **Purchases** tab also has a **Sponsor info** column with **Filled in** or **Waiting for sponsor**, and **Edit sponsor info** has a **Sponsor video** part where you approve the sponsor's video. See [Approving a sponsor's video](/manager-guide/sponsor-videos/#approving-a-sponsors-video).
+**Delete purchase** does not pay the money back. Scrutineer has no refund button for sponsor purchases. The payment is in your own Stripe account, so make the refund there.
 
 ## Where each sponsor is shown
 
@@ -263,14 +267,7 @@ A bonus sponsor is a row in the sponsor list on the event page and in the app, a
 
 ## What the venue screens show for sponsors
 
-Four more offers put a sponsor on the venue screens at a certain moment. They exist only in Scrutineer (Beta). The classic Manager does not create them, but once they exist you see them in its **Offers** list and can edit them there.
-
-To add them, open the event's **Sponsors** page in Scrutineer (Beta):
-
-- If the event has no offers yet, click **Create sponsor items**. The four offers are created together with the others.
-- If the event already has offers, find **Add a standard item**, choose the offer in **Select a standard sponsor item** and click **Add sponsor item**.
-
-How to open Scrutineer (Beta) is described under [Classic Manager and the new Manager](/manager-guide/users-and-stations/#classic-manager-and-the-new-manager).
+Four offers put a sponsor on the venue screens at a certain moment. **Create sponsor items** creates them together with the others. An event whose offers were made before these four existed can add them one by one: under **Add a standard item**, choose the offer in **Select a standard sponsor item** and click **Add sponsor item**.
 
 | Offer | Total slots | Starting price |
 |---|---|---|

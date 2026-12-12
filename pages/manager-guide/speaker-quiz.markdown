@@ -12,19 +12,58 @@ help:
 
 # Running a quiz from the speaker app
 
-The speaker runs the audience's quiz from the **Audience** page of the Speaker app, and puts the lobby, the questions and the standings on the screens in the hall. The organizer writes the quizzes beforehand, see [Set up a quiz](#set-up-a-quiz); the speaker only runs them. Players take part in the Vote4Dance app, see [Quizzes](/spectator/quizzes/).
+The speaker runs the audience's quiz from the **Audience** page of the Speaker app, and puts the lobby, the questions and the standings on the screens in the hall. The organizer writes the quizzes beforehand, as described first below; the speaker only runs them. Players take part in the Vote4Dance app, see [Quizzes](/spectator/quizzes/).
 
-The **Audience** page has a **Quiz** tab and a **Voting** tab.
+## Set up a quiz
+
+The organizer writes the quizzes, on the **Quiz** page in Scrutineer.
+
+1. Open the event in Scrutineer. **Quiz** is in the **Menu**, and on the overview under **Everything else**, in the **Event** list. Press it.
+2. Press **New quiz**.
+3. Under **Quiz**, type a **Title** and choose the **Format**:
+   - **Live — the speaker runs it, one question at a time**: the speaker opens it from the **Audience** page.
+   - **All day — open on a clock, players answer at their own pace**: set **Opens** and **Closes**. The quiz opens and closes by itself at those times.
+4. Under **Defaults for new questions**, set **Seconds per question** and **Points**, and how long the leaderboard is shown (**Leaderboard shown for**). For a live quiz you can also switch on **Speed bonus** and **Autoplay**.
+5. Press **+ Add question** and choose the **Type**:
+
+   | Type | What you fill in |
+   |---|---|
+   | **Multiple choice** | The question and two to four options. Tick the correct one. |
+   | **True / false** | The question and the **Correct answer**. |
+   | **Number (closest wins)** | The question, the **Correct value** and, if you want, a **Tolerance (±)**. The closest answer wins; every answer within the tolerance wins too. |
+   | **Who wins…? (prediction)** | The **Round**. Players pick the winner from the couples in the round, and the question is settled when the round's result is published. Only in an all-day quiz. |
+   | **Vote for the best… (poll)** | Where the teams come from (**Teams from**): a round, a class, a competition or the whole event. Players vote for one team, and the most votes wins. |
+
+6. Change **Seconds** and **Points** for this question if they should differ from the defaults, and press **Done**. Add the rest of the questions the same way. Drag a question to move it.
+7. Press **Save**.
+
+The quiz is now in the list on the **Quiz** page as **Draft**, and the speaker sees it on the **Audience** page. From the list you can also:
+
+- **Edit** a draft, or **Duplicate** it.
+- **Copy from…** to copy a quiz from another event you manage. The copy is a draft. Questions about rounds or teams of the other event are left out.
+- **Answers** to see the players and their answers once a quiz is open or closed, and **CSV** to download them for a closed quiz.
+
+A quiz that is **Open** can't be edited: the speaker has to close it from the **Audience** page first. A quiz that is **Closed** has been scored and can't be changed.
+
+### If the Quiz page is not there
+
+The audience quiz is switched on or off for all of Vote4Dance, not for one event, and there is no setting for it in Scrutineer. While it is off:
+
+- Scrutineer has no **Quiz** link, neither in the menu nor under **Everything else**. If you open the page from a saved address, it says "The audience quiz is not switched on."
+- In the Speaker app, the **Audience** page has no **Quiz** tab, only **Voting**. The **Audience** item in the menu is only there when voting is on for the event.
+- Nobody can write, open or answer a quiz, and Call it is not made.
+
+If you expected the quiz to be on, ask Vote4Dance: see [Getting help](/getting-help/).
 
 ## Overview
 
-**Quizzes today** lists the day's quizzes:
+The **Audience** page of the Speaker app has a **Quiz** tab and a **Voting** tab. On the **Quiz** tab, **Quizzes today** lists the day's quizzes:
 
 - a **LIVE · RUN FROM HERE** quiz, the one you run, with its number of questions, seconds per question and about how long it takes with autoplay
 - an **ALL DAY** quiz, which players play at their own pace in the app, with **Show standings on screen** and **Show join QR on screen**
 - **Earlier today**: finished quizzes with the winner and **Show podium on screen**
 
-If a live quiz has a planned start time, it says **planned for** and the time. With no quiz, the page says that quizzes are set up in the manager: see [Set up a quiz](#set-up-a-quiz).
+If a live quiz has a planned start time, it says **planned for** and the time. With no quiz, the page says "No quizzes today. Quizzes are set up in the manager.": see [Set up a quiz](#set-up-a-quiz).
 
 An all-day quiz runs by itself. Its card shows how many are **playing**. Points are counted when it closes, at the time the organizer set or when you tap **Close now…** and confirm. **Top right now** shows the leaders once questions have been scored.
 
@@ -35,6 +74,8 @@ Once it has closed, the quiz moves to **Earlier today** with its winner. **Show 
 ![Earlier today: the finished quizzes with their winners](/assets/images/audience/speaker-all-day-standings.png)
 
 ## Run a live quiz
+
+{% include video.html key="manager-quiz" %}
 
 1. Tap **Open lobby**. The lobby goes on the screen that follows the floor, with a QR code players scan to join.
 2. Wait for the players to join: **Players join at** shows the address and a count of how many have **joined**. **Show lobby on screen** puts it up again if the screen has changed.
@@ -57,48 +98,6 @@ Once it has closed, the quiz moves to **Earlier today** with its winner. **Show 
 
 You can **Close quiz early…** at any time. Once an answer is revealed there is no reopen: that is on purpose, so players cannot be asked again after the answer is out.
 
-## Set up a quiz
-
-The organizer writes the quizzes, on the **Quiz** page. That page is in **Scrutineer (Beta)**, the new version of the Manager app. The classic Manager has no Quiz page.
-
-1. Open the new version. On your event page, tap the **Scrutineer** tile marked **Beta** under **Functions**. If you are already in the classic Manager, press **Try new version** at the top instead.
-2. On the overview, scroll down to **Everything else** and press **Quiz** under **Event**.
-3. Press **New quiz**.
-4. Under **Quiz**, type a **Title** and choose the **Format**:
-   - **Live — the speaker runs it, one question at a time**: the speaker opens it from the **Audience** page.
-   - **All day — open on a clock, players answer at their own pace**: set **Opens** and **Closes**. The quiz opens and closes by itself at those times.
-5. Under **Defaults for new questions**, set **Seconds per question** and **Points**, and how long the leaderboard is shown (**Leaderboard shown for**). For a live quiz you can also switch on **Speed bonus** and **Autoplay**.
-6. Press **+ Add question** and choose the **Type**:
-
-   | Type | What you fill in |
-   |---|---|
-   | **Multiple choice** | The question and two to four options. Tick the correct one. |
-   | **True / false** | The question and the **Correct answer**. |
-   | **Number (closest wins)** | The question, the **Correct value** and, if you want, a **Tolerance (±)**. The closest answer wins; every answer within the tolerance wins too. |
-   | **Who wins…? (prediction)** | The **Round**. Players pick the winner from the couples in the round, and the question is settled when the round's result is published. Only in an all-day quiz. |
-   | **Vote for the best… (poll)** | Where the teams come from (**Teams from**): a round, a class, a competition or the whole event. Players vote for one team, and the most votes wins. |
-
-7. Change **Seconds** and **Points** for this question if they should differ from the defaults, and press **Done**. Add the rest of the questions the same way. Drag a question to move it.
-8. Press **Save**.
-
-The quiz is now in the list on the **Quiz** page as **Draft**, and the speaker sees it on the **Audience** page. From the list you can also:
-
-- **Edit** a draft, or **Duplicate** it.
-- **Copy from…** to copy a quiz from another event you manage. The copy is a draft. Questions about rounds or teams of the other event are left out.
-- **Answers** to see the players and their answers once a quiz is open or closed, and **CSV** to download them for a closed quiz.
-
-A quiz that is **Open** can't be edited: the speaker has to close it from the **Audience** page first. A quiz that is **Closed** has been scored and can't be changed.
-
-### If the Quiz page is not there
-
-The audience quiz is switched on or off for all of Vote4Dance, not for one event, and there is no setting for it in Manager. While it is off:
-
-- Scrutineer (Beta) has no **Quiz** link, neither in the menu nor under **Everything else**. If you open the page from a saved address, it says "The audience quiz is not switched on."
-- In the Speaker app, the **Audience** page has no **Quiz** tab, only **Voting**. The **Audience** item in the menu is only there when voting is on for the event.
-- Nobody can write, open or answer a quiz, and Call it is not made.
-
-If you expected the quiz to be on, ask Vote4Dance: see [Getting help](/getting-help/).
-
 ## Call it
 
 **Call it** is the audience's game of calling who goes through and who wins. Vote4Dance makes it by itself, so there is nothing to set up or run:
@@ -113,7 +112,7 @@ On the **Quiz** tab, Call it shows as an **ALL DAY** quiz. Like any all-day quiz
 
 To switch Call it off for a day:
 
-1. Open the event's **Quiz** page in Scrutineer (Beta), see [Set up a quiz](#set-up-a-quiz).
+1. Open the event's **Quiz** page in Scrutineer, see [Set up a quiz](#set-up-a-quiz).
 2. On that day's **Call it** row, click **Hide** and confirm.
 
 Hiding removes that day's Call it with the calls the players made, and it is not made again for that day.
