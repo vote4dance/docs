@@ -60,13 +60,34 @@ ready-made Jack & Jill when it has one.
 
    ![The Classes step of the overview, with Federation classes, Jack & Jill and My own classes, or a file](/assets/images/jack-n-jill/scrutineer-checklist-choice.png)
 
-2. Tick the Jack & Jills you want, for example **Jack & Jill** and **Jack & Jill Senior**.
+2. The dialog starts with how a Jack & Jill works: dancers sign up alone as a leader or a
+   follower, leaders and followers dance their prelims apart, and the best are drawn into
+   couples for the final. That's why each Jack & Jill is three classes: Lead, Follow and the
+   final. Tick the Jack & Jills you want, for example **Jack & Jill** and **Jack & Jill
+   Senior**. Under each one you see its age group, ages and level, such as "Junior · 16–20".
    **What gets made** lists the classes, who signs up to each, and the federation's class it
    is linked to.
 
-   ![Add a Jack & Jill with one ticked, and the three classes it makes](/assets/images/jack-n-jill/scrutineer-add-dialog.png)
+   ![Add a Jack & Jill with the three steps on top and the ages under each ready-made Jack & Jill](/assets/images/jack-n-jill/scrutineer-add-dialog.png)
 
-3. Click **Add the Jack & Jill**. Then plan the rounds with **Plan rounds…** on `Classes`.
+3. Click **Add the Jack & Jill**. On `Classes`, the Lead and Follow classes sit under their
+   Jack & Jill, and the Jack & Jill class says who its couples are drawn from. Dancers sign up
+   to Lead or Follow; nobody signs up to the Jack & Jill class itself.
+
+   ![Classes with a Jack & Jill, its Lead and Follow classes under it, and the rounds of each class](/assets/images/jack-n-jill/scrutineer-classes-nested.png)
+
+4. Click **Plan rounds…**. Each Jack & Jill is one row: type how many **Leaders** and
+   **Followers** you expect, and the row shows the rounds they dance apart, how many go on, and
+   the final they're drawn into couples for. Under **Final judged** you choose whether the
+   final is judged **As couples** or **Individually**. Click **Create without arranging**, or
+   **Next: arrange the day** to place the rounds in your schedule.
+
+   ![Plan rounds with a Jack & Jill as one row: leaders, followers, the semi-finals and the final for 6 couples](/assets/images/jack-n-jill/scrutineer-plan-rounds.png)
+
+   If your federation has no ready-made Jack & Jill, the rounds come from standard Jack & Jill
+   rounds: prelims where judges cross the dancers they want to see again, with alternates, and
+   a final judged by placement. Up to 16 leaders or followers dance one prelim before the
+   final. You can change every round afterwards.
 
 You can mix: a Jack & Jill can sit next to the federation's couple classes in the same event.
 
