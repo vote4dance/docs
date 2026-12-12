@@ -9,6 +9,10 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-12
+ 🛠️ **Improvements**
+* Screens: When a programme item such as a lunch or a pause is on, the **Heat** screen shows its text large with **Back at ~12:30** under it, the estimated time the competition starts again. Before, it showed "Lunch - Programme" at the top and an otherwise empty screen (see [What a screen can show](/manager-guide/screens/#the-show-setting-in-manager))
+
 ## 2026-12-11
  🛠️ **Improvements**
 * Check-in: Going back from a dancer's screen, or scanning the next dancer, no longer shows a warning that the dancer was not marked arrived (see [Working through a queue](/manager-guide/the-door/#working-through-a-queue))
