@@ -18,7 +18,7 @@ Read it once from top to bottom. Every step links to the page with the details.
 
 | Question | Answer |
 |---|---|
-| **Do we create the competition ourselves in Vote4Dance?** | Yes. You create the event and the competition in [Manager](/organizer/) yourself, and you keep control of it the whole way. Nobody does it for you. |
+| **Do we create the competition ourselves in Vote4Dance?** | Yes. You create the event and the competition yourself, in Scrutineer, the app you set up and run it in, and you keep control of it the whole way. Nobody does it for you. |
 | **Do we need permission first?** | Not in Vote4Dance. Choosing the federation when you create the event is what puts the competition under it; there is no approval step. Your federation may still have its own requirements, such as sanctioning the date, so ask them. Its dancers need active licenses, and a club the federation has not approved cannot hold licenses for them. |
 | **Who enters the dancers?** | The dancers and their clubs, through registration on the public event page. You approve the registrations and import them. You can also enter and add walk-ins yourself at the desk. |
 | **What does Vote4Dance handle on the day?** | Start numbers, check-in, heats and lineup, judge marks, results, screens, speaker, diplomas and exports. |
@@ -35,7 +35,7 @@ Read it once from top to bottom. Every step links to the page with the details.
 | **Judges** | Open the Judging app on their own device and mark. They need an invitation from you, a device and Wi-Fi; the PIN they set themselves. |
 | **Venue** | Projector, sound, light, power and internet. Your Vote4Dance display computer plugs into their projector — nothing more. |
 
-## Before you open Manager: decide these
+## Before you open Scrutineer: decide these
 
 You can enter all of this later, but the setup goes much faster if you have decided it first.
 
@@ -46,7 +46,7 @@ You can enter all of this later, but the setup goes much faster if you have deci
 5. **Judges** — who judges, how many per panel, which classes each panel takes.
 6. **Registration** — when it opens and closes, what it costs, and whether payment is online (Stripe), manual or free.
 7. **Functionaries** — who sits at the desk, who runs the screens, who is the speaker, who lets dancers on to the floor.
-8. **Devices** — count them: one computer for Manager, one computer per projector/TV, one tablet per judge, one tablet or phone each for check-in, lineup and speaker. See [Technical requirements](/requirements/).
+8. **Devices** — count them: one computer for Scrutineer, one computer per projector/TV, one tablet per judge, one tablet or phone each for check-in, lineup and speaker. See [Technical requirements](/requirements/).
 9. **Awards** — medals/diplomas per class, and whether you print diplomas on site.
 
 ## What must be entered in Vote4Dance
@@ -55,21 +55,21 @@ This is the minimum. Everything else is optional polish.
 
 | # | What | Where | Why it must be there |
 |---|---|---|---|
-| 1 | Event (name, dates, location, description) | **Create a competition** on the **My competitions** tab of the Vote4Dance home page | Holds everything else. See [Event setup](/manager-guide/event-setup/). |
-| 2 | The kind of event, and the federation | Event creation | **What kind of event?** is `Practice event` or `Live competition`; live competitions enable reusable competition profiles and billing. **Federation** is the federation whose classes and rules apply: optional for a practice event, required for a live competition. Both shape everything after them. |
-| 3 | Event image | `Manager → Event overview` | The event **cannot be published without it**. 1600 × 900 JPG/PNG, not HEIC. See [Event image](/manager-guide/event-image/). |
-| 4 | Floor | `Manager → Event → Floor` | A round can be placed on a floor, so the Speaker, the Supervisor and each screen can follow one floor. A new event already has a **Main floor**, which is enough for most competitions. See [Floors](/manager-guide/floors/). |
-| 5 | Competition and classes | `Manager → Event → Competitions`, then `Competition → Classes` | What dancers register into. Each class maps to a Federation Class, which carries its age and level rules. See [Competition setup](/manager-guide/competition-setup/). |
-| 6 | Rounds per class | Inside each class, under `Manager → Competition → Classes` | What you actually run on the day. Use the **Round guide** to generate them rather than building each one by hand. |
-| 7 | Schedule | `Manager → Event → Schedule` | Each round sits on a schedule item, which gives it a time and an order and feeds the public schedule, the speaker and the screens. A dated day header is also what the dressing-room and admission-per-day features need. See [Schedule and conflicts](/manager-guide/schedule/). |
-| 8 | Judges and panels | `Manager → Competition → Judges` | Without a panel, **Start judging** is refused: "Assign a judging panel to this class or round before starting judging." |
-| 9 | Judge invitations | `Manager → Competition → Judges` | Judges are invited by email and show as `Not invited`, `Invited` or `Active`. Each judge sets their own PIN on their own device the first time they open the Judging app — there is no event-wide code for you to hand out, and you can reset a forgotten PIN from the judge's row. |
-| 10 | Registration period | `Manager → Competition → Registration → Registration period` | Without an open period nobody can register. See [Registration and check-in](/manager-guide/registration-checkin/). |
-| 11 | Users and devices | `Manager → Event → Users` and `→ Screens & devices` | Each functionary gets exactly the apps they need; shared devices are connected under Screens & devices. See [Users, apps and devices](/manager-guide/users-and-stations/) and [Screens and devices](/manager-guide/screens-and-devices/). |
-| 12 | Screens | `Manager → Screens & devices` | One screen per place, each with a label, a floor and what it shows, and the TVs that show it. One device drives one screen, so count your displays. See [Screens, projectors and venue technology](/manager-guide/screens/). |
-| 13 | Event status | `Manager → Event overview` | An event starts **Hidden**. **Publish competition** makes it **Published**, which needs the event image and, for a live competition, billing information. See [Event status](/manager-guide/event-setup/#step-2-event-status). |
+| 1 | Event (name, dates, location, description) | **Create a competition** on the **My competitions** tab of the Vote4Dance home page, then **Event details** | Holds everything else. See [Event setup](/manager-guide/event-setup/). |
+| 2 | The kind of event, and the federation | The **Create event** form | **What kind of event?** is **Practice event** or **Live competition**; a live competition gives federation points and needs billing. **Federation** is the federation whose classes and rules apply: optional for a practice event, required for a live competition. Both shape everything after them. |
+| 3 | Event image | **Event details**, under **Event page** | The event **cannot be published without it**. 1600 × 900 JPG/PNG, not HEIC. See [Event image](/manager-guide/event-image/). |
+| 4 | Floor | **Floors** | A round can be placed on a floor, so the Speaker, the Supervisor and each screen can follow one floor. A new event already has a **Main floor**, which is enough for most competitions. See [Floors](/manager-guide/floors/). |
+| 5 | Competition and classes | **Classes** (and **Split into competitions** first, if the event has several) | What dancers register into. Each class maps to a Federation Class, which carries its age and level rules. See [Competition setup](/manager-guide/competition-setup/). |
+| 6 | Rounds per class | **Classes** | What you actually run on the day. Use **Plan rounds…** to create them rather than building each one by hand. |
+| 7 | Schedule | **Schedule** | Each round sits on a schedule item, which gives it a time and an order and feeds the public schedule, the speaker and the screens. A dated day header is also what the dressing-room and admission-per-day features need. See [Schedule and conflicts](/manager-guide/schedule/). |
+| 8 | Judges and panels | **Judges** | Without a panel, **Start judging** is refused: "Assign a judging panel to this class or round before starting judging." |
+| 9 | Judge invitations | **Judges** | Judges are invited by email and show as **Not invited**, **Invited** or **Active**. Each judge sets their own PIN on their own device the first time they open the Judging app — there is no event-wide code for you to hand out, and you can reset a forgotten PIN from the judge's row. |
+| 10 | Registration period | **Registration**, the **Registration periods** tab | Without an open period nobody can register. See [Registration and check-in](/manager-guide/registration-checkin/). |
+| 11 | People and devices | **People & access** and **Screens & devices** | Each functionary gets exactly the apps they need; shared devices are connected under Screens & devices. See [Users, apps and devices](/manager-guide/users-and-stations/) and [Screens and devices](/manager-guide/screens-and-devices/). |
+| 12 | Screens | **Screens & devices** | One screen per place, each with a label, a floor and what it shows, and the TVs that show it. One device drives one screen, so count your displays. See [Screens, projectors and venue technology](/manager-guide/screens/). |
+| 13 | Event status | The overview | An event starts **Hidden**. **Publish event…** makes it **Published**, which needs the event image and, for a live competition, billing information. See [Event status](/manager-guide/event-setup/#step-2-event-status). |
 
-Before the day, open [**Problems**](/manager-guide/validator/) in Manager and resolve everything it flags. Problems runs a
+Before the day, open [**Problems**](/manager-guide/validator/) and resolve everything it flags. Problems runs a
 set of automatic tests over your setup — start-number conflicts, participants scheduled in two
 overlapping rounds, advancement that does not add up, and (for DSF competitions) license
 conflicts — and re-runs them whenever you change something.
@@ -79,7 +79,7 @@ conflicts — and re-runs them whenever you change something.
 | When | Do this |
 |---|---|
 | **8–10 weeks before** | Create the event, under your federation if it has one. Ask the federation whether it needs anything from you. Upload the event image. Decide classes. |
-| **6–8 weeks before** | Build classes, rounds and the schedule. Set prices and the registration period. Publish the event with **Publish competition** and announce it. |
+| **6–8 weeks before** | Build classes, rounds and the schedule. Set prices and the registration period. Publish the event with **Publish event…** and announce it. |
 | **4 weeks before** | Book functionaries and judges. Count the devices you need and borrow what is missing. Send the [venue questions](/manager-guide/screens/#what-to-ask-the-venue-technician) to the venue's technician. |
 | **2–3 weeks before** | Add judges and panels. Do a desk rehearsal on your own computer with a practice event. See [Test run and venue rehearsal](/manager-guide/test-run/). |
 | **1–2 weeks before** | Book the venue rehearsal: projector, Wi-Fi and the real devices. Registration closes. |
@@ -95,7 +95,7 @@ Vote4Dance gives access per app, so decide who gets what before the day.
 
 | Position | App | Device |
 |---|---|---|
-| Organizer / scrutineering desk (*sekretariat*) | Manager | Computer with Google Chrome |
+| Organizer / scrutineering desk (*sekretariat*) | Scrutineer | Computer with Google Chrome |
 | Chief scrutineer / observer | Supervisor | Computer or tablet |
 | Speaker / MC | Speaker | Tablet |
 | Screen operator | Screens | Computer connected to the projector |
