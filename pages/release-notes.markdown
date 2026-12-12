@@ -11,6 +11,7 @@ child_nav_order: reversed
 # Release notes
 ## 2026-12-12
  ⭐ **New**
+* Manager: **Sign-ups by entry** shows the places of each class and approves the waiting dancers that fit, in registration order, with one button and an optional email to the dancers; approving by hand over the limit warns you first (see [Approve up to the class limit](/manager-guide/entries-and-participants/#approve-up-to-the-class-limit))
 * Scrutineer (Beta): A Jack & Jill round page has a **pair header** with the leaders' and the followers' round together: both states, which judge still has to hand in which role, a warning when the heats do not match with **Match the followers to the leaders**, how the heats pair up, and the couples the cuts will make before you confirm. **Start both**, **Close both…**, **Confirm both**, **Publish both…** and **Draw partners →** act on both rounds (see [The prelims](/jack-n-jill/#the-prelims))
 * Scrutineer (Beta): **Send invitation** on a person's row under **People & access** e-mails a helper which event and function they have, with a link that opens their app. You can add a note of your own, and the e-mail is in the helper's language. A check-in helper also gets a short video and a one-page staff card (see [Sending a helper their invitation](/manager-guide/users-and-stations/#sending-a-helper-their-invitation))
 
