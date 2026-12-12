@@ -113,7 +113,9 @@ Who is waiting: entries that are **Preliminary** or **Signed**. They wait when t
 4. Press **Take in** on an entry to approve it. **Take in the first 3** takes in everyone who fits, in queue order, one at a time.
 5. Press **No room** to set an entry to **Rejected**. The desk is asked first. Nothing is refunded or e-mailed from here, so tell the dancer.
 
-Taking in someone who does not fit is allowed: the desk is asked first, and told how far over the places the class goes. If someone else changes the list while you work, the app stops and says how many were taken in.
+Taking in someone who does not fit is allowed: the desk is asked first, and told how far over the places the class goes.
+
+After each **Take in** or **No room**, the buttons stay grey until the queue shows the change, so the same dancer is never taken in twice. **Take in the first 3** says how many went in once the queue shows the last of them. If someone else changes the list while you work, the app stops and says how many were taken in. If the queue does not update within a few seconds, the app says so: the change is saved, so wait a moment before the next one.
 
 The person screen shows the same thing for one dancer: under a waiting registration, the line reads for example **1 of 3 waiting**, with the tag and a **Take in** button. Scanning a dancer's check-in QR code asks first when the entry does not fit.
 
