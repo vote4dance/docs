@@ -510,7 +510,10 @@ In Scrutineer (Beta), on a round's page in **Live**:
 2. While the round is **Not started** or **In progress**, a box opens with the number. Use
    **−** and **+**, or type it, and click **Save** (or press **Enter**). On a round being judged,
    the box warns you first.
-3. Once judging is closed, **Through** opens **How many go through?** instead, where you pick the
+3. Under the number the box says what judges cross. If it says, for example, **Judges cross 5,
+   but 6 go through**, click **Save** without changing the number: the judges then cross 6 again.
+   This works until the first mark is in.
+4. Once judging is closed, **Through** opens **How many go through?** instead, where you pick the
    number from the result.
 
 On a confirmed round the number can't be changed there: see
