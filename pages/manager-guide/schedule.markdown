@@ -37,6 +37,8 @@ A new event starts with one page per competition day, named after the weekday an
 
 At the top of the page you see whether the schedule is **Hidden** or **Published**, a link to **Schedule conflicts**, **Publish schedule**, **Suggest a schedule…** and **Print or export**.
 
+![The top of the Schedule page with the Hidden tag, the Schedule conflicts link, and the Publish schedule, Suggest a schedule and Print or export buttons](/assets/images/schedule/schedule-header.png)
+
 ## Pages
 
 Each page is a tab. The page opens on today's tab when a page is dated today, otherwise on the first page.

@@ -18,6 +18,8 @@ Replacing a judge is done on **Judges** in **Setup**, on the **Judges** page in 
 
 The **Judges** page in **Live** is made for the day: who is signed in, each judge's next round, rest and waiting time, and **Next rounds** with who judges and who rests. Open it by typing "judges" in the search at the top and choosing **Live judges**. The **⋮** menu on a judge's row has **Judge absent**, **Replace for the rest of the day**, **Reset PIN** and **Remove from this competition**, and **Swap who rests** in **Next rounds** lets a resting judge take a seat.
 
+![The Judges page in Live with the Next rounds list and each judge's sign-in and next round](/assets/images/judges/live-judges.png)
+
 ## A judge who can't come
 
 When a judge is ill, delayed or has to leave, click the **Judge absent** button on the judge's row on the **Judging panels** tab, or choose **Judge absent** in the judge's menu in **Live**. The dialog asks how long the judge is away:

@@ -57,6 +57,8 @@ Open **Registration** from the **Menu** at the top of Scrutineer (under **Compet
 | **Registration periods** | The registration windows: dates, payment, acceptance, prices, rules, form and classes. |
 | **Import & export** | Importing entries from a file, downloading results, and resetting or deleting. See [Data transfer](/manager-guide/competition-setup/#data-transfer). |
 
+![The top of the Registration page with its six tabs: Sign-ups, Sign-ups by entry, Organizations, Payments, Registration periods and Import & export](/assets/images/registration/registration-tabs.png)
+
 **On the Sign-ups tab:**
 
 - Click a column header such as **Participant name** to sort. The name column sorts by the team name, or by the dancers' names when the sign-up has no team name.

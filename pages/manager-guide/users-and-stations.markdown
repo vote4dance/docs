@@ -49,6 +49,8 @@ Two naming traps:
 5. If you like, fill in **Shown as (optional)**: "A title for this person on the list, for example Head judge. It doesn't change what they can do."
 6. Press **Save changes**.
 
+![The Edit access window for one person, with the access options and the Shown as field](/assets/images/helpers/people-and-access.png)
+
 To take someone off the event, press **Remove** on their row: "They lose access to the event. Their account stays."
 
 **The person who creates the event starts with every app**, and is marked **Owner** in the list. You see all the tiles on your event page from the start and can open each app to set it up. Take away the ones you will not use yourself with **Edit access** on your own row. With **Café & sales** on, the Vote4Dance app notifies you of each new cafe order, so take it off if someone else runs the cafe.
@@ -221,7 +223,7 @@ Don't use **Reset this tablet** during the competition: the judge would have to 
 
 Under the code, the **Tablets** tab lists every tablet that has joined: its name, the judge on it and since when, and whether it is **Online** or **Offline**, with its battery level. A tablet on **Choose your name** shows **Picking a name**.
 
-![The Tablets tab with the event's code and four tablets](/assets/images/judge-tablets/tablets-tab.png)
+![The Tablets tab with the event's code and the one tablet that has joined](/assets/images/judge-tablets/tablets-tab.png)
 
 - **Remove** takes one tablet out of use. The other tablets keep working, and anything already saved from it is kept. If the tablet is in use, the judge on it is disconnected at once. The tablet shows why and its setup code, and you can connect it again on **Screens & devices**.
 - **Replace code…** makes a new code and stops the old one. Every tablet stops at once and has to scan the new code, and each judge picks their name and enters their PIN again. Marks already saved are kept. Use it only if the code itself got out. If just one tablet is in the wrong hands, remove that tablet instead.

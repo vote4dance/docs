@@ -75,7 +75,11 @@ To get back to an event you have already created, open it from the **My competit
 6. Check **Country** and **Timezone**. Both are "Taken from this device. The schedule uses this time zone." The timezone drives every time shown in schedules, on screens and in the apps, so check it even for a local event.
 7. Press **Create event**.
 
+![The Create event form filled in for a live competition, with the event name, event kind, federation and venue](/assets/images/event-setup/create-event-form.png)
+
 A **Setting up your event** window shows the event being built. Then the event opens on its overview in **Setup**, with a checklist that takes you through classes, entries, rounds, judges and the schedule. Each step is ticked off by itself once it is done.
+
+![The Competition plan checklist on the new event's overview, with the first steps ticked off and Go live next](/assets/images/event-setup/overview-checklist.png)
 
 If the form answers "Couldn't create the event", it lists the fields to check. If the window says "The event was created, but its main floor, screen or schedule could not be set up", press **Open the event anyway** and add them from the event. Do not fill in the form again: the event already exists.
 
@@ -106,6 +110,9 @@ To publish the event:
 2. The window says "The event page goes public and dancers can find the event in listings." It lists what publishing needs, each with a tick or with **Fix in Event details**:
    - **Billing information**: who Vote4Dance invoices. Only for a live competition.
    - **Event image**: see [Event image](/manager-guide/event-image/).
+
+   ![The Publish window listing Billing information and Event image, each with a Fix in Event details link, and Publish switched off](/assets/images/event-setup/publish-window.png)
+
 3. Once both are in place, press **Publish**. Until then the window says "Publishing is available once everything above is in place."
 
 A **practice event** shows no status tag while it is hidden. Press **More** (**⋯**) next to **Event details** and choose **Publish**. A practice event needs no billing information, and its results are never public.
@@ -144,6 +151,8 @@ The overview shows the event's name, dates, venue and country at the top. To cha
 | | **Short description** | Maximum 150 characters. Shown on the public event page. |
 | | **About the event** | "Shown on the event page and linked from registration emails. A good place for your FAQ." |
 | **Billing** | **Billing information** | Only for a live competition. "1. Who Vote4Dance invoices", then "2. Get paid with Stripe". |
+
+![The Event details page with the Basics and Where cards and the Unsaved changes bar after the event name was edited](/assets/images/event-setup/event-details.png)
 
 When you change a field, a bar at the bottom says **Unsaved changes** and names the fields. Press **Save changes**, or **Discard** to undo. Leaving the page with unsaved changes asks "Leave without saving?" first.
 

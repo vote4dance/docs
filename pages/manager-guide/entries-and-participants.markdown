@@ -204,6 +204,9 @@ Bringing sign-ups in always takes **every Approved sign-up in the competition**,
 
 1. On the **Sign-ups** tab, press **Update/import participants** below the list. When approved sign-ups are waiting, a notice above the list says so, for example "3 approved sign-ups aren't in Participants yet", with the button **Bring 3 into Participants…**. The **Bring in sign-ups** step of the overview checklist opens the same window. The button below the list is greyed out while rows are ticked.
 2. The **Import registrations** window opens. The line at the top says how many approved sign-ups matched.
+
+   ![The Import registrations window with the count of matched registrations, the Added Participants and Changed Participants groups, and the Import button with the numbers to add and update](/assets/images/registration/import-registrations.png)
+
 3. Read the groups. Click a group to see what is in it:
    - **Added Class**: classes that will be created.
    - **Added Participants**: new entries.

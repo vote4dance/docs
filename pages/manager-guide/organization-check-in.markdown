@@ -64,6 +64,8 @@ The row of an organization shows:
 
 Click a row to see the organization's entries and their answers.
 
+![The Check-in page with the Settings card, the Cancellations list, the buttons for applying and undoing, and a row for each organization](/assets/images/checkin/club-checkin-page.png)
+
 ## Open the check-in window
 
 1. Open the **Check-in** page.
@@ -106,6 +108,8 @@ During the event, the withdrawals waiting are also listed under **Live**, where 
 2. Read the **Cancellations** list. These are the entries that will be withdrawn. Sort out any row marked **Different status** first: unlock one of the two organizations, correct the answer and sign again.
 3. Press **Apply … signed clubs to entries…**. The button counts the clubs waiting, for example **Apply 3 signed clubs to entries…**.
 4. The window says how many entries are withdrawn in **Participants** and how many stay as they are. Press **Apply to …** with the number of entries. "Successfully applied check-in" confirms it.
+
+   ![The window asking whether to apply the signed clubs to entries, with the number of withdrawn entries and the Apply button](/assets/images/checkin/apply-signed-clubs.png)
 
 The button is greyed out when no organization has signed since you last applied. When more clubs sign later, press it again: it picks up the new ones.
 

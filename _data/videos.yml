@@ -72,3 +72,93 @@ checkin-places:
   recorded:
     date: "2026-12-12"
     commit: "f9a3287e3"
+
+manager-create-event:
+  title: "Create an event and land on its checklist"
+  length: "21 seconds"
+  file: /assets/videos/manager/create-event.mp4
+  poster: /assets/videos/manager/create-event.jpg
+  scene: manager-create-event
+  recorded:
+    date: "2026-12-12"
+    commit: "3dad0eec4"
+
+manager-connect-device:
+  title: "A TV becomes a screen in the hall"
+  length: "20 seconds"
+  file: /assets/videos/manager/connect-device.mp4
+  poster: /assets/videos/manager/connect-device.jpg
+  scene: manager-connect-device
+  recorded:
+    date: "2026-12-12"
+    commit: "3dad0eec4"
+
+manager-judge-tablet:
+  title: "A judge tablet joins the event"
+  length: "20 seconds"
+  file: /assets/videos/manager/judge-tablet.mp4
+  poster: /assets/videos/manager/judge-tablet.jpg
+  scene: manager-judge-tablet
+  recorded:
+    date: "2026-12-12"
+    commit: "3dad0eec4"
+
+manager-suggest-seats:
+  title: "Let Vote4Dance fill the open seats on the panels"
+  length: "20 seconds"
+  file: /assets/videos/manager/suggest-seats.mp4
+  poster: /assets/videos/manager/suggest-seats.jpg
+  scene: manager-suggest-seats
+  recorded:
+    date: "2026-12-12"
+    commit: "3dad0eec4"
+
+manager-swap-judge:
+  title: "A judge who can’t judge one class"
+  length: "16 seconds"
+  file: /assets/videos/manager/swap-judge.mp4
+  poster: /assets/videos/manager/swap-judge.jpg
+  scene: manager-swap-judge
+  recorded:
+    date: "2026-12-12"
+    commit: "3dad0eec4"
+
+manager-plan-rounds:
+  title: "Plan the rounds of many classes at once"
+  length: "22 seconds"
+  file: /assets/videos/manager/plan-rounds.mp4
+  poster: /assets/videos/manager/plan-rounds.jpg
+  scene: manager-plan-rounds
+  recorded:
+    date: "2026-12-12"
+    commit: "3dad0eec4"
+
+manager-import-entries:
+  title: "Bring the sign-ups into Participants"
+  length: "22 seconds"
+  file: /assets/videos/manager/import-entries.mp4
+  poster: /assets/videos/manager/import-entries.jpg
+  scene: manager-import-entries
+  recorded:
+    date: "2026-12-12"
+    commit: "48aaa5a75"
+
+manager-club-signs:
+  title: "A club checks in on the day, and you apply it"
+  length: "34 seconds"
+  file: /assets/videos/manager/club-signs.mp4
+  poster: /assets/videos/manager/club-signs.jpg
+  scene: manager-club-signs
+  recorded:
+    date: "2026-12-12"
+    commit: "48aaa5a75"
+
+manager-schedule:
+  title: "Plan the day: a pause, and a clash moved away"
+  length: "30 seconds"
+  file: /assets/videos/manager/schedule.mp4
+  poster: /assets/videos/manager/schedule.jpg
+  scene: manager-schedule
+  recorded:
+    date: "2026-12-12"
+    commit: "48aaa5a75"

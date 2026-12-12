@@ -51,6 +51,8 @@ The name is required. Nothing on this screen checks for duplicate names, so give
 1. On the floor's card, press **Add section**.
 2. Type the section's name and press **Add section** again.
 
+![A floor card holding two sections, Side A and Side B, with the Add section button below](/assets/images/floors/floor-with-sections.png)
+
 The section gets a letter straight away: the letter its name ends in, such as `A` or `Section B`, or otherwise the first letter the floor's other sections don't use. To change it, press **Edit** on the section's row, change the **Letter** and press **Save changes**.
 
 A section cannot have its own sections.

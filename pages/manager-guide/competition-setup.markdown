@@ -150,7 +150,7 @@ The class shows **Has rounds**, and **Planned for** shows the number you created
 
 To start over with every class at once, click **Plan all again: *N* classes with rounds** above the list. It ticks every class whose rounds can be replaced. Ticking every class at the top of the list leaves these classes out, so you don't replace rounds by accident. When you create the rounds, you are asked to confirm, with the names of the classes whose rounds are replaced. A class whose rounds already have dancers is never ticked.
 
-![Plan all again above the list, and how many classes have no number to plan for](/assets/images/plan-rounds/plan-all-again.png)
+![The panel choice and the note on how many classes with rounds have no number to plan for](/assets/images/plan-rounds/plan-all-again.png)
 
 The number is remembered on the computer you created the rounds on. On another computer, **Planned for** shows 0 until people sign up, with the hint "Enter how many to plan for to create its rounds again". Enter the number, and the class is ticked.
 
@@ -192,11 +192,11 @@ Your choices are used when you create the rounds from **Arrange the day**. **Cre
 5. Under **Base it on a ready-made federation class**, check **Division**, **Discipline** and **Federation Class**. They are filled in from the class. The **Federation** is the event's own and can't be changed here; to plan from another federation's classes, change the federation in **Event details** first. **Setup** shows only when your federation has more than one round setup for the class.
 6. The plan shows the rounds you will get: for each round how many dance in it, how many go through, its heats, the length of a heat and what the judges give. A point summary from the federation's rules is marked **Unscheduled · calculated after the final**, so it takes no floor time.
 
-   ![The plan for one class with a semifinal, a final and a point summary](/assets/images/round-guide/round-guide-point-summary.png)
+   ![The Plan rounds window for one class, with a semi-final and a final and the button that creates the rounds](/assets/images/round-guide/round-guide-point-summary.png)
 
 7. Click **Create *N* rounds**. The rounds are placed in the block you picked.
 
-   ![The created rounds, with the semifinal and final on the schedule](/assets/images/round-guide/round-guide-created.png)
+   ![The class opened on its two rounds, Semi-Final and Final, with the buttons under them](/assets/images/round-guide/round-guide-created.png)
 
 When the first round would cut just one entry, or nobody, the plan says so and leaves that round out, so every entry starts in the next round. Tick **Keep the first round anyway** to dance it all the same.
 
