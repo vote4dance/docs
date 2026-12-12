@@ -18,6 +18,7 @@ child_nav_order: reversed
 * Scrutineer (Beta): A round page has one status card that changes with the round: before the start it lists the settings with **Change** on each row, then it shows the judging, the close and the result. From the start on, the settings are in a **Round settings** card, folded to one line, and each row says why it cannot change, such as **judges have marked** or **confirmed** (see [The round page](/manager-guide/live-operations/#the-round-page))
 * Scrutineer (Beta): The marks table of a final judged by placing starts with **Place**, also on the **Result** tab of a final danced as several dances (see [The round page](/manager-guide/live-operations/#the-round-page))
 * All apps: Warnings are amber instead of orange
+* Public: At an event that charges per person, the payment page starts each dancer's line with the dancer's name and **(per person)**, then the period and the class, such as *Anna Andersson (per person): E-klass Par — Standard & Latin Par E-klass U13 (Erik Berg)*. Before, the line started with the event's name and was cut off before the dancer, so a couple's two lines looked like the same entry charged twice (see [Following up and paying](/school-club/registration-for-event/#following-up-and-paying))
 
 ## 2026-12-11
  🛠️ **Improvements**

@@ -128,6 +128,10 @@ and payment.
   Find your paid invoices under **View invoice**.
 - The receipt or invoice the club gets after paying has one line per team or dancer. Each line
   names the team, its dancers and its classes, so you can match every amount to a team.
+- Some events charge per person. A couple then costs the price twice, and the payment page has
+  one line for each dancer, starting with the dancer's name and **(per person)**, such as
+  *Anna Andersson (per person): E-klass Par — Standard & Latin Par E-klass U13 (Erik Berg)*.
+  The couple's two lines are one entry, not a double registration.
 - **Edit lineup** changes the dancers while the period is open. Some events lock the lineup once
   paid. The new lineup is checked against the federation rules again. Where the federation counts your
   club's dancers, a swap is free and an extra dancer is paid for: see
