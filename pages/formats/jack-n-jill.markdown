@@ -150,6 +150,45 @@ many are alternates, and click **Update priority**: see
 [Rounds that use priority](/manager-guide/live-operations/#rounds-that-use-priority). Then press
 **Confirm round**.
 
+In Scrutineer (Beta), the round page of a leader round and of the follower round of the same
+name has a **pair header** above the status card. It shows both rounds together, so you do not
+have to switch between the two pages.
+
+![The pair header on a leader round, with the class chain above it](/assets/images/manager-live/pair-header.png)
+
+The pair header shows:
+
+- **Both roles' state**, for example **Being judged** for the leaders and **Published** for the
+  followers, with how many go through and how many are alternates.
+- **Which judge still has to hand in which role**, such as "Judge B has handed in the leaders, not
+  the followers yet".
+- **A warning when the heats do not match.** The leaders' and the followers' heat 1 are danced
+  together, so the two rounds need as many heats, and heats of the same length. The warning
+  says what differs, and **Match the followers to the leaders** (or the other way round) fixes
+  it after you confirm. The role with more dancers keeps its heats; the other role gets as many
+  heats, spread over by start number, so an order you arranged by hand is replaced. The heat length
+  is copied too.
+- **How the heats pair up on the floor**, heat by heat.
+- **The couples the cuts will make**, for example "15 leaders and 15 followers: 15 couples for
+  the Final, 3 alternates on each side". On the last round before the draw it also warns when one
+  role would be left without a partner, and what you can do about it before you confirm.
+  Judging and the number going through are checked for both roles too.
+
+![The pair header when the heats do not match](/assets/images/manager-live/pair-header-heats-mismatch.png)
+
+The buttons in the header act on both rounds at once:
+
+| Button | What it does |
+|---|---|
+| **Start both** | Starts judging in the leaders' and in the followers' round. |
+| **Close both…** | Closes judging in both, and asks first when a judge has not handed in. |
+| **Confirm both** | Confirms both rounds. On the last round before the draw it asks first when the sides are uneven. |
+| **Publish both…** (in the **···** menu) | Puts both results online together. |
+| **Draw partners →** | Opens the partner draw once both rounds are confirmed. |
+
+Each button also has a version for one role only, such as **Start the leaders only**. The class chain
+above the header shows the rounds of both roles, the draw and the couple final; click one to open it.
+
 ### Draw the couples
 
 The couples are made in the Speaker app, in the first round of the final class. When the final
