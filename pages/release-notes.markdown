@@ -18,6 +18,7 @@ child_nav_order: reversed
 * Scrutineer (Beta): A round page has one status card that changes with the round: before the start it lists the settings with **Change** on each row, then it shows the judging, the close and the result. From the start on, the settings are in a **Round settings** card, folded to one line, and each row says why it cannot change, such as **judges have marked** or **confirmed** (see [The round page](/manager-guide/live-operations/#the-round-page))
 * Scrutineer (Beta): The marks table of a final judged by placing starts with **Place**, also on the **Result** tab of a final danced as several dances (see [The round page](/manager-guide/live-operations/#the-round-page))
 * All apps: Warnings are amber instead of orange
+* Screens: When a programme item such as a lunch or a pause is on, the **Heat** screen shows its text large with **Back at ~12:30** under it, the estimated time the competition starts again. Before, it showed "Lunch - Programme" at the top and an otherwise empty screen (see [What a screen can show](/manager-guide/screens/#the-show-setting-in-manager))
 
 ## 2026-12-11
  🛠️ **Improvements**

@@ -94,6 +94,13 @@ Result**, and the spotlight durations are the screen's own settings.
 of the block, such as a pause or a prize-giving, with their estimated start, and **Back at ~13:46**
 while one is on. **Lineup** leaves them out.
 
+**Heat** shows a programme item that is on, such as a lunch, across the whole screen: its text,
+large, and **Back at ~12:30** under it, so the hall can see when the competition starts again. The
+time is the item's estimated start in the schedule plus its length, so it moves if the rounds before
+it run late.
+
+![The Heat screen during lunch, with Back at ~12:30 under it](/assets/images/programme-items/heat-screen-item.png)
+
 ![A schedule screen with a prize-giving and a pause that is on](/assets/images/programme-items/venue-schedule-items.png)
 
 ### What the speaker pushes
