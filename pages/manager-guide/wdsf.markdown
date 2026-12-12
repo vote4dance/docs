@@ -18,7 +18,7 @@ help:
 
 When your event runs WDSF competitions, Vote4Dance works directly with WDSF. You import the competitions and their couples from WDSF, keep start numbers, check-in and officials in step with WDSF while you prepare and run the event, and send the results to WDSF when each class is done. Nothing has to be typed in twice.
 
-This page is about the new Manager. Everything here appears only in an event whose federation is WDSF.
+Everything here appears in Scrutineer only in an event whose federation is WDSF. "Scrutineer" on this page also means WDSF's own role: the person WDSF lists as the scrutineer of a competition.
 
 ## What you need
 
@@ -45,8 +45,6 @@ Lost the token? Open it again from the **API Tokens** list on WDSF to see its va
 
 When WDSF no longer accepts the token, for example because it was deleted in your WDSF profile, Vote4Dance says **WDSF did not accept the token** and nothing is changed on WDSF. Make a new token and paste it again.
 
-In the classic Manager, the WDSF dialog asks for the same token instead of your username and password.
-
 ## Import competitions from WDSF
 
 Start here: the import creates a class for each WDSF competition, linked to it, and can bring in the couples and officials at the same time.
@@ -60,7 +58,7 @@ Start here: the import creates a class for each WDSF competition, linked to it, 
 4. Under **Also bring in**, choose what comes along:
    - **Registered couples, solos and teams**. Their age is checked against each competition.
    - **Adjudicators and officials, with their WDSF letters**.
-5. Click **Import**. Vote4Dance shows how many classes were made or updated and how many participants came in.
+5. Click **Import *N* competitions**. Vote4Dance shows how many classes were made or updated and how many participants came in.
 
 You can import again later, for example after late registrations on WDSF. Classes that are already linked are updated, not copied. An import only brings in what WDSF owns: names, country and start numbers. Placements, check-in, withdrawals, clubs and points you set here stay as they are.
 
