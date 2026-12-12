@@ -1,0 +1,7 @@
+{%- assign video = site.data.videos[include.key] -%}
+<figure class="video">
+  <video controls playsinline muted preload="none" poster="{{ video.poster | relative_url }}" aria-label="{{ video.title }}">
+    <source src="{{ video.file | relative_url }}" type="video/mp4">
+  </video>
+  <figcaption>{{ video.title }} ({{ video.length }}, no sound)</figcaption>
+</figure>

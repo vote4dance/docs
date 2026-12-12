@@ -1,0 +1,34 @@
+# Videos shown in the guide. A page embeds one by its key:
+#   {% include video.html key="checkin-scan" %}
+# The files live under assets/videos/. They are recorded from the test stack
+# with made-up people and events only.
+
+checkin-scan:
+  title: "One arrival, from scan to green"
+  length: "14 seconds"
+  file: /assets/videos/checkin/scan.mp4
+  poster: /assets/videos/checkin/scan.jpg
+
+checkin-find-by-name:
+  title: "Somebody without their code: find them by name"
+  length: "15 seconds"
+  file: /assets/videos/checkin/find-by-name.mp4
+  poster: /assets/videos/checkin/find-by-name.jpg
+
+checkin-already-arrived:
+  title: "Somebody who is already marked as arrived"
+  length: "17 seconds"
+  file: /assets/videos/checkin/already-arrived.mp4
+  poster: /assets/videos/checkin/already-arrived.jpg
+
+checkin-rush:
+  title: "The network drops in the middle of a rush"
+  length: "25 seconds"
+  file: /assets/videos/checkin/rush.mp4
+  poster: /assets/videos/checkin/rush.jpg
+
+checkin-tickets:
+  title: "Somebody without a ticket: sell one at the desk"
+  length: "40 seconds"
+  file: /assets/videos/checkin/tickets.mp4
+  poster: /assets/videos/checkin/tickets.jpg
