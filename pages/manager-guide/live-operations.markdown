@@ -51,6 +51,39 @@ Go through this list 30 to 60 minutes before the first round.
 | What the public may see is set | `Manager → Audience → Live results`. See [What the audience sees](#what-the-audience-sees). |
 | You have paper to fall back on | Printed heat lists and judging sheets from the round page (see [The round page](#the-round-page)), and the clubs' dancer lists from **Print dancer lists** on the Check-in page. |
 
+## The run sheet
+
+In Scrutineer (Beta), **Live** → **Schedule**, and the column on the right of every round page, is the run sheet. It
+answers one question: what needs me now? It has these cards, from the top:
+
+- **Now** shows the rounds on the floor, with how many judges have handed in. A round where every
+  judge is in has **Review & close**.
+- **Up next** shows the next round and its time, with **Open**.
+- **Needs you** lists every round that waits for a decision, with a button for it:
+
+  | The line says | Button | What it opens |
+  |---|---|---|
+  | **to confirm** | **Confirm…** | The round, with the confirm step. |
+  | **tie to settle** | **Settle…** | The round, with the tie to settle. |
+  | **to publish** | **Publish…** | The round, with the publish dialog open. Nothing goes online before you confirm there. |
+  | **held for** a prize-giving | **Open** | The round. Its result goes online when you publish the ceremony. |
+
+  When there are more than five, **+ N more** shows the rest.
+- **Later** lists what is coming, in order: the rounds still to run, and the prize-givings.
+  Each line has its start time, and the planned and the estimated time.
+- When everything on the day is done, a card says **Everything on** the day **is done**, with
+  **View results**.
+
+![The run sheet: Now, Up next and Needs you, with 42 min behind next to the title](/assets/images/manager-live/run-sheet.png)
+
+On a round page the same cards stand in the right-hand column, so you can go to the next round that
+needs you without going back to the schedule.
+
+![The cards in the right-hand column of a round page](/assets/images/manager-live/needs-you-column.png)
+
+When the day runs late, a small **N min behind** pill stands next to the title. See
+[Schedule drift](#schedule-drift).
+
 ## The round page
 
 Everything you do to a round, you do on its page. There are two ways to open it:
@@ -86,6 +119,43 @@ A round has one status at a time:
 | **Closed** | "Results and placements overview" | Judging is over. You decide who goes on. |
 | **Confirmed** | "Approved for presentation" | The participants have been sent to their next round. |
 | **Published** | "Available online" | The results are public. |
+
+In Scrutineer (Beta), the top of the round page is one status card that changes with the status of
+the round. It says what is true now and what you can do:
+
+| Status | The card says | Buttons |
+|---|---|---|
+| **Not started** | **Ready to start**, or **Can't start yet** with the reason. Under it, "Check the settings before you start. Judges see them as soon as you start." and the list of the round's settings. | **Start judging** |
+| **In progress** | **Being judged**, how many judges have handed in, how many go through and, with a tie at the cut, which start numbers share the place. | **Close judging…**, or **Close & confirm** or **Close & decide** or **Close & settle the tie** when every judge is in |
+| **Closed** | **Judging closed**, and who is through. With a tie at the cut: "Tie at the cut", with the start numbers. | **Confirm**, or **Decide** when something is left to settle |
+| **Confirmed** | **Confirmed**, who went through and to which round, and whether the result is online yet. | **Publish results…** and the next round |
+| **Published** | **Results are online**, and the final result with its places. | |
+
+![Before the start: the status card lists the settings, each with Change](/assets/images/manager-live/round-not-started.png)
+
+Judges' names are in the **Judges** card only. The status card shows counts and rings.
+
+From the start on, the settings sit in the **Round settings** card, folded to one line that
+reads, for example, "Select judging, 6 crosses · 10 in 2 heats of 1:30 · 6 to Final · Panel 1".
+Press **Show** to open the list and **Hide** to fold it. Each row ends with **Change**, or says why
+it cannot be changed:
+
+- **judges have marked**: judges have marked the round. Use **Clear marks** first, see
+  [Wrong judging type on a round in progress](#wrong-judging-type-on-a-round-in-progress).
+- **confirmed**: the round is confirmed. Use **Re-open** first, see
+  [A round was closed, confirmed or published too early](#a-round-was-closed-confirmed-or-published-too-early).
+
+![A closed round with a tie at the cut: Round settings folded under the status card](/assets/images/manager-live/round-tie-at-cut.png)
+
+![A confirmed round, with Publish results… and Start for the next round](/assets/images/manager-live/round-confirmed.png)
+
+In a final judged by placing, the marks table leads with **Place**, and so does the **Result**
+tab of a final danced as several dances.
+
+![The Result tab of a multi-dance final, with Place first](/assets/images/manager-live/result-tab-place-first.png)
+
+Above the status card, the class chain shows the rounds of the class, with the round you are on
+highlighted. Click one to open it.
 
 The printer button in the **Judge results** card prints the heat list, the judging sheets, the
 diplomas and the result.
@@ -139,7 +209,10 @@ Do these steps for every round. The buttons are in the **Round status** card.
 **Previous status** takes the round one status back. See
 [A round was closed, confirmed or published too early](#a-round-was-closed-confirmed-or-published-too-early).
 
-In Scrutineer (Beta), a round goes back with **Re-open round**, and published results are taken
+In Scrutineer (Beta), steps 3 to 8 are the buttons in the status card, and the settings you check
+in step 2 are the list in the card before the start. **Confirm…**, **Settle…** and **Publish…** in
+the **Needs you** card of the [run sheet](#the-run-sheet) open the round at the right step. A
+round goes back with **Re-open round**, and published results are taken
 offline with **Take results offline…** in the round's **⋯** menu.
 
 ### Check where the round sends its participants
@@ -900,9 +973,10 @@ schedule item you see **Planned end** and, once the day runs late or early, **Es
 and **Total delay**. The **Offset** column shows how far each round ran over its plan.
 
 In Scrutineer (Beta) the same figures are under **Setup** → **Schedule** for every schedule item
-where a round has started. Its **Live** schedule tags an item that still has rounds to run with
-the same delay in whole minutes once it is 5 minutes or more, for example **5 min behind** or
-**7 min ahead**. From 5 minutes Live also offers **Move start times…** for the items that follow.
+where a round has started. Its **Live** schedule shows the delay in whole minutes as a small pill next to the title once
+it is 5 minutes or more, for example **42 min behind** or **7 min ahead**. Next to the pill,
+**Move start times…** moves the start times of the items that follow. There is no banner for the
+delay any more.
 Each round on the **Live** schedule shows how many start in it and, when it is danced in two or
 more heats, how many heats, such as **15 starters** and **2 heats** under it.
 

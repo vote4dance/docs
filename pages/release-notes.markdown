@@ -11,9 +11,15 @@ child_nav_order: reversed
 # Release notes
 ## 2026-12-12
  ⭐ **New**
-* Scrutineer: **Send invitation** on a person's row under **People & access** e-mails a helper which event and function they have, with a link that opens their app. You can add a note of your own, and the e-mail is in the helper's language. A check-in helper also gets a short video and a one-page staff card (see [Sending a helper their invitation](/manager-guide/users-and-stations/#sending-a-helper-their-invitation))
+* Scrutineer (Beta): A Jack & Jill round page has a **pair header** with the leaders' and the followers' round together: both states, which judge still has to hand in which role, a warning when the heats do not match with **Match the followers to the leaders**, how the heats pair up, and the couples the cuts will make before you confirm. **Start both**, **Close both…**, **Confirm both**, **Publish both…** and **Draw partners →** act on both rounds (see [The prelims](/jack-n-jill/#the-prelims))
+* Scrutineer (Beta): **Send invitation** on a person's row under **People & access** e-mails a helper which event and function they have, with a link that opens their app. You can add a note of your own, and the e-mail is in the helper's language. A check-in helper also gets a short video and a one-page staff card (see [Sending a helper their invitation](/manager-guide/users-and-stations/#sending-a-helper-their-invitation))
 
  🛠️ **Improvements**
+* Scrutineer (Beta): The run sheet in **Live** has a **Needs you** card with the rounds to confirm, ties to settle and results to publish, each with a button, and a **Later** card with what is coming, including prize-givings. The delay is a small **N min behind** pill next to the title with **Move start times…**, instead of a banner (see [The run sheet](/manager-guide/live-operations/#the-run-sheet) and [Schedule drift](/manager-guide/live-operations/#schedule-drift))
+* Scrutineer (Beta): A round page has one status card that changes with the round: before the start it lists the settings with **Change** on each row, then it shows the judging, the close and the result. From the start on, the settings are in a **Round settings** card, folded to one line, and each row says why it cannot change, such as **judges have marked** or **confirmed** (see [The round page](/manager-guide/live-operations/#the-round-page))
+* Scrutineer (Beta): The marks table of a final judged by placing starts with **Place**, also on the **Result** tab of a final danced as several dances (see [The round page](/manager-guide/live-operations/#the-round-page))
+* All apps: Warnings are amber instead of orange
+* Screens: When a programme item such as a lunch or a pause is on, the **Heat** screen shows its text large with **Back at ~12:30** under it, the estimated time the competition starts again. Before, it showed "Lunch - Programme" at the top and an otherwise empty screen (see [What a screen can show](/manager-guide/screens/#the-show-setting-in-manager))
 * Public: When you open a link to an event app without being signed in, the sign-in page now says where you are going, for example "Sign in to open Check-in at" and the event's name
 
 ## 2026-12-11
@@ -21,6 +27,7 @@ child_nav_order: reversed
 * Check-in: Going back from a dancer's screen, or scanning the next dancer, no longer shows a warning that the dancer was not marked arrived (see [Working through a queue](/manager-guide/the-door/#working-through-a-queue))
 * Check-in, Judging, Café and Screens: When the hall's Wi-Fi drops for a moment, a check-in desk, judge tablet, till or TV keeps the screen it was on, with a message at the top that it is reconnecting. Before, the whole screen went blank until the connection was back (see [Working through a queue](/manager-guide/the-door/#working-through-a-queue))
 * Check-in: An arrival pressed while the hall's Wi-Fi is down now waits on the desk and is sent by itself when the connection is back, with the time you pressed **Arrived**. The dancer shows as **Arrived** with *Waiting to send*, and a message says how many arrivals are waiting. Before, it failed and had to be saved again with **Try again** (see [Working through a queue](/manager-guide/the-door/#working-through-a-queue))
+* Check-in: On a tablet or phone, the **Checkout** bar on **Sell** now sits above the scanner while the desk is scanning. Before, the scanner covered it, and you had to press **Stop** before you could check out (see [Selling at the desk](/manager-guide/the-door/#selling-at-the-desk))
 
 ## 2026-12-10
  ⭐ **New**
