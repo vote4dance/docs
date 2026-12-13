@@ -12,6 +12,21 @@ child_nav_order: reversed
 ## 2026-12-13
  🛠️ **Improvements**
 * Scrutineer (Beta): Setting up a first Jack & Jill is clearer. **Create event** lists every federation with its short name, such as *Svenska DanssportFörbundet (DSF)*. **Add a Jack & Jill** confirms when it's added and says **Dance** is optional. **Arrange the day** names the block after the Jack & Jill and says its warnings need no action. Without a federation, **Plan rounds** says the classes get the standard rounds (see [In Scrutineer (Beta): Add a Jack & Jill](/jack-n-jill/#in-scrutineer-beta-add-a-jack--jill))
+* Judging: After a judge picks their name on a shared tablet and enters their PIN, the tablet goes straight to the waiting screen. Before, it asked for the same PIN again (see [PIN](/manager-guide/judges/#pin))
+* Scrutineer (Beta): A closed practice event can be opened again from its overview, with the status tag or the **⋯** menu, as a live event can (see [Step 1: Create a practice event](/manager-guide/test-run/#step-1-create-a-practice-event))
+* Scrutineer (Beta): Before any round exists, the overview's **Judges** step counts each class's judging panel. It said **No panel yet** even when every class had one
+* Scrutineer (Beta): On **Floors**, a screen that follows all floors now counts on every floor, and the card says "1 screen" and "1 round" instead of "1 screens" (see [Screens](/manager-guide/floors/#screens))
+* Scrutineer (Beta): **Docs** in the menu on the **Diplomas** page now opens the diploma guide (see [Customizing diplomas](/manager-guide/diploma-customization/))
+* Scrutineer (Beta): The overview no longer has a **Classic manager** button
+* Scrutineer (Beta) and Speaker: Wording fixes. The judge's **⋯** menu on a round says "Submit A's sheet…", the quiz names the app Scrutineer and says "the screen Main floor" instead of "the Main floor screen screen", and the round checks name **How many go through** and the round's **Settings** tab, the field and tab you actually see
+* Public: In English, the place column of the result table is headed **Place**. It said "Plac"
+* Scrutineer (Beta): On the **Check-in** page, the clubs' **Cancelled** column and the **Cancellations** list keep the cancellations after you press **Apply**. Before, both fell back to 0 and "Nobody has cancelled yet" (see [Apply the check-in](/manager-guide/organization-check-in/#apply-the-check-in))
+* Check-in: In the **Sign** dialog, **Phone** says it is required only once you leave the field with too short a number, not as soon as the dialog opens (see [Organization check-in](/manager-guide/organization-check-in/))
+* Check-in: **Organization check-in** lists clubs by name, in name order, with the short code beside it. Before, it showed only the short codes (see [Organization check-in](/manager-guide/organization-check-in/))
+* Public: Visitors who are not signed in no longer see the **Upgrade to Premium** box above an event's results, schedule and competitors
+* Scrutineer (Beta): An autopilot countdown confirms the round when it reaches 0:00 on any day. Before, outside the event's day, and just after midnight on it, it could sit at 0:00 for up to a minute (see [Let autopilot run a round](/manager-guide/live-operations/#let-autopilot-run-a-round))
+* Scrutineer (Beta): On the run sheet, **Up next** never shows an earlier time than **Now** when you start a round ahead of its turn (see [The run sheet](/manager-guide/live-operations/#the-run-sheet))
+* Scrutineer (Beta): The **N min behind** pill shows only on one of the event's days. Before an event, it compared the schedule with today's clock and could say "13 h 28 min behind" (see [Schedule drift](/manager-guide/live-operations/#schedule-drift))
 
 ## 2026-12-12
  ⭐ **New**
