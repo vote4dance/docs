@@ -9,6 +9,11 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-13
+ 🛠️ **Improvements**
+* Scrutineer (Beta): After you move a round on the schedule with **Move to…** or by dragging it, **Schedule conflicts** and the schedule's "dancers are in overlapping rounds" warning update at once. Before, they could show the old clash for up to 5 minutes (see [Conflicts](/manager-guide/schedule/#conflicts))
+* Scrutineer (Beta): **Schedule conflicts** shows round times in the event's time zone, as the schedule does, also on a computer set to another time zone. Before, a Stockholm round at 10:00 read 09:00 on a computer set to London; the exported CSV had the same error (see [Conflicts](/manager-guide/schedule/#conflicts))
+
 ## 2026-12-12
  ⭐ **New**
 * Manager: **Sign-ups by entry** shows the places of each class and approves the waiting dancers that fit, in registration order, with one button and an optional email to the dancers; approving by hand over the limit warns you first (see [Approve up to the class limit](/manager-guide/entries-and-participants/#approve-up-to-the-class-limit))
