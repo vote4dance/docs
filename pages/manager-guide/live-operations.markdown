@@ -460,7 +460,10 @@ On a round's page in **Live**:
 2. While the round is not started or being judged, a box opens with the number. Use **−** and
    **+**, or type it, and click **Save** (or press **Enter**). On a round being judged, the box
    warns you first.
-3. Once judging is closed, **Through** opens **How many go through?** instead, where you pick the
+3. Under the number the box says what judges cross. If it says, for example, **Judges cross 5,
+   but 6 go through**, click **Save** without changing the number: the judges then cross 6 again.
+   This works until the first mark is in.
+4. Once judging is closed, **Through** opens **How many go through?** instead, where you pick the
    number from the result. **Choose how many go through…** in the status card opens it too.
 
 On a confirmed round, **Change how many go through…** in the **⋯** menu says who comes out of the

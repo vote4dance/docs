@@ -9,6 +9,7 @@ help:
   manager.event.competitions: ""
   manager.comp.classes: step-1-create-classes
   manager.comp.classes.round: step-2-build-rounds-from-classes
+  manager.comp.classes.round.second-chance: a-second-chance-in-the-first-round
   manager.comp.classes.heats-not-needed: heats-not-needed
   manager.comp.classes.plan-rounds: plan-the-rounds-of-many-classes-at-once
   manager.comp.classes.plan-blocks: choose-what-goes-in-each-of-your-blocks
@@ -201,6 +202,18 @@ Your choices are used when you create the rounds from **Arrange the day**. **Cre
 When the first round would cut just one entry, or nobody, the plan says so and leaves that round out, so every entry starts in the next round. Tick **Keep the first round anyway** to dance it all the same.
 
 You can change every round afterwards in its settings: see [Round settings](#round-settings).
+
+### A second chance in the first round
+
+Some federations' setups add a second chance to the first round, for example **Extrachans** under **Setup**. The dancers who don't go straight through dance it, and the best of them join the next round. The plan shares the next round's places between the two: when the next round has 12 places and the second chance sends 2 on, the first round sends 10 straight through, and the other 10 dance the second chance and are placed from 11th.
+
+In the plan, the second chance is listed under the first round's name, and **Go through** shows how many the first round sends straight through.
+
+![The plan for one class: the quarter-final with Extrachans sends 10 straight through to a semi-final of 12](/assets/images/round-guide/round-guide-second-chance.png)
+
+If your federation's setup doesn't say how many the second chance sends on, the plan says so under the round: "No number through is set for the second chance…". The first round then sends the next round's full number straight through, and the second chance sends nobody on. After you click **Create *N* rounds**, open the second chance round's settings and set **How many go through**, then lower the first round's own **How many go through** by the same number, so the two together fill the next round.
+
+![The warning in the plan that no number through is set for the second chance Extrachans](/assets/images/round-guide/round-guide-second-chance-missing.png)
 
 ### Run the Round guide again
 

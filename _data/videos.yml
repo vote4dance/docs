@@ -2,36 +2,62 @@
 #   {% include video.html key="checkin-scan" %}
 # The files live under assets/videos/. They are recorded from the test stack
 # with made-up people and events only.
+#
+# scene:    the monorepo scene that records the clip, tests/e2e/video/<scene>.scene.ts;
+#           what it shows is in its catalogue entry, tests/e2e/video/entries/<scene>.ts.
+# recorded: the date and monorepo commit of the take this file is, as in the scene's
+#           receipt (tests/e2e/video/entries/<scene>.receipt.json). `video:check` in the
+#           monorepo says when a clip needs recording again; see "Videos" in the README.
 
 checkin-scan:
   title: "One arrival, from scan to green"
-  length: "14 seconds"
+  length: "13 seconds"
   file: /assets/videos/checkin/scan.mp4
   poster: /assets/videos/checkin/scan.jpg
+  scene: checkin-scan
+  recorded:
+    date: 2026-12-12
+    commit: f9a3287e3
 
 checkin-find-by-name:
   title: "Somebody without their code: find them by name"
-  length: "15 seconds"
+  length: "14 seconds"
   file: /assets/videos/checkin/find-by-name.mp4
   poster: /assets/videos/checkin/find-by-name.jpg
+  scene: checkin-find-by-name
+  recorded:
+    date: 2026-12-12
+    commit: f9a3287e3
 
 checkin-already-arrived:
   title: "Somebody who is already marked as arrived"
   length: "17 seconds"
   file: /assets/videos/checkin/already-arrived.mp4
   poster: /assets/videos/checkin/already-arrived.jpg
+  scene: checkin-already-arrived
+  recorded:
+    date: 2026-12-12
+    commit: f9a3287e3
 
 checkin-rush:
   title: "The network drops in the middle of a rush"
-  length: "25 seconds"
+  length: "24 seconds"
   file: /assets/videos/checkin/rush.mp4
   poster: /assets/videos/checkin/rush.jpg
+  scene: checkin-rush
+  recorded:
+    date: 2026-12-12
+    commit: f9a3287e3
 
 checkin-tickets:
   title: "Somebody without a ticket: sell one at the desk"
   length: "40 seconds"
   file: /assets/videos/checkin/tickets.mp4
   poster: /assets/videos/checkin/tickets.jpg
+  scene: checkin-tickets
+  recorded:
+    date: 2026-12-12
+    commit: f9a3287e3
 
 checkin-morning:
   title: "A morning at the door: scan, find by name, already arrived"
@@ -40,8 +66,8 @@ checkin-morning:
   poster: /assets/videos/checkin/morning.jpg
   scene: checkin-morning
   recorded:
-    date: "2026-12-12"
-    commit: "f9a3287e3"
+    date: 2026-12-12
+    commit: f9a3287e3
 
 checkin-walkup:
   title: "A walk-up dancer: pay at the door, add a class, get a start number"
@@ -50,8 +76,8 @@ checkin-walkup:
   poster: /assets/videos/checkin/walkup.jpg
   scene: checkin-walkup
   recorded:
-    date: "2026-12-12"
-    commit: "f9a3287e3"
+    date: 2026-12-12
+    commit: f9a3287e3
 
 checkin-mixups:
   title: "Mix-ups at the desk: not on this event, change class"
@@ -60,8 +86,8 @@ checkin-mixups:
   poster: /assets/videos/checkin/mixups.jpg
   scene: checkin-mixups
   recorded:
-    date: "2026-12-12"
-    commit: "f9a3287e3"
+    date: 2026-12-12
+    commit: f9a3287e3
 
 checkin-places:
   title: "A full class: move a dancer to a class with room"
@@ -70,8 +96,8 @@ checkin-places:
   poster: /assets/videos/checkin/places.jpg
   scene: checkin-places
   recorded:
-    date: "2026-12-12"
-    commit: "f9a3287e3"
+    date: 2026-12-12
+    commit: f9a3287e3
 
 manager-create-event:
   title: "Create an event and land on its checklist"
@@ -80,8 +106,8 @@ manager-create-event:
   poster: /assets/videos/manager/create-event.jpg
   scene: manager-create-event
   recorded:
-    date: "2026-12-12"
-    commit: "9210aba39"
+    date: 2026-12-12
+    commit: 9210aba39
 
 manager-connect-device:
   title: "A TV becomes a screen in the hall"
@@ -90,8 +116,8 @@ manager-connect-device:
   poster: /assets/videos/manager/connect-device.jpg
   scene: manager-connect-device
   recorded:
-    date: "2026-12-12"
-    commit: "9210aba39"
+    date: 2026-12-12
+    commit: 9210aba39
 
 manager-judge-tablet:
   title: "A judge tablet joins the event"
@@ -100,8 +126,8 @@ manager-judge-tablet:
   poster: /assets/videos/manager/judge-tablet.jpg
   scene: manager-judge-tablet
   recorded:
-    date: "2026-12-12"
-    commit: "9210aba39"
+    date: 2026-12-12
+    commit: 9210aba39
 
 manager-suggest-seats:
   title: "Let Vote4Dance fill the open seats on the panels"
@@ -110,8 +136,8 @@ manager-suggest-seats:
   poster: /assets/videos/manager/suggest-seats.jpg
   scene: manager-suggest-seats
   recorded:
-    date: "2026-12-12"
-    commit: "9210aba39"
+    date: 2026-12-12
+    commit: 9210aba39
 
 manager-swap-judge:
   title: "A judge who can’t judge one class"
@@ -120,8 +146,8 @@ manager-swap-judge:
   poster: /assets/videos/manager/swap-judge.jpg
   scene: manager-swap-judge
   recorded:
-    date: "2026-12-12"
-    commit: "9210aba39"
+    date: 2026-12-12
+    commit: 9210aba39
 
 manager-plan-rounds:
   title: "Plan the rounds of many classes at once"
@@ -130,8 +156,8 @@ manager-plan-rounds:
   poster: /assets/videos/manager/plan-rounds.jpg
   scene: manager-plan-rounds
   recorded:
-    date: "2026-12-12"
-    commit: "9210aba39"
+    date: 2026-12-12
+    commit: 9210aba39
 
 manager-import-entries:
   title: "Bring the sign-ups into Participants"
@@ -140,8 +166,8 @@ manager-import-entries:
   poster: /assets/videos/manager/import-entries.jpg
   scene: manager-import-entries
   recorded:
-    date: "2026-12-12"
-    commit: "9210aba39"
+    date: 2026-12-12
+    commit: 9210aba39
 
 manager-club-signs:
   title: "A club checks in on the day, and you apply it"
@@ -150,8 +176,8 @@ manager-club-signs:
   poster: /assets/videos/manager/club-signs.jpg
   scene: manager-club-signs
   recorded:
-    date: "2026-12-12"
-    commit: "9210aba39"
+    date: 2026-12-12
+    commit: 9210aba39
 
 manager-schedule:
   title: "Plan the day: a pause, and a clash moved away"
@@ -160,8 +186,8 @@ manager-schedule:
   poster: /assets/videos/manager/schedule.jpg
   scene: manager-schedule
   recorded:
-    date: "2026-12-12"
-    commit: "9210aba39"
+    date: 2026-12-12
+    commit: 9210aba39
 
 manager-run-a-round:
   title: "Run a round, from Start judging to Publish results"
@@ -170,8 +196,8 @@ manager-run-a-round:
   poster: /assets/videos/manager/run-a-round.jpg
   scene: manager-run-a-round
   recorded:
-    date: "2026-12-12"
-    commit: "9210aba39"
+    date: 2026-12-12
+    commit: 9210aba39
 
 manager-autopilot:
   title: "Autopilot runs the rest of a round and starts the next"
@@ -180,8 +206,8 @@ manager-autopilot:
   poster: /assets/videos/manager/autopilot.jpg
   scene: manager-autopilot
   recorded:
-    date: "2026-12-13"
-    commit: "9210aba39"
+    date: 2026-12-13
+    commit: 9210aba39
 
 manager-sponsor-video:
   title: "A sponsor's video, from approval to the screen"
@@ -190,8 +216,8 @@ manager-sponsor-video:
   poster: /assets/videos/manager/sponsor-video.jpg
   scene: manager-sponsor-video
   recorded:
-    date: "2026-12-12"
-    commit: "9210aba39"
+    date: 2026-12-12
+    commit: 9210aba39
 
 manager-quiz:
   title: "Run a live quiz from the Speaker app"
@@ -200,8 +226,8 @@ manager-quiz:
   poster: /assets/videos/manager/quiz.jpg
   scene: manager-quiz
   recorded:
-    date: "2026-12-12"
-    commit: "9210aba39"
+    date: 2026-12-12
+    commit: 9210aba39
 
 manager-shop-product:
   title: "Put a ticket on sale"
@@ -210,8 +236,8 @@ manager-shop-product:
   poster: /assets/videos/manager/shop-product.jpg
   scene: manager-shop-product
   recorded:
-    date: "2026-12-12"
-    commit: "9210aba39"
+    date: 2026-12-12
+    commit: 9210aba39
 
 manager-close-competition:
   title: "Publish all results and close the competition"
@@ -220,5 +246,5 @@ manager-close-competition:
   poster: /assets/videos/manager/close-competition.jpg
   scene: manager-close-competition
   recorded:
-    date: "2026-12-12"
-    commit: "9210aba39"
+    date: 2026-12-12
+    commit: 9210aba39

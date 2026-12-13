@@ -9,6 +9,7 @@ help:
   manager.comp.registration.organization-signing: organizations-sign-their-dancers-entries
   manager.comp.registration.organization-signing.mark-paid: mark-an-organization-as-paid-manual-payment
   manager.comp.registration.organization-signing.reminders: send-reminders
+  manager.comp.registration.places: approve-up-to-the-class-limit
   manager.comp.registration.data: data-transfer
   manager.comp.registration.start-list: when-the-start-list-and-a-registration-differ
   manager.comp.registration.start-list.refused: when-applying-is-refused
@@ -52,7 +53,7 @@ Good to know:
 
 To change several sign-ups at once, tick their rows first and then choose the status on one of them. While rows are ticked, the change applies to the ticked rows only.
 
-When the class has [places](/manager-guide/registration-periods/#places-for-the-check-in-desk) and approving would go over them, or others are ahead in the queue, a window asks first. Press **Approve anyway** to approve all the same.
+When the class has [places](/manager-guide/registration-periods/#places-for-the-check-in-desk) and approving would go over them, or others are ahead in the queue, a window asks first (see [Approving by hand over the limit](#approving-by-hand-over-the-limit)).
 
 **With manual payment,** approve a sign-up once you have received the money. To record the payment, press the pen on the row, set **Payment** to **Yes** and press **Ok**. Then set the status to **Approved** if it is still **Preliminary**.
 
@@ -76,6 +77,62 @@ To split a class that has grown too big by age, use the **Age** column on the **
    ![Move to class with two sign-ups ticked and the class to move them to chosen](/assets/images/registration/registration-move-to-class.png)
 
 Do this before you bring the sign-ups into Participants. The column is there when at least one dancer in the event has a birth date, and it is hidden on narrow screens.
+
+### Approve up to the class limit
+
+When a class has a limit on places and more dancers are waiting than fit, you do not have to approve them one by one and count. The **Sign-ups by entry** tab shows how full each class is and approves the waiting dancers that fit, first come, first served, in one go.
+
+1. On the **Registration** page, open the **Sign-ups by entry** tab. **How it works** at the top right of the table opens this section.
+2. Look at the **Places** column of the class. The bar says how many places are taken, for example "11 of 25 · 14 free places", "15 of 15 · Full" or "No limit". The **Waiting** column counts the sign-ups still waiting for approval.
+3. Press the button on the row:
+   - **Approve the 14 that fit** approves the waiting sign-ups that fit, in the order they registered. Both the places of the class and the places of the registration period count.
+   - **Approve all 10** is shown when the class has no limit.
+   - A full class has no button. It says "Full · 8 waiting. Approve one by hand in the list." Approve one by hand on the **Sign-ups** tab if you want to let someone in.
+4. A window asks "Approve the 25 that fit in …?". It lists the dancers, when they registered, their status and whether they have paid, and says how many of them have paid and which ones stay waiting because there is no room. Check the list. Only the first rows are shown; **… 19 more (show all)** shows the rest.
+5. The box **Email the dancers that their sign-up is approved** is ticked every time the window opens. Untick it to approve without sending any email. A dancer who is approved in several classes gets one email.
+6. Press **Approve 25**.
+
+![The Sign-ups by entry tab with the places of each class and the button that approves the ones that fit](/assets/images/registration/places-rows.png)
+
+![The window that asks to approve the entries that fit](/assets/images/registration/approve-confirm.png)
+
+Click a class row to open it and see the queue before you approve: the waiting dancers in registration order, each with a tag that says whether the dancer fits. Long runs are folded, such as "… 3 to 49".
+
+#### Jack & Jill and Mix & Match
+
+A class danced in pairs of roles has one row with two bars, **Leaders** and **Followers**. The button reads "Approve leaders: 50, followers: 51". Leaders and followers are approved one at a time, so the difference between them never goes over the largest difference between roles that the class allows. A dancer who would unbalance the roles waits until someone of the other role has been taken in.
+
+Open the row to see the places (for example "Leaders 52 · Followers 52 · Largest difference between roles: 1") and two queues, **Leaders** and **Followers**, each with the number waiting. The tags tell why someone waits:
+
+| Tag | Meaning |
+|---|---|
+| **Fits** | There is room now. |
+| **Fits once a follower has been taken in** (or a leader) | There is room as soon as someone of the other role is approved. |
+| **No room: would unbalance the roles** | Approving this dancer would make the difference between leaders and followers larger than allowed. |
+| **No room: role full** | There are no places left for this role. |
+| **No room: class full** | There are no places left in the class (in a class without roles). |
+
+![A Jack & Jill class opened, with the places and the two queues of leaders and followers](/assets/images/registration/places-pair.png)
+
+#### While it approves
+
+A window "Approving in …" shows the progress, such as "Approving 3 of 25", with the name of the dancer. Each sign-up is checked against the latest list just before it is approved: it must still be waiting and still fit. **Stop** ends the run after the sign-up being approved; those already approved stay approved and the rest stay waiting.
+
+When it is done, a message says "25 approved in …", and "The dancers are emailed within a minute." or "No emails sent." if you unticked the box.
+
+If something changes while it runs, for example someone else approves or cancels a sign-up, or a sign-up no longer fits, it stops with **Stopped: the list changed.** and the number approved, and names the dancer concerned. Nothing was changed for that dancer, and the rest stay waiting. Press the button again to continue. **Stopped: the list did not update in time** means the screen was slow to catch up. Try again in a moment.
+
+**Take in** in the Check-in app does not send an email (see [Places and the waiting list](/manager-guide/the-door/#places-and-the-waiting-list)). The button here does, unless you untick the box.
+
+#### Approving by hand over the limit
+
+When you approve one sign-up on the **Sign-ups** tab and it would not fit, a window "Approve …?" says why:
+
+- the sign-up goes over the places of the class,
+- others are ahead of it in the queue and fit first, so approving it leaves room for one fewer of them, or
+- it would make the difference between leaders and followers larger than allowed.
+
+Press **Approve anyway** if you want to do it regardless, for example for a dancer you have promised a place. When you have ticked several rows, a window "Approve the 3 selected sign-ups?" lists which fit and which do not. Choose **Approve all 3**, or **Approve only the 2 that fit**.
 
 ### Paid twice after cancelling
 

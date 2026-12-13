@@ -8,7 +8,6 @@ nav_order: 2
 help:
   manager.comp.classes.round.place: add-a-round-between-two-rounds
   manager.comp.classes.round.parts: dance-a-round-in-parts
-  manager.comp.classes.round.second-chance: send-the-rest-to-a-second-chance-or-a-b-final
 ---
 
 # Adding rounds by hand
@@ -85,7 +84,7 @@ The class's rounds now show the link on the round you chose, for example "4 go t
 
 ![The rounds of a class, where the semifinal sends the rest to the second chance](/assets/images/round-guide/rounds-rest-to-second-chance.png)
 
-When the round plan shows "No number through is set for the second chance", the second chance sends nobody on. Set its **How many go through** on the round once it is created.
+When the round plan shows "No number through is set for the second chance", the second chance sends nobody on. Set its **How many go through** on the round once it is created (see [A second chance in the first round](/manager-guide/competition-setup/#a-second-chance-in-the-first-round)).
 
 ### Change where a round sends its participants
 
