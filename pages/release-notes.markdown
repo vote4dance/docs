@@ -13,7 +13,7 @@ child_nav_order: reversed
  🛠️ **Improvements**
 * Scrutineer (Beta): After you move a round on the schedule with **Move to…** or by dragging it, **Schedule conflicts** and the schedule's "dancers are in overlapping rounds" warning update at once. Before, they could show the old clash for up to 5 minutes (see [Conflicts](/manager-guide/schedule/#conflicts))
 * Scrutineer (Beta): **Schedule conflicts** shows round times in the event's time zone, as the schedule does, also on a computer set to another time zone. Before, a Stockholm round at 10:00 read 09:00 on a computer set to London; the exported CSV had the same error (see [Conflicts](/manager-guide/schedule/#conflicts))
-* Scrutineer (Beta): A round you move on the schedule with **Move to…**, by dragging or with **Sort…** now takes the number of its new place, and the day's other round numbers follow the new order. Before, a round kept its number, so round 1 could run after round 3. Rounds that share a number, the day's first number and rounds that have started keep theirs (see [When you move rounds](/manager-guide/schedule/#when-you-move-rounds))
+* Scrutineer (Beta): A round you move on the schedule with **Move to…** or by dragging it now takes the number of its new place, and the numbers of that day follow the new order, so gaps close and a round that was out of order gets the number of its place. Before, a round kept its number, so round 1 could run after round 3. Rounds side by side that share a number, and each day's first number, stay as they were (see [When you move rounds](/manager-guide/schedule/#when-you-move-rounds))
 
 ## 2026-12-12
  ⭐ **New**
