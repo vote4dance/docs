@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Adding rounds by hand
-description: "Add a round the Round guide did not create: one more round, a round before or between rounds, a second chance or a B-final."
+description: "Add a round the round plan did not create: one more round, a round before or between rounds, a second chance or a B-final."
 permalink: /manager-guide/rounds-by-hand/
 parent: Classes, rounds and judges
 nav_order: 2
@@ -12,58 +12,42 @@ help:
 
 # Adding rounds by hand
 
-This page is for the organizer whose class needs a round that the **Round guide** did not create: one more round, an extra round before the first round or between two rounds, a second chance or a B-final. When you are done, the class has the extra round and every round sends its participants to the right place.
+This page is for the organizer whose class needs a round that the round plan did not create: one more round, an extra round before the first round or between two rounds, a second chance or a B-final. When you are done, the class has the extra round and every round sends its participants to the right place.
 
-Most classes never need this. The Round guide builds all rounds of a class in one go: see [Build rounds from classes](/manager-guide/competition-setup/#step-2-build-rounds-from-classes).
+Most classes never need this. **Plan rounds…** and **Create rounds** build all rounds of a class in one go: see [Build rounds from classes](/manager-guide/competition-setup/#step-2-build-rounds-from-classes).
 
-## What you can do where
-
-The classic Manager and Scrutineer (Beta), the new version of the Manager app, do not offer the same things here. To open Scrutineer (Beta) from the classic Manager, press **Try new version** at the top.
-
-| What you want | Classic Manager | Scrutineer (Beta) |
-|---|---|---|
-| [Add a round after the last round](#add-a-round) | Yes | Yes |
-| [Add a round before the first round](#add-a-round-before-the-first-round) | Yes | Yes |
-| [Add a round between two rounds](#add-a-round-between-two-rounds) | No | Yes |
-| [Send the rest to a second chance or a B-final](#send-the-rest-to-a-second-chance-or-a-b-final) | When the round is closed | During setup |
-
-Two things have different names in the two:
-
-| Classic Manager | Scrutineer (Beta) |
-|---|---|
-| **Add round** (button) | **Add a single round** |
-| **Number to advance** (field) | **How many go through** |
+All of this is done in **Setup**, on **Classes**. Starting, closing and publishing a round happen in **Live**: see [Live operations](/manager-guide/live-operations/).
 
 ## Add a round
 
-1. Go to `Competition → Classes` and click the class. Its rounds open under it.
-2. Click **Add round**. The **Add Round** page opens.
+1. On **Classes**, click the class. Its rounds open under it.
+2. Click **Add a single round** under the rounds and choose **Add a single round**. The form for a new round opens.
 3. Enter the **Round name**, for example "Final".
-4. Check the values the form has filled in. A new round goes after the class's last round and starts from that round's settings: half its **Number to advance**, half its **Number of heats**, and the same **Judging type**, **Schedule item** and **Floor**.
-5. A final sends nobody on, so **Number to advance** must be disabled there. If it holds a number, click **Disable** next to it.
-6. Click **Save changes**.
+4. Check the values the form has filled in. A new round goes after the class's last round and starts as a final, so **How many go through** is empty. It takes half the last round's **Number of heats**, and the same **Judging type**, **Schedule item** and **Floor**.
+5. Click **Save changes**.
+6. If the round before was the final until now, open it and set **How many go through**, so it sends participants on to the new round.
 
 See [Round settings](/manager-guide/competition-setup/#round-settings) for what each setting is called and where it is.
 
-To add a point summary, click **Add other** and choose **Point summary**. The button shows when your federation uses point summaries. See [Point summary](/point-summary/).
+To add a point summary, choose **Point summary** under **Add a single round**. It shows when your federation uses point summaries. See [Point summary](/point-summary/).
+
+A round's page has the same buttons: in its **Class order** card, **Add round** adds a round after the last one.
 
 ## Add a round before the first round
 
 Use this when more participants came in than the first round can take, and the class needs a preliminary round in front.
 
-1. Open the class and click **Add round**.
-2. Under **Place in class**, choose **Before the first round**. The form then takes its values from the first round: **Number to advance** is twice what the first round sends on (at least 6), and the round goes in the first round's schedule item, just before the first round.
+1. Open the class and click **Add a single round**.
+2. Under **Place in class**, choose **Before the first round**. The form then takes its values from the first round: **How many go through** is twice what the first round sends on (at least 6), and the round goes in the first round's schedule item, just before the first round.
 3. Check the values and click **Save changes**.
 
-![Place in class on the Add Round form](/assets/images/round-guide/add-round-place.png)
+![Place in class on the form for a new round](/assets/images/round-guide/add-round-place.png)
 
 The new round becomes the class's first round, where participants without a first round of their own start. Its **Round for those that qualify** is the round it was placed in front of.
 
-A round can't be added in front of a first round that has started. If the first round already has participants, set it back to **Not started** and use **Remove participants** on it first, so nobody ends up in both rounds.
+A round can't be added in front of a first round that has started. If the first round already has participants, set it back to **Not started** in **Live** and take them out with **Take all entries out…** on its **Heats & entries** tab first, so nobody ends up in both rounds.
 
 ## Add a round between two rounds
-
-This is done in Scrutineer (Beta). The classic Manager places a new round only after the last round or before the first round.
 
 When a class needs an extra round in the middle, for example a quarterfinal between the preliminary and the semifinal, add it in its place instead of at the end:
 
@@ -79,17 +63,13 @@ The new round takes over the link of the round before it: the preliminary now se
 Good to know:
 
 - If the round before sends its qualifiers somewhere other than the next round, for example straight to the final, that link stays as it is. Check its **Round for those that qualify** afterwards if it should go to the new round.
-- An **After** choice is greyed out when the round before would not send anyone to the new round, with the reason under it: the round has started, it sends nobody on (a final), or it sends its qualifiers to a round picked for it.
+- An **After** choice is greyed out when the round before would not send anyone to the new round, with the reason under it: the round has started, it sends no one on (a final), or it sends its qualifiers to a round picked for it.
 - **Place in class** is only on the form when you add a round. A round that already exists can't be moved to another place in the class, so if a round ended up in the wrong place, delete it and add it again with the right **After** choice. Deleting a round links the round before it to the round after it.
 - A second chance round can only be added **After the last round**. Where it sits in the class doesn't change where its participants go.
 
 ## Send the rest to a second chance or a B-final
 
-When a round sends only some of its participants on, you decide where the others go: to a second chance round that leads back into the next round, or to a B-final that gives them their places. The Round guide sets this up for the rounds it creates. For a round you add yourself, you set it by hand.
-
-Setting it during setup is done in Scrutineer (Beta). In the classic Manager, add the round with **Add round**, and choose it under **Round for non-qualified participants** in **Qualified participants** when the judging of the round before it is closed. See [Check where the round sends its participants](/manager-guide/live-operations/#check-where-the-round-sends-its-participants).
-
-In Scrutineer (Beta):
+When a round sends only some of its participants on, you decide where the others go: to a second chance round that leads back into the next round, or to a B-final that gives them their places. The round plan sets this up for the rounds it creates. For a round you add yourself, you set it on the new round:
 
 1. Open the class and click **Add a single round**.
 2. Enter the **Round name**, for example "Second chance".
@@ -98,15 +78,17 @@ In Scrutineer (Beta):
 5. If you set a number, the form fills in the rest from the round you chose. **Round for those that qualify** becomes the round the semifinal sends its own qualifiers to, usually the final, so both rounds lead to the same next round. **Judging type**, **Schedule item** and **Floor** become the semifinal's, so the second chance is judged the same way and dances in the same block. A B-final keeps the values of the class's last round instead.
 6. Check the values, change any that do not fit your class, and click **Save changes**.
 
-   ![The Add Round form with Takes the rest from set to the semifinal](/assets/images/round-guide/add-round-rest-from.png)
+   ![The form for a new round with Takes the rest from set to the semifinal](/assets/images/round-guide/add-round-rest-from.png)
 
 The class's rounds now show the link on the round you chose, for example "4 go through, the rest to Second chance". That round keeps sending its qualifiers to the same round as before.
 
 ![The rounds of a class, where the semifinal sends the rest to the second chance](/assets/images/round-guide/rounds-rest-to-second-chance.png)
 
+When the round plan shows "No number through is set for the second chance", the second chance sends nobody on. Set its **How many go through** on the round once it is created (see [A second chance in the first round](/manager-guide/competition-setup/#a-second-chance-in-the-first-round)).
+
 ### Change where a round sends its participants
 
-In Scrutineer (Beta), for a round you already have:
+For a round you already have:
 
 1. Open the class and click the round.
 2. Under **How many go through**, set **Round for those that qualify** and **Round for non-qualified participants**. **Not going through** means the rest get their places from this round and do not dance again.
@@ -115,33 +97,33 @@ In Scrutineer (Beta), for a round you already have:
 Good to know:
 
 - The two fields show only while **How many go through** is set, so not on a final.
-- When **Round for those that qualify** reads **The next round**, followed by a round's name, the round has no link of its own: its qualifiers go to the round after it in the class when it starts, passing over its own second chance round or B-final. A second chance round without a link goes to the round after the round it takes the rest from.
+- When **Round for those that qualify** reads **The next round**, with a round's name in brackets, the round has no link of its own: its qualifiers go to the round after it in the class when it starts, passing over its own second chance round or B-final. A second chance round without a link goes to the round after the round it takes the rest from.
 - Once you choose a round for the non-qualified, saving also fills in the round for those that qualify, so the two groups can never end up in the same round by accident.
 - You can change both until the round's judging is closed. After that, use **Qualified participants** on the closed round.
 - When you confirm the round on the day, the rest are sent to the round you chose, and that round's **Best placement** is set to the first place after those who went through unless you choose otherwise. A best placement of the round's own does not change that: a quarterfinal placed from 14 that sends 7 on sets its second chance to 8.
 - When the round is itself a second chance, the places of those who went straight on from the round before count too. For example, four went from the first round to the final and the rest to an extra chance placed from 5: when the extra chance sends 2 on, the round its rest go to is set to 7.
 - When the round you chose for the non-qualified is also the round for those that qualify, its **Best placement** is left as it is.
-- In Scrutineer (Beta), you can also set how many go on from the round for the non-qualified when you confirm. In **How many go through?**, or in **Settle the tie at the cut** when there is a tie, open **Round for non-qualified participants**: under **Best placement**, **How many go through from** (with the round's name) starts at that round's own number. Change it, for example to let the judges bring 3 back from the second chance instead of 2, and it is saved when you press **Confirm**. It shows only while that round sends participants on (not for a B-final) and has not started.
+- When you confirm, you can also set how many go on from the round for the non-qualified. In **How many go through?**, or in **Settle the tie at the cut** when there is a tie, open **Round for non-qualified participants**: under **Best placement**, **How many go through from** (with the round's name) starts at that round's own number. Change it, for example to let the judges bring 3 back from the second chance instead of 2, and it is saved when you confirm. It shows only while that round sends participants on (not for a B-final) and has not started.
 
-  ![How many go through from Andra Chansen under Best placement in the How many go through? window](/assets/images/round-guide/how-many-from-second-try.png)
+  ![How many go through from the second chance under Best placement in the How many go through? window](/assets/images/round-guide/how-many-from-second-try.png)
 
 ## Add a child round or a chance round
 
-A child round is a round under another round, for example one dance of a round that is danced in several dances. The steps describe the classic Manager.
+A child round is a round under another round, for example one dance of a round that is danced in several dances.
 
-1. Go to `Competition → Classes`, click the class and click the name of the round the new round belongs under.
-2. In the **Class order** card, next to **Round information**, click **Add child round**. It is under the list of the class's rounds, beside **Add round**. It is greyed out when the round you have open is not an ordinary round, for example a chance round or a point summary.
+1. On **Classes**, click the class and then the round the new round belongs under.
+2. On the round's **Settings** tab, in the **Class order** card, click **Add child round**. It is greyed out when the round you have open is not an ordinary round, for example a chance round or a point summary.
 3. Choose what to add:
 
    | Choice | What you get |
    |---|---|
    | **Child round** | A round under the round you have open. Once a round has child rounds, its **Judging type** says how they are added up: **Don't summarize**, **Sum marks**, **Sum placements** and so on. |
    | **Chance round - without placements** | A second chance round under the round you have open. It is named "Chance round" until you give it another name. |
-   | **Match Race (Round Robin)** | A list with one match for every pair of participants in the round you have open, shown by their start numbers. Drag the matches into the order they are danced and save. Each match becomes a child round named after the two start numbers. |
+   | **Match Race (Round Robin)** | A list with one match for every pair of participants in the round you have open, shown by their start numbers. Drag the matches into the order they are danced and click **Save changes**. Each match becomes a child round named after the two start numbers. |
 
 4. For a child round or a chance round, the form for a new round opens, filled in from the round you have open. Check the values and click **Save changes**. If the round you have open already has participants, the new round gets the same participants when you save it.
 
-Participants are sent to a chance round like to any other round: choose it under **Round for non-qualified participants** when the round before it is closed. See [Check where the round sends its participants](/manager-guide/live-operations/#check-where-the-round-sends-its-participants). A chance round gives no places of its own. A participant who does not go on from it keeps the place from the round it came from. Unlike other child rounds, a chance round has its own **Publish results online** button.
+Participants are sent to a chance round like to any other round: choose it under **Round for non-qualified participants**, see [Change where a round sends its participants](#change-where-a-round-sends-its-participants). A chance round gives no places of its own. A participant who does not go on from it keeps the place from the round it came from.
 
 ## Dance a round in parts
 
@@ -150,9 +132,7 @@ hand in once. Under 11 in Norway dances **Runde 1** of every class in the block 
 **Runde 2** of every class. In disco, everyone opens and closes the round in big heats, with the
 spot danced in the round's own heats in between.
 
-You set up the parts in Scrutineer (Beta):
-
-1. Go to `Competition → Classes`, click the class and click the round.
+1. On **Classes**, click the class and then the round.
 2. On the **Settings** tab, scroll to **How it's danced** in the round's settings. A round without
    parts is danced **Once**, in its own heats.
 
@@ -187,14 +167,14 @@ You set up the parts in Scrutineer (Beta):
 5. With **Custom**, tick **After the other classes** on a part in the round's own heats that is
    danced once every other class in the same schedule item has danced, like Runde 2. The first part
    can't wait for the other classes.
-6. Press **Save changes**. The parts are saved with the round's other settings.
-7. To give other classes the same parts, press **Use for other rounds**. The rounds are listed by
+6. Click **Save changes**. The parts are saved with the round's other settings.
+7. To give other classes the same parts, click **Use for other rounds**. The rounds are listed by
    schedule item, and the rounds in this round's schedule item are already ticked. Change the
-   ticks if needed and press **Save on …**. Parts a round already had are replaced.
+   ticks if needed and click **Save on *N* rounds**. Parts a round already had are replaced.
 
    ![Use these parts for other rounds](/assets/images/round-parts/editor-copy.png)
 
-A round danced in parts shows how many parts it has next to it in the **Class order** list. Changes
+A round danced in parts shows how many parts it has, such as **2 parts**, next to it in the **Class order** card. Changes
 under **How it's danced** are for that round only, also when its parts came from the federation's
 rules.
 
@@ -213,16 +193,16 @@ How a class danced in passes runs on the day is described in
 
 ## Delete a round
 
-1. Open the class and tick the round in the list.
-2. Click **Delete round** and confirm. In Scrutineer (Beta) the button is **Delete rounds…**.
-
-A round with participants cannot be deleted. Use **Remove participants** on it first.
+1. Open the class and tick the rounds in the list.
+2. Click **Delete rounds…** and confirm with **Delete *N* rounds**. The rounds are removed from the schedule too.
 
 When you delete a round, the round before it now sends its qualifiers to the round after it.
 
+A round that has started can't be deleted while the event is live: re-open or reset it in **Live** first. Before the event is live, the question warns you when a round has started: deleting it also deletes its heats, marks and results, and it can't be undone.
+
 ## Related pages
 
-- [Competition setup](/manager-guide/competition-setup/): classes, the Round guide and round settings
+- [Competition setup](/manager-guide/competition-setup/): classes, planning rounds and round settings
 - [Live operations](/manager-guide/live-operations/): sending participants on when a round is closed
 - [Schedule and conflicts](/manager-guide/schedule/): where a round sits in the day
 - [Battle bracket](/battle-bracket/) and [Point summary](/point-summary/): rounds of their own kind

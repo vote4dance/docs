@@ -19,9 +19,7 @@ A judge's classes come from the panels they sit on: the panel of each class on t
 
 ## Printing the schedules
 
-Printing is in Scrutineer (Beta), the new version of the Manager app.
-
-1. Open the **Judges** tab.
+1. In **Setup**, open **Judges** and stay on its **Judges** tab.
 2. To print every judge, press **Print judge schedules** under the list. To print one judge, open the **⋯** menu on their row and choose **Print schedule**.
 3. A new tab opens with one slip per judge and day, in letter order. Choose what to print in the bar at the top (see [Events over several days](#events-over-several-days)), then press **Print**. Two short slips fit on an A4 page; cut along the dashed line.
 

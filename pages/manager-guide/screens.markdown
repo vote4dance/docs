@@ -35,19 +35,21 @@ venue's picture input.
 
 ## How a screen gets its picture
 
-A "screen" in Vote4Dance is two things: a **screen** you make in Manager, and **a device showing it** full screen, plugged into the projector or TV. There is no separate box and nothing to install.
+A "screen" in Vote4Dance is two things: a **screen** you make in Scrutineer, and **a device showing it** full screen, plugged into the projector or TV. There is no separate box and nothing to install.
 
-### In Manager: make the screen
+### In Scrutineer: make the screen
 
 Open **Screens & devices** in the event and press **New screen** (or choose **New screen** while you connect a TV). Open **Screen settings**, the gear on a screen's card, to change it. Each screen has:
 
 | Field | What it does |
 |---|---|
 | **Label** | The screen's name, for example "Main projector" or "Foyer TV". This is how the speaker identifies it, so name it after where it hangs. |
-| **Background** | `Normal background`, `Green screen (TV)`, `Custom background` or an animated background (`V4D` or `Blue`). Green screen is for streaming and camera mixers; on green screen and blank, the federation/branding image is hidden. |
-| **Floor** | `All floors`, or one specific floor. A screen in a hall with two floors should be set to its own floor. See [Floors](/manager-guide/floors/). |
-| **Show** | What the screen starts on — see [the Show options](#what-a-screen-can-show) below. |
-| **Settings** | `Hide name before finals`, `Spotlight duration (podium)` (default 5s), `Spotlight duration (outside podium)` (default 3s), `Winner flag only`. |
+| **Background** | **Normal background**, **Green screen (TV)**, **Animated background (V4D)** or **Animated background (Blue)**. **Custom background** is set up by Vote4Dance on request. Green screen is for streaming and camera mixers; on green screen and blank, the federation or branding image is hidden. |
+| **Floor** | **All floors**, or one specific floor. A screen in a hall with two floors should be set to its own floor. See [Floors](/manager-guide/floors/). |
+| **Shows** | What the screen starts on — see [the options](#what-a-screen-can-show) below. |
+| **Settings** | **Hide name before finals**, **Spotlight duration (podium)** (5 seconds unless you change it), **Spotlight duration (outside podium)** (3 seconds), **Winner flag only**. |
+
+![Screen settings for Main floor screen: Label, Background, Floor, Shows and the Settings switches](/assets/images/screens/screen-settings.png)
 
 Each screen's card shows what it is showing now, its TVs and whether they are online, so the desk can see at a glance whether a screen is still alive.
 
@@ -59,14 +61,14 @@ Each screen's card shows what it is showing now, its TVs and whether they are on
 2. Connect the device to the venue's input (usually HDMI; bring a USB-C or Mini-DisplayPort
    adapter if your laptop has no HDMI port).
 3. Open **vote4dance.com/setup** on it and connect it as a **Screen in the hall**, choosing which screen it shows. See [Screens and devices](/manager-guide/screens-and-devices/#tvs-and-screens). A person does not sign in on it and no **Screens** permission is needed. Only a manager connects a TV.
-4. The device opens straight on its screen, full screen. The floor, the background and what is shown all come from Manager and from what the speaker pushes.
+4. The device opens straight on its screen, full screen. The floor, the background and what is shown all come from Scrutineer and from what the speaker pushes.
 5. If the text is too large or too small, use the **browser zoom hotkey, usually Ctrl +/-**.
    The screen layouts are built for a resolution of **1280 × 720** and scale from there.
 
 Several TVs can show the same screen — that is how you get the same picture on several TVs.
 
 **One screen device shows one thing at a time.** For two displays showing different content,
-make two screens in Manager and use two devices — or, on a computer with two picture
+make two screens in Scrutineer and use two devices — or, on a computer with two picture
 outputs, two browser windows, each opened on its own screen with **Open in a window** and dragged onto its own
 display. A single window cannot feed two projectors with different content.
 
@@ -74,10 +76,10 @@ display. A single window cannot feed two projectors with different content.
 
 ### The Show setting in Manager
 
-The **Show** setting in a screen's **Screen settings** has seven options. Six of them the screen displays on its
+The **Shows** setting in a screen's **Screen settings** has seven options. Six of them the screen displays on its
 own, without anyone touching it. **Result (sent by the speaker)** is the exception:
 
-| Show | Shows |
+| Option | What the screen displays |
 |---|---|
 | **Heat** | The running heat. Names appear when the field is small, and a single-couple heat can show a picture. |
 | **Lineup** | Who is on the floor next, per heat, with start numbers. |
@@ -143,7 +145,7 @@ as battles has its own view in the Speaker app: see
 | **A TV or projector** | Nothing. It shows its screen and is display only. |
 | **Speaker** | The floor console. Has **Show on screen** buttons — a team, a judge, a schedule item, the result reveal for the prize ceremony. This is the app your MC drives the hall from. |
 | **Supervisor** | Chooses the floor and controls the screens, without being able to change the setup. |
-| **Manager** | The screens themselves: label, background, floor, the `Show` setting and the spotlight/name settings, and which TV shows which screen. Only a manager connects a TV. |
+| **Scrutineer** | The screens themselves: label, background, floor, the **Shows** setting and the spotlight and name settings, and which TV shows which screen. Only a manager connects a TV. |
 
 Agree before the day who has the screens: normally the speaker, with the desk as backup.
 
@@ -304,8 +306,8 @@ With no quiz on, a screen that was sent to the quiz says **No quiz on right now*
 
 ### The screen shows the wrong floor or the wrong content
 
-The floor and the `Show` setting belong to the screen record in Manager, not to the device.
-Open **Screens & devices**, check the screen's **Floor** and **Show**, and confirm the
+The floor and the **Shows** setting belong to the screen in Scrutineer, not to the device.
+Open **Screens & devices**, check the screen's **Floor** and **Shows** under **Screen settings**, and confirm the
 TV is on the right screen (**Change what it shows** on its card). If the speaker has pushed something onto it, the speaker
 decides what it shows until they send it something else.
 
@@ -316,11 +318,11 @@ Use the browser zoom hotkey (Ctrl +/-) to fit the picture, and confirm the outpu
 ### The screen froze or went dark
 
 Reload the page. If it went dark, power saving is the usual cause. Check the screen's
-connectivity in Manager to see whether the device dropped off the network.
+card on **Screens & devices** to see whether the TV dropped off the network.
 
 ### Results are not appearing
 
-Check the round's status in Manager first:
+Check the round's status in Scrutineer first:
 
 - **A result the speaker sends with Show on screen.** The round must be **Confirmed**: only
   then is it on the speaker's **Results** page. In a final, a place stays hidden until the

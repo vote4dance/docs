@@ -22,14 +22,12 @@ Which classes ask for own music, and how long a track may be, is decided by the 
 
 ## Where to find the page
 
-The Music page is in **Scrutineer (Beta)**, the new version of the Manager app. The classic Manager has no Music page.
-
-1. Open the new version. On your event page, tap the **Scrutineer** tile marked **Beta** under **Functions**. If you are already in the classic Manager, press **Try new version** at the top instead.
-2. On the overview, scroll down to **Everything else** and press **Music** under **Event**.
+1. On your event page, tap the **Scrutineer** tile under **Functions**.
+2. On the event overview, scroll down to **Everything else** and press **Music** under **Event**. It is also in the **Menu** at the top, under **Event**.
 
 ![Music under Everything else on the overview](/assets/images/music/music-on-overview.png)
 
-You can also press the search icon at the top and type "Music".
+You can also press the search at the top (**⌘K**) and type "Music".
 
 If the page says **No class of this event asks for own music. The federation sets that in its class rules.**, none of your classes asks for own music. Ask your federation to turn it on for the classes that need it (see [Own music](/federation-rules/own-music/)).
 
@@ -70,14 +68,15 @@ Dancers normally upload their own music, and they are reminded on **My registrat
 
 1. Find the entry on the Music page.
 2. Press **Upload MP3**. If the entry already has a track, the button says **Replace**.
-3. Choose the file. It is checked the same way as when the dancer uploads: it must be an MP3 and fit the limit of the class.
+3. Choose the file. It is checked the same way as when the dancer uploads: it must be an MP3 and fit the limit of the class. The window shows the track's length against the limit and lets you listen before you send it.
+4. Press the upload button, for example **Upload 1:24 track**.
 
-**Remove** takes the track away, and the entry says **Missing** again.
+**Remove** takes the track away after you confirm "Remove this entry's music?", and the entry says **Missing** again.
 
 ## Download the music for the DJ
 
 1. **Assign start numbers first.** The files are named by start number, so the DJ can sort them in the running order. See [Start numbers](/manager-guide/start-numbers/). Until then the page says **no start numbers yet**.
-2. Press **Download class** on a class to get that class, or **Download all** at the top to get every class.
+2. Press **Download class** on a class (the button counts the files, for example **Download class · 6 files**) to get that class, or **Download all** at the top to get every class.
 3. Chrome and Edge first ask where to save the file. Then wait while the download is put together: a window shows the progress, for example **File 3 of 12**. Keep the page open until it says **The zip is saved**.
 
 You get a zip file. Inside, each track is named with the start number, the class and the names, for example `014_Solo-Showcase_Elin Bergstrom.mp3`. Letters such as å, ä and ö are written as plain a and o, so every DJ program and USB stick can read the names.
@@ -93,7 +92,7 @@ If the zip cannot be made in your browser, a window with the list of files opens
 The DJ does not need access to the rest of your event. A **Music (DJ)** login opens the Music page and nothing else.
 
 1. Ask the DJ to create a Vote4Dance account, if they do not have one.
-2. Open **People & access** (on the overview, under **Everything else**).
+2. Open **People & access** (in the **Menu**, or on the overview under **Everything else**).
 3. Under **Add a person**, type the DJ's name or e-mail and press **Add**.
 4. Press **Edit access** on the DJ's row, tick **Music (DJ)** and press **Save changes**.
 

@@ -15,16 +15,14 @@ help:
 
 For organizers who need numbers about the event: for the venue, insurance, catering, the dressing rooms or the yearly report. Here you see how big the event is, how many dancers each club brings on each day, how much each day holds, and which clubs took the placements. You can also print or download a list of every club's dancers.
 
-Open `Manager → Competition → Statistics`. It has four tabs:
+In Scrutineer, open **Menu** and choose **Statistics** under **Competition**. It has four tabs:
 
 | Tab | What it answers |
 |---|---|
 | **Overview** | How big is the event? Dancers, entries, clubs, classes and competition days. |
 | **Dressing rooms** | How many people from each club are in the building on each day? |
-| **Schedule load** | How much does each day hold? Entries, dancers, classes and rounds per day. |
-| **Medals** | Which clubs took the placements? Places 1 to 6 per club. |
-
-In Scrutineer (Beta) the last two tabs are named **Day by day** and **Placings per club**.
+| **Day by day** | How much does each day hold? Entries, dancers, classes and rounds per day. |
+| **Placings per club** | Which clubs took the placements? Places 1 to 6 per club. |
 
 All four tabs count the **whole event**: on a multi-day event with child competitions the numbers cover every day, not the competition you opened it from. Where the competition has imported participants, the counts follow the participant lineup; before the import they follow the registrations.
 
@@ -44,7 +42,7 @@ Five numbers for the whole event:
 
 Cancelled and rejected entries, and entries still in checkout, are left out. Before anyone has entered, the tab says "No registrations yet."
 
-## Schedule load
+## Day by day
 
 Shows what each day has to take, so you can see whether one day is much heavier than another.
 
@@ -53,7 +51,7 @@ Shows what each day has to take, so you can see whether one day is much heavier 
 
 The days are the dated pages of the [schedule](/manager-guide/schedule/). A round counts on the day of its own schedule page, so a class with a heat on one day and the final on a later day adds to both days. Entries in classes with no scheduled round are listed under **Not scheduled**. Until something is scheduled, the tab says "Nothing scheduled yet."
 
-## Medals
+## Placings per club
 
 Shows places 1 to 6 per club. Medals are 1st, 2nd and 3rd places.
 
@@ -79,19 +77,17 @@ Organizers use these numbers for insurance, fire safety, the venue or city, cate
 - **Everyone in a group or formation counts.** A formation of 24 brings 24 dancers. The count follows the line-up the club sent for each class: a dancer the club left out of a class does not count for it, and a replacement or an added dancer does. A couple put together on the start list, such as a Jack & Jill final couple, counts its two dancers.
 - **Participants imported from a file** only have the names on the start list, at most three per entry, so a group imported from a file counts at most three dancers.
 - **Coaches, team staff, judges, volunteers and spectators are not included.** Add them yourself if your insurance or venue needs the full number of people in the building.
-- **Organizations** is the number of **different clubs** these dancers dance for. A club with several registration periods is still one club, so this can be lower than the number of rows on the **Organizations** tab of `Competition → Registration`, which lists a club once per registration period.
+- **Organizations** is the number of **different clubs** these dancers dance for. A club with several registration periods is still one club, so this can be lower than the number of rows on the **Organizations** tab of **Registration**, which lists a club once per registration period.
 
-The line-up for each class is followed in Scrutineer (Beta). The classic Manager does not follow it once the participants are imported: an entry of a registered team then counts everyone on the team, also a dancer the club left out of that class. The team's dancers are listed under the entry's club when the entry names one club, and under "No organization" when it names several or none.
-
-In Scrutineer (Beta) the same explanation is shown above the numbers on the **Dressing rooms** tab, under **What these numbers count**.
+The same explanation is shown above the numbers on the **Dressing rooms** tab, under **What these numbers count**.
 
 ![The Dressing rooms tab explaining what Dancers and Organizations count](/assets/images/statistics/dressing-rooms-what-counts.png)
 
-If a yellow box in Scrutineer (Beta) says **Dancer numbers may be off**, Vote4Dance could not read the registrations for you. The entries are then counted with everyone on their team, including dancers the club left out of a class, and an entry whose team is not known only counts the names on the start list. Ask the organizer for **Check-in** access to see the exact numbers; they give it under **Users** in the classic Manager, which Scrutineer (Beta) calls **People & access**.
+If a yellow box says **Dancer numbers may be off**, Vote4Dance could not read the registrations for you. The entries are then counted with everyone on their team, including dancers the club left out of a class, and an entry whose team is not known only counts the names on the start list. Ask the organizer for **Check-in** access to see the exact numbers; they give it under **People & access**.
 
 ### How it counts
 
-- **A dancer is counted once.** A dancer entered in four classes is one person. Dancers in Vote4Dance are recognized by their account. A participant imported from a file is recognized by their federation id or name; when the name is exactly that of one dancer in the event's teams, it is that dancer, so they are not counted twice. The classic Manager does not match names to accounts: there, a dancer who is in a registered team and also in an entry that only has names is counted twice.
+- **A dancer is counted once.** A dancer entered in four classes is one person. Dancers in Vote4Dance are recognized by their account. A participant imported from a file is recognized by their federation id or name; when the name is exactly that of one dancer in the event's teams, it is that dancer, so they are not counted twice.
 - **A dancer is listed on every day one of their classes is scheduled.** A class with a heat on Saturday and the final on Sunday puts its dancers on both days.
 - **The club is the club the dancer represents in that class.** A dancer who represents two clubs in different classes appears in both club rows, but once in the total.
 - Cancelled participants are left out.
@@ -119,9 +115,9 @@ If a yellow box in Scrutineer (Beta) says **Dancer numbers may be off**, Vote4Da
 
 The day columns come from the [**schedule**](/manager-guide/schedule/). Each schedule day is a page with a date; every round on that page belongs to that day. If the day columns are missing and everything sits under "Not scheduled":
 
-1. Check that the rounds are placed in the schedule under a dated day (`Event → Schedule`).
+1. Check that the rounds are placed in the [schedule](/manager-guide/schedule/) under a dated day.
    The report reads every schedule item, whether or not the schedule is published.
-2. Run **Update/import participants** if the registrations have not been imported yet, so the lineup is complete.
+2. Run [**Update/import participants**](/manager-guide/entries-and-participants/#updateimport-participants) if the registrations have not been imported yet, so the lineup is complete.
 
 A yellow warning above the table tells you how many entries are in classes that are not scheduled yet.
 
@@ -139,7 +135,7 @@ The dancer lists show every dancer of each club with the classes they dance, the
 
 ![Statistics with the Print dancer lists button](/assets/images/dancer-lists/statistics-buttons.png)
 
-1. Open `Manager → Competition → Statistics` or `Manager → Competition → Check-in` and click **Print dancer lists**. The lists open in a new tab.
+1. Open **Statistics** or **Check-in** from **Menu** and click **Print dancer lists**. The lists open in a new tab.
 2. If the event has more than one day, pick a day in the list next to **Print dancer lists** to show only the dancers who dance that day. **All days** shows everyone. Classes that have no round on a dated schedule day yet are listed under **Not scheduled**.
 3. Tick **One page per organization** if every club should get a page of its own to hand out. Without it, the clubs follow one another to save paper, and a club is never split over two pages.
 4. Click **Print dancer lists** to print.
