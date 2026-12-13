@@ -37,6 +37,8 @@ The organizer writes the quizzes, on the **Quiz** page in Scrutineer.
 6. Change **Seconds** and **Points** for this question if they should differ from the defaults, and press **Done**. Add the rest of the questions the same way. Drag a question to move it.
 7. Press **Save**.
 
+   ![The quiz editor: three questions, the Quiz box with Title and Format, and Defaults for new questions](/assets/images/audience/quiz-editor.png)
+
 The quiz is now in the list on the **Quiz** page as **Draft**, and the speaker sees it on the **Audience** page. From the list you can also:
 
 - **Edit** a draft, or **Duplicate** it.
@@ -81,7 +83,7 @@ Once it has closed, the quiz moves to **Earlier today** with its winner. **Show 
 2. Wait for the players to join: **Players join at** shows the address and a count of how many have **joined**. **Show lobby on screen** puts it up again if the screen has changed.
 3. Tap **Open quiz — start question 1**.
 
-   ![The lobby is open: start question 1 when the players have joined](/assets/images/audience/speaker-quiz-lobby.png)
+   ![The lobby is open: the QR code, the address players join at and how many have joined](/assets/images/audience/speaker-quiz-lobby.png)
 
 4. The question is on the phones and, with its countdown, on the screen. You see how many have answered and the correct answer, which is not on the screen. Tap **+10 s** (or the number shown) if players need more time.
 

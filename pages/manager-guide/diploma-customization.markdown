@@ -123,11 +123,13 @@ artwork; the preview updates as you go."
 For each line (**Name**, **Club and country**, **Placing and class**, **Title** and
 **Competition name and date**) you can set:
 
-- **Up / down (mm)**: how far to move it from the template's position. The line shows how far
-  from the top it now sits.
+- **Up / down (mm)**: how far to move it from the template's position. Under the line's name
+  you see where the template puts it, for example "140 mm from the top".
 - **Size (pt)**, **Colour**, **Bold** and **Uppercase**.
 
 **Reset to template positions** puts every line back. The font is Noto Sans.
+
+![The Layout card with its five lines; the Name line is moved by -5 mm](/assets/images/diplomas/diplomas-layout.png)
 
 ## Dancers download their own
 

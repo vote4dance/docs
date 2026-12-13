@@ -59,6 +59,8 @@ Scrutineer creates eight offers: four for the event page and the app, and four f
 
 The starting prices are only a suggestion. Change them to fit your event, for example higher for a large event with many screens and lower for a small local one. If you are not ready to sell an offer yet, switch **Active** off on it, as described under [Hide or delete an offer](#hide-or-delete-an-offer).
 
+![The Offers tab with Stripe connected, a Speaker spot offer with Edit and Delete offer, and the Class sponsors box](/assets/images/sponsors/offers-tab.png)
+
 ## Edit an offer
 
 1. On the **Offers** tab, click **Edit** on the offer. The **Edit offer** window opens.
@@ -147,6 +149,8 @@ The link opens **Sponsor Signup** for that offer, and the sponsor continues from
 ## After a purchase
 
 Open **Sponsors** in Scrutineer and go to the **Purchases** tab. Each purchase is one row.
+
+![The Purchases tab: one sponsor Filled in, one Waiting for sponsor, and the Total row](/assets/images/sponsors/purchases-tab.png)
 
 | Column | What it shows |
 |---|---|

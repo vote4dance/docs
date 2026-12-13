@@ -112,6 +112,8 @@ is online, the run sheet in **Live** says "Every class is finished and every res
 1. Press **Close the competition…**.
 2. The window "Close …?" lists what closing does. Press **Close the competition**.
 
+   ![The Close Riverside Open? window: what closing does, with Cancel and Close the competition](/assets/images/post-event/close-competition.png)
+
 If rounds are still open, the run sheet lists them under "Left before the competition can
 close", each with a link to the round.
 
@@ -153,6 +155,8 @@ Still possible on a closed event: opening every page, the downloads, the prints 
 The downloads are on **Registration**, on the **Import & export** tab, under **Download
 results**. Each file covers the competition you have open. In an event with several
 competitions, switch to each competition in turn and download its file.
+
+![Download results on the Import & export tab, with Download .csv file and Download partial average](/assets/images/post-event/download-results.png)
 
 Download after the last round is confirmed, so every class has its final placings. Until then
 the tab says "No confirmed rounds yet. The export lists the entries without results."

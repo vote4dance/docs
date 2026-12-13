@@ -56,6 +56,8 @@ You need **Runs the event** on the event, see [Users, apps and devices](/manager
    - **Post without sending** puts the notification on the event page and notifies nobody. You see "Posted on the event page. Nobody was notified; send it from the notifications page if you want to." It is listed under **Posted, not sent**.
    - **Send to … people** (or **Send now** when you picked rounds) posts it and sends the push. See [Sending](#sending).
 
+   ![The New notification window: the Running late template with Minutes late filled in, one round picked, Schedule update, and Post without sending or Send now](/assets/images/notifications/new-notification.png)
+
 A message that still has a part to fill in cannot be sent: the window says "Fill in every placeholder in the message before you send it."
 
 A web address in the text, starting with `https://` or `www.`, becomes a link people can click. It is a link on the event page, on the **Notifications** page in Scrutineer, in the run sheet's announcements list, and in the event's overview in the Vote4Dance app. The push notification on the phone stays plain text; tapping it opens the app, where the link can be tapped.
@@ -88,6 +90,8 @@ There is no scheduling. A notification is sent when you send it, and the date sh
 ## History
 
 The page lists the event's notifications in two lists: **Posted, not sent** and **Sent**. Each row shows the date it was created, the type, the text, and for a sent one "Sent" with the time.
+
+![The Notifications page: 4 followers, New notification, one notification posted but not sent with Send now, and two sent](/assets/images/notifications/notifications-page.png)
 
 - On a notification that is not sent, **⋯** has **Edit** and **Delete**. **Edit** opens the row: change the type or the text and press **Save changes**.
 - On a sent notification, **⋯** has **Edit text** and **Delete**. The change shows on the event page at once. A push that has already gone out is not changed or sent again, and after **Delete** people who already got it keep the push notification.

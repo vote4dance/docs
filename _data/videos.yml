@@ -81,7 +81,7 @@ manager-create-event:
   scene: manager-create-event
   recorded:
     date: "2026-12-12"
-    commit: "3dad0eec4"
+    commit: "9210aba39"
 
 manager-connect-device:
   title: "A TV becomes a screen in the hall"
@@ -91,17 +91,17 @@ manager-connect-device:
   scene: manager-connect-device
   recorded:
     date: "2026-12-12"
-    commit: "3dad0eec4"
+    commit: "9210aba39"
 
 manager-judge-tablet:
   title: "A judge tablet joins the event"
-  length: "20 seconds"
+  length: "21 seconds"
   file: /assets/videos/manager/judge-tablet.mp4
   poster: /assets/videos/manager/judge-tablet.jpg
   scene: manager-judge-tablet
   recorded:
     date: "2026-12-12"
-    commit: "3dad0eec4"
+    commit: "9210aba39"
 
 manager-suggest-seats:
   title: "Let Vote4Dance fill the open seats on the panels"
@@ -111,7 +111,7 @@ manager-suggest-seats:
   scene: manager-suggest-seats
   recorded:
     date: "2026-12-12"
-    commit: "3dad0eec4"
+    commit: "9210aba39"
 
 manager-swap-judge:
   title: "A judge who can’t judge one class"
@@ -121,7 +121,7 @@ manager-swap-judge:
   scene: manager-swap-judge
   recorded:
     date: "2026-12-12"
-    commit: "3dad0eec4"
+    commit: "9210aba39"
 
 manager-plan-rounds:
   title: "Plan the rounds of many classes at once"
@@ -131,7 +131,7 @@ manager-plan-rounds:
   scene: manager-plan-rounds
   recorded:
     date: "2026-12-12"
-    commit: "3dad0eec4"
+    commit: "9210aba39"
 
 manager-import-entries:
   title: "Bring the sign-ups into Participants"
@@ -141,17 +141,17 @@ manager-import-entries:
   scene: manager-import-entries
   recorded:
     date: "2026-12-12"
-    commit: "48aaa5a75"
+    commit: "9210aba39"
 
 manager-club-signs:
   title: "A club checks in on the day, and you apply it"
-  length: "34 seconds"
+  length: "36 seconds"
   file: /assets/videos/manager/club-signs.mp4
   poster: /assets/videos/manager/club-signs.jpg
   scene: manager-club-signs
   recorded:
     date: "2026-12-12"
-    commit: "48aaa5a75"
+    commit: "9210aba39"
 
 manager-schedule:
   title: "Plan the day: a pause, and a clash moved away"
@@ -161,4 +161,64 @@ manager-schedule:
   scene: manager-schedule
   recorded:
     date: "2026-12-12"
-    commit: "48aaa5a75"
+    commit: "9210aba39"
+
+manager-run-a-round:
+  title: "Run a round, from Start judging to Publish results"
+  length: "33 seconds"
+  file: /assets/videos/manager/run-a-round.mp4
+  poster: /assets/videos/manager/run-a-round.jpg
+  scene: manager-run-a-round
+  recorded:
+    date: "2026-12-12"
+    commit: "9210aba39"
+
+manager-autopilot:
+  title: "Autopilot runs the rest of a round and starts the next"
+  length: "34 seconds"
+  file: /assets/videos/manager/autopilot.mp4
+  poster: /assets/videos/manager/autopilot.jpg
+  scene: manager-autopilot
+  recorded:
+    date: "2026-12-13"
+    commit: "9210aba39"
+
+manager-sponsor-video:
+  title: "A sponsor's video, from approval to the screen"
+  length: "27 seconds"
+  file: /assets/videos/manager/sponsor-video.mp4
+  poster: /assets/videos/manager/sponsor-video.jpg
+  scene: manager-sponsor-video
+  recorded:
+    date: "2026-12-12"
+    commit: "9210aba39"
+
+manager-quiz:
+  title: "Run a live quiz from the Speaker app"
+  length: "29 seconds"
+  file: /assets/videos/manager/quiz.mp4
+  poster: /assets/videos/manager/quiz.jpg
+  scene: manager-quiz
+  recorded:
+    date: "2026-12-12"
+    commit: "9210aba39"
+
+manager-shop-product:
+  title: "Put a ticket on sale"
+  length: "21 seconds"
+  file: /assets/videos/manager/shop-product.mp4
+  poster: /assets/videos/manager/shop-product.jpg
+  scene: manager-shop-product
+  recorded:
+    date: "2026-12-12"
+    commit: "9210aba39"
+
+manager-close-competition:
+  title: "Publish all results and close the competition"
+  length: "27 seconds"
+  file: /assets/videos/manager/close-competition.mp4
+  poster: /assets/videos/manager/close-competition.jpg
+  scene: manager-close-competition
+  recorded:
+    date: "2026-12-12"
+    commit: "9210aba39"

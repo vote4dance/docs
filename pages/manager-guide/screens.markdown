@@ -49,6 +49,8 @@ Open **Screens & devices** in the event and press **New screen** (or choose **Ne
 | **Shows** | What the screen starts on — see [the options](#what-a-screen-can-show) below. |
 | **Settings** | **Hide name before finals**, **Spotlight duration (podium)** (5 seconds unless you change it), **Spotlight duration (outside podium)** (3 seconds), **Winner flag only**. |
 
+![Screen settings for Main floor screen: Label, Background, Floor, Shows and the Settings switches](/assets/images/screens/screen-settings.png)
+
 Each screen's card shows what it is showing now, its TVs and whether they are online, so the desk can see at a glance whether a screen is still alive.
 
 ### On the device: connect it to the screen

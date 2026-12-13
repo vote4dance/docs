@@ -78,7 +78,7 @@ The code works once and for a few minutes. The device renews it by itself while 
 
 A **screen** is what the audience sees in one place, for example results by the entrance or the round numbers by the floor. A **TV** (or projector) is the device that shows it. Several TVs can show the same screen.
 
-![Screens & devices, with a screen on one TV, a screen with no TV yet and a judge tablet](/assets/images/screens-and-devices/screens-and-devices-page.png)
+![Screens & devices with three screens: one shown on a TV, two not on any TV yet](/assets/images/screens-and-devices/screens-and-devices-page.png)
 
 The top of **Screens & devices** has a card for each screen. A card shows:
 

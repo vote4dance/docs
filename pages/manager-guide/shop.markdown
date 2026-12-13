@@ -45,7 +45,7 @@ The page has two tabs, **Products** and **Orders**. Above the product list sit t
 
 {% include video.html key="manager-shop-product" %}
 
-![The Products tab: one row per product with its kind, price now, how many are sold and held, the capacity and the status; the meal and the T-shirt each have two variants under one row](/assets/images/shop/products-tab.png)
+![The Products tab: one row per product with its kind, price now, how many are sold and held, the capacity and the status; the meal has two variants and the T-shirt three sizes under one row](/assets/images/shop/products-tab.png)
 
 **New product** opens a short list of templates — **Spectator ticket**, **Meal**, **Table seat**, **T-shirt** or **Blank product** — so the usual things are two clicks away. Each row shows the price now, how many are sold and held, the capacity left and the status; variants fold under one row (*2 variants · shared picture*) that carries the group's picture and its summed counts.
 
@@ -82,7 +82,7 @@ The **Tickets** tab only shows in the event's tabs while something is on sale. A
 
 Both have a **Back to the event** button. If the event has never had anything on sale, the link goes to the event's overview.
 
-![The Tickets tab after the sales window: Sales have closed, the date orders closed, who to contact, and Back to the event](/assets/images/shop/tickets-sales-closed.png)
+![The Tickets tab after the sales window: Sales have closed, when orders closed, who to contact, and Back to the event](/assets/images/shop/tickets-sales-closed.png)
 
 ## Orders
 
@@ -108,7 +108,7 @@ When a buyer deletes their Vote4Dance account, their orders stay but lose the bu
 
 ## The door
 
-![The door card: green ticks for Stripe, admission products on sale, dancer admission and check-in stations; warnings for a ticket with no day set and for dancers with no photo; and the counts Arrived today and Tickets used today](/assets/images/shop/door-readiness.png)
+![The door card: green ticks for Stripe, admission products on sale, dancer admission and the event days; a warning for dancers with no photo; no check-in station yet; and the counts Arrived today and Tickets used today](/assets/images/shop/door-readiness.png)
 
 A pre-flight check for the day itself. It tells you, in one card, whether Stripe is connected, how many admission products are actually on sale, which days the schedule has, whether any pass or ticket is missing a day, how many check-in stations exist, and how many registered dancers still have no photo on their Vote4Dance ID. It also counts arrivals and tickets used today once the day is running.
 

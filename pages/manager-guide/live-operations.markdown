@@ -76,7 +76,7 @@ answers one question: what needs me now? It has these cards, from the top:
 - When everything on the day is done, a card says **Everything on** the day **is done**, with
   **View results**.
 
-![The run sheet: Now, Up next and Needs you, with 42 min behind next to the title](/assets/images/manager-live/run-sheet.png)
+![The run sheet: Now, Up next and Needs you, with how far behind the day is next to the title](/assets/images/manager-live/run-sheet.png)
 
 On a round page the same cards stand in the right-hand column, so you can go to the next round that
 needs you without going back to the schedule.
@@ -669,6 +669,13 @@ confirming who goes through and publishing the results. You don't have to switch
 whole event to try it. Start with one round, see how it goes, and let it run more rounds once you
 trust it.
 
+In the video, the class's Final is already on autopilot, and the Semi-Final is handed over while
+it is being judged. To switch a round on ahead of time, tick it on the **Schedule** page in **Setup** and
+press **Autopilot on…**, or choose **Autopilot on for this round** in the round's **⋯** menu in
+**Live**. A round that is on and waits for the one before it says so on the run sheet, for
+example "Autopilot starts it when Solo Jazz Open · Semi-Final is confirmed": once that round is
+confirmed, autopilot starts it.
+
 1. Open the round in **Live**. Under the round's buttons, where the round page says what comes
    next, press **Let autopilot do it**.
 
@@ -874,14 +881,14 @@ If you notice the type is wrong once judging has begun, for example a chance rou
 marks that should have been judged by placement, clear the marks and change the type. The
 participants, their heats and their starting order stay as they are, including a drawn order.
 
-1. Open the round in **Live** and choose **Edit round…**.
-2. Click the **Judging type** button. Under the type it says **Locked by the marks given.**
-3. Click **Clear marks** and confirm with **Clear marks**. Every mark given so far in this round
-   is removed.
-4. Choose the right judging type. The judges' tablets open the round again, and they mark it
-   once more.
+1. Open the round in **Live** and look at **Round settings** (press **Show** if they are folded).
+   The **Judging** row has a padlock and says **judges have marked**.
+2. Click **Clear marks** on that row and confirm with **Clear marks**. Every mark given so far in
+   this round is removed.
+3. Click **Change** on the **Judging** row and choose the right judging type. The judges' tablets
+   open the round again, and they mark it once more.
 
-![The judging type locked by the marks given, with Clear marks under it](/assets/images/live-marks/clear-marks-judging-type.png)
+![The Judging row of the round settings: judges have marked, with Clear marks](/assets/images/live-marks/clear-marks-judging-type.png)
 
 **Clear marks** also shows under **Judging type** in the round's settings in **Setup**. It is only
 there while the round is being judged. To change a round whose judging is closed, re-open it
