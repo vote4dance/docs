@@ -6,6 +6,7 @@ permalink: /manager-guide/diploma-customization/
 parent: After the event
 nav_order: 3
 help:
+  manager.event.diplomas: ""
   manager.print.diploma: ""
 ---
 
