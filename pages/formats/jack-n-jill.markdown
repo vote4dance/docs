@@ -7,6 +7,7 @@ parent: Classes, rounds and judges
 nav_order: 10
 help:
   manager.comp.classes.jnj: in-scrutineer-beta-add-a-jack--jill
+  manager.comp.classes.jnj-final: as-couples-or-individually
 ---
 
 # Jack'n'Jill
@@ -79,10 +80,18 @@ ready-made Jack & Jill when it has one.
 4. Click **Plan rounds…**. Each Jack & Jill is one row: type how many **Leaders** and
    **Followers** you expect, and the row shows the rounds they dance apart, how many go on, and
    the final they're drawn into couples for. Under **Final judged** you choose whether the
-   final is judged **As couples** or **Individually**. Click **Create without arranging**, or
+   final is judged **As couples** or **Individually**; the sentence under it says what that means
+   (see [As couples or individually](#as-couples-or-individually)). Click **Create without arranging**, or
    **Next: arrange the day** to place the rounds in your schedule.
 
-   ![Plan rounds with a Jack & Jill as one row: leaders, followers, the semi-finals and the final for 6 couples](/assets/images/jack-n-jill/scrutineer-plan-rounds.png)
+   ![Plan rounds with a Jack & Jill as one row: leaders, followers, the semi-finals, how the final is judged and the final for 6 couples](/assets/images/jack-n-jill/scrutineer-plan-rounds.png)
+
+   No one needs to have signed up yet: type how many leaders and followers you expect, and plan
+   again with the real numbers when sign-ups close. On the event's overview, the **Rounds** step
+   offers **Plan rounds…** for this before anyone has signed up. You don't need test dancers for
+   this. Test dancers are for trying out the day, and they stay in the event.
+
+   ![The overview's Rounds step offering Plan rounds before anyone has signed up](/assets/images/jack-n-jill/scrutineer-plan-ahead.png)
 
    If your federation has no ready-made Jack & Jill, the rounds come from standard Jack & Jill
    rounds: prelims where judges cross the dancers they want to see again, with alternates, and
@@ -272,6 +281,20 @@ The reset button next to **Ok** starts over. It also deletes the heats of that r
 before the round is on the floor, not during it.
 
 ## 6. Judge the final and publish
+
+### As couples or individually
+
+In **Plan rounds** you choose under **Final judged** how the final is judged:
+
+- **As couples**: the leaders and followers who go on are drawn into couples. The judges place
+  the couples, and both partners get their couple's place. This is the usual way.
+- **Individually**: leaders and followers dance the final apart, like their prelims. The judges
+  place each dancer, and there is a leaders' result and a followers' result.
+
+The sentence under the choice in **Plan rounds** says what happens with your numbers.
+
+### Run the final
+
 
 1. Run the final like any other round: **Start judging**, **Close round**, **Confirm round**. The
    judges now mark the couples.
