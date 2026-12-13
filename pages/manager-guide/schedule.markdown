@@ -159,6 +159,18 @@ To number several rounds:
 
 To change one round's number, click it in the **Round no.** column, type the new number and click **Save changes**, or **Clear** to remove it. You can also set it in a round's settings under **Round number**.
 
+#### When you move rounds
+
+When you move a round with **Move to…**, drag it or sort a block, the round numbers of that day follow the new order: the moved round takes the number of its new place, and the rounds after it move up or down one. What you chose stays:
+
+- Rounds that share a number and still stand together keep sharing it.
+- The day starts at the same number as before, also when it runs on from the day before.
+- A round that has started keeps its number.
+- Rounds without a number stay without one.
+- A day with a number you typed yourself that is not a plain number, such as `4A`, is not renumbered.
+
+Gaps in the numbers on that day close up as well.
+
 ## Programme items
 
 A pause, a lunch, a prize-giving, a show or an information slot often sits between two rounds, and should move later when the rounds before it run late. You add these as **programme items** in a block's rounds. An item has a length, takes its place in the running order like a round, and its time moves with the rounds around it.
