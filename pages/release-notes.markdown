@@ -9,6 +9,10 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-13
+ 🛠️ **Improvements**
+* Scrutineer (Beta): Setting up a first Jack & Jill is clearer. **Create event** lists every federation with its short name, such as *Svenska DanssportFörbundet (DSF)*. **Add a Jack & Jill** confirms when it's added and says **Dance** is optional. **Arrange the day** names the block after the Jack & Jill and says its warnings need no action. Without a federation, **Plan rounds** says the classes get the standard rounds (see [In Scrutineer (Beta): Add a Jack & Jill](/jack-n-jill/#in-scrutineer-beta-add-a-jack--jill))
+
 ## 2026-12-12
  ⭐ **New**
 * Manager: **Sign-ups by entry** shows the places of each class and approves the waiting dancers that fit, in registration order, with one button and an optional email to the dancers; approving by hand over the limit warns you first (see [Approve up to the class limit](/manager-guide/entries-and-participants/#approve-up-to-the-class-limit))
