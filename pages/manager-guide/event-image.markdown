@@ -19,7 +19,8 @@ tiny round thumbnail, the picture is always **cropped from the centre**. Choosin
 the right file once saves you from a logo that is cut in half on phones.
 
 An event needs its image before it can go from **Hidden** to **Published**:
-until it has one, the **Publish competition** button is greyed out.
+until it has one, the publish window lists **Event image** with **Fix in Event
+details**, and **Publish** waits.
 
 ## The short answer
 
@@ -90,16 +91,15 @@ Photos taken sideways on a phone are turned the right way up automatically.
 
 ## Uploading
 
-1. In Manager, open your event and go to **Event overview**.
-2. Click the image box and choose **Upload**.
-3. Pick your file. The picture appears immediately when it has been processed.
-4. To change it, remove the current picture and upload a new one.
+1. Open your event and press **Event details** at the top of the overview.
+2. Under **Event page**, click the **Upload** box at **Event image**.
+3. Pick your file. It "Saves as soon as you upload it", and the picture appears
+   when it has been processed.
+4. To change it, remove the current picture with the bin on it and upload a
+   new one.
 
 Everything that shows the picture — the app, the event page, emails — updates
 automatically.
-
-In Scrutineer (Beta) the image box is on **Event details**, under **Event page**,
-and is labelled **Event image**.
 
 ## Checklist
 
@@ -130,12 +130,13 @@ leave the bottom quarter of the picture empty, then re-upload.
 
 ### I cannot make the event public
 
-**Publish competition** on **Event overview** asks for two things:
+**Publish event…** on the overview opens a window that lists two things, each
+with a tick or with **Fix in Event details**:
 
-- **An event image.** Without one the button is greyed out, and pointing at it
-  shows "Competition needs an image before it can be published."
-- **Billing information.** Without it, pressing the button answers "Competition
-  needs billing information before it can be published." Billing information
-  belongs to live competitions; a practice event has none.
+- **Event image.** Upload one as described under [Uploading](#uploading).
+- **Billing information.** Only a live competition needs it; a practice event
+  has none.
+
+**Publish** waits until both are in place.
 
 See [Event status](/manager-guide/event-setup/#step-2-event-status) for both.

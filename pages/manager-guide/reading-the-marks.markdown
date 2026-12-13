@@ -13,33 +13,16 @@ This page is for the scrutineer who wants to check a result: how to read the jud
 round, and how a place follows from them. For the steps of running a round, see
 [Live operations](/manager-guide/live-operations/).
 
-A **participant** here is one row on Manager's **Participants** page: a solo dancer, a couple or
-a group. Some screens call the same thing a competitor, a couple, a starter or a team.
+A **participant** here is one entry on the **Participants** page: a solo dancer, a couple or
+a group. Some screens call the same thing a dancer, a couple, a starter or an entry.
 
-## The Judge results card
+## The Marks card
 
-In the classic Manager, the marks are in the **Judge results** card on the round page. It has
-one table for each heat:
+<span id="the-marks-card-in-scrutineer-beta"></span>
 
-- **A column for each judge**, headed with the judge's letter, holds that judge's marks. Trainee
-  judges have no column.
-- **A round with sub-rounds**, for example one for each dance, has a column for each sub-round
-  instead. Click the sub-round's name at the top of the column to open it with its judges'
-  marks.
-- **Sum** and **Plac** show the participant's sum and place, for the rounds that use them.
-- **A participant that withdrew or was disqualified** has its start number, sum and place struck
-  through.
-- **A badge with a letter next to a place** shows that the place was decided by separating a tie.
-  See [Separating tied positions](/manager-guide/judges-on-the-day/#separating-tied-positions).
-- **Advance to** shows the round the participant goes to. It is there once the round is
-  **Closed**, in every round but a final.
-
-## The Marks card in Scrutineer (Beta)
-
-In Scrutineer (Beta), the new version of the Manager app, the round page has a **Marks** card
-(**Bedömning** in Swedish).
-It has a tab for each dance, with how many judges have submitted it (such as **3/3**), and a
-**Result** tab that puts the dances together.
+The marks are in the **Marks** card on the round's page in **Live**. It has a tab for each dance,
+with how many judges have submitted it (such as **3/3**), and a **Result** tab that puts the
+dances together.
 
 - **A dance tab** shows the judges' marks in that dance, and that dance's own sum and place.
 - **A column for each judge** is headed with the judge's letter, so a judge has the same header
@@ -55,6 +38,9 @@ It has a tab for each dance, with how many judges have submitted it (such as **3
   next to **Withdrawn** or **DQ**, so you can still see where it stood.
 - **A total of 0** shows as 0 for a participant that danced. A dash means the participant has
   not been marked in any dance yet.
+- **A place decided by separating a tie** is named in a box on the round page, such as "Place 3
+  settled by redance: 112 ahead of 118", with a button to open the round that settled it. See
+  [Separating tied positions](/manager-guide/judges-on-the-day/#separating-tied-positions).
 
 To send a single participant on, or keep it out, against the result, see
 [Changing who goes through by hand](/manager-guide/live-operations/#changing-who-goes-through-by-hand).
@@ -63,7 +49,7 @@ To send a single participant on, or keep it out, against the result, see
 
 In the Judging app, a judge can put a remark on a participant, such as a warning for clothes or
 a lift, or a disqualifying remark. Which remarks there are is set in the judging the round uses.
-In Scrutineer (Beta), the **Marks** card shows them at every competition and for every kind of
+The **Marks** card shows them at every competition and for every kind of
 judging, also in rounds judged with crosses and in battles:
 
 - **In the judge's cell**, a flag with the remark's code, such as **C**, stands under the mark.
@@ -95,7 +81,7 @@ to be published. A round opened from **Schedule** shows the same table.
   when they have, a grey open one while they have not.
 - **A warning triangle by a start number** marks a participant whose entry carries a warning,
   such as one that came with the registration from the federation. Hover over the triangle, or
-  tap it on a tablet, to read the warning. It is the same warning that Scrutineer (Beta) shows
+  tap it on a tablet, to read the warning. It is the same warning that Scrutineer shows
   by the start number in the **Marks** card.
 - **By heat** and **Ranking**, above the table, choose how the rows are listed. **Ranking**
   lists the participants as the round ranks them. **By heat** puts them under a heading for
@@ -123,7 +109,7 @@ round has a column for each dance, not for each judge, so it has no such row.
 
 ## Rounds judged with scores over several dances
 
-In a round judged with scores (**Sum subtotal** under **Judging** on the round page) that is
+In a round judged with scores (**Sum subtotal** as the round's judging) that is
 danced over several dances, each judge gives every participant a score in every dance. The
 result does not come from adding up dance by dance. It comes from each judge's total:
 
@@ -134,7 +120,7 @@ result does not come from adding up dance by dance. It comes from each judge's t
    way as a final judged with places: the participant that most judges placed highest comes
    first.
 
-In Scrutineer (Beta), the **Result** tab shows exactly this: one column per judge, headed with
+The **Result** tab of the **Marks** card shows exactly this: one column per judge, headed with
 the judge's letter, with the judge's total and the place it gives, such as **39 / #2**. Then come
 **Place** and **Status**.
 
@@ -153,7 +139,7 @@ highest total comes first.
 
 ## Battle rounds
 
-In Scrutineer (Beta), a battle round is made of battles: each battle is a tab in the **Marks**
+A battle round is made of battles: each battle is a tab in the **Marks**
 card, with the judges' votes in that battle. The **Result** tab shows the battles side by side:
 
 - **Match** says which battle each participant danced in.

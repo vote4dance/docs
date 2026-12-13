@@ -24,13 +24,15 @@ A video is played for sponsors who bought one of these offers: **Break screen**,
 
 ## If you are the organizer
 
-Sponsor videos are handled in Scrutineer (Beta). The four offers above are created there, and a video is approved there. The classic Manager has no place to see or approve a sponsor's video. How to open Scrutineer (Beta) is described under [Classic Manager and the new Manager](/manager-guide/users-and-stations/#classic-manager-and-the-new-manager).
+{% include video.html key="manager-sponsor-video" %}
+
+You approve a sponsor's video on the **Sponsors** page in Scrutineer, where the four offers above are created too.
 
 ### Approving a sponsor's video
 
-A video that a sponsor uploads does not play until you have approved it. Manager does not tell you when a sponsor has uploaded a video, and the list of purchases does not show it. Ask your sponsors to tell you when they have uploaded, or open each sponsor as described here.
+A video that a sponsor uploads does not play until you have approved it. Scrutineer does not tell you when a sponsor has uploaded a video, and the list of purchases does not show it. Ask your sponsors to tell you when they have uploaded, or open each sponsor as described here.
 
-1. Open the event in Scrutineer (Beta) and go to **Sponsors**.
+1. Open the event in Scrutineer and go to **Sponsors**.
 2. Open the **Purchases** tab.
 3. Click **Edit sponsor info** on the sponsor's row.
 4. Look under **Sponsor video**. A video that waits for you has the status **Awaiting the organizer's approval**.

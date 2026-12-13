@@ -20,15 +20,19 @@ Everybody who comes to your event shows one of two QR codes: a dancer shows thei
 
 Selling the tickets is on [Shop](/manager-guide/shop/). The organization check-in, which is a different thing entirely, is on [Organization check-in](/manager-guide/organization-check-in/).
 
+{% include video.html key="checkin-morning" %}
+
 ## What the desk needs
 
-- A **check-in desk** device for the event, or a user with the **Check-in** app ticked. Connect the device under [Screens and devices](/manager-guide/screens-and-devices/) before the day — it opens **vote4dance.com/setup**, you approve it with your phone or in Manager, and no password is needed.
+- A **check-in desk** device for the event, or a user with the **Check-in** app ticked. Connect the device under [Screens and devices](/manager-guide/screens-and-devices/) before the day — it opens **vote4dance.com/setup**, you approve it with your phone or in Scrutineer, and no password is needed.
 - A phone, tablet or laptop with a camera, or a USB barcode scanner (which behaves as a keyboard).
 - A dated schedule, if you sell day tickets or admit dancers only on the days they dance.
 
 A connected device stays connected through a new tab, so a QR opened with the phone's camera app lands on the same desk instead of a login screen.
 
 ## When someone arrives
+
+{% include video.html key="checkin-scan" %}
 
 For each person who comes to the desk:
 
@@ -42,6 +46,8 @@ For each person who comes to the desk:
 4. Scan the next person. The camera keeps running, so you do not have to go back first.
 
 ## One box for everything
+
+{% include video.html key="checkin-find-by-name" %}
 
 ![The event page of the Check-in app: the Scan or search box, the links under it, among them Sell, and the list of dancers](/assets/images/door/event-lookup.png)
 
@@ -74,6 +80,8 @@ A scan box sits at the top of the screen and takes focus back after **Arrived**,
 
 ## Registrations paid at the door
 
+{% include video.html key="checkin-walkup" %}
+
 When a registration period is paid manually — at the door, by Swish or in cash — the person screen tells the desk what to collect:
 
 - Each registration carries a **Payment** tag: red while unpaid, green once paid. Registrations in a free period have no tag.
@@ -91,9 +99,11 @@ A dancer who wants to dance one more class can be entered at the desk. **Add cla
 - **The review collects everything still owed.** The new classes are priced together with the dancer's entries that are still unpaid from before, and the review says how much of the amount is earlier: "Includes … still unpaid from earlier entries". **Payment collected** marks both paid; **Register without payment** registers the new classes and leaves them owed.
 - **A missing birth date warns but does not block.** Every dancer needs a birth date to register online. At the desk, the review names any dancer in the entry who has none: "No birthdate for …". You can register them anyway, so a walk-up is not held up. Ask for the birth date and press **Add birthdate** to enter it.
 - If the earlier entries cannot be marked paid, the new classes are still registered and paid, and the desk goes back to the dancer with a warning; what is still owed shows on the person screen as before.
-- The desk's registration does not reach the start lists by itself. On the person screen an approved entry is tagged **Not imported** once that competition's participants have been imported but this entry has not; the organizer runs **Update/import participants** again (see [Update/import participants](/manager-guide/entries-and-participants/#updateimport-participants)).
+- The desk's registration does not reach the start lists by itself. On the person screen an approved entry is tagged **Not imported** once that competition's participants have been imported but this entry has not; the organizer brings it onto the start list in Scrutineer (see [Update/import participants](/manager-guide/entries-and-participants/#updateimport-participants)).
 
 ## Places and the waiting list
+
+{% include video.html key="checkin-places" %}
 
 When a class has a limited number of places, the desk decides on the day who on the waiting list gets in. **Classes**, next to **People** under the search box, shows every class of the event's registration periods with its places, and who is waiting in each.
 
@@ -149,13 +159,17 @@ What happens depends on the entry's status:
 
 ## Arrivals
 
+{% include video.html key="checkin-already-arrived" %}
+
 **Arrived** is recorded per person and per day, so a two-day event is marked each morning; earlier days are shown as history. Each arrival records who marked it — the staff member by name, or the device.
 
-The Manager's registration list gains an **Arrived** column once anybody has arrived, showing `n/m` members per registration with a filter for everyone, some or nobody. That is the list to watch from the office while the desk works.
+In Scrutineer, the **Sign-ups** list on the **Registration** page gains an **Arrived** column once anybody has arrived, showing how many of each registration's members have arrived, such as 1/2, with a filter for everyone, some or nobody. That is the list to watch from the office while the desk works.
 
 Arrival is recorded for every dancer, whatever the admission policy says, and it never stops anybody: a dancer who is admitted is admitted whether or not the desk pressed the button.
 
 ### Working through a queue
+
+{% include video.html key="checkin-rush" %}
 
 When it's busy, the desk can scan the next dancer as soon as it has pressed **Arrived**. It doesn't have to wait for the screen to turn green.
 
@@ -172,6 +186,8 @@ If an arrival is refused, for example because the dancer is not on this event, a
 Families who show every child's ID on one phone (**My family's IDs**) work the same way: scan a child, press **Arrived**, then scan the next child.
 
 ### A dancer shows "Not on this event"
+
+{% include video.html key="checkin-mixups" %}
 
 If a dancer you know is entered gets **Not on this event** when you scan their ID, type their name in the box instead; their entry will come up. This usually means they made a second Vote4Dance account and are showing that account's ID. Ask them to sign in with the email address they were registered with, so their ID works at the next event.
 
@@ -194,6 +210,8 @@ A ticket for another day is *not* used automatically — it asks first (see belo
 One ticket admits one person, once per day it is valid for. Whoever shows the ticket's code gets in on it: a buyer can hand a ticket to a friend who has no account, and the code is what counts.
 
 ## Selling at the desk
+
+{% include video.html key="checkin-tickets" %}
 
 The desk sells the same products as the shop. Press **Sell** under the box on the event page of the Check-in app. The desk can hand the ticket over immediately, e-mail a receipt, or put it straight onto a scanned person's account. The receipt e-mail has a language picker that starts on the language of the event's country, so a visitor from abroad can get theirs in English or another app language. Customers pay in cash, or by card on a staff member's iPhone with Tap to Pay on iPhone (see [Tap to Pay on iPhone](/manager-guide/tap-to-pay/)); a customer can also scan the QR on the page and buy on their own phone. See [Shop](/manager-guide/shop/).
 

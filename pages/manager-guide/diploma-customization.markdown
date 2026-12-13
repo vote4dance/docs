@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Customizing diplomas
-description: Print a personalized diploma for every competitor from Manager, on your own diploma paper, with print options and custom CSS.
+description: Set up the event's diploma once on the Diplomas page, with your own artwork or pre-printed paper, and print or let dancers download it.
 permalink: /manager-guide/diploma-customization/
 parent: After the event
 nav_order: 3
@@ -11,21 +11,35 @@ help:
 
 # Customizing diplomas
 
-The diploma print page lets you produce a personalized diploma for every
-competitor — start number, name, organization, placement and category — and
-style it to match your event. You reach it from the Manager print routes
-(**Print → Diplomas** for a class and round).
+Vote4Dance prints each dancer's start number, name, club, placing and class on a diploma.
+You set the diploma up once for the whole event on the **Diplomas** page: "Upload the
+diploma you designed once. Vote4Dance prints each dancer's name, club and placing on it.
+Dancers download their own from My event, and you print a whole round from the PDF."
 
-This page explains how to design your own diploma paper, the print options and,
-for advanced users, how to fine-tune the layout with custom CSS.
+Open **Diplomas** from the **Menu**, or under **Everything else** on the overview. From a
+round's printed diplomas, **Edit design** opens the same page.
+
+## Choose a design
+
+Under **Design**, pick one:
+
+| Design | What it prints |
+|---|---|
+| **Vote4Dance design** | "The familiar diploma on a white page, with the event's name and a title in the chosen language." A new event starts with it. |
+| **Your artwork** | Your own A4 design, uploaded once, with the dancers' details printed on top. See [Upload your artwork](#upload-your-artwork). |
+| **Clean page for pre-printed paper** | "Only the text, on a white page: feed your pre-printed diploma paper into the printer." |
+
+Every change saves at once, and the **Preview** on the right shows the PDF "as a dancer
+downloads it and as you print it". Choose **Sample names** or one of your published finals to
+preview.
 
 ## Designing your own diploma paper
 
-Many organizers have diplomas pre-printed with their own artwork — a logo,
-a border, sponsors, a signature — and let Vote4Dance print each competitor's
-details on top. To help your designer leave room in the right places, you can
-download a template that shows exactly where Vote4Dance prints each line, and
-a sample printout to test on your printer.
+Many organizers have their own diploma artwork — a logo, a border, sponsors, a signature —
+and let Vote4Dance print each dancer's details on top. You can upload the design as
+**Your artwork**, or have it printed on paper and use **Clean page for pre-printed paper**.
+Either way, your designer needs to leave room in the right places. The template shows
+exactly where Vote4Dance prints each line.
 
 **Downloads**
 
@@ -33,9 +47,10 @@ a sample printout to test on your printer.
   and [the same template as SVG](/assets/downloads/diplomas/diploma-template-a4.svg)
   for design programs such as Illustrator, Affinity Designer or Inkscape. The
   blue guides sit on their own layer: design on the layer underneath, then
-  delete the guides before you send the file to the print shop.
-- [Sample diplomas, Clean print, A4 (PDF)](/assets/downloads/diplomas/diploma-sample-clean-a4.pdf)
-  — three diplomas exactly as Vote4Dance prints them, with made-up names.
+  delete the guides before you upload the file or send it to the print shop.
+  The **Diplomas** page links here with **Download the A4 template (PDF, SVG)**.
+- [Sample diplomas, clean page, A4 (PDF)](/assets/downloads/diplomas/diploma-sample-clean-a4.pdf)
+  — three diplomas as Vote4Dance prints them on a clean page, with made-up names.
 
 ![The diploma template: the reserved Vote4Dance corner at the top left, the competition name and date at the top, and the name, club and placement lines in the middle of the page](/assets/images/diplomas/diploma-template-a4.png)
 
@@ -44,151 +59,107 @@ a sample printout to test on your printer.
 1. The paper is **A4, portrait**. Vote4Dance prints **one diploma per page**.
 2. Keep the **top-left corner free**: about **35 mm across and 20 mm down**.
    Vote4Dance prints its small **Vote4Dance** mark there on every diploma, from
-   6 to 28 mm from the left edge and 8 to 10.5 mm from the top. It cannot be
-   moved, so keep that corner plain and light.
+   6 mm from the left edge and 8 mm from the top. It cannot be moved, so keep
+   that corner plain and light.
 3. Along the **top edge**, the competition name is printed in the middle
-   (about 9 to 18 mm from the top) and the date at the right (about 8 to
-   10.5 mm from the top).
-4. Leave the **middle of the page** free for the competitor's details. Each
+   (from about 9 mm from the top) and the date at the right (about 8 mm from
+   the top).
+4. Leave the **middle of the page** free for the dancer's details. Each
    line is centred across the page, from top to bottom:
-   - start number and name(s), about **140 to 148 mm** from the top
-   - club and country, about **153 to 161 mm**
-   - placement and class, such as "1st place - Youth Latin", about **165 to 174 mm**
+   - start number and name(s), from about **140 mm** from the top
+   - club and country, from about **153 mm**
+   - placing and class, such as "1st place - Youth Latin", from about **165 mm**
 
-   When a competitor has a show name, it gets its own line under the club, and
-   the placement line moves down about 12 mm. Long names make a line wider, so
+   When a dancer has a show name, it gets its own line under the club, and
+   the placing line moves down about 12 mm. Long names make a line wider, so
    keep the area plain from side to side, not only in the middle.
 5. Use light colours or soft artwork behind these lines so the black text
    stays easy to read.
 
-The positions are measured from a **Clean** print on A4 with **Show name of
-competition** and **Show start numbers** on. If you switch either off, the
-lines may sit a little differently, so make your test print with the options
-you will use on the day.
+These are the template's positions. You can move each line up or down on the
+**Diplomas** page to match a design: see [Layout](#layout).
 
 **Before the event: make a test print**
 
-1. Print the [sample diplomas](/assets/downloads/diplomas/diploma-sample-clean-a4.pdf)
-   on plain paper on the printer you will use at the venue, at **100 %**
+1. On the **Diplomas** page, open the **Preview** with **Sample names**, and
+   print it on plain paper on the printer you will use at the venue, at **100 %**
    scale (not "Fit to page").
 2. Hold the test print against one of your pre-printed diplomas, up to the
    light, and check that every line lands where your design leaves room.
-3. When you print the real diplomas, choose **Clean** on the diploma page,
-   paper size **A4** and scale **100 %** in the print dialog.
+3. If a line is off, move it under [Layout](#layout) and print again.
 
-If a line needs to move a few millimetres, it can be fine-tuned on the diploma
-page after a test print (see [Custom CSS](#custom-css) below, or ask the person
-who sets up your event to help).
+## Upload your artwork
 
-## Print options
+1. Under **Design**, choose **Your artwork**.
+2. Press **Upload artwork** and choose the file: "PNG, JPEG or SVG, one A4 page, up to" the
+   size the page names. "Export at 300 dpi from your design program. A PDF cannot be used;
+   export it as PNG."
+3. The page shows the file's size and how sharp it prints, for example "300 dpi, prints
+   sharp". Below 300 dpi it warns that it "may print soft".
+4. Tick **Show where text is printed** to see the lines on top of your artwork.
 
-At the top of the diploma page is a settings panel (it is never printed).
+Your artwork usually has the title and the event's name in it already, so **Competition name
+and date** and the **Title** are switched off when you upload it. Turn them on again under
+[What is printed](#what-is-printed) if you want them.
 
-- **Styled / Clean** — *Styled* prints the decorative background and the large
-  "Diploma" title; *Clean* prints only the text on a white page, ideal when you
-  feed pre-printed diploma paper into the printer.
-- **Show name of competition** — show or hide the competition name and date in
-  the header.
-- **Show start numbers** — include the start number before each competitor name.
-- **Print** — opens your browser's print dialog.
+**Replace artwork** uploads a new file. **Remove** deletes the uploaded file; you would have
+to upload it again.
 
-Your selections are remembered in your browser, so they are still there the next
-time you open the page.
+## What is printed
 
-> The **Vote4Dance** mark is fixed in the top-left corner of every page and
-> cannot be moved or hidden. Everything else is yours to style.
+| Setting | What it decides |
+|---|---|
+| **Who gets a diploma** | **Everyone with a published result** ("Finalists get their placing; others the round they reached"), or **Finalists only**. |
+| **Copies when you print a round** | **One per dancer**, or **One per couple or team**. |
+| **Lines** | Tick the lines to print: **Competition name and date**, **Start number**, **Club and country**, **Show name**, and **Round name on a non-final (“Semi-final”)**. |
+| **Title** | Leave it empty for "Diploma" in the chosen language, type your own title, or clear it for no title when your artwork has one. |
+| **Language of the printed words** | "“1st place”, “Final”. The same for every dancer, like a paper diploma." |
+
+## Layout
+
+"Each line starts where the A4 template puts it. Move a line up or down to match your
+artwork; the preview updates as you go."
+
+For each line (**Name**, **Club and country**, **Placing and class**, **Title** and
+**Competition name and date**) you can set:
+
+- **Up / down (mm)**: how far to move it from the template's position. Under the line's name
+  you see where the template puts it, for example "140 mm from the top".
+- **Size (pt)**, **Colour**, **Bold** and **Uppercase**.
+
+**Reset to template positions** puts every line back. The font is Noto Sans.
+
+![The Layout card with its five lines; the Name line is moved by -5 mm](/assets/images/diplomas/diplomas-layout.png)
+
+## Dancers download their own
+
+With **Dancers can download their diplomas** on, "A dancer sees Download diploma on My event
+once their round is published and results are public." Switched off, nothing shows to the
+dancers and you can still print.
+
+## Print a round
+
+1. Under **Print a round**, choose a published round.
+2. Press **Download PDF**. It is "One page per dancer, A4" (or per couple or team, as set
+   under **Copies when you print a round**).
+
+The same PDF opens from a round's **Print** menu, under **Diplomas**: see
+[Print results and diplomas](/manager-guide/post-event/#print-results-and-diplomas). The
+diploma is made for a confirmed round. A round where everyone was sent on to the next round,
+withdrawn or disqualified has no diplomas.
 
 ## Custom CSS
 
-The **CSS** box on the diploma page applies your own styling to the printed
-diplomas. Changes preview **live** on screen and are carried into the print
-output. The CSS only affects the diplomas — never the settings panel — and you
-do not need to add any wrapper or `@media print` rule; just write the selectors.
-
-Use real print units — `cm`, `mm`, `pt` (and `px` if you prefer).
-
-### CSS classes
-
-Each part of a diploma has a class you can target:
-
-| Class               | What it targets                                  |
-| ------------------- | ------------------------------------------------ |
-| `.diploma-body`     | The whole diploma card                           |
-| `.diploma-header`   | Competition name + date (the brand stays fixed)  |
-| `.diploma-title`    | The large "Diploma" title (styled mode)          |
-| `.diploma-name`     | Start number + competitor name                   |
-| `.diploma-org`      | Organization + country                           |
-| `.diploma-showname` | Show / performance name                          |
-| `.diploma-place`    | Placement + category                             |
-
-### Examples
-
-**Move the competitor name up 1 cm** (without moving the header):
-
-```css
-.diploma-name {
-  transform: translateY(-1cm);
-}
-```
-
-**Make all diploma text larger or smaller:**
-
-```css
-.diploma-body {
-  font-size: 1.2em;
-}
-```
-
-**Change the placement color and weight:**
-
-```css
-.diploma-place {
-  color: #821c99;
-  font-weight: 700;
-}
-```
-
-**Use a different font** (loaded from Google Fonts):
-
-```css
-@import url('https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap');
-
-.diploma-body {
-  font-family: 'Shadows Into Light';
-}
-```
-
-**Uppercase the competitor name:**
-
-```css
-.diploma-name {
-  text-transform: uppercase;
-}
-```
-
-**Hide a field** (for example the organization line):
-
-```css
-.diploma-org {
-  display: none;
-}
-```
-
-**Add space below the name:**
-
-```css
-.diploma-name {
-  margin-bottom: 1rem;
-}
-```
+The **Diplomas** page has no custom CSS. The old Scrutineer's diploma print page still has a
+**CSS** box for fine-tuning the printed lines, and keeps its settings in the browser you used.
+When you open **Diplomas** on that browser, the page offers to carry your old print settings
+over with **Use my print settings for this event**, and shows your CSS so you can set the
+matching positions, sizes and colours under [Layout](#layout).
 
 ## Printing tips
 
-- Use your browser's **print preview** (Ctrl/Cmd + P) to check the result
-  before printing.
-- Diplomas print in **portrait**; one competitor per page.
-- For the styled background to print, enable **"Background graphics"** in the
-  browser print dialog.
+- Print the PDF at **100 %** on **A4**, not "Fit to page".
+- Diplomas print in **portrait**; one diploma per page.
 - Inkjet printers usually handle heavier diploma paper better than laser
   printers.
 

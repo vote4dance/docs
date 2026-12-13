@@ -13,17 +13,17 @@ help:
 
 For organizers who open registration for a competition. Here you create the registration periods, choose how dancers pay and what it costs, pick the classes they can enter, and decide what the registration form asks for.
 
-You do this on the **Registration period** tab of `Manager → Competition → Registration`. The whole path, from the first period to check-in on the day, is on [Registration and check-in](/manager-guide/registration-checkin/). To have clubs sign their dancers' entries and pay for them together, see [Organizations sign their dancers' entries](/manager-guide/entries-and-participants/#organizations-sign-their-dancers-entries).
+You do this on the **Registration periods** tab of the **Registration** page. The whole path, from the first period to the start list, is on [Registration and check-in](/manager-guide/registration-checkin/). To have clubs sign their dancers' entries and pay for them together, see [Organizations sign their dancers' entries](/manager-guide/entries-and-participants/#organizations-sign-their-dancers-entries).
 
 A registration period is one window in which dancers and clubs can register. It decides when they can register, how they pay, what it costs and which classes they can enter. You can have several periods, for example an early one and a late one at different prices. An entry can be made from the period's start time to its end time.
 
 ## Create a registration period
 
-1. Open `Manager → Competition → Registration` and the **Registration period** tab.
+1. Open **Registration** (from the **Menu**, under **Competition**) and the **Registration periods** tab.
 2. Press **Add registration period** below the list of periods.
 3. Type a name for the period in the first field.
 4. In the date field, pick the start date and time, then the end date and time.
-5. Choose the **Payment type**: **Free of charge**, **Manual payment** or **Online payment**.
+5. Choose the **Payment type**: **Online payment** (marked **Recommended**), **Manual payment** or **Free of charge**.
 6. Choose the **Registration acceptance**: **Manual** or **Direct**.
 7. Unless the period is free of charge, choose the **Currency** and what the **Price per** is, and type the price. **Add price** adds a price line.
 8. If you like, write a **Description**, for example how to pay with manual payment.
@@ -43,9 +43,9 @@ Each period in the list has a mark after its name: an orange clock while it has 
 | **Currency** | **SEK**, **EUR**, **USD** or **NOK**. |
 | **Price per** | **Person, per class**: each dancer pays for each class they enter. **Person, whole competition**: each dancer pays one price for the whole competition; more classes and teams are free. **Registration**: the price is for an entry, a couple or team in one class, however many dancers it has. |
 | Price lines | With one price line, that price is charged for each class (or each entry). With several lines, **1 or more** is the total for one class, **2 or more** the total for two, and so on; the last line also covers every higher number. Example: 200 on the first line and 300 on the second means one class costs 200, and two or more classes cost 300 in total. |
-| **Description** | A text about the period. Scrutineer (Beta) says of the same field that it is shown to dancers. |
+| **Description** | A text about the period, shown to dancers. With manual payment, say here how to pay. |
 
-**Online payment needs Stripe.** If the event's Stripe account is not connected, the dialog shows a **Connect Stripe account** warning and **Save changes** stays greyed out. Connect the account under the list of periods on the **Registration period** tab, then save the period.
+**Online payment needs Stripe.** If the event's Stripe account is not connected, the dialog shows a **Connect Stripe account** warning and **Save changes** stays greyed out. Connect the account under the list of periods on the **Registration periods** tab, then save the period. A practice event takes no payments: it has no Stripe account to connect.
 
 A club that registers entries pays them with **Pay now** on its registration list.
 
@@ -53,7 +53,7 @@ A club that registers entries pays them with **Pay now** on its registration lis
 
 ## Choose the classes
 
-1. On the **Registration period** tab, click the period's name to open it.
+1. On the **Registration periods** tab, click the period's name to open it.
 2. Click **Select classes**.
 3. Open the **Select classes** list and tick the classes dancers can enter in this period, or press **Select all**.
 4. Press **Add**. The button shows how many classes you ticked.
@@ -100,7 +100,7 @@ An entry has to pass every condition, also the ones you add with **+ OR**. An en
 
 ![The Registration rules dialog with Largest difference between roles, Less Than Or Equal To and 1](/assets/images/registration/rules-places.png)
 
-Places on a class replace the places on its period. A waiting list only forms when entries are not approved at once: use **Manual** acceptance for a period whose classes have places. Set the two conditions in Scrutineer, not in Scrutineer - old.
+Places on a class replace the places on its period. A waiting list only forms when entries are not approved at once: use **Manual** acceptance for a period whose classes have places. The **Sign-ups by entry** tab then shows each class's queue, and approves the ones that fit in one go (see [The Registration page](/manager-guide/registration-checkin/#the-registration-page)).
 
 ## Team names
 
@@ -108,16 +108,16 @@ Dancers can give their team a name of its own. That name is used in group and fo
 
 To collect team names in a class that doesn't use them, for example a crew class at an event without a federation:
 
-1. On the **Registration period** tab, open the period and click **Registration rules** to cover all its classes, or open **Select classes** and edit the rules of one class.
+1. On the **Registration periods** tab, open the period and click **Registration rules** to cover all its classes, or open **Select classes** and edit the rules of one class.
 2. Under **Requested information**, add a field, choose **Participants** and pick **Participant name**.
 
    ![Registration rules with Participant name asked for under Requested information](/assets/images/registration/requested-information-participant-name.png)
 
-3. Click **OK**. Dancers registering for the class are now asked for the name, and it shows on the **Registrations** list and on the start list after the import.
+3. Click **OK**. Dancers registering for the class are now asked for the name, and it shows on the **Sign-ups** tab and on the start list once the sign-ups are brought in.
 
-A name you type on an entry yourself always shows and is imported. If the start list shows a team under its dancers while the **Registrations** list shows its name, import again: the import updates the participants already on the start list. Asking for **Name of show** collects a show title and doesn't turn team names on. A federation can switch team names on or off for its categories; where it switches them off, the start list always shows the dancers.
+A name you type on a sign-up yourself always shows and is brought in. If the start list shows a team under its dancers while the **Sign-ups** tab shows its name, press **Update/import participants** again: it updates the entries already on the start list. Asking for **Name of show** collects a show title and doesn't turn team names on. A federation can switch team names on or off for its categories; where it switches them off, the start list always shows the dancers.
 
-The **Registrations** list shows the dancers who dance the entry, with lineup changes applied, not the team's whole roster.
+The **Sign-ups** tab shows the dancers who dance the entry, with lineup changes applied, not the team's whole roster.
 
 ## Change, reorder or delete a period
 

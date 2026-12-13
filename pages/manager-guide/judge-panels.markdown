@@ -19,7 +19,9 @@ help:
 
 For organizers and scrutineers who build the judging panels of a competition. Here you seat the judges on panels, record what each judge can and can't judge, let Vote4Dance suggest seats, and give every class and round its panel.
 
-You do this on the **Judging panels** and **Classes** tabs of `Manager → Competition → Judges`, or of the **Judges** tab of the Supervisor app, once the judges are on the list. To add and invite them, see [Judges](/manager-guide/judges/).
+You do this on the **Judging panels** and **Classes** tabs of **Judges** in **Setup**, or of the **Judges** tab of the Supervisor app, once the judges are on the list. To add and invite them, see [Judges](/manager-guide/judges/).
+
+With no panel yet, the **Judging panels** tab offers **Put everyone on one panel**, which makes one panel with all your judges and lets it judge every class, as a small event needs. **New panel** and **Add several panels** start you off with empty panels instead. **Add several panels** takes one name per line, straight from a spreadsheet or your notes.
 
 ## Panels
 
@@ -35,19 +37,13 @@ At the top of each column, under the panel's name, is how many judges the panel 
 
 ### Seating a judge
 
-In the **Supervisor** app and in Scrutineer (Beta), one click is enough:
+One click is enough:
 
 1. Click the empty cell where the judge's row meets the panel's column. The judge is seated as **Judge** straight away. A judge whose **Seat** need is **Trainee** gets **Trainee judge** instead (see [Judge needs](#judge-needs)).
 2. To give them another seat, click the seat, or right-click the cell, and choose **Judge**, **Chief judge (out)**, **Chief judge (in)**, **Trainee judge** or **Audience**. See [Judge types](/manager-guide/judges/#judge-types).
 3. The seat is saved at once. A message at the top says, for example, "Seated Anna Berg on Panel A (Judge)", with **Undo** to take it back.
 
 A striped cell still opens the list first, so you see why the judge can't sit there before you decide. If a list is open, clicking an empty cell only closes the list.
-
-In the classic **Manager**, each click opens the list:
-
-1. Click the cell where the judge's row meets the panel's column.
-2. Choose the seat: **Judge**, **Chief judge (out)**, **Chief judge (in)**, **Trainee judge** or **Audience**.
-3. The seat is saved at once, with the same message and **Undo**.
 
 To take a judge off a panel, click their seat and choose **Remove from panel**.
 
@@ -62,7 +58,11 @@ The cell shows the seat's letter: **J** for judge, **C** for chief judge, **T** 
 
 Hover over a letter in the legend to read what that [judge type](/manager-guide/judges/#judge-types) does. Click or hover over a seat to see why it is marked. The reasons are also listed at the top of the seat's menu, so they can be read on a tablet.
 
-Under each judge's name is how much they judge in this competition, for example "6 rounds · 45 min". Rounds in the event's other competitions are not counted here. The search box finds a judge by name or letter, and **Only judges with problems** hides everyone whose seats are fine.
+Under each judge's name is how much they judge in this competition, for example "6 rounds · 45 min". Rounds in the event's other competitions are not counted here. With many judges, **Find judge** above the grid finds a judge by name or letter.
+
+**More tools** above the grid opens the rest of the toolbar: **Only judges with problems**, which hides everyone whose seats are fine, the [panel order](#panel-order-and-running-order), **Seats per panel** and **Suggest**. With one panel they start folded away; **Fewer tools** folds them again.
+
+**Timeline**, under the grid, shows the seated judges over the day, so you can see who judges when and how much rest each gets.
 
 ### Panel order and running order
 
@@ -70,7 +70,7 @@ Under each judge's name is how much they judge in this competition, for example 
 
 To change the panel order, for example to move a panel you added later next to the ones it belongs with:
 
-1. Choose **Panel order**.
+1. Under **More tools**, choose **Panel order**.
 2. Drag the panel's name at the top of its column to the left or right. On a tablet, hold your finger on the name for a moment before you drag.
 3. Let go where you want the panel. The column moves there with its judges, and the new order is saved at once.
 
@@ -82,7 +82,8 @@ Click a panel's name at the top of its column. The pop-up shows:
 
 - the panel's name, which you can change;
 - the panel's problems, if any, and what it still needs, for example "Still needed: 1 × Judge", with **Fill open seats**;
-- **Judges**: what the panel judges, either the whole class or single rounds, such as "Novice Jack&Jill – Leaders · Semi only";
+- **Judges**: what the panel judges, either the whole class or single rounds, such as "Solo Jazz Open · Final only";
+- **Copy seats from panel…**, which gives this panel the seats of another panel, when the event has more than one;
 - **Seats wanted**: how many judges, which chief judge, and how many trainees the panel should have. A **Chief judge (in)** marks like the other judges, so the chief counts as one of the judges wanted: a panel that wants 5 judges and a **Chief judge (in)** is full with 4 **Judge** seats plus the chief. A **Chief judge (out)** does not count towards the judges;
 - **Delete panel**, which is only possible while no round uses the panel.
 
@@ -90,16 +91,20 @@ Click a panel's name at the top of its column. The pop-up shows:
 
 **New panel** adds a panel, named "Panel 2", "Panel 3" and so on. Rename it in its pop-up. Each panel in an event needs a name of its own: if another panel already uses the name you type, the name field turns red and says so, and the name is not saved until you change it. Your typing stays in the field, so you only need to adjust it.
 
-**Panel seats** at the top sets the seats a panel wants when it has no **Seats wanted** of its own. Vote4Dance starts from what most of your panels already have. A panel you add with **New panel** keeps the **Panel seats** shown at that moment as its own **Seats wanted**, so it does not change when you later seat other panels differently.
+**Seats per panel**, under **More tools**, sets the seats a panel wants when it has no **Seats wanted** of its own, for example "Seats per panel: 5 judges". Vote4Dance starts from what most of your panels already have. A panel you add with **New panel** keeps the seats shown at that moment as its own **Seats wanted**, so it does not change when you later seat other panels differently.
 
 ### Letting Vote4Dance suggest seats
 
-**Suggest** fills seats for you, following every judge's [needs](#judge-needs) and spreading the rounds evenly:
+{% include video.html key="manager-suggest-seats" %}
+
+**Suggest**, under **More tools**, fills seats for you, following every judge's [needs](#judge-needs) and spreading the rounds evenly:
 
 - **Fill open seats** keeps everyone where they are and fills only what panels still need.
 - **Re-plan all unlocked panels** clears every panel that has no scores yet and fills them again from the start. It asks before it does anything.
 
-Suggest never saves straight away. The suggested seats get a dashed outline and a bar above the grid says how many seats would change. Click any seat to change it. Then choose **Apply suggestions** to save them all, or **Discard** to forget them.
+A panel's pop-up has **Fill open seats** too, when the panel still needs seats.
+
+Suggest never saves straight away. The suggested seats get a dashed outline and a bar above the grid says how many seats would change, for example "Previewing 3 suggested seat changes". Click any seat to change it. Then choose **Apply suggestions** to save them all, or **Discard** to forget them.
 
 ![Suggested seats waiting to be applied](/assets/images/judges/suggest-preview.png)
 
@@ -180,13 +185,14 @@ Red problems need fixing; orange ones are warnings. **Show** takes you to the pr
 | A group class round "should have no panel" | Remove the panel; the judges belong on the classes in the group. |
 | A panel "has an even number of judges" for a round decided by majority | Make one judge a **Trainee judge**, or add or remove a judge. |
 | A judge "judges two floors at the same time" | Move the judge to another panel, or run the rounds one after the other. |
-| A judge is "also on another panel at the same time", but the rounds are on a whole floor and one of its sections | This is never reported: a whole floor and its own sections run one after the other. If their estimated times still overlap, the schedule is too full there; see [Schedule conflicts](/manager-guide/schedule/). Two sections of the same floor can run side by side, so an overlap between them is still reported. |
-| A panel "still needs" seats (warning) | **Fill open seats**, seat someone yourself, or lower **Seats wanted**. |
+| A judge on a whole floor and one of its own sections at overlapping times | Never reported: they run one after the other. An overlap means the schedule is too full there; see [Schedule conflicts](/manager-guide/schedule/#conflicts). Two sections of one floor can run side by side, so an overlap between them is reported. |
+| A panel with open seats, such as "2 of 3 wanted seats filled · missing 1 × Judge" (warning) | **Fill open seats**, seat someone yourself, or lower **Seats wanted**. **Change number** next to the problem opens the panel's **Seats wanted**. |
+| A judge who **Must not judge** a class but sits in one of its rounds | Move the judge, or click **Swap out…** to swap them out of that class; see [A judge who can't judge one class](/manager-guide/judges-on-the-day/#a-judge-who-cant-judge-one-class). |
 | A judge on a panel who is away, on two panels at once, or judging their own entry, a named dancer or a class to avoid | Move the judge, or change their needs. |
 | A judge on too many rounds, too long without a break, or outside what they judge (warning) | Move some of their seats, or change their needs. |
 | Two judges on one panel who should be [kept apart](#keeping-two-judges-apart) (warning) | Move one of them, or remove the pair from their needs. |
 
-Panels with a problem have a red or orange mark at the top of their column. The same checks, except judges' needs, are on the [Problems](/manager-guide/validator/) page.
+Panels with a problem have a red or orange mark at the top of their column. The same checks, except judges' needs, are on the [Problems](/manager-guide/validator/) page, which explains each of them.
 
 ## Classes
 
@@ -194,17 +200,17 @@ The **Classes** tab says which panel judges each class and round.
 
 ![Each class with its panel, and each round's own panel](/assets/images/judges/classes-rounds.png)
 
-Choose a panel in the **Judging panel** column. The panel judges every round of that class, unless a round has its own. To give several classes the same panel, tick them first, then choose the panel on any of the ticked rows.
+Choose a panel in the **Judging panel** column. The panel judges every round of that class, unless a round has its own. To give several classes the same panel, tick them, then choose the panel in the bar above the list ("2 classes selected · set their judging panel"). With no panel yet, the tab says so and **Go to Judging panels** takes you there.
 
 ### Round override
 
-A single round can be judged by a different panel, for example a final with a larger panel. In the **Rounds** column, each round has its own choice:
+A single round can be judged by a different panel, for example a final with a larger panel. In the **Rounds** column, a class whose rounds all follow its panel lists them on one line; click **Override per round** to give each round its own choice:
 
 - **Class panel (…)** uses the class's panel. The round is tagged **Class panel**.
 - Any other panel gives the round its own. It is tagged **Own panel**.
 - A round whose class has no panel and that has none of its own is tagged **No panel** in red.
 
-The change is saved at once. A problem with a round is marked next to it. You can also set a round's panel in the round's own **Judging panel** setting ("Replaces class judging panel for this round") in `Manager → Competition → Classes`, as long as the round has no marks.
+The change is saved at once. A problem with a round is marked next to it. You can also set a round's panel in the round's own **Judging panel** setting ("Replaces class judging panel for this round"), in the round's settings under **Classes**, as long as the round has no marks.
 
 On a tablet or a smaller screen, each class shows its panel and its rounds stacked under its name.
 
@@ -218,13 +224,13 @@ Panels lock when judging starts, so marks are not given by a panel that has chan
 | A class's panel | Any round of the class has been started | The class's **Judging panel** and tick box on the **Classes** tab are greyed out. |
 | A round's own panel, in the round's settings | The round has marks | The round's **Judging panel** setting is greyed out. |
 
-A round's panel in the **Rounds** column of the **Classes** tab does not lock. There you can still change who judges a round after judging has started, in Manager, in Scrutineer (Beta) and in the Supervisor app. If a judge who would leave the round has given marks in it, you're asked whether to remove those marks; see [Replacing a judge who has already given marks](/manager-guide/judges-on-the-day/#replacing-a-judge-who-has-already-given-marks).
+A round's panel in the **Rounds** column of the **Classes** tab does not lock. There you can still change who judges a round after judging has started, in Scrutineer and in the Supervisor app. If a judge who would leave the round has given marks in it, you're asked whether to remove those marks; see [Replacing a judge who has already given marks](/manager-guide/judges-on-the-day/#replacing-a-judge-who-has-already-given-marks).
 
 A panel cannot be deleted while any round uses it.
 
 A judge who sits on a panel with scores can't be removed from the competition either, also when they have given no marks themselves; see [When a judge can't be removed](/manager-guide/judges/#when-a-judge-cant-be-removed).
 
-A panel used on several days locks as soon as its first round has scores. To change who judges its later rounds, give those rounds their own panel on the **Classes** tab.
+A panel used on several days locks as soon as its first round has scores; give its later rounds their own panel to change who judges them.
 
 ## Troubleshooting
 
