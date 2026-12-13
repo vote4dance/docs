@@ -53,6 +53,12 @@ A class is what participants enter, for example "Couple National A". Entries, ro
 
 To change a class, click the pencil next to its name. Drag a class by its handle to change the order the classes are listed in everywhere: results, programme and speaker.
 
+In Scrutineer (Beta), the new version of the Manager app, a new event's overview asks
+**What will dancers compete in?** in its **Classes** step: **Federation classes** opens the same
+list of your federation's classes, **Jack & Jill** adds a Jack & Jill (see
+[Jack'n'Jill](/jack-n-jill/#in-scrutineer-beta-add-a-jack--jill)), and **My own classes, or a
+file** lets you add a class by hand or import a file. You can mix them.
+
 A class has these fields:
 
 | Field | What it means |
@@ -131,7 +137,7 @@ For battle disciplines, the plan creates the whole structure: the placing round,
 
 {% include video.html key="manager-plan-rounds" %}
 
-**Plan rounds…** on the **Classes** page creates the rounds of many classes in one go. Each class gets the rounds its federation's rules give for its number of entries. It has two steps: **1 · Rounds**, where you check each class's plan, and **2 · Arrange the day**, where the rounds are put in the blocks of your schedule.
+**Plan rounds…** on the **Classes** page creates the rounds of many classes in one go. Each class gets the rounds its federation's rules give for its number of entries; an event without a federation gets the standard rounds. It has two steps: **1 · Rounds**, where you check each class's plan, and **2 · Arrange the day**, where the rounds are put in the blocks of your schedule.
 
 1. On **Classes**, click **Plan rounds…**. If approved sign-ups are not in **Participants** yet, you are asked first: **Bring in** brings them in so the plan matches the real number of dancers, and **Plan anyway** plans without them.
 2. Check the **Planned for** number of each class. It starts from the class's entries. When nobody has signed up yet, enter how many you expect. The class is ticked as soon as you enter a number. **Plan** shows the rounds each class gets, **Rounds** how many, and **Time** how long they take.
