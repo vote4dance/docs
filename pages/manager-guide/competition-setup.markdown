@@ -53,6 +53,12 @@ A class is what participants enter, for example "Couple National A". Entries, ro
 
 To change a class, click the pencil next to its name. Drag a class by its handle to change the order the classes are listed in everywhere: results, programme and speaker.
 
+In Scrutineer (Beta), the new version of the Manager app, a new event's overview asks
+**What will dancers compete in?** in its **Classes** step: **Federation classes** opens the same
+list of your federation's classes, **Jack & Jill** adds a Jack & Jill (see
+[Jack'n'Jill](/jack-n-jill/#in-scrutineer-beta-add-a-jack--jill)), and **My own classes, or a
+file** lets you add a class by hand or import a file. You can mix them.
+
 A class has these fields:
 
 | Field | What it means |

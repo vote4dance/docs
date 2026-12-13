@@ -5,6 +5,9 @@ description: "Set up and run a Jack'n'Jill competition: dancers enter alone as l
 permalink: /jack-n-jill/
 parent: Classes, rounds and judges
 nav_order: 10
+help:
+  manager.comp.classes.jnj: in-scrutineer-beta-add-a-jack--jill
+  manager.comp.classes.jnj-final: as-couples-or-individually
 ---
 
 # Jack'n'Jill
@@ -47,8 +50,69 @@ If the classes already exist, open each leader and follower class with **Edit**,
 choose the final class under **Group under** and set its **Class role**. See
 [Step 1: Create classes](/manager-guide/competition-setup/#step-1-create-classes).
 
-In Scrutineer (Beta), the new version of the Manager app, the three classes are made with
-**Add a Jack & Jill**.
+### In Scrutineer (Beta): Add a Jack & Jill
+
+In Scrutineer (Beta), the new version of the Manager app, you don't pick the three classes
+yourself. **Add a Jack & Jill** makes them and links them for you, based on your federation's
+ready-made Jack & Jill when it has one.
+
+1. On a new event's overview, the **Classes** step asks **What will dancers compete in?**
+   Click **Jack & Jill**. You can also click **Add a Jack & Jill** on `Classes` at any time.
+
+   ![The Classes step of the overview, with Federation classes, Jack & Jill and My own classes, or a file](/assets/images/jack-n-jill/scrutineer-checklist-choice.png)
+
+2. The dialog starts with how a Jack & Jill works: dancers sign up alone as a leader or a
+   follower, leaders and followers dance their prelims apart, and the best are drawn into
+   couples for the final. That's why each Jack & Jill is three classes: Lead, Follow and the
+   final. Tick the Jack & Jills you want, for example **Jack & Jill** and **Jack & Jill
+   Senior**. Under each one you see its age group, ages and level, such as "Junior · 16–20".
+   **What gets made** lists the classes, who signs up to each, and the federation's class it
+   is linked to.
+
+   ![Add a Jack & Jill with the three steps on top and the ages under each ready-made Jack & Jill](/assets/images/jack-n-jill/scrutineer-add-dialog.png)
+
+3. Click **Add the Jack & Jill**. On `Classes`, the Lead and Follow classes sit under their
+   Jack & Jill, and the Jack & Jill class says who its couples are drawn from. Dancers sign up
+   to Lead or Follow; nobody signs up to the Jack & Jill class itself.
+
+   ![Classes with a Jack & Jill, its Lead and Follow classes under it, and the rounds of each class](/assets/images/jack-n-jill/scrutineer-classes-nested.png)
+
+4. Click **Plan rounds…**. Each Jack & Jill is one row: type how many **Leaders** and
+   **Followers** you expect, and the row shows the rounds they dance apart, how many go on, and
+   the final they're drawn into couples for. Under **Final judged** you choose whether the
+   final is judged **As couples** or **Individually**; the sentence under it says what that means
+   (see [As couples or individually](#as-couples-or-individually)). Click **Create without arranging**, or
+   **Next: arrange the day** to place the rounds in your schedule.
+
+   ![Plan rounds with a Jack & Jill as one row: leaders, followers, the semi-finals, how the final is judged and the final for 6 couples](/assets/images/jack-n-jill/scrutineer-plan-rounds.png)
+
+   No one needs to have signed up yet: type how many leaders and followers you expect, and plan
+   again with the real numbers when sign-ups close. On the event's overview, the **Rounds** step
+   offers **Plan rounds…** for this before anyone has signed up. You don't need test dancers for
+   this. Test dancers are for trying out the day, and they stay in the event.
+
+   ![The overview's Rounds step offering Plan rounds before anyone has signed up](/assets/images/jack-n-jill/scrutineer-plan-ahead.png)
+
+   If your federation has no ready-made Jack & Jill, the rounds come from standard Jack & Jill
+   rounds: prelims where judges cross the dancers they want to see again, with alternates, and
+   a final judged by placement. Up to 16 leaders or followers dance one prelim before the
+   final. You can change every round afterwards.
+
+You can mix: a Jack & Jill can sit next to the federation's couple classes in the same event.
+
+Don't use a couple class, such as a federation's adult couple class, for a Jack & Jill: its
+rounds and rules are made for fixed couples. Scrutineer helps you here:
+
+- If you search the federation's list for "jack", "jnj" or "mix & match" and nothing matches,
+  the list explains this and offers **Add a Jack & Jill instead**.
+
+  ![The federation's class list after a search for mix & match, offering Add a Jack & Jill instead](/assets/images/jack-n-jill/scrutineer-picker-search.png)
+
+- If you name a class like a Jack & Jill, for example "Jack N Jill", the class dialog and the
+  class list show **Looks like a Jack & Jill. Make it one?** Click the button next to it to add
+  a Jack & Jill instead, or to make the class you have into one.
+
+  ![The Add class dialog with Jack N Jill typed as the name, and the suggestion to add a Jack & Jill instead](/assets/images/jack-n-jill/scrutineer-name-nudge.png)
 
 ## 2. Run Round guide
 
@@ -217,6 +281,20 @@ The reset button next to **Ok** starts over. It also deletes the heats of that r
 before the round is on the floor, not during it.
 
 ## 6. Judge the final and publish
+
+### As couples or individually
+
+In **Plan rounds** you choose under **Final judged** how the final is judged:
+
+- **As couples**: the leaders and followers who go on are drawn into couples. The judges place
+  the couples, and both partners get their couple's place. This is the usual way.
+- **Individually**: leaders and followers dance the final apart, like their prelims. The judges
+  place each dancer, and there is a leaders' result and a followers' result.
+
+The sentence under the choice in **Plan rounds** says what happens with your numbers.
+
+### Run the final
+
 
 1. Run the final like any other round: **Start judging**, **Close round**, **Confirm round**. The
    judges now mark the couples.
