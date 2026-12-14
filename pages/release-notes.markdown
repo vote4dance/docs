@@ -9,6 +9,10 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-14
+ 🛠️ **Improvements**
+* Scrutineer (Beta): **Plan rounds** plans a Jack & Jill only once you have typed both leaders and followers, and its couple final is planned for the couples it shows. Switching **Final judged** after the rounds exist replaces the old final(s), and the choice is kept if you close and come back. The overview's **Rounds** step is done once every class is planned for the numbers you expect, and asks you to bring in waiting sign-ups first (see [As couples or individually](/jack-n-jill/#as-couples-or-individually))
+
 ## 2026-12-13
  🛠️ **Improvements**
 * Scrutineer (Beta): Setting up a first Jack & Jill is clearer. **Create event** lists every federation with its short name, such as *Svenska DanssportFörbundet (DSF)*. **Add a Jack & Jill** confirms when it's added and says **Dance** is optional. **Arrange the day** names the block after the Jack & Jill and says its warnings need no action. Without a federation, **Plan rounds** says the classes get the standard rounds (see [In Scrutineer (Beta): Add a Jack & Jill](/jack-n-jill/#in-scrutineer-beta-add-a-jack--jill))
