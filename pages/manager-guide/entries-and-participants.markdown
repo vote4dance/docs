@@ -261,7 +261,7 @@ Approving a sign-up and bringing it in are two steps. Approving says the dancer 
 
 Bringing sign-ups in always takes **every Approved sign-up in the competition**, whatever filter you have set in the table.
 
-1. On the **Sign-ups** tab, press **Update/import participants** below the list. When approved sign-ups are waiting, a notice above the list says so, for example "3 approved sign-ups aren't in Participants yet", followed by "No rush: they're kept here. Bring them in once registration has closed, so they can get start numbers.", with the button **Bring 3 into Participants…**. The **Bring in sign-ups** step of the overview checklist opens the same window. The button below the list is greyed out while rows are ticked.
+1. On the **Sign-ups** tab, press **Update/import participants** below the list. When approved sign-ups are waiting, a notice above the list says so, for example "3 approved sign-ups aren't in Participants yet", followed by "No rush: they stay under Registration → Sign-ups. Bring them in once registration has closed, so they can get start numbers.", with the button **Bring 3 into Participants…**. The **Bring in sign-ups** step of the overview checklist opens the same window. The button below the list is greyed out while rows are ticked.
 2. The **Import registrations** window opens. The line at the top says how many approved sign-ups matched.
 
    ![The Import registrations window with the count of matched registrations, the Added Participants and Changed Participants groups, and the Import button with the numbers to add and update](/assets/images/registration/import-registrations.png)
