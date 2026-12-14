@@ -52,6 +52,8 @@ choose the final class under **Group under** and set its **Class role**. See
 
 ### In Scrutineer (Beta): Add a Jack & Jill
 
+{% include video.html key="manager-jnj-getting-started" %}
+
 In Scrutineer (Beta), the new version of the Manager app, you don't pick the three classes
 yourself. **Add a Jack & Jill** makes them and links them for you, based on your federation's
 ready-made Jack & Jill when it has one.

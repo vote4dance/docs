@@ -248,3 +248,13 @@ manager-close-competition:
   recorded:
     date: 2026-12-12
     commit: 9210aba39
+
+manager-jnj-getting-started:
+  title: "Set up a Jack & Jill from scratch"
+  length: "65 seconds"
+  file: /assets/videos/manager/jnj-getting-started.mp4
+  poster: /assets/videos/manager/jnj-getting-started.jpg
+  scene: manager-jnj-getting-started
+  recorded:
+    date: 2026-12-14
+    commit: 054a84730
