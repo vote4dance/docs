@@ -11,6 +11,7 @@ help:
   manager.comp.classes.round: step-2-build-rounds-from-classes
   manager.comp.classes.round.second-chance: a-second-chance-in-the-first-round
   manager.comp.classes.heats-not-needed: heats-not-needed
+  manager.comp.classes.one-entry: only-one-entry
   manager.comp.classes.plan-rounds: plan-the-rounds-of-many-classes-at-once
   manager.comp.classes.plan-blocks: choose-what-goes-in-each-of-your-blocks
   manager.comp.teams: step-3-add-participants
@@ -273,6 +274,26 @@ It also works the other way: after late entries, a heat can hold more dancers th
 Fix it the same way, with **Set the heats**. A round where every heat still fits within the max on the floor is left as it is.
 
 Only rounds that haven't started are checked. A class whose number of participants means a whole round is no longer needed shows **1 round not needed** first; once that round is removed, its heats are checked. A class whose rounds send on a different number than the rules give shows **Go-through counts differ**.
+
+### Only one entry
+
+Some federations' rules treat a class with only one entry differently: the couple dances a round without judging, such as an **Uppvisning**, or doesn't dance at all and gets the class's ranking points straight from the [point summary](/point-summary/#how-points-are-counted). When a class was planned for more couples and is left with one, for example after a withdrawal, its rounds still say otherwise. Scrutineer (Beta) points this out for you, from the federation's rules for the class.
+
+On **Classes**, the class gets an orange tag, **Only one entry**. Hold the pointer over it to see what the rules give, for example "Final → Uppvisning, without judging", or "Uppvisning is removed: the entry gets the ranking points in Summering av poäng without dancing". The same classes are listed on [**Problems**](/manager-guide/validator/#only-one-entry-left) under **1 class has only one entry left**.
+
+![A class on Classes with the tag "Only one entry" and what the federation rules give for it](/assets/images/one-entry/one-entry-tag.png)
+
+To fix it:
+
+1. Click the tag on the class, or **Change the rounds…** on **Problems** to fix every class at once.
+2. Check the changes in the list.
+3. Click **Change the rounds**. A round that should have no judging is renamed and set to no judging. A round the couple no longer needs to dance is removed, with its dances, and the point summary stays.
+
+   ![The question "Change the rounds as the federation rules give for one entry?" with Keep it as it is and Change the rounds](/assets/images/one-entry/one-entry-confirm.png)
+
+If you want to keep the rounds, for example because the couple wants to dance, click **Keep it as it is**. The warning is then not shown again on this computer until the number of entries changes.
+
+Only rounds that haven't started are changed. A class with one entry and only its point summary counts as planned: it doesn't ask for rounds on **Classes** or in the overview.
 
 ### Round settings
 

@@ -175,6 +175,14 @@ Click **Set the rules' heats…** to see each round with the heats it needs, the
 
 The same place lists rounds the rules would no longer give for the entries a class has now, such as **1 round is no longer needed** with **Review and remove…**, and classes that send on a different number than the rules give, with **Set the rules' counts…**.
 
+## Only one entry left
+
+**Problems** warns when a class is left with only one entry and the federation's rules give such a class something else than the rounds it has: **1 class has only one entry left**, followed by the names of the classes. The rules give it a round without judging, or no round to dance at all, so the couple gets the class's ranking points without dancing.
+
+![The Problems item "1 class has only one entry left" with Change the rounds…](/assets/images/one-entry/problems-one-entry.png)
+
+Click **Change the rounds…** to see what changes for each class, then **Change the rounds** to change them, or **Keep it as it is** to leave them. See [Only one entry](/manager-guide/competition-setup/#only-one-entry).
+
 ## Severity
 
 Problems has two levels: **Needs fixing** and **Warning**, see [Reading the page](#reading-the-page). Each check counts as one in the top bar and the menu, however many rows it has, and warnings are counted there only when nothing needs fixing.
