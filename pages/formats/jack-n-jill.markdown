@@ -293,6 +293,10 @@ In **Plan rounds** you choose under **Final judged** how the final is judged:
 
 The sentence under the choice in **Plan rounds** says what happens with your numbers.
 
+You can change your mind after the rounds are made, as long as nobody is in them yet: choose the other
+way in **Plan rounds** and create again. The old final is replaced, and on **Classes** the Jack & Jill
+says **Judged individually** when the final is danced apart.
+
 ### Run the final
 
 
