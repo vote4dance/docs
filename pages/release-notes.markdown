@@ -25,6 +25,7 @@ child_nav_order: reversed
 * Scrutineer (Beta): On **People & access**, the tick box for the Scrutineer app reads **Scrutineer** (*Sekretariat* in Swedish), as its tile on the event page does, instead of "Runs the event". The apps are listed in the same order as the tiles (see [The apps](/manager-guide/users-and-stations/#the-apps))
 * Public: In English, the place column in the favourites table is headed **Place** too. It said "Plac"
 * Check-in: On a phone, a club's list of entries now fits the screen when the club confirms its entries and signs. Before, the list ran off the right edge and hid the button for marking an entry as not dancing (see [What organization check-in changes](/manager-guide/organization-check-in/#what-organization-check-in-changes))
+* Scrutineer (Beta): The top bar stays on one row in a narrower window. Below laptop width the pages, **Setup**/**Live** and your account are under **☰**, and on a wider screen the event name is shortened instead. Before, the bar's buttons stacked into several rows
 
 ## 2026-12-13
  🛠️ **Improvements**
