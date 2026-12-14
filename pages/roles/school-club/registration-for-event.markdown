@@ -31,13 +31,42 @@ are entered in their classes, and you can follow, pay and change every entry fro
 6. Do steps 4 and 5 again for every competitor. Everything collects in the cart, the box called
    **Registration**.
 7. Press **Pay now** in the cart and pay. If the event does not take payment on this page, or
-   the organizer approves entries first, the button says **Send registration** instead.
+   the organizer approves entries first, the button says **Send registration** instead. If the
+   club pays and you do not, see [Sending the entries to the club to pay](#sending-the-entries-to-the-club-to-pay).
 8. You land on your club's **Registration** list, with the event open. Check the status of each
    entry. **Only Approved entries dance.**
 
 Dancers can also register themselves. Those entries show up in the club's list too. The dancers'
 own guide is [Registering for an event](/dancer/registration-for-event/). Send it to members who
 register themselves.
+
+## Sending the entries to the club to pay
+
+Sometimes the coach registers the dancers but the club pays. Instead of paying yourself, you can send the entries to your club. They are registered at once, so the dancers keep their places, and the club's managers and administrators pay them later.
+
+The choice is in the cart. It only appears when the event takes card payments online and accepts entries directly, without the organizer approving them first or the club signing them.
+
+1. Register the competitors as in [Register a competitor](#register-a-competitor), steps 1 to 6, so the cart holds every entry.
+2. In the cart, under **Pay now**, press **Send to** and your club's name (for example **Send to Dance Passion to pay**). The note under the button says: the entries are registered now, unpaid, and the club's managers and administrators get an e-mail and pay them from the club's **Registration** page.
+
+   ![The cart with Pay now, and Send to the club to pay under it](/assets/images/club-registration/send-to-club-cart.png)
+
+3. The page **Sent to** your club opens. It lists the entries with their prices and the total under **To pay by** your club. It also says that until the club has paid, the entries show **Waiting for** your club **to pay**, and when registration closes.
+
+   ![The Sent to page with the entries, the total the club pays and the closing date](/assets/images/club-registration/sent-to-club.png)
+
+4. Press **Go to the club's Registration page** to follow the entries, or **Register more** to add more.
+
+What happens next:
+
+- The club's managers and administrators get an e-mail straight away, with a **Pay** button and the amount. The club's summary e-mail also counts these entries as entries to pay. The club pays them as described in [Paying entries your coaches sent](/school-club/club-admin/#paying-entries-your-coaches-sent).
+
+  ![The e-mail the club's managers and administrators get](/assets/images/club-registration/to-pay-email.png)
+
+- The dancers see **Waiting for** the club **to pay** on **My registration**. They cannot pay these entries themselves.
+- **You can still choose Pay now** and pay yourself. A manager or administrator can pay directly too.
+- A class with a maximum number of entries counts a sent entry only once the club has paid it. Until then it does not take a place.
+- If an entry is still unpaid when registration closes, it stays registered, unpaid, and the organizer sees it as unpaid, as before. Ask the club to pay in good time.
 
 ## How it fits together
 

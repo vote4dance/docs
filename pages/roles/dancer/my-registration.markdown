@@ -55,6 +55,7 @@ The card at the top tells you what is left, and counts it (**1 thing left**). It
 | **Payment in progress** | You have paid by card and the payment is being confirmed. | Wait a minute: the class turns **Paid** on its own. |
 | **Waiting for the organizer to approve your registration** | The organizer approves registrations by hand. | Nothing yet. If the event takes card payment, you can pay once you are approved. |
 | **Your organization pays** | Your club or organization signs your entry and pays the organizer. | Nothing. |
+| **Waiting for** your club **to pay** | Your coach registered you and sent the entry to the club to pay. | Nothing. See [When your coach sent the entry to the club to pay](#when-your-coach-sent-the-entry-to-the-club-to-pay). |
 | **Contact your organization** | Your organization did not sign your entry, so it is withdrawn. | Talk to your organization. |
 | **All set** | Nothing is left to do. | Nothing. |
 
@@ -98,6 +99,17 @@ At some events, your club or organization has to sign your entry before it count
    ![My registration with a declined entry and the Contact your organization card](/assets/images/organization-signing/6c-my-event-declined.png)
 
 If you have no organization, your entry skips signing and you pay yourself. The Vote4Dance app shows **Waiting for the organization** and **Declined by the organization** on the event's page too.
+
+## When your coach sent the entry to the club to pay
+
+Sometimes your coach registers you and sends the entry to the club to pay. You are registered at once and keep your place, but the entry is unpaid until a manager or administrator of the club pays it.
+
+![My registration with an entry waiting for the club to pay](/assets/images/my-registration/waiting-for-club-to-pay.png)
+
+- The card at the top says **Your organization pays**, and the class says **Waiting for** your club **to pay**. Your club pays the entry fee. You do not need to do anything else.
+- You cannot pay these entries yourself. If something is wrong, ask your coach.
+- When the club has paid, the class shows **Paid**. If the club withdraws the entry instead, it is removed from the event.
+- If the entry is still unpaid when registration closes, it stays registered, unpaid, and the organizer sees it as unpaid. Remind your coach or club in good time.
 
 ## Your classes
 
