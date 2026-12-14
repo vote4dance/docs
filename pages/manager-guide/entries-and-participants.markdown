@@ -136,12 +136,37 @@ Press **Approve anyway** if you want to do it regardless, for example for a danc
 
 ### Paid twice after cancelling
 
-A dancer who cancels a paid sign-up and registers for the same class again ends up with one sign-up, not two: the cancelled one is reused, so the dancer does not appear under **Cancelled**. If the dancer paid again, both payments belong to that sign-up.
+A dancer who cancels a paid sign-up and registers for the same class again ends up with one sign-up, not two: the cancelled one is reused, so the dancer does not appear under **Cancelled**. If the dancer paid again, both payments belong to that sign-up, and the first one is money you should give back.
 
-1. On the **Sign-ups** tab, click **+** to open the sign-up.
-2. Click **Payment**.
-3. The dialog lists every payment. Earlier ones are marked "Earlier payment (the registration was cancelled and made again)".
-4. On the payment to give back, check the amount, add a description if you like and click **Refund**.
+**Find the sign-ups paid twice.** On the **Sign-ups** tab, the **Payment** column shows an orange tag such as **Paid twice · SEK 150 to refund** on such a sign-up. Hover the tag to see when the sign-up was cancelled and how much has not been refunded.
+
+![Two sign-ups of one dancer on the Sign-ups tab; the Standard one has the orange tag Paid twice · SEK 150 to refund in the Payment column](/assets/images/registration/paid-twice-signups-tag.png)
+
+![The tag's explanation: the amount was paid before the sign-up was cancelled, it was registered and paid again, and has not been refunded](/assets/images/registration/paid-twice-tooltip.png)
+
+To list only these sign-ups, open the filter on the **Payment** column, tick **Paid twice, to refund** and press **OK**.
+
+![The Payment column's filter with Yes, No and Paid twice, to refund](/assets/images/registration/paid-twice-payment-filter.png)
+
+Once you have refunded it, the tag turns grey and reads, for example, **Paid twice · SEK 150 refunded**. A cancelled sign-up that kept its payment gets a grey tag such as **Cancelled · paid SEK 150**. That money is not marked as owed: the cancellation e-mail told the dancer that cancelling does not refund. Refund it only if you decide to.
+
+**Refund the first payment:**
+
+1. On the **Sign-ups** tab, click **+** on the sign-up with the tag to open it.
+2. Click **Payment**. The dialog is called **Payment · *the dancer's name* · *the class***.
+3. The payment to give back comes first, under an orange box such as **SEK 150 to refund**. It is marked **Not refunded** and says what it was for, for example "Was for Standard Solo C-klass J · This entry", and when the sign-up was cancelled and paid again.
+
+   ![The Payment dialog: SEK 150 to refund at the top, then the first payment, Not refunded, for this entry, cancelled and paid again in the payment below](/assets/images/registration/paid-twice-payment-dialog.png)
+
+4. Its refund amount is already filled in with what is owed, and the description says why. Check them and press the button that shows the amount, for example **Refund SEK 150**, then confirm.
+
+The other payments in the dialog are listed below it. Their refund form is folded away behind **Refund…**, so you don't refund the wrong payment by mistake; press **Refund…** only when you mean to refund one of them.
+
+**One payment for several entries.** A dancer who paid for two classes at once has one payment for both. The dialog then says, for example, **One payment for 2 entries** and lists each entry with its share. When you open the payment from the other entry, a line says that the entry has an earlier payment to refund, with a link such as **Open Standard Solo C-klass J's payment** that takes you straight to it.
+
+![The Payment dialog opened from the Latin entry: one payment for 2 entries, SEK 275 each, and a line that Standard Solo C-klass J also has an earlier payment of SEK 150 to refund, with a link to open it](/assets/images/registration/paid-twice-payment-other-entry.png)
+
+The **Payments** tab also shows the total that was paid twice and not refunded, with **Show in Sign-ups** to list those sign-ups (see [The Registration page](/manager-guide/registration-checkin/#the-registration-page)).
 
 Payments made before this was introduced are not listed under the sign-up. Refund those in Stripe.
 

@@ -76,3 +76,7 @@ Open **Registration** from the **Menu** at the top of Scrutineer (under **Compet
 - The dancer counts here are per payer. For the number of different dancers per organization, see [Dressing rooms](/manager-guide/statistics/#dressing-rooms) in Statistics.
 
 **On the Payments tab,** the totals are **Expected total**, **Marked paid** and **Refunded**, followed by a table per registration period and one **By payer**. The tab says "These figures are estimates": the amounts are worked out from each period's price list and the sign-ups registered now. Only the refunded amount is exact.
+
+When sign-ups were cancelled after payment, then registered and paid again, an orange box below that notice says how much was paid twice and not refunded, for example **SEK 150 paid twice, not refunded**. Press **Show in Sign-ups** to open the **Sign-ups** tab with only those sign-ups, and refund the first payment of each (see [Paid twice after cancelling](/manager-guide/entries-and-participants/#paid-twice-after-cancelling)).
+
+![The Payments tab with the notice These figures are estimates and, below it, the orange box SEK 150 paid twice, not refunded with Show in Sign-ups](/assets/images/registration/paid-twice-payments-alert.png)
