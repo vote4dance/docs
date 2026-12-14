@@ -17,7 +17,9 @@ For the person at the floor entrance, with the Lineup app. Read it before your s
 
 <div class="staff-card-web" markdown="1">
 
-<!-- video: lineup-heat (a short clip of the job goes here, under a "Watch first" heading, once it exists) -->
+## Watch first
+
+{% include video.html key="lineup-heat" %}
 
 ## Before your shift
 
@@ -53,7 +55,7 @@ The Lineup app has no **Done**: the speaker or the secretariat moves the heats o
 
 <div class="staff-card-web" markdown="1">
 
-<!-- video: lineup-move-dancer -->
+{% include video.html key="lineup-move-dancer" %}
 
 </div>
 

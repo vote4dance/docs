@@ -258,3 +258,43 @@ manager-jnj-getting-started:
   recorded:
     date: 2026-12-14
     commit: 054a84730
+
+speaker-say-now:
+  title: "Say now, Done, and the hall screen"
+  length: "21 seconds"
+  file: /assets/videos/speaker/say-now.mp4
+  poster: /assets/videos/speaker/say-now.jpg
+  scene: speaker-say-now
+  recorded:
+    date: 2026-12-14
+    commit: 060782e73
+
+speaker-results:
+  title: "Read out a final, place by place"
+  length: "31 seconds"
+  file: /assets/videos/speaker/results.mp4
+  poster: /assets/videos/speaker/results.jpg
+  scene: speaker-results
+  recorded:
+    date: 2026-12-14
+    commit: 060782e73
+
+lineup-heat:
+  title: "Line up the next heat"
+  length: "20 seconds"
+  file: /assets/videos/lineup/heat.mp4
+  poster: /assets/videos/lineup/heat.jpg
+  scene: lineup-heat
+  recorded:
+    date: 2026-12-14
+    commit: 060782e73
+
+lineup-move-dancer:
+  title: "A dancer is missing: move or cancel"
+  length: "26 seconds"
+  file: /assets/videos/lineup/move-dancer.mp4
+  poster: /assets/videos/lineup/move-dancer.jpg
+  scene: lineup-move-dancer
+  recorded:
+    date: 2026-12-14
+    commit: 060782e73

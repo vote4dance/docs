@@ -17,7 +17,9 @@ For the speaker, the MC on the floor. Read it before your shift and keep it with
 
 <div class="staff-card-web" markdown="1">
 
-<!-- video: speaker-say-now (a short clip of the job goes here, under a "Watch first" heading, once it exists) -->
+## Watch first
+
+{% include video.html key="speaker-say-now" %}
 
 ## Before your shift
 
@@ -65,7 +67,7 @@ When a round's marks are in, **Results available** pops up and **Results** in th
 
 <div class="staff-card-web" markdown="1">
 
-<!-- video: speaker-results -->
+{% include video.html key="speaker-results" %}
 
 </div>
 
