@@ -11,7 +11,13 @@ child_nav_order: reversed
 # Release notes
 ## 2026-12-14
  🛠️ **Improvements**
+* Scrutineer (Beta): Moving a round on the schedule with **Move to…** or by dragging it no longer gives it a number another round still holds. When your days are numbered straight through (day 2 goes on from day 1's last number), the days in between follow. Rounds that are closed, confirmed or published keep their number, and rounds that share a number keep sharing it when you drop a round between them (see [When you move rounds](/manager-guide/schedule/#when-you-move-rounds))
 * Scrutineer (Beta): **Plan rounds** plans a Jack & Jill only once you have typed both leaders and followers, and its couple final is planned for the couples it shows. Switching **Final judged** after the rounds exist replaces the old final(s), and the choice is kept if you close and come back. The overview's **Rounds** step is done once every class is planned for the numbers you expect, and asks you to bring in waiting sign-ups first (see [As couples or individually](/jack-n-jill/#as-couples-or-individually))
+* Judging: When a judge takes over a locked tablet with **Switch judge**, they enter their PIN once and go straight to the waiting screen. Before, they were asked for it again, and the previous judge's lock screen flashed up in between (see [PIN](/manager-guide/judges/#pin))
+* Scrutineer (Beta): The run sheet's **N min behind** pill stays on after midnight on the event's last night, until 06:00, and also shows on a day of the schedule dated outside the event's dates. With a round with parts on the floor, **Up next** now waits for the end of all its parts. Autopilot also keeps running a late final after midnight (see [Schedule drift](/manager-guide/live-operations/#schedule-drift))
+* Scrutineer (Beta): On the **Check-in** page, the **Cancellations** list and the clubs' **Cancelled** column update at once when an entry is changed back, deleted or imported again, and the total counts a couple from two clubs once (see [Apply the check-in](/manager-guide/organization-check-in/#apply-the-check-in))
+* Scrutineer (Beta): **Publish event** works on a closed event too. The overview's **Judges** step flags a class with no rounds and no judging panel also when other classes have rounds, and on **Floors** a screen that has not been set up yet counts on no floor
+* Public: In English, the place column in the favourites table is headed **Place** too. It said "Plac"
 
 ## 2026-12-13
  🛠️ **Improvements**
