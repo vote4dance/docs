@@ -10,6 +10,7 @@ help:
   manager.comp.registration.organization-signing.mark-paid: mark-an-organization-as-paid-manual-payment
   manager.comp.registration.organization-signing.reminders: send-reminders
   manager.comp.registration.places: approve-up-to-the-class-limit
+  manager.comp.registration.paid-twice: paid-twice-after-cancelling
   manager.comp.registration.data: data-transfer
   manager.comp.registration.start-list: when-the-start-list-and-a-registration-differ
   manager.comp.registration.start-list.refused: when-applying-is-refused
