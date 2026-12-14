@@ -63,6 +63,7 @@ What a Manager can do:
 - Everything a Viewer can do, plus:
 - Issue, approve, edit and remove licenses, one by one or in bulk
 - Approve clubs and their right to issue licenses
+- Handle applications to a club that has no administrator, edit a club's details and retire a club (see [Organizations](/federation/members/#organizations))
 - Add, edit and remove class memberships (see [Members](/federation/members/))
 - Follow club transfers and representation changes (an Administrator decides them)
 - Open **Competitions** and **Statistics**
