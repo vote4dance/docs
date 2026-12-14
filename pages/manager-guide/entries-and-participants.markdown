@@ -255,11 +255,13 @@ The sign-up is withdrawn. The dancers get an email, and **My registration** show
 
 Sign-ups and the start list are two different lists. A sign-up is what the dancer or club submitted. An entry on the **Participants** page is what rounds, start numbers, heats and results are built on. Nothing moves between them until you bring the sign-ups in.
 
+Approving a sign-up and bringing it in are two steps. Approving says the dancer may compete. Bringing in puts the dancer on the start list. There is no rush for the second step: approved sign-ups are kept on the **Sign-ups** tab, and **Plan rounds…** already counts them when it plans each class's rounds (see [Plan the rounds of many classes at once](/manager-guide/competition-setup/#plan-the-rounds-of-many-classes-at-once)). Bring them in once registration has closed, so they can get start numbers.
+
 ### Update/import participants
 
 Bringing sign-ups in always takes **every Approved sign-up in the competition**, whatever filter you have set in the table.
 
-1. On the **Sign-ups** tab, press **Update/import participants** below the list. When approved sign-ups are waiting, a notice above the list says so, for example "3 approved sign-ups aren't in Participants yet", with the button **Bring 3 into Participants…**. The **Bring in sign-ups** step of the overview checklist opens the same window. The button below the list is greyed out while rows are ticked.
+1. On the **Sign-ups** tab, press **Update/import participants** below the list. When approved sign-ups are waiting, a notice above the list says so, for example "3 approved sign-ups aren't in Participants yet", followed by "No rush: they stay under Registration → Sign-ups. Bring them in once registration has closed, so they can get start numbers.", with the button **Bring 3 into Participants…**. The **Bring in sign-ups** step of the overview checklist opens the same window. The button below the list is greyed out while rows are ticked.
 2. The **Import registrations** window opens. The line at the top says how many approved sign-ups matched.
 
    ![The Import registrations window with the count of matched registrations, the Added Participants and Changed Participants groups, and the Import button with the numbers to add and update](/assets/images/registration/import-registrations.png)

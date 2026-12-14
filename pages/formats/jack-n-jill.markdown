@@ -93,6 +93,10 @@ ready-made Jack & Jill when it has one.
    offers **Plan rounds…** for this before anyone has signed up. You don't need test dancers for
    this. Test dancers are for trying out the day, and they stay in the event.
 
+   Once dancers have signed up, **Leaders** and **Followers** start from the approved sign-ups as
+   well, for example "40 are sign-ups", so you don't have to bring them into **Participants** first
+   (see [Plan the rounds of many classes at once](/manager-guide/competition-setup/#plan-the-rounds-of-many-classes-at-once)).
+
    ![The overview's Rounds step offering Plan rounds before anyone has signed up](/assets/images/jack-n-jill/scrutineer-plan-ahead.png)
 
    If your federation has no ready-made Jack & Jill, the rounds come from standard Jack & Jill
