@@ -21,7 +21,7 @@ You choose how often you get each one, see [Choose how often](#choose-how-often)
 
 ## The registration email
 
-Who gets it: the people on the event's [People & access](/manager-guide/users-and-stations/#the-registration-email) whose access lets them open the registration list (**Runs the event** or **Check-in**). Of those, people whose access includes **Runs the event** or **Organizer tools** get it once a day unless they change it; the others start on **Off** and can turn it on. Judges never get it.
+Who gets it: the people on the event's [People & access](/manager-guide/users-and-stations/#the-registration-email) whose access lets them open the registration list (**Scrutineer** or **Check-in**). Of those, people whose access includes **Scrutineer** or **Organizer** get it once a day unless they change it; the others start on **Off** and can turn it on. Judges never get it.
 
 ![The registration email on a busy day](/assets/images/summary-emails/registration-email.png)
 

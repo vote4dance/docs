@@ -258,7 +258,7 @@ Then follow [Live operations](/manager-guide/live-operations/).
 - HDMI cable runs that need an extender.
 - Judges who were never invited, never activated their account, or were never added to the
   panel for a class.
-- Functionaries who were given **Runs the event** but not the app they actually need — a very
+- Functionaries who were given **Scrutineer** but not the app they actually need — a very
   common one, see [Users, apps and devices](/manager-guide/users-and-stations/).
 - A round where **Start judging** is refused because of a missing schedule item or panel.
 - Too few power outlets at the desk.
