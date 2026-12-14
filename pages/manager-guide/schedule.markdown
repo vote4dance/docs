@@ -163,9 +163,11 @@ To change one round's number, click it in the **Round no.** column, type the new
 
 When you move a round with **Move to…** or drag it, the round numbers of each day the move touched follow the new order: the moved round takes the number of its new place, and the rounds after it move up or down one. **Sort…** keeps the numbers as they are; **Undo** after **Move to…** puts the round back and numbers the day in order again. What you chose stays:
 
-- Rounds that share a number and still stand side by side keep sharing it. Two rounds that are not side by side never get the same number.
+- Days numbered straight through, where each day goes on from the last number of the day before (day 1 is 1–3, day 2 is 4–6), are numbered as one. When you move a round from one day to another, the days in between follow, so no two rounds end up with the same number. A day that starts its own count, from 1 or from 101, keeps its own count.
+- Rounds that share a number, such as two rounds side by side on two floors, keep sharing it, also when you drop another round between them. A round you move away from them gets its own number. Apart from rounds that already shared a number, no two rounds on a day get the same number.
 - Each day starts at the number it started at before the move, also when you moved its first round away.
-- A round that has started keeps its number as long as it still fits its place. When you move a round in front of it, it takes the number of its new place like the others.
+- A round that is closed, confirmed or published keeps its number, since its results may already be printed or shown under it. The other rounds are numbered around it and never take that number. If you move such a round to a day that keeps its own count and already has a round with its number, change one of the two numbers by hand.
+- A round that is ready (judges are marking it) keeps its number as long as it still fits its place. When you move a round in front of it, it takes the number of its new place like the others.
 - Rounds without a number stay without one.
 - A day with a number you typed yourself that is not a plain number, such as `4A`, is not renumbered.
 

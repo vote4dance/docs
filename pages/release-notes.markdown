@@ -9,6 +9,10 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-14
+ 🛠️ **Improvements**
+* Scrutineer (Beta): Moving a round on the schedule with **Move to…** or by dragging it never leaves two rounds with the same number. When your days are numbered straight through (day 2 goes on from day 1's last number), a round moved to another day no longer takes a number the next day still holds. Rounds that are closed, confirmed or published keep their number, and rounds that share a number keep sharing it when you drop a round between them (see [When you move rounds](/manager-guide/schedule/#when-you-move-rounds))
+
 ## 2026-12-13
  🛠️ **Improvements**
 * Scrutineer (Beta): Setting up a first Jack & Jill is clearer. **Create event** lists every federation with its short name, such as *Svenska DanssportFörbundet (DSF)*. **Add a Jack & Jill** confirms when it's added and says **Dance** is optional. **Arrange the day** names the block after the Jack & Jill and says its warnings need no action. Without a federation, **Plan rounds** says the classes get the standard rounds (see [In Scrutineer (Beta): Add a Jack & Jill](/jack-n-jill/#in-scrutineer-beta-add-a-jack--jill))
