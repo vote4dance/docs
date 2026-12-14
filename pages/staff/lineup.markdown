@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Floor entrance: staff card"
+title: "Lineup: staff card"
 description: "One page for the helper at the floor entrance: try the Lineup app in the demo, then line up each heat, move or cancel a dancer, and what to do when a heat is not complete."
 permalink: /staff/lineup/
 parent: Brief your team
@@ -9,7 +9,7 @@ help:
   lineup.staff: ""
 ---
 
-# Floor entrance: staff card
+# Lineup: staff card
 
 <div class="staff-card" markdown="1">
 

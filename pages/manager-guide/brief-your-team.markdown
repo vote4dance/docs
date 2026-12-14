@@ -19,7 +19,7 @@ A helper needs to know how their app works and what you have decided for your ev
 | Check-in desk | Check-in | The [check-in desk staff card](/staff/check-in/): short videos, what to do for each person who arrives, and what to do when the screen is not green |
 | Judges | Judging | The demo link in their invitation e-mail, so they can practise marking at home. See [Judges](/manager-guide/users-and-stations/#judges). |
 | Speaker | Speaker | The [speaker staff card](/staff/speaker/): what to say for each heat, **Done**, the hall screen and the results |
-| Floor entrance | Lineup | The [floor entrance staff card](/staff/lineup/): lining up each heat, and moving or cancelling a dancer who is missing |
+| Floor entrance | Lineup | The [Lineup staff card](/staff/lineup/): lining up each heat, and moving or cancelling a dancer who is missing |
 | Screen operator, cafe | Screens, Cafe | A walk through their app on the device they will use, at the [venue rehearsal](/manager-guide/test-run/) |
 
 Which app each position gets, and on which device, is on [Planning your first competition](/manager-guide/first-competition/#functionaries-and-which-app-each-one-gets).
