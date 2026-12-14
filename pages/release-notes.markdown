@@ -18,6 +18,7 @@ child_nav_order: reversed
 * Scrutineer (Beta): On the **Check-in** page, the **Cancellations** list and the clubs' **Cancelled** column update at once when an entry is changed back, deleted or imported again, and the total counts a couple from two clubs once (see [Apply the check-in](/manager-guide/organization-check-in/#apply-the-check-in))
 * Scrutineer (Beta): **Publish event** works on a closed event too. The overview's **Judges** step flags a class with no rounds and no judging panel also when other classes have rounds, and on **Floors** a screen that has not been set up yet counts on no floor
 * Public: In English, the place column in the favourites table is headed **Place** too. It said "Plac"
+* Check-in: On a phone, a club's list of entries now fits the screen when the club confirms its entries and signs. Before, the list ran off the right edge and hid the button for marking an entry as not dancing (see [What organization check-in changes](/manager-guide/organization-check-in/#what-organization-check-in-changes))
 
 ## 2026-12-13
  🛠️ **Improvements**
