@@ -259,6 +259,75 @@ The buttons in the header act on both rounds at once:
 Each button also has a version for one role only, such as **Start the leaders only**. The class chain
 above the header shows the rounds of both roles, the draw and the couple final; click one to open it.
 
+### On the floor: the Lineup and Speaker apps
+
+A leader round and the follower round with the same round number are danced together, so the
+**Lineup** app and the **Speaker** app show them as one list. Each heat shows the leaders on the
+left and the followers on the right, side by side, in the order they stand: the leader and the
+follower at **#1** dance together, then **#2**, and so on. The header names the leader class and
+the round, with the judging and how many go through.
+
+In both apps:
+
+- **Active heat** marks the heat that is on the floor. The number next to **Heat 1** is how many
+  couples dance in it.
+- **Start number** and **Name** switch between big start numbers and start numbers with names.
+- Tap a dancer's start number when the dancer has lined up. The circle fills in, and the tag
+  next to **Leader** or **Follower** goes from **Not ready** to a percentage, then **Ready** when
+  everyone on that side is there. Tap again to take it back.
+- The **⋮** next to each dancer opens a menu for that dancer only. The partner on the other side
+  stays where they are:
+
+  | Menu item | What it does |
+  |---|---|
+  | **Move to earlier heat** | Moves the dancer to the heat before. |
+  | **Move to later heat** | Moves the dancer to the heat after. |
+  | **Send to last heat** | Moves the dancer to the last heat, for example one who is not here yet. |
+  | **Cancel dancer** | Takes the dancer out of the whole competition, after you confirm. **Un-cancel dancer** in the same menu brings them back. |
+
+  A dancer cannot be moved out of or into a heat that is done.
+
+#### The Lineup app
+
+The person at the floor entrance uses the Lineup app to line up the next heat. Choose the floor
+under **Select floor to filter** and press **Lineup**: the leaders' and followers' heats are shown
+together.
+
+![The Lineup app with heat 1 of a Jack'n'Jill prelim: leaders on the left, followers on the right, paired by place](/assets/images/jack-n-jill/lineup-heat.png)
+
+1. Call the dancers of the next heat to the entrance, leaders and followers.
+2. Tap each dancer's start number when they are there, until both sides say **Ready**.
+3. If a dancer is missing, use the **⋮** next to them, for example **Send to last heat**. The
+   dancers after them on the same side move up a place, so the later places get new partners.
+   Check that both sides of each heat still have as many dancers.
+
+![The menu next to a leader: Move to earlier heat, Move to later heat, Send to last heat and Cancel dancer](/assets/images/jack-n-jill/lineup-dancer-menu.png)
+
+The Lineup app has no **Done** and no **Rotate**. The heat on the floor moves on when the
+speaker or the scrutineer marks it as done.
+
+#### The Speaker app
+
+The Speaker app shows the same list under **Lineup**, with two more buttons on the heat on the
+floor.
+
+![The Speaker app with heat 1 of a Jack'n'Jill prelim: Done at the top, and Rotate above the leaders and above the followers](/assets/images/jack-n-jill/speaker-heat.png)
+
+- **Rotate** changes partners during a heat. Press it above the leaders or above the followers.
+  The dialog draws a random number: that is how many places that side moves along to get a new
+  partner. Drag the slider to set the lowest and highest number it can draw, and press
+  **Rotate - Leader** (or **Rotate - Follower**) to draw. Press it again to draw another number.
+  If you picked a screen under **Overview**, the screen button in the dialog shows the number in
+  the hall. **Rotate** only draws and shows the number: the list stays as it is.
+
+  ![The Rotate dialog for the leaders of heat 1, with 5 drawn between 1 and 6](/assets/images/jack-n-jill/speaker-rotate.png)
+
+- **Done** marks the heat as danced, for the leaders and the followers at once. The next heat is
+  now **Active heat**. Press it again to take it back.
+
+When the judges have handed in for the leaders and the followers, the round leaves the list and
+the next round on the schedule shows.
+
 ### Draw the couples
 
 The couples are made in the Speaker app, in the first round of the final class. When the final
