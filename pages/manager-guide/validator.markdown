@@ -161,6 +161,14 @@ This happens when you [run floors in parallel](/manager-guide/floors/#several-fl
 
 Two floor sections of the same floor count as two floors. If one panel judges both sections of a floor at the same time, the check fails for those rounds.
 
+## More rounds needed
+
+**Problems** warns when more entries and approved sign-ups have come in since a class's rounds were planned, and the federation's rules now give the class more rounds than it has: **1 class needs more rounds**, with "More entries and approved sign-ups have come in since the rounds were planned. Plan again to get the rounds the federation rules give for the new numbers." A line per class says what changed, for example "Standard & Latin Solo E-klass U13: 9 entries: the federation rules would start at the Semifinal now." Only classes that haven't started are listed.
+
+![The Problems item "1 class needs more rounds" with Plan again…](/assets/images/plan-rounds/problems-more-rounds.png)
+
+Click **Plan again…** to open **Plan rounds…** with just these classes ticked, then create their rounds again. See [More rounds needed](/manager-guide/competition-setup/#more-rounds-needed).
+
 ## Heats not needed
 
 **Problems** warns when a class has more heats than it needs: **1 class has more heats than it needs**, followed by the names of the classes. With the participants the classes have now and the federation's max on the floor, some rounds that haven't started need fewer heats, for example after withdrawals.
@@ -173,7 +181,7 @@ It also warns the other way, when a heat would hold more than the federation's m
 
 Click **Set the rules' heats…** to see each round with the heats it needs, then **Set the heats** to change them, or **Keep as they are** to leave them. See [Heats not needed](/manager-guide/competition-setup/#heats-not-needed).
 
-The same place lists rounds the rules would no longer give for the entries a class has now, such as **1 round is no longer needed** with **Review and remove…**, and classes that send on a different number than the rules give, with **Set the rules' counts…**.
+The same place lists rounds the rules would no longer give for the entries a class has now, such as **1 round is no longer needed** with **Review and remove…**, and classes that send on a different number than the rules give, with **Set the rules' counts…**. A class with nothing in **Participants** yet is left out of these, so a class whose rounds you planned from sign-ups isn't flagged before you bring them in.
 
 ## Only one entry left
 

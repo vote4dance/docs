@@ -17,7 +17,7 @@ The path from an online sign-up to a dancer on the floor:
 
 1. [Open a registration period](/manager-guide/registration-periods/): its dates, the payment, the prices and the classes.
 2. [Sign-ups come in](/manager-guide/entries-and-participants/#entries-coming-in) on the **Sign-ups** tab. Approve the ones that should dance.
-3. [Bring the approved sign-ups into Participants](/manager-guide/entries-and-participants/#updateimport-participants). Each one becomes an entry on the start list.
+3. [Bring the approved sign-ups into Participants](/manager-guide/entries-and-participants/#updateimport-participants) once registration has closed. Each one becomes an entry on the start list. You can [plan the rounds](/manager-guide/competition-setup/#plan-the-rounds-of-many-classes-at-once) before this: the plan counts approved sign-ups too.
 4. [Assign and print start numbers](/manager-guide/start-numbers/), before the entries go into rounds.
 5. [Put the entries in their first rounds and plan the schedule](/manager-guide/entries-and-participants/#after-the-import).
 6. [Let the clubs confirm who dances](/manager-guide/organization-check-in/) on the day, and apply their answers before the first round.

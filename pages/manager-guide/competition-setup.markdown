@@ -14,6 +14,7 @@ help:
   manager.comp.classes.one-entry: only-one-entry
   manager.comp.classes.plan-rounds: plan-the-rounds-of-many-classes-at-once
   manager.comp.classes.plan-blocks: choose-what-goes-in-each-of-your-blocks
+  manager.comp.classes.more-rounds-needed: more-rounds-needed
   manager.comp.teams: step-3-add-participants
   manager.comp.teams.participants-verify: verify-entries
   manager.comp.data: data-transfer
@@ -23,7 +24,7 @@ help:
 
 This page is for the organizer who sets up a competition in Scrutineer. When you have done the four steps, every class has its rounds, the participants are in their classes with start numbers, and the setup is checked.
 
-Do the steps in order: classes, then rounds, then participants, then the check. Rounds are planned from the number of entries in each class, so when entries have already come in, bring them into **Participants** first (see [Step 3](#step-3-add-participants)) and the plan matches the real numbers. Judges and panels have their own page, [Judges](/manager-guide/judges/).
+Do the steps in order: classes, then rounds, then participants, then the check. Rounds are planned from the number of dancers in each class: its entries in **Participants** and its approved sign-ups that are not brought in yet. So you can plan the rounds while registration is still open, and bring the sign-ups in once it has closed (see [Step 3](#step-3-add-participants)). Judges and panels have their own page, [Judges](/manager-guide/judges/).
 
 ## Before you start
 
@@ -140,11 +141,20 @@ For battle disciplines, the plan creates the whole structure: the placing round,
 
 **Plan rounds…** on the **Classes** page creates the rounds of many classes in one go. Each class gets the rounds its federation's rules give for its number of entries; an event without a federation gets the standard rounds. It has two steps: **1 · Rounds**, where you check each class's plan, and **2 · Arrange the day**, where the rounds are put in the blocks of your schedule.
 
-1. On **Classes**, click **Plan rounds…**. If approved sign-ups are not in **Participants** yet, you are asked first: **Bring in** brings them in so the plan matches the real number of dancers, and **Plan anyway** plans without them.
-2. Check the **Planned for** number of each class. It starts from the class's entries. When nobody has signed up yet, enter how many you expect. The class is ticked as soon as you enter a number. **Plan** shows the rounds each class gets, **Rounds** how many, and **Time** how long they take.
+1. On **Classes**, click **Plan rounds…**. While sign-ups are waiting, the **Rounds** step of the overview checklist offers **Plan rounds…** as well.
+2. Check the **Planned for** number of each class. It starts from the class's entries in **Participants** plus its approved sign-ups that are not brought in yet. Under the number, the guide says how many of them are sign-ups, for example "2 are sign-ups", until you type a number of your own. When nobody has signed up yet, enter how many you expect.
+
+   ![A class planned for 9: 8 entries and 1 approved sign-up, which gives a semifinal and a final](/assets/images/plan-rounds/planned-for-signups.png)
+ The class is ticked as soon as you enter a number. **Plan** shows the rounds each class gets, **Rounds** how many, and **Time** how long they take.
 3. In **Panel**, you can choose each class's judging panel now (**Assign by discipline** sets one for a whole discipline), or later on [Judges](/manager-guide/judge-panels/#classes).
 4. Click **Next: arrange the day →** to place the rounds in your blocks, or **Create without arranging** to create them now and place them later on the **Schedule** page.
 5. In **Arrange the day**, check the blocks, then click **Create *N* rounds on the schedule**. Every round gets a floor, a block (a stretch of the day) and an estimated start. Later changes go on the [Schedule](/manager-guide/schedule/) page.
+
+You don't need to bring the sign-ups into **Participants** before you plan. Plan while registration is open; if the numbers change, plan again (see [More rounds needed](#more-rounds-needed)). Bring the sign-ups in once registration has closed: they need to be in **Participants** to get start numbers.
+
+A Jack & Jill counts its sign-ups the same way, for leaders and followers apart:
+
+![A Jack & Jill planned for 40 leaders and 40 followers, all of them sign-ups](/assets/images/plan-rounds/jnj-signups.png)
 
 The plan also fills in where each round sends its participants: the next round, a B-final or a second chance. If some of these links could not be set, Scrutineer says so: see [Change where a round sends its participants](/manager-guide/rounds-by-hand/#change-where-a-round-sends-its-participants).
 
@@ -247,6 +257,28 @@ Some rounds are not switched:
 
 When you change the federation in **Event details**, **Save changes** asks the same question before it saves. Switching the rounds is chosen for you; **Keep them as they are.** leaves the rounds for later.
 
+### More rounds needed
+
+When you plan the rounds early, more dancers can sign up afterwards. If a class then has so many entries and approved sign-ups that the federation's rules give it more rounds than it has, for example a semifinal before the final, Scrutineer points it out, so the class doesn't go into the day with too few rounds.
+
+On **Classes**, the class gets the orange tag **More rounds needed**. Hold the pointer over it to see why, for example "9 entries: the federation rules would start at the Semifinal now." The same classes are listed on [**Problems**](/manager-guide/validator/#more-rounds-needed) under **1 class needs more rounds**.
+
+![A class with one round, a final, and the tag More rounds needed: 9 entries, so the federation rules would start at the semifinal now](/assets/images/plan-rounds/more-rounds-needed-tag.png)
+
+To fix it:
+
+1. Click the tag on the class, or **Plan again…** on **Problems**. **Plan rounds…** opens with only these classes ticked.
+2. Check **Planned for**. It shows the class's entries and approved sign-ups now. Raise it if you expect still more dancers.
+3. Check the plan. The class's status reads **Has rounds — will be replaced**.
+
+   ![The class ticked in Plan rounds, planned for 9 with a semifinal and a final, and Has rounds — will be replaced](/assets/images/plan-rounds/plan-again-more-rounds.png)
+
+4. Click **Next: arrange the day →** to place the new rounds in your blocks, or **Create without arranging**. The class's rounds are replaced by the new ones.
+
+Only classes that haven't started are checked: once dancers are in a class's rounds, add a round by hand instead (see [Adding rounds by hand](/manager-guide/rounds-by-hand/)).
+
+It works the other way too: when fewer dance than planned, the class shows tags such as **1 round not needed** (see [Heats not needed](#heats-not-needed)). Those tags wait until the class has entries in **Participants**, so a class you planned ahead isn't flagged while sign-ups are still coming in.
+
 ### Heats not needed
 
 When fewer participants come than the rounds were created for, for example after withdrawals, a round can be left with more heats than it needs, and each heat with only a few dancers on the floor. Scrutineer points this out for you, from the federation's max on the floor for the class.
@@ -321,7 +353,7 @@ Participants are on **Participants**, listed class by class. Click a class to op
 
 Entries get there in one of these ways:
 
-- **From approved sign-ups.** This is the normal way. When approved sign-ups are not in **Participants** yet, the pages say how many, with **Bring in**. See [Entries and participants](/manager-guide/entries-and-participants/).
+- **From approved sign-ups.** This is the normal way. When approved sign-ups are not in **Participants** yet, the pages say how many, with **Bring in**. There is no rush: the rounds are planned for them already, so bring them in once registration has closed, before you assign start numbers. See [Entries and participants](/manager-guide/entries-and-participants/).
 - **From a file**, for a competition without online registration: the arrow next to **Add entry** has **Import a file**. See [Data transfer](#data-transfer).
 - **By hand**, for a participant who did not register. Click **Add entry**, pick the **Class**, type the names and save. In a class's list, **Add entry to this class** does the same for that class.
 - **Test dancers**, in a practice event only. The arrow next to **Add entry** has **Generate test dancers**: pick the classes, how many **Entries per class** and **Dancers per entry**, and click **Create *N* entries**. See [Test run and venue rehearsal](/manager-guide/test-run/).
