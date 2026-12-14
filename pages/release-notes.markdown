@@ -31,6 +31,7 @@ child_nav_order: reversed
 * Public: In English, the place column in the favourites table is headed **Place** too. It said "Plac"
 * Check-in: On a phone, a club's list of entries now fits the screen when the club confirms its entries and signs. Before, the list ran off the right edge and hid the button for marking an entry as not dancing (see [What organization check-in changes](/manager-guide/organization-check-in/#what-organization-check-in-changes))
 * Scrutineer (Beta): The top bar stays on one row in a narrower window. Below laptop width the pages, **Setup**/**Live** and your account are under **☰**, and on a wider screen the event name is shortened instead. Before, the bar's buttons stacked into several rows
+* Public: A music track as long as the class allows, with the tolerance, is no longer refused as too long. The length is now checked in whole seconds, as players show it, so a track that plays as 1:35 is accepted where the limit is max 1:30 with 5 seconds' tolerance. Before, a few hundredths of a second of silence at the end of the file could put it over (see [Your music](/dancer/my-registration/#your-music))
 
 ## 2026-12-13
  🛠️ **Improvements**
