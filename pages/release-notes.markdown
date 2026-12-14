@@ -11,7 +11,7 @@ child_nav_order: reversed
 # Release notes
 ## 2026-12-14
  🛠️ **Improvements**
-* Scrutineer (Beta): Moving a round on the schedule with **Move to…** or by dragging it never leaves two rounds with the same number. When your days are numbered straight through (day 2 goes on from day 1's last number), a round moved to another day no longer takes a number the next day still holds. Rounds that are closed, confirmed or published keep their number, and rounds that share a number keep sharing it when you drop a round between them (see [When you move rounds](/manager-guide/schedule/#when-you-move-rounds))
+* Scrutineer (Beta): Moving a round on the schedule with **Move to…** or by dragging it no longer gives it a number another round still holds. When your days are numbered straight through (day 2 goes on from day 1's last number), the days in between follow. Rounds that are closed, confirmed or published keep their number, and rounds that share a number keep sharing it when you drop a round between them (see [When you move rounds](/manager-guide/schedule/#when-you-move-rounds))
 
 ## 2026-12-13
  🛠️ **Improvements**
