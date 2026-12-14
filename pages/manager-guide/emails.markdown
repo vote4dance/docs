@@ -51,7 +51,8 @@ When you approve the queue of a class with places on the **Sign-ups by entry** t
 The **Email participants** button below the list on the **Sign-ups** tab sends a free-text message to the dancers of the **ticked rows**. It is greyed out until at least one row is ticked. Tick the header checkbox to select every row in the current filter.
 
 - You write a **Subject** and a **Message**. The email uses the standard Vote4Dance layout with the competition name as heading.
-- Recipients are hidden from each other (BCC). Replies are not delivered anywhere, so put a contact address in the message if you want answers.
+- Write the message as plain text. Line breaks are kept, and a web address that starts with `https://` becomes a link the dancer can press, for example a link to a guide page.
+- Recipients are hidden from each other (BCC). Replies go to the event's **Contact email** (see [Event details](/manager-guide/event-setup/#step-3-event-details-page)). Without one, replies are not delivered anywhere, so put a contact address in the message if you want answers.
 - The QR code is **not** attached to this email. Use it for practical information; use the status email for the QR code.
 - Each send is logged on the registration.
 
