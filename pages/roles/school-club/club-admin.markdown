@@ -10,6 +10,7 @@ help:
   public.organization.member: members
   public.organization.teams: competitors
   public.organization.registrations: registration
+  public.organization.registrations-to-pay: paying-entries-your-coaches-sent
   public.organization.federation: federation
   public.organization.licenses: licenses
 ---
@@ -213,6 +214,29 @@ Use **Search dancer or class** to narrow the list, and switch between three view
 ### Signing entries
 
 When the organizer has the organization sign the entries, the selected event starts with a **To sign (n)** card. **Sign**, **Decline** and **Sign all** are there, and, with online payment, **Sign and pay**. After signing, a payment card shows the amount, reference and the organizer's payment instructions. The steps are in [Signing your members' entries](/school-club/registration-for-event/#signing-your-members-entries).
+
+### Paying entries your coaches sent
+
+A coach can register dancers and send the entries to the club to pay, instead of paying with their own card (see [Sending the entries to the club to pay](/school-club/registration-for-event/#sending-the-entries-to-the-club-to-pay)). The entries are registered, but the organizer sees them as unpaid until the club pays. When a coach sends entries, the club's managers and administrators get an e-mail with a **Pay** button, and the club's summary e-mail counts them as entries to pay.
+
+When the club has entries to pay, the selected event starts with a **To pay (n)** card: "Your coaches sent these entries for the club to pay. They are registered; the organizer sees them as unpaid until you pay." The table shows, for each entry, the **Class**, the **Dancers**, **Sent by** (for example "Sofie (coach)"), **Sent** (the date) and the **Price**. On a phone it is a list instead of a table.
+
+![The To pay card with the entries your coaches sent and the Pay button](/assets/images/club-registration/to-pay.png)
+
+**Pay the entries**
+
+1. Open `Organization → Administration → Registration` and the event's card, or press **Pay** in the e-mail.
+2. Check the entries under **To pay**. Press the **×** on an entry the club does not want to pay (see below).
+3. Press **Pay €** and the total. You pay by card in the next step. A receipt and an invoice are sent to the club.
+4. When the payment is done, the entries leave **To pay** and show as paid. The dancers' **My registration** no longer says **Waiting for** the club **to pay**.
+
+**Withdraw an entry.** Press **×** on the entry. This removes it from the event, like cancelling it. The coach and the dancers are not asked first, so talk to the coach before you withdraw.
+
+Good to know:
+
+- The e-mail goes to the club's managers and administrators, but anyone who can open the club's **Registration** page, coaches included, can press **Pay**. A coach can also choose **Pay now** when registering instead of sending.
+- An entry that is still unpaid when registration closes stays registered, unpaid. The organizer sees it as unpaid: pay before the closing date.
+- A class with a maximum number of entries counts a sent entry only once it is paid.
 
 ### Dancers per day
 
