@@ -10,6 +10,9 @@ child_nav_order: reversed
 
 # Release notes
 ## 2026-12-14
+ ⭐ **New**
+* Scrutineer (Beta): A class left with only one entry, for example after a withdrawal, gets the tag **Only one entry** on **Classes** and is listed on **Problems** when the federation's rules give such a class something else than the rounds it has. **Change the rounds** turns its round into one without judging, or removes it when the couple gets the class's ranking points from the point summary without dancing. In the point summary, a couple alone in its class now gets those points also when it has danced no round (see [Only one entry](/manager-guide/competition-setup/#only-one-entry))
+
  🛠️ **Improvements**
 * Manager and Scrutineer (Beta): A message sent with **Email participants** now arrives as you typed it: text that looks like a tag, such as "<Lead>", no longer disappears, and a web address becomes a link the dancer can press (see [Email participants](/manager-guide/emails/#email-participants))
 * Public: A class whose registration rules ask every dancer for a dance role no longer locks out a dancer who registers on their own. **Edit competitors** above the locked class now shows **Leader** or **Follower** next to your name too, not only in a couple (see [When a class asks for your dance role](/dancer/registration-for-event/#when-a-class-asks-for-your-dance-role))

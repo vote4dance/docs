@@ -86,6 +86,10 @@ multiplied by the group's **Multiplier**. The bonuses follow the DSF BRR rules:
 - A couple alone in the summary that never danced against another couple gets a flat 100 points —
   no bonus and no multiplier — as the rules give when no competition is held. A lone couple that
   did dance against someone, for example after the other couple withdrew, is scored on its result.
+  The couple doesn't need to dance a round first: when the federation's rules give a class with one
+  entry only the summary, it gets the 100 points as soon as the summary is calculated. If such a
+  class still has a round planned for more couples, Scrutineer (Beta) offers to remove it (see
+  [Only one entry](/manager-guide/competition-setup/#only-one-entry)).
 
 The summary's results show one column per bonus in the table: **Base**, **Quarterfinal**,
 **Semifinal**, **Final**, **Extra chance**, **Placement** and **Multiplier**. A column no couple
