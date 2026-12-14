@@ -13,6 +13,8 @@ help:
   federation.state.enforcement: enforcement-log
   federation.enforcement: enforcement-log
   federation.organization: organizations
+  federation.organization.applications: applications-to-an-organization-without-administrator
+  federation.organization.edit: editing-an-organization
 ---
 
 # Members
@@ -49,6 +51,8 @@ Every change on this page is checked by the server. Class memberships and club a
 | Preview and run the **Age-up batch transition** | Competitors | Administrator |
 | Search for a dancer | Dancers | Administrator |
 | Approve a club or mark it pending, allow or revoke license issuing | The club's page | Manager |
+| Approve or decline applications to a club without administrator | The club's page | Manager |
+| Edit a club's details, retire it or make it active again | The club's page | Manager |
 | Remove a club from the federation | The club's page | Administrator |
 | Assign or change a competitor's club, rename a competitor | The club's page, **Transfers** tab | Administrator |
 
@@ -193,16 +197,90 @@ A deleted account cannot be brought back. If the dancer later makes a new accoun
 
 ## Organizations
 
-The **Organizations** tab (`?tab=clubs`) lists the clubs linked to the federation, sorted by tag and then name. Each row shows the club's tag, its name, **approved** or **pending**, and **issuer** when the club may issue licenses. **Search by tag, name, city, email, or license role** filters the list.
+The **Organizations** tab (`?tab=clubs`) lists the clubs linked to the federation, sorted by tag and then name. Each row shows the club's tag, its name, **approved** or **pending**, and **issuer** when the club may issue licenses. A row can also show:
+
+- **no administrator**: the federation approved the club, but nobody in it is an approved Administrator, so nobody can approve the people who apply to it
+- **1 application waiting** (or more): someone applied to a club without administrator, and you decide. **Review** opens the club
+- the club's tag with **×2** (or more): another club in the federation has the same short letters. A line under the name says which one, and **Open** goes to it. This is often a duplicate
+
+The filters above the list narrow it: **All**, **Waiting for approval**, **No administrator**, **Applications waiting**, **Same short letters** and **Retired**. The filter you pick is kept in the address, so you can share it. **Search by tag, name, city, email, or license role** filters the list further.
+
+When applications are waiting, a banner above the list says so, and **Show** picks the **Applications waiting** filter. The federation's **Overview** lists them under **Needs attention** too.
+
+![The Organizations tab with one application waiting](/assets/images/federation-organizations/list-applications.png)
+
+
+Retired clubs leave the list. Choose **Retired** to see them.
 
 Click a club to open its page. There:
 
 - a Manager can **Approve organization** or **Mark pending**, and **Allow license issuing** or
   **Revoke license issuing**
+- a Manager can handle the club's applications while it has no administrator, **Edit organization** once the federation has approved it, and **Retire…** a club that is a duplicate or has closed
 - an Administrator can also **Remove from federation**, and on the **Transfers** tab use
   **Assign organization**, **Change organization** and **Rename competitor**
 
-What each of these does to licenses, competitors and representation is covered in [Club transfers](/federation/club-transfers/) and [Federation admin licenses](/federation-licenses/federation-admin/).
+What these do to licenses, competitors and representation is covered in [Club transfers](/federation/club-transfers/) and [Federation admin licenses](/federation-licenses/federation-admin/).
+
+### Applications to an organization without administrator
+
+People join a club by applying on its page. Normally the club's own administrators approve them. A club the federation has approved but that has no approved Administrator has nobody to do that, so its applications come to you instead. This is how a club gets its first administrator.
+
+1. Open the club. Its page says **This organization has no administrator**, and the **Membership applications** card lists who is waiting.
+2. Check the person. If they already run another club in the federation, the row says **Also Administrator of …**.
+3. Click **Approve…** and pick a role: **Member**, **Coach**, **Manager** or **Administrator**. Nothing is picked for you. Pick **Administrator** only for the person who runs the club.
+
+
+   ![Picking a role for the person who applied](/assets/images/federation-organizations/approve-role.png)
+
+4. Click **Approve as …**. The person gets an e-mail, and the card says who approved them.
+
+**Decline** turns an application down.
+
+As soon as the club has an approved Administrator, it approves the people who apply to it itself, and the card says so. If it loses its last administrator, its applications come back to you. When two staff members handle the same application, the first one counts; the other is told it was already handled.
+
+While a club approved by the federation has no administrator, an application to it waits for you even when the club does not ask to approve its members.
+
+### Editing an organization
+
+Once the federation has approved a club, a Manager can correct its details, for example when it was created with a placeholder city.
+
+1. Open the club and click **Edit organization**.
+2. Change **Short letters**, **Organization name**, **Country**, **City**, **Address**, **Email**, **Phone**, **Website** or **About**. Under **Short letters** you see if another club in the federation has the same letters; under **City**, what it was.
+
+
+   ![The Edit organization drawer](/assets/images/federation-organizations/edit-drawer.png)
+
+3. Set **State**: **Draft**, **Active** or **Retired**. An active club shows in lists and pickers, and people can apply to it.
+4. Click **Save**.
+
+The club's administrators get an e-mail listing what you changed. Member approval, the logo and the cover picture are the club's own settings, and you cannot change them here.
+
+### Retiring an organization
+
+Retire a club that is a duplicate or has closed. A club still waiting for the federation's approval can be retired too, as long as no other federation approved it.
+
+1. Open the club and click **Retire…**.
+2. Read what happens. If the club's administrators already run the club it duplicates, the dialog says so, and nobody is left without a club.
+
+
+   ![The Retire dialog for a duplicate club](/assets/images/federation-organizations/retire-dialog.png)
+
+3. Optionally write a **Reason**. It is kept in the log.
+4. Click **Retire**.
+
+A retired club:
+
+- disappears from the organization list, search and every organization picker, and nobody can apply to it
+- keeps its members. They can still open its page, which says **Retired by** your federation
+- keeps its name on entries, licenses and results
+
+Its administrators get an e-mail saying it was retired, with a link to the club they already run when there is one.
+
+![A retired club with Make active again](/assets/images/federation-organizations/retired-organization.png)
+
+
+To undo it, open the club (choose the **Retired** filter) and click **Make active again**, or set **State** back to **Active** with **Edit organization**.
 
 ---
 
@@ -275,7 +353,9 @@ The same log, limited to one competitor, is shown when you expand a row on the [
 
 - The **Competitor** field on a new membership takes a competitor ID. There is no search by name.
 - Enforcement log entries cannot be annotated, resolved or exported.
-- The Organizations tab has no filter for **pending** or **issuer**; use the search box.
+- The Organizations tab has no filter for **issuer**; use the search box.
+- Application rows do not show when someone applied.
+- A club approved by another federation as well cannot be retired here. Contact Vote4Dance support.
 
 ---
 
