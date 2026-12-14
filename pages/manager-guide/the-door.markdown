@@ -133,7 +133,7 @@ The address in the browser names the class you opened, so reloading the page, or
 
 **In the class**, the second tab, lists the entries that have a place, by name. Press a name to open that dancer's person screen.
 
-![The In the class tab of a Jack & Jill with Leaders 40 chosen: one line per leader with a grey check mark, Leader · Not arrived, Unpaid, and a ⋮ button](/assets/images/door/class-places-in-the-class.png)
+![The In the class tab of a Jack & Jill with Leaders 40 chosen: one line per leader with a grey check mark, Not arrived, Unpaid, and a ⋮ button](/assets/images/door/class-places-in-the-class.png)
 
 - The check mark turns green, and the line says **Arrived**, once all the entry's dancers have checked in today.
 - **Unpaid** shows on an entry that has a fee and is not paid yet.
@@ -145,15 +145,15 @@ The person screen shows the same thing for one dancer: under a waiting registrat
 
 ### Jack & Jill
 
-A Jack & Jill is one row, with a bar for leaders and one for followers. In its panel, **All**, **Leaders** and **Followers** above the list show one role at a time, on both tabs. Besides the places of each role, the organizer can set the **Largest difference between roles**: how many more leaders than followers, or the other way round, the desk takes in.
+A Jack & Jill is one row, with a bar for leaders and one for followers. In its panel, **Leaders** and **Followers** above the list show one role at a time, on both tabs. With **All**, the queue shows **Leaders · Queue** and **Followers · Queue** under each other, as each role is numbered from 1. Besides the places of each role, the organizer can set the **Largest difference between roles**: how many more leaders than followers, or the other way round, the desk takes in.
 
-![The panel of a Jack & Jill: places for leaders and followers, Even between the roles, the button Take in leaders: 12, followers: 12, the Queue tab with All 68, Leaders 12, Followers 56, and the queue with Follower or Leader under each name](/assets/images/door/class-places-jack-and-jill.png)
+![The panel of a Jack & Jill: places for leaders and followers, Even between the roles, the button Take in leaders: 12, followers: 12, the Queue tab with All 68, Leaders 12, Followers 56, and the leaders' queue under the heading Leaders · Queue](/assets/images/door/class-places-jack-and-jill.png)
 
-*40 leaders and 40 followers are in, with a largest difference of 1. The first follower and the first leader fit; the next followers fit once a leader has been taken in.*
+*40 leaders and 40 followers are in, with a largest difference of 1. The first leader fits; the next leaders fit once a follower has been taken in.*
 
 - The line under the bars says how the roles stand, for example **1 more leader than followers**.
-- The line under each name starts with the dancer's role, **Leader** or **Follower**.
-- A leader who fits only after a follower is tagged **Fits once a follower has been taken in**.
+- On **In the class** with **All**, the line under each name says **Leader** or **Follower**.
+- For a leader who fits only after a follower, the line under the name reads **Fits once a follower has been taken in**.
 - **Take in leaders: 2, followers: 2** takes in as many as fit, alternating so the roles stay within the difference.
 
 ### Changing class at the desk
