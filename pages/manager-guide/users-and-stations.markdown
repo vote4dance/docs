@@ -23,7 +23,7 @@ Everyone who works at a competition uses one of the Vote4Dance apps. Access is g
 
 | App | Ticked as | Who uses it | What it does |
 |---|---|---|---|
-| **Scrutineer** | **Runs the event** ("Sets up and runs the event, including who has access.") | The organizer and the scrutineering desk | Everything: event and competition setup, registration, participants, judges, running rounds, results, publishing. This guide describes it. |
+| **Scrutineer** | **Scrutineer** ("Sekretariat" in Swedish): "Sets up and runs the event, including who has access." | The organizer and the scrutineering desk | Everything: event and competition setup, registration, participants, judges, running rounds, results, publishing. This guide describes it. |
 | **Supervisor** | **Supervisor** ("Kontrollant" in Swedish) | Chief scrutineer, chairperson of adjudicators, federation observer | Results oversight: judge marks and result analysis per round, including results that are not yet published, choose the floor, control the screens. Cannot publish results or change the setup, with one exception: on its **Judges** tab a Supervisor can add and remove judges, seat them on panels and choose the panel of a class or a round, as on the [Judges](/manager-guide/judges/) page. |
 | **Speaker** | **Speaker** | The MC or floor manager | The floor console: current round, lineup and heats, live status of the judges, result reveal for the prize ceremony, the schedule, and what the screens show. |
 | **Screens** | not ticked for a person | A TV or projector in the hall | The fullscreen displays for the audience and the floor: lineups, heats, results, schedule, sponsors and so on. Display only. A TV is connected on **Screens & devices**, and only someone who runs the event does that. See [Screens and devices](/manager-guide/screens-and-devices/#tvs-and-screens). |
@@ -37,8 +37,8 @@ The event page shows one tile per app the signed-in person has access to. The da
 
 Two naming traps:
 
-- **Scrutineer is the app, scrutineer is the job.** The tile on the event page reads **Scrutineer**, and **People & access** ticks it as **Runs the event**. The [Scrutineer](/scrutineer/) role in this documentation is a description of a job at the event, not a tick box. The scrutineer's own app is Supervisor.
-- **Runs the event does not open the other apps.** A person with only **Runs the event** can do everything from Scrutineer, but the Speaker, Lineup, Check-in and Cafe apps each check for their own tick. The Organizer app is the exception: **Runs the event** opens it too. Give the head of scrutineering **Runs the event** plus the apps they will actually open. At least one person must keep **Runs the event**.
+- **Scrutineer is the app, scrutineer is the job.** The tile on the event page and the tick box on **People & access** both read **Scrutineer**. The [Scrutineer](/scrutineer/) role in this documentation is a description of a job at the event, not a tick box. The scrutineer's own app is Supervisor.
+- **Scrutineer does not open the other apps.** A person with only **Scrutineer** ticked can do everything from the Scrutineer app, but the Speaker, Lineup, Check-in and Cafe apps each check for their own tick. The Organizer app is the exception: **Scrutineer** opens it too. Give the head of scrutineering **Scrutineer** plus the apps they will actually open. At least one person must keep **Scrutineer**.
 
 ### Add a person and give them access
 
@@ -75,7 +75,7 @@ The same rule applies when a dancer under 18 creates an event of their own. It d
 
 ## Getting a helper in before the day
 
-A helper at the check-in desk or the cafe counter does not need **Runs the event**, and does not need to wait for the event to open. Their tile is on the event page as soon as they have been given access:
+A helper at the check-in desk or the cafe counter does not need **Scrutineer**, and does not need to wait for the event to open. Their tile is on the event page as soon as they have been given access:
 
 1. On **People & access**, add the helper, press **Edit access** on their row, tick **Check-in** (for the check-in desk) or **Café & sales** (for the cafe counter), and press **Save changes**.
 2. Press **Send invitation** on their row: see [Sending a helper their invitation](#sending-a-helper-their-invitation). Or ask the helper yourself to sign in to Vote4Dance and open your event page.
@@ -132,7 +132,7 @@ The people who run the event can get a **Registration email**: "A summary of new
 
 ![The Registration email column on People & access](/assets/images/summary-emails/people-and-access.png)
 
-New people start on **Daily** when their access includes **Runs the event** or **Organizer**, and on **Off** otherwise. Only people who can open the registration list (**Runs the event** or **Check-in**) can get it; for the others the column shows a dash. Judges never get it ("Not for judges"). Each person can also change it themselves under **Notification Preferences** in their account, or through the link at the bottom of the email.
+New people start on **Daily** when their access includes **Scrutineer** or **Organizer**, and on **Off** otherwise. Only people who can open the registration list (**Scrutineer** or **Check-in**) can get it; for the others the column shows a dash. Judges never get it ("Not for judges"). Each person can also change it themselves under **Notification Preferences** in their account, or through the link at the bottom of the email.
 
 ## Judges
 
@@ -164,7 +164,7 @@ A judge tablet is a tablet you hand to a judge, for a judge who does not mark on
 
 Every tablet gets a name of its own, "Judge tablet 1", "Judge tablet 2" and so on. You don't need to know beforehand how many tablets you will use.
 
-You need **Runs the event** to set up or remove judge tablets, and the event must not be **Closed** or **Archived**.
+You need **Scrutineer** to set up or remove judge tablets, and the event must not be **Closed** or **Archived**.
 
 ### Set a tablet up
 

@@ -191,7 +191,7 @@ another, each under a line such as `=== Sheet: Info Summary ===`:
 
 | Part | What it holds |
 |---|---|
-| **Info Summary** | The event's name, date and location, and the name, e-mail and phone of the event owner, the chief judge and the scoreperson. The event owner and the scoreperson are taken from the people with **Runs the event** on the event. **Scoring Software** is Vote4Dance. |
+| **Info Summary** | The event's name, date and location, and the name, e-mail and phone of the event owner, the chief judge and the scoreperson. The event owner and the scoreperson are taken from the people with **Scrutineer** on the event. **Scoring Software** is Vote4Dance. |
 | **WSDC Jack & Jill Contestants Recap** | One row for each WSDC division: Newcomer, Novice, Intermediate, Advanced, All-Stars, Champions, Masters, Juniors and Sophisticated. It gives the number of leaders and followers, the total, whether there were prelims, quarters and semis, and the number of couples in the final. |
 | **Judges** | The names of the judges, without the chief judge. |
 | **Competitions / Divisions Offered (In addition to WSDC J&J)** | The titles of the classes that belong to no WSDC division. |

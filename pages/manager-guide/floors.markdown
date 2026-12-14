@@ -142,7 +142,7 @@ So to run two floors in parallel, give the parallel rounds the same **Round numb
 
 ## Who can change floors
 
-You need **Runs the event** under [People & access](/manager-guide/users-and-stations/). Floors can be created, changed and deleted only while the event is not closed or archived. After that, the buttons are greyed out.
+You need **Scrutineer** under [People & access](/manager-guide/users-and-stations/). Floors can be created, changed and deleted only while the event is not closed or archived. After that, the buttons are greyed out.
 
 Floor names are not secret: Speaker, Supervisor, Screens and the public pages all show them.
 

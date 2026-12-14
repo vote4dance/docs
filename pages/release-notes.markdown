@@ -17,6 +17,7 @@ child_nav_order: reversed
 * Scrutineer (Beta): The run sheet's **N min behind** pill stays on after midnight on the event's last night, until 06:00, and also shows on a day of the schedule dated outside the event's dates. With a round with parts on the floor, **Up next** now waits for the end of all its parts. Autopilot also keeps running a late final after midnight (see [Schedule drift](/manager-guide/live-operations/#schedule-drift))
 * Scrutineer (Beta): On the **Check-in** page, the **Cancellations** list and the clubs' **Cancelled** column update at once when an entry is changed back, deleted or imported again, and the total counts a couple from two clubs once (see [Apply the check-in](/manager-guide/organization-check-in/#apply-the-check-in))
 * Scrutineer (Beta): **Publish event** works on a closed event too. The overview's **Judges** step flags a class with no rounds and no judging panel also when other classes have rounds, and on **Floors** a screen that has not been set up yet counts on no floor
+* Scrutineer (Beta): On **People & access**, the tick box for the Scrutineer app reads **Scrutineer** (*Sekretariat* in Swedish), as its tile on the event page does, instead of "Runs the event". The apps are listed in the same order as the tiles (see [The apps](/manager-guide/users-and-stations/#the-apps))
 * Public: In English, the place column in the favourites table is headed **Place** too. It said "Plac"
 
 ## 2026-12-13

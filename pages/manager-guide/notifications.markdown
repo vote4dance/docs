@@ -45,7 +45,7 @@ Apart from the rounds you pick, you cannot choose recipients. Every follower get
 
 ## Writing a notification
 
-You need **Runs the event** on the event, see [Users, apps and devices](/manager-guide/users-and-stations/). The page is read-only once the event is **Closed** or **Archived**.
+You need **Scrutineer** on the event, see [Users, apps and devices](/manager-guide/users-and-stations/). The page is read-only once the event is **Closed** or **Archived**.
 
 1. Press **New notification**. The **New notification** window opens.
 2. If one fits, choose a text under **Start from a template**, for example **Running late**, **Start moved** or **Judge replaced**. The template fills in **Message**, and the parts it needs, such as **Minutes late** or **Round**, appear as boxes under the message. Fill them in. Typing in the message itself leaves the template behind.
