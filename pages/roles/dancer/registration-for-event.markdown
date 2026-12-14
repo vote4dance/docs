@@ -305,13 +305,30 @@ registration help at the top of the **Registration** tab, above the Vote4Dance g
 | Only if… | What it means for you |
 |---|---|
 | **…the event requires a license** | You, and your partner, need an **Active** license from the event's federation before you can enter. Pending and expired licenses do not count. See [Getting a license](/dancer/getting-a-license/). |
-| **…a class requires dance roles** | Set **Leader** and **Follower** on your couple. The locked class has a button that opens the couple's roles. |
+| **…a class requires dance roles** | Set your dance role before you add the class. The locked class has a button that opens the roles, also when you register on your own. See [When a class asks for your dance role](#when-a-class-asks-for-your-dance-role). |
 | **…only certain people may register** | Some events let only a member of the team, or only the club, register a competitor. If you are not allowed, ask your club to register you. |
 | **…the event asks which club you represent** | Pick the club from your approved club memberships. If you belong to more than one club, you are asked for every class you add, since you can dance for a different club in each class; the club you picked last is already filled in. |
 | **…a group or formation class only accepts club teams** | Only a team owned by a club can enter. Ask your club to register the team. |
 | **…custom team names are not allowed** | Custom names are off unless the federation allows them for the class or the registration form asks for a team name. The custom name option is hidden, and your own names are used. |
 | **…the event uses classes you move up through** | You can only enter the class you are in. Classes and age groups can change between seasons without you applying. See [Class transfer](/dancer/class-transfer/) and [Age transfer](/dancer/age-transfer/). |
 | **…your club checks in its dancers on the day** | If the organizer uses **Organization check-in**, your club marks each of its entries as **Participating** or **Cancelled**, and signs. An entry your club marks **Cancelled** is cancelled when the organizer applies the check-in, even if you are in the hall. An entry is not cancelled just because your club has not signed. Make sure your club knows you are coming. |
+
+### When a class asks for your dance role
+
+Some classes, for example a Jack & Jill or a mix & match, need to know whether you dance as
+**Leader** or **Follower**. Until your competitor has a role, the class is locked with
+**Dance role** above it.
+
+![A class locked until the dancer has a dance role, with the Edit competitors button](/assets/images/registration/dance-role-locked-class.png)
+
+1. Press **Edit competitors** above the locked class.
+2. Next to your name, change **No role** to **Leader** or **Follower**. In a couple, choose a
+   role for each of you.
+
+   ![Edit competitors with the dance role next to the dancer's name](/assets/images/registration/dance-role-solo-edit.png)
+3. Press **Save changes**. The class opens, and you can press **Add**.
+
+The role is saved on your competitor, so you can change it the same way later.
 
 ### One class per category
 
