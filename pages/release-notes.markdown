@@ -23,6 +23,8 @@ child_nav_order: reversed
 * App: When an iPhone already has a passkey for your account, for example one that followed you from another Apple device, saving one now ends with **Passkey saved**, and the app stops offering it at every sign-in. Before, it said "That didn't work". On an iPhone that isn't set up to save passkeys, the app now says what to check in the phone's settings. Comes with the next version of the app (see [If something goes wrong](/signing-in/#if-something-goes-wrong))
 * Public: Saving a passkey now works on computers where it used to fail at the last step, seen with Firefox on Windows. If it failed for you, try again (see [If something goes wrong](/signing-in/#if-something-goes-wrong))
 * Screens: The three stars shown as the result of a class without placings are now in the middle of the screen. Before, they sat to the left and near the top (see [What a screen can show](/manager-guide/screens/#what-a-screen-can-show))
+* Scrutineer and Scrutineer (Beta): You can change the order of the classes, and of the items in the schedule, with the keyboard. Press Tab until you reach the handle (☰), press Space to pick the row up, move it with the arrow keys and press Space again to drop it. Escape puts it back (see [Create classes](/manager-guide/competition-setup/#step-1-create-classes))
+* Public: A sponsor can open their **Sponsor Profile** page, and add a logo or a video, also while the event is not published. Before, the page said that the event couldn't be found. The page now also shows which event it is for (see [Uploading a video](/manager-guide/sponsor-videos/#uploading-a-video))
 
 ## 2026-12-14
  ⭐ **New**

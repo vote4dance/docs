@@ -90,7 +90,7 @@ The **Schedule page** dialog gives the same warning under **Date** as soon as yo
 
 The new item is added at the end of the page. Edit an item with the pencil on its row, where you can also delete it. An item that still has rounds cannot be deleted: the dialog says "Move its 4 rounds first."
 
-To reorder items, click **Reorder** (shown when a page has more than one item), drag the rows by their handle, and click **Done**.
+To reorder items, click **Reorder** (shown when a page has more than one item), drag the rows by their handle, and click **Done**. With the keyboard, press Tab until you reach a row's handle, press Space, move the row with the arrow keys and press Space again; Escape puts it back.
 
 Each item with rounds shows tags for how far its rounds have come: **6 rounds**, **2 confirmed** and **1 published**, for example. Items with a round in progress, or with some but not all rounds confirmed, open expanded, so the live part of the day is always in view.
 
