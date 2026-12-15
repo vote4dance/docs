@@ -9,6 +9,10 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-15
+ 🛠️ **Improvements**
+* Speaker and Lineup: The **Say now** and **Line up next** cards now show when several classes dance at once. A Jack & Jill whose leaders and followers dance together gets one heading with the heat and its start numbers under **Leader** and **Follower**; a split floor shows each half. Before, there was no card for these. For a battle, the card now says the winner goes on to the next round instead of "Last heat of …" after every battle (see [Say now with several classes on the floor](/manager-guide/live-operations/#say-now-with-several-classes-on-the-floor))
+
 ## 2026-12-14
  ⭐ **New**
 * Federation: Federation staff handle the applications to a club that has no administrator, so a club gets its first administrator without waiting for Vote4Dance. Staff can also correct a club's details and retire a duplicate or closed club; its administrators get an e-mail. The **Organizations** list gets filters for clubs waiting for approval, without administrator, with applications waiting, with the same short letters, and retired clubs (see [Organizations](/federation/members/#organizations))
