@@ -241,6 +241,10 @@ If you only want to stop competing, keep the account: see [If you stop competing
 
 **"Passkeys need a screen lock on your phone."** On Android, a passkey is kept behind the phone's screen lock, so the phone cannot save one without it. Set a PIN, pattern, password or fingerprint in the phone's settings and try again, or keep signing in with a code to your e-mail.
 
+**"This device already has a passkey for this account."** You can stop there: the passkey is already on the phone, perhaps saved on another of your Apple devices. Choose **Use a passkey** the next time you sign in.
+
+**"This device isn't set up to save passkeys."** On an iPhone, check in the phone's settings that iCloud Keychain or another password app is on, and try again, or keep signing in with a code to your e-mail.
+
 **You no longer have access to your e-mail address.** An account has one e-mail address: there is no second, recovery address. What still works:
 
 - **You are still signed in on a phone or computer.** [Change your e-mail address](#change-your-e-mail-address) there. No code is sent to the old address.
