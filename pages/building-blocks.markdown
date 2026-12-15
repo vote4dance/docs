@@ -34,8 +34,7 @@ shared devices such as TVs and tablets, is on [Users, apps and devices](/manager
 | **Screens** | Whoever runs the TVs and projectors | The displays in the hall: lineups, heats, results, schedule, sponsors. | [Screens, projectors and venue technology](/manager-guide/screens/) |
 | **Lineup** | The person at the floor entrance | Calling the next heat and marking who is on the floor. | [Users, apps and devices](/manager-guide/users-and-stations/) |
 | **Check-in** | The check-in desk and the door | Finding dancers, scanning Vote4Dance IDs and tickets, start numbers, arrivals, selling at the desk. | [At the door](/manager-guide/the-door/) |
-| **Organizer** | The person who sells to the audience | The event's shop: products, orders and admission. | [Shop](/manager-guide/shop/) |
-| **Cafe** | The cafe counter | Products and the live order queue. | [Shop](/manager-guide/shop/#the-café) |
+| **Sales** | The café counter and the till | Selling over the counter, the café's products and the live queue of café orders (**Kitchen**). For people with Scrutineer it also holds the event's shop: products, orders and admission. | [Shop](/manager-guide/shop/) |
 | **Music (DJ)** | The DJ | The dancers' own tracks, to listen to and download. | [Music from the dancers](/manager-guide/music/) |
 
 ## For federations

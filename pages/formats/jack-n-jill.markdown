@@ -86,6 +86,9 @@ ready-made Jack & Jill when it has one.
    (see [As couples or individually](#as-couples-or-individually)). Click **Create without arranging**, or
    **Next: arrange the day** to place the rounds in your schedule.
 
+   When you arrange the day, each Lead round and its Follow round get one round number, so they
+   start together on the schedule (see [Lead and Follow share a round number](#lead-and-follow-share-a-round-number)).
+
    ![Plan rounds with a Jack & Jill as one row: leaders, followers, the semi-finals, how the final is judged and the final for 6 couples](/assets/images/jack-n-jill/scrutineer-plan-rounds.png)
 
    No one needs to have signed up yet: type how many leaders and followers you expect, and plan
@@ -170,6 +173,32 @@ final gets the next number.
 ![Three rounds ticked on the Schedule page: the leader and follower prelims share number 1, the final has number 2, and Assign round numbers is under the list](/assets/images/jack-n-jill/assign-beat.png)
 
 See [Round numbers](/manager-guide/schedule/#round-numbers).
+
+### Lead and Follow share a round number
+
+The Lead and Follow rounds of a Jack & Jill are danced together, so they should start at the same
+time. The schedule times rounds side by side only when they share a round number and stand next
+to each other in one schedule item. Without that, it times the Follow round after the Lead round,
+and every time after it comes out too late.
+
+Vote4Dance keeps each pair together for you:
+
+- **Plan rounds** gives each Lead round and its Follow round one round number when you arrange
+  the day. When two Jack & Jills dance side by side on two sections of one floor, their rounds
+  share the number too. The number fits into the numbers the day already has, and the rounds
+  after it move up one.
+- **Synchronize heats with …** on a round page gives the two rounds one number if they have
+  none.
+- When you move a Lead or Follow round on the **Schedule** page with **Move to…** or by dragging,
+  its partner comes along.
+
+The pair then starts together, and the next round starts when the longer of the two has ended.
+
+![The Schedule page: each Lead and Follow round shares its round number with the other Jack & Jill on the other section, and all four start at 18:10](/assets/images/jack-n-jill/schedule-shared-numbers.png)
+
+If a pair still ends up apart, for example after you typed a number by hand, **Problems** shows
+**Lead and Follow timed apart** with **Put together**. See
+[Lead and Follow timed apart](/manager-guide/validator/#lead-and-follow-timed-apart).
 
 ## 4. Configure registration
 

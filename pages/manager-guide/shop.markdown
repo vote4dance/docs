@@ -32,14 +32,20 @@ Scanning at the door, arrivals and the Vote4Dance ID are on [At the door](/manag
 
 ## Opening the shop
 
-There are two ways in:
+The shop is part of the **Sales** app, the same app that runs the café. Only people with **Scrutineer** ticked on **People & access** can open it — see [Users, apps and devices](/manager-guide/users-and-stations/). Someone with only **Sales** ticked runs the café and the till but does not see the shop, and a shared device such as a café till never shows it. A practice event has no shop.
 
-- In Scrutineer, press **Shop** in the **Menu**, or on the overview under **Everything else**. A practice event has no shop.
-- On your event page, tap the **Organizer** tile under **Functions**.
+1. Open the shop in one of these ways:
+   - In Scrutineer, press **Shop** in the **Menu**, or on the overview under **Everything else**.
+   - In the old Scrutineer, go to **Audience** and press **Shop**.
+   - On your event page, tap the **Sales** tile under **Functions**, then press **Shop** in the Sales app's menu.
+2. The shop opens in the Sales app. Its menu reads **Sell**, **Kitchen**, **Hand over**, **Products** and **Shop**; **Shop** is the page you are on.
+3. Pick the tab you need: **Products** or **Orders**.
 
-The shop is part of the Organizer app, so the person opening it needs **Organizer** or **Scrutineer** ticked on **People & access** — see [Users, apps and devices](/manager-guide/users-and-stations/).
+![The Sales app's menu with Sell, Kitchen, Hand over, Products and Shop, above the Shop page and its Products and Orders tabs](/assets/images/shop/sales-menu.png)
 
-The page has two tabs, **Products** and **Orders**. Above the product list sit two cards that belong to the day itself: **Dancer admission** and **The door**.
+Above the product list sit two cards that belong to the day itself: **Dancer admission** and **The door**.
+
+A bookmark or link to an event's shop in the old Organizer app still works: it opens that shop in the Sales app.
 
 ## Products
 
@@ -140,23 +146,29 @@ The desk can also change the catalog under pressure, without opening Scrutineer:
 
 The café menu is part of the shop as **internal** café products: never on the public catalog, ordered by staff for a person, and picked up at the counter. Nothing about how the café works day to day changed — only where the menu is edited.
 
-In Scrutineer, **Café & sales** (in the **Menu**, and on the overview under **Everything else**) is the way in. **Manage orders** opens the Cafe app's orders. If an active café product has no price, the page says so, for example "2 products have no price yet. Set prices in the sales counter before you sell.", with **Set prices ↗**. **Test a sale** lets you place one order from the page to try it; it creates a real order.
+In Scrutineer, **Sales** (in the **Menu**, and on the overview under **Everything else**) is the way in. **Manage orders** opens the café orders in the Sales app. If an active café product has no price, the page says so, for example "2 products have no price yet. Set prices in the sales counter before you sell.", with **Set prices ↗**. **Test a sale** lets you place one order from the page to try it; it creates a real order.
 
 ### Prices on café products
 
-A café product can have a price. Set it on the product in the Cafe app under **Products**. Staff and judges see it when they order: each product card shows the price next to its name, and the question before the order is sent names it, for example "Order 1 Coffee (SEK 3.00)?". In the Cafe app, the product list in the order form shows it too.
+A café product can have a price. Set it on the product in the Sales app under **Products**. Staff and judges see it when they order: each product card shows the price next to its name, and the question before the order is sent names it, for example "Order 1 Coffee (SEK 3.00)?". In the Sales app, the product list in the order form shows it too.
 
 ![The café on a phone, with the price next to each product](/assets/images/cafe/staff-order-card.png)
 
 A staff order is not paid when it is placed. The price is saved on the order as it was that day, so the order keeps its price even if you change the menu later, and the amount stays **To be settled** until you have invoiced or collected it.
 
-![The product list in the Cafe app's order form, with prices](/assets/images/cafe/order-form-prices.png)
+![The product list in the Sales app's order form, with prices](/assets/images/cafe/order-form-prices.png)
+
+### The kitchen
+
+**Kitchen** in the Sales app's menu is the live queue of café orders, from the moment they are placed until they are handed over. It used to be called **Orders**; in the Sales app, **Orders** now means the shop's orders, on the **Shop** page.
+
+![The top of the Kitchen page in the Sales app, with the heading Kitchen and the order form](/assets/images/cafe/kitchen.png)
 
 ### Completed orders and the final accounting
 
-Every order that has been handed over is listed together under **Completed orders** on the **Orders** page of the Cafe app, so you can do the final accounting from one place.
+Every order that has been handed over is listed together under **Completed orders** on the **Kitchen** page of the Sales app, so you can do the final accounting from one place.
 
-1. Open the Cafe app and go to **Orders**.
+1. Open the Sales app and go to **Kitchen**.
 2. Scroll below the queue to **Completed orders**. The oldest order is first.
 3. Read each row: when it was completed, the product, the quantity, the price of one, the total for the row, who it was for, and whether it is **Paid** or **To be settled**.
 4. Read **Total** at the bottom for everything that was handed over. **To be settled (staff orders)** is the part that staff ordered and you still need to invoice or collect. Orders paid by card or at the desk count as **Paid**.

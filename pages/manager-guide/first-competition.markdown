@@ -101,7 +101,7 @@ Vote4Dance gives access per app, so decide who gets what before the day.
 | Screen operator | Screens | Computer connected to the projector |
 | Floor entrance (*insläpp/infösare*) | Lineup | Tablet or phone |
 | Check-in desk (*anmälan*) | Check-in | Tablet or phone with a camera for QR scanning |
-| Cafe | Cafe | Tablet or phone |
+| Café | Sales | Tablet or phone |
 | Judges | Judging | One tablet per judge |
 
 Full detail, including the naming traps: [Users, apps and devices](/manager-guide/users-and-stations/).

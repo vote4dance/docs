@@ -24,6 +24,7 @@ For the person at the check-in desk. Read it before your shift and keep it at th
 
 ## Before your shift
 
+- Try every button in **Try the demo** in Check-in before the day. It uses practice dancers, and nothing is saved.
 - Sign in with the account your organizer added. If you got an invitation e-mail, press **Open Check-in** in it.
 - Without one, on your own phone or tablet: sign in to Vote4Dance, open the event page and tap **Registration** under **Functions**.
 - Open the event and check that you are on the right one: its name is at the top of the screen.
