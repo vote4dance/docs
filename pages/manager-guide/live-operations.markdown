@@ -166,7 +166,8 @@ Do these steps for every round. The buttons are in the status card.
      says so, such as **2 entries waiting**. Press **Add participants**.
    - To change the order, use **Rearrange**: **Draw heats again at random**, **Sort by**,
      **Reverse the order** or **Arrange by dragging**.
-   - To move one participant, click its start number and choose another heat.
+   - To move one participant, click its start number and choose another heat. A participant
+     without a start number shows its names instead; click them the same way.
    - Read the settings in the status card. Judges see them as soon as you start.
 3. **Press Start judging.** The judges get the round on their tablets.
 4. **Watch the judges hand in.** The **Judges** card shows each judge with **Handed in** and the
