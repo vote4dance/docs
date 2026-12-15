@@ -161,6 +161,9 @@ and payment.
   one line for each dancer, starting with the dancer's name and **(per person)**, such as
   *Anna Andersson (per person): E-klass Par — Standard & Latin Par E-klass U13 (Erik Berg)*.
   The couple's two lines are one entry, not a double registration.
+- A payment has at most 100 lines. When the club pays for more than that at once, some lines name
+  several teams or dancers, separated by **;**, with their amounts added together. The total is
+  the same. A line with many long names may be cut off at the end; every entry still shows as paid.
 - **Edit lineup** changes the dancers while the period is open. Some events lock the lineup once
   paid. The new lineup is checked against the federation rules again. Where the federation counts your
   club's dancers, a swap is free and an extra dancer is paid for: see
