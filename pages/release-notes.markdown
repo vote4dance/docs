@@ -9,6 +9,13 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-15
+ ⭐ **New**
+* Scrutineer (Beta): A Jack & Jill's Lead and Follow rounds now share one round number, so the schedule starts them together and goes on when the longer one has ended. Before, it timed them one after the other. **Plan rounds** numbers each pair when you arrange the day, **Synchronize heats with …** gives the two rounds one number, and moving one of them on **Schedule** takes the other along. **Problems** warns **Lead and Follow timed apart** with **Put together** (see [Lead and Follow share a round number](/formats/jack-n-jill/#lead-and-follow-share-a-round-number))
+
+ 🛠️ **Improvements**
+* Scrutineer (Beta): **Clear round numbers** works out the start times again, so rounds that ran side by side are shown one after the other (see [Round numbers](/manager-guide/schedule/#round-numbers))
+
 ## 2026-12-14
  ⭐ **New**
 * Federation: Federation staff handle the applications to a club that has no administrator, so a club gets its first administrator without waiting for Vote4Dance. Staff can also correct a club's details and retire a duplicate or closed club; its administrators get an e-mail. The **Organizations** list gets filters for clubs waiting for approval, without administrator, with applications waiting, with the same short letters, and retired clubs (see [Organizations](/federation/members/#organizations))
