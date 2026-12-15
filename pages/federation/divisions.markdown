@@ -15,6 +15,7 @@ help:
   federation.division.ranking: rankings
   federation.division.rules: rules
   federation.division.rules.club-membership: club-membership-required
+  federation.division.rules.doubling: doubling-extra-classes
   federation.discipline: classes
   federation.discipline.dances: discipline-sections
   federation.discipline.discipline-rules: rules
@@ -276,6 +277,35 @@ A federation can require that everyone who competes belongs to one of its clubs.
 From then on, every dancer in an entry must be an approved member of a club that the federation has approved. A club that is retired doesn't count. If one dancer in a couple or group isn't, the entry is refused when they register, with the message "Every dancer must be a member of a club that belongs to the federation." The dancer can ask a club to approve them as a member, and the club can apply to the federation if it isn't approved yet (see [Joining a federation](/school-club/joining-a-federation/)).
 
 Entries made before you turned the rule on stay as they are.
+
+### Doubling: extra classes
+
+Some federations let a couple or a solo dancer dance one more class at an event, beside their ordinary one. A Junior couple in A may also dance Youth A, for example. List these extra classes under **Doubling: extra classes**:
+
+1. Open the **Federation rules** of the division, discipline or category it applies to, and choose **Teams & ages**. Set it on the categories when only some of them may double, for example couples and solos but not Pro/Am.
+2. Press **Add doubling**.
+3. Under **Ordinary class**, choose the class level and the age group the team comes from.
+4. Under **Extra class**, choose only what changes. Leave the other one on **Same class level** or **Same age group**. The extra class is always in the same discipline and category.
+5. Under **Competition levels**, choose **All**, **Only these** or **All except these**, and pick the levels. The list shows the levels of all your divisions, because an organizer can choose any of them for an event. If your divisions have levels with the same name, pick each one that should count.
+6. Add one doubling for each extra class you allow, and press **Save rules**.
+
+Another age group, at every event except the national championships:
+
+![Doubling from Junior A to Youth A, at all competition levels except the national championships](/assets/images/federation-rules/doubling-age-group.png)
+
+A higher class level in the same age group, only at a Grand Prix:
+
+![Doubling from B to A in the same age group, only at Grand Prix](/assets/images/federation-rules/doubling-class-level.png)
+
+What happens when a team registers:
+
+- **The ordinary class comes first.** The extra class opens once the ordinary class on the same day is in the cart or registered. The team can't withdraw from the ordinary class, or move out of it, while it is still in the extra class. The organizer's staff can.
+- **The extra class doesn't check age group or class membership.** Licenses and all other rules are checked as usual.
+- **One step only.** An extra class never opens another one. To double into another age group, a team starts from its own age group: if Grand Senior may dance Senior, and Senior may dance Adult, a Grand Senior couple gets Senior but not Adult. Changing only the class level has no such check.
+
+Doubling opens extra classes; it doesn't close any. To stop teams from entering several classes without it, also set **One class per category** (see [One class per category](/federation/registration-for-event/#one-class-per-category)). Doubling is the exception to that rule.
+
+A list you set on a category replaces the division's whole list for that category. Entries made before you changed the rule stay as they are. To see what applies to a class, open **Rulebook** → **Rules**.
 
 ---
 
