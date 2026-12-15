@@ -648,6 +648,24 @@ one pass in several parts is named by all of them, such as **Final · Opening, S
 heats dialog of such a round lists the big heats still to come with their start numbers, and for a
 followed dancer **Your next heat: …**.
 
+### Say now with several classes on the floor
+
+When several classes dance at the same time, the Speaker app's **Say now** card and the Lineup
+app's **Line up next** card show all of them:
+
+- **A Jack & Jill whose leaders and followers dance together:** one heading with the class and the
+  heat, for example **Balboa Mix & Match Amateur · heat 1 of 2**, then the start numbers under
+  **Leader** and under **Follower**. **Then:** names the next heat once for both.
+- **A floor split in two halves**, or other classes on the floor at once: each class gets its own
+  line with its heat, a half of the floor with its letter.
+- **A battle:** the card names the battle, for example **Battle Barn2 · Quarter-final · Battle 1**,
+  and says **After this battle the judges pick the winner, who goes on to Semi-final.** In a round
+  where everyone meets several others, and in a B-final or bronze battle, no one goes on by one win,
+  so the card doesn't say that. After the final's last battle it says the class's last heat is
+  danced.
+
+![The Say now card for a Jack & Jill whose leaders and followers dance together](/assets/images/speaker/say-now-jack-and-jill.png)
+
 ### Where a redance dances
 
 When you settle a tie with **Dance again**, **Where it dances** lists the run sheet from the tied
