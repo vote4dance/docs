@@ -14,6 +14,7 @@ help:
   manager.event.validator.even-majority-panel: even-judge-panels
   manager.event.validator.judge-floor-conflicts: judges-on-two-floors
   manager.event.validator.panel-seats-missing: panels-short-of-seats
+  manager.event.validator.role-pair-timed-apart: lead-and-follow-timed-apart
 ---
 
 # Problems (setup checks)
@@ -77,6 +78,7 @@ A few more checks are warnings about chief judges and Jack & Jill classes:
 | More than one chief seat on a role panel | The panel of a leader or follower class has two or more chief seats, so the chief's order can't be offered. One chief or none is fine. | **Edit panel →** and keep one chief seat. |
 | Final panel should be odd | A final has an even number of judges whose marks count (trainees, observers, audience and chief judges out don't count), so even splits are possible. | **Edit panel →** and add or remove a judge. |
 | Dancer in both roles of the same contest | The same account entered as leader and as follower of one Jack & Jill. Entries without an account are skipped. | Withdraw one of the two entries. |
+| Lead and Follow timed apart | A Jack & Jill's Lead round and its Follow round are in different schedule items, or don't have one round number, so the schedule times them one after the other. See [Lead and Follow timed apart](#lead-and-follow-timed-apart). | Click **Put together**, or **Put all together**. |
 | Rounds on autopilot can run on their own | Shown only where autopilot is available. It lists the rounds autopilot would stop at on the day, and why: a kind of round it doesn't run, no judges on the panel, a final with a number to go through, or nobody set to go through to the next round. | Fix the round with **Judges** or **Open round**, or switch autopilot off for it with **Autopilot off**. |
 
 Two notes can show under a competition as well. **Looks like a role class, but has no role** lists classes whose name says leader or follower but that have no **Class role**; **Set role: Leader** or **Set role: Follower** fixes it. **Individual finals: Runden vs. expected entries** shows, for leader and follower finals that dance together, how many Runden are planned and who sits out.
@@ -160,6 +162,23 @@ This happens when you [run floors in parallel](/manager-guide/floors/#several-fl
 **Times.** Rounds are timed the same way as for [schedule conflicts](#schedule-conflicts). A schedule item without a start time is still checked: its rounds are compared with each other only, and the **Round A** and **Round B** columns show no times for it. Rounds on different schedule items are never compared, and rounds that are not on a schedule item or a floor are not checked.
 
 Two floor sections of the same floor count as two floors. If one panel judges both sections of a floor at the same time, the check fails for those rounds.
+
+## Lead and Follow timed apart
+
+The Lead and Follow rounds of a Jack & Jill are danced together. The schedule times them side by
+side only when they stand next to each other in one schedule item with one round number. **Problems** warns
+about each pair that doesn't: **Lead and Follow timed apart**, with a line per pair that shows where
+the Lead round and the Follow round are and their round numbers, or "no round number".
+
+![The Problems item Lead and Follow timed apart, with six pairs and Put together on each](/assets/images/jack-n-jill/problems-timed-apart.png)
+
+1. Click **Put together** on a line, or **Put all together** for every pair at once.
+2. The Follow round (or the Lead round, whichever comes later) moves right after its partner, in
+   the partner's schedule item, and both get one round number: the number one of them already
+   has, or a new one that fits into the day's numbers.
+
+Rounds that are closed or confirmed are left as they are. See
+[Lead and Follow share a round number](/formats/jack-n-jill/#lead-and-follow-share-a-round-number).
 
 ## More rounds needed
 

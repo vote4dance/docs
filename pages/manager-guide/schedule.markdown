@@ -155,7 +155,7 @@ To number several rounds:
 3. Enter the first number in **Start at**. The dialog says what will happen, for example "The 6 selected rounds are numbered from 12 in schedule order."
 4. Click **Assign numbers**.
 
-**Clear round numbers** in the same dialog removes the numbers from the selected rounds, after asking.
+**Clear round numbers** in the same dialog removes the numbers from the selected rounds, after asking. The start times are worked out again: rounds that ran side by side now run one after the other.
 
 To change one round's number, click it in the **Round no.** column, type the new number and click **Save changes**, or **Clear** to remove it. You can also set it in a round's settings under **Round number**.
 
@@ -169,6 +169,7 @@ When you move a round with **Move to…** or drag it, the round numbers of each 
 - A round that is closed, confirmed or published keeps its number, since its results may already be printed or shown under it. The other rounds are numbered around it and never take that number. If you move such a round to a day that keeps its own count and already has a round with its number, change one of the two numbers by hand.
 - A round that is ready (judges are marking it) keeps its number as long as it still fits its place. When you move a round in front of it, it takes the number of its new place like the others.
 - Rounds without a number stay without one.
+- A Jack & Jill's Lead and Follow rounds that start together move together: move one and its partner comes along, and the two keep one number. See [Lead and Follow share a round number](/formats/jack-n-jill/#lead-and-follow-share-a-round-number).
 - A day with a number you typed yourself that is not a plain number, such as `4A`, is not renumbered.
 
 Gaps in the numbers on that day close up as well.
