@@ -9,6 +9,10 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-15
+ 🛠️ **Improvements**
+* Sales: The café app is now called **Sales**, and the event shop has moved into it. People with **Scrutineer** open **Shop** in the Sales app's menu, and the café's **Orders** page is now called **Kitchen**. The **Organizer** app and the **Organizer** tick on **People & access** are gone; an old link to the Organizer app opens the shop in Sales. Nothing changes in what the shop does (see [Opening the shop](/manager-guide/shop/#opening-the-shop))
+
 ## 2026-12-14
  ⭐ **New**
 * Federation: Federation staff handle the applications to a club that has no administrator, so a club gets its first administrator without waiting for Vote4Dance. Staff can also correct a club's details and retire a duplicate or closed club; its administrators get an e-mail. The **Organizations** list gets filters for clubs waiting for approval, without administrator, with applications waiting, with the same short letters, and retired clubs (see [Organizations](/federation/members/#organizations))

@@ -22,7 +22,7 @@ Minimum recommended setup:
 Optional but recommended:
 
 - Printer for physical reports, diplomas, or start numbers
-- Cafe device, if you run the Cafe app
+- Café till, if you run the café in the Sales app
 - Chargers for every tablet, and a power strip for the desk
 
 Which app each device runs, and how shared devices join without a personal login:
@@ -74,10 +74,10 @@ every screen:
 
 - **Screens and lineup** reload on their own within a few minutes, without showing anything to
   the audience.
-- **Judging tablets, Supervisor, Speaker, Check-in and Cafe** show **There is a newer version**
+- **Judging tablets, Supervisor, Speaker, Check-in and Sales** show **There is a newer version**
   with a **Reload** button. If nobody presses it, the device reloads by itself once it has not
   been touched for 5 minutes. A judging tablet only does that while it is locked with the
-  judge's PIN, after every mark has been sent. The check-in desk and the Cafe wait while a
+  judge's PIN, after every mark has been sent. The check-in desk and the Sales app wait while a
   registration, a sale or an order is half-filled.
 - **Manager and the other apps** only show **There is a newer version**. Press **Reload** when
   it suits you; anything you have not saved is lost when you reload.
