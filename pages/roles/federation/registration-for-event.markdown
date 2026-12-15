@@ -34,6 +34,7 @@ what brings your rules into their event.
 | **Which club a dancer represents**, if dancers must choose | **Ask which organization each dancer represents**, in the **Federation rules** editor of the discipline, category or class |
 | **Lineup changes that follow the club's dancer count**, for small groups and formations | **Lineup changes follow the club's dancer count**, in the **Federation rules** editor of the discipline, category or class. See [Lineup changes that follow the club's dancer count](#lineup-changes-that-follow-the-clubs-dancer-count). |
 | **One class per category:** one age group and one class level, per dancer or per team | **One class per category**, in the category's **Federation rules** editor. See [One class per category](#one-class-per-category). |
+| **Doubling:** the extra class a team may dance beside its ordinary one | **Doubling: extra classes**, in the **Federation rules** editor of the division, discipline or category. See [Doubling: extra classes](/federation/divisions/#doubling-extra-classes). |
 
 Every **Federation rules** editor is under `Federation → Structure`; [Where to find each editor](/federation-rules/editor/#where-to-find-each-editor) lists them per level.
 
@@ -73,6 +74,9 @@ What dancers, clubs and organizers then see:
   dancers can still dance in team Disco Fever in all three.
 - The organizer's staff and the check-in desk see a warning instead, and can still register,
   add or move the competitor.
+- **Exceptions:** an extra class you allow under
+  [Doubling: extra classes](/federation/divisions/#doubling-extra-classes) can be entered beside the
+  ordinary one.
 - The rule only stops new registrations. A competitor already in two classes stays in both until
   the organizer cancels one.
 

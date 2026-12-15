@@ -344,6 +344,9 @@ under some federations:
 - **One class per category.** Some federations let a dancer, or a team, dance only one class of a
   category at an event. See
   [One class per category](/dancer/registration-for-event/#one-class-per-category).
+- **Doubling.** Some federations let a couple or solo dancer dance one more class beside their
+  ordinary one, such as Junior A and Youth A. Add the ordinary class first. See
+  [Dancing an extra class (doubling)](/dancer/registration-for-event/#dancing-an-extra-class-doubling).
 - **Lineup changes after paying.** Some federations count your club's dancers instead of charging
   for every change. See the section below.
 

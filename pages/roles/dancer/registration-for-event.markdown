@@ -269,6 +269,7 @@ To reach the organizer, see [Reaching the organizer](/getting-help/#reaching-the
 | **This class needs a competitor with 2 people** | You picked a solo competitor for a couples class. | Open **With partner** and pick your couple, or press **Create competitors** and add your partner. If your partner has no Vote4Dance account, you can create it there. |
 | A class is locked, or **Add** is greyed out | A rule of the event or of the federation stops this competitor. | Read the reason next to the class. The common ones are explained in [Depends on your event](#depends-on-your-event). |
 | **A dancer in this team is already in …** or **This team is already in …** | Your federation allows only one class per category at an event: one age group and one level, for each dancer (solo, duo…) or each team (groups, formations). If you are in Solo Juniors 1 Rising Talent, you cannot also enter Solo Juniors 1 Ultimate Talent or Solo Children. Other categories, such as Duo or Clipdance, are not affected. | To switch, remove the other class from your cart, or withdraw from it on **My registration**, and add the one you want. See [One class per category](#one-class-per-category). |
+| **Add … first to also dance this class (doubling)** | This is an extra class. You can dance it only if you also dance your ordinary class at the event. | Add the class named in the message first. See [Dancing an extra class (doubling)](#dancing-an-extra-class-doubling). |
 | **Closed** and "This team has … points this season" | Your team has too many points this season for that class level, so it moves up. | Enter the next level up instead. See [A class closed by your season points](#a-class-closed-by-your-season-points). |
 | A class you expected is missing | The organizer may not offer it in this registration period. | Ask the organizer. |
 | Your partner blocks the registration | Something is missing on your partner's account, such as a birth date or a license. | They fix it on their own account. |
@@ -342,12 +343,40 @@ greyed out and say which class you, or your team, are already in.
 
 ![A class locked because the dancer is already in another level of the same category](/assets/images/registration/one-class-per-category.png)
 
+- **Some federations allow an extra class.** See
+  [Dancing an extra class (doubling)](#dancing-an-extra-class-doubling).
 - **Each category counts on its own.** A dancer in Solo Juniors 1 Rising Talent can still dance
   Duo, Clipdance or Freestyle, in the class that fits.
 - **Groups and formations:** each team may be in only one class of the category, but its dancers
   may also dance in your club's other teams, in any class.
 - **To change your mind**, remove the class from your cart, or withdraw from it on
   [My registration](/dancer/my-registration/#withdrawing-from-a-class), and then add the other.
+
+### Dancing an extra class (doubling)
+
+Some federations let you dance one more class at the same event, beside your ordinary one. This is
+called doubling. A Junior couple in A may also dance Youth A, for example. Your federation decides
+which classes can be combined, and at which events.
+
+1. Find the extra class in the list. Until you have added your ordinary class, it says **Add …
+   first to also dance this class (doubling)**.
+
+   ![Youth A says to add Junior A first](/assets/images/registration/doubling-add-first.png)
+2. Press **Add** on your ordinary class.
+3. The extra class now says **Doubling — with …** and the name of your ordinary class. Press
+   **Add** on it too.
+
+   ![Junior A is added and Youth A is open as doubling](/assets/images/registration/doubling-open.png)
+4. Send the registration as usual.
+
+- **The organizer may have a separate price for doubling**, under a heading of its own in the list.
+  Then add your ordinary class under the usual heading and the extra class under the doubling one.
+- **You have to dance your ordinary class too.** To withdraw from it, or change to another class,
+  withdraw from the extra class first.
+- **If you are already registered** in your ordinary class, you can add the extra class later, as
+  long as registration is open.
+- **No extra class is offered?** Then your federation doesn't allow it for your class at this event,
+  or the two classes are danced on different days. Ask your federation about its doubling rules.
 
 ### A class closed by your season points
 

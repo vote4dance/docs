@@ -12,6 +12,8 @@ child_nav_order: reversed
 ## 2026-12-15
  ⭐ **New**
 * Scrutineer (Beta): A Jack & Jill's Lead and Follow rounds now share one round number, so the schedule starts them together and goes on when the longer one has ended. Before, it timed them one after the other. **Plan rounds** numbers each pair when you arrange the day, **Synchronize heats with …** gives the two rounds one number, and moving one of them on **Schedule** takes the other along. **Problems** warns **Lead and Follow timed apart** with **Put together** (see [Lead and Follow share a round number](/jack-n-jill/#lead-and-follow-share-a-round-number))
+* Federation: New rule **Doubling: extra classes**: list the extra class a couple or solo dancer may dance beside their ordinary one, such as Junior A also dancing Youth A, and at which competition levels. It sits under **Teams & ages** in the **Federation rules** of a division, discipline or category (see [Doubling: extra classes](/federation/divisions/#doubling-extra-classes))
+* Public: When your federation allows doubling, the extra class opens once your ordinary class is in the cart or registered, and says which class it goes with. Until then it says which class to add first (see [Dancing an extra class (doubling)](/dancer/registration-for-event/#dancing-an-extra-class-doubling))
 
  🛠️ **Improvements**
 * Scrutineer (Beta): **Clear round numbers** works out the start times again, so rounds that ran side by side are shown one after the other (see [Round numbers](/manager-guide/schedule/#round-numbers))

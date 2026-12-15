@@ -257,6 +257,9 @@ start list from the registrations.
   **Registration has closed: changes only at the desk**: ask the organizer.
 - A group or formation owned by your club is withdrawn by the club. The class then says **Your club
   manages this entry. Ask your coach to change or withdraw it.**
+- If you dance an extra class through
+  [doubling](/dancer/registration-for-event/#dancing-an-extra-class-doubling), withdraw from the
+  extra class before you withdraw from your ordinary one.
 - **Nothing is refunded automatically.** If you paid, contact the organizer, who refunds from the
   Manager app.
 
