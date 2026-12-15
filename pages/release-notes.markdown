@@ -10,11 +10,16 @@ child_nav_order: reversed
 
 # Release notes
 ## 2026-12-15
+ ⭐ **New**
+* Scrutineer (Beta): A Jack & Jill's Lead and Follow rounds now share one round number, so the schedule starts them together and goes on when the longer one has ended. Before, it timed them one after the other. **Plan rounds** numbers each pair when you arrange the day, **Synchronize heats with …** gives the two rounds one number, and moving one of them on **Schedule** takes the other along. **Problems** warns **Lead and Follow timed apart** with **Put together** (see [Lead and Follow share a round number](/formats/jack-n-jill/#lead-and-follow-share-a-round-number))
+
  🛠️ **Improvements**
+* Scrutineer (Beta): **Clear round numbers** works out the start times again, so rounds that ran side by side are shown one after the other (see [Round numbers](/manager-guide/schedule/#round-numbers))
 * Sales: The café app is now called **Sales**, and the event shop has moved into it. People with **Scrutineer** open **Shop** in the Sales app's menu, and the café's **Orders** page is now called **Kitchen**. The **Organizer** app and the **Organizer** tick on **People & access** are gone; an old link to the Organizer app opens the shop in Sales. Nothing changes in what the shop does (see [Opening the shop](/manager-guide/shop/#opening-the-shop))
 
 ## 2026-12-14
  ⭐ **New**
+* Speaker, Lineup and Check-in: Helpers can try every button in a demo before the event, with practice dancers: nothing is saved and nothing shows on the hall screens. **Try the demo** is on the app's start page and in its menu, and the staff invitation links it. Speaker and Lineup get a staff card of their own (see the [speaker](/staff/speaker/) and [Lineup](/staff/lineup/) staff cards)
 * Federation: Federation staff handle the applications to a club that has no administrator, so a club gets its first administrator without waiting for Vote4Dance. Staff can also correct a club's details and retire a duplicate or closed club; its administrators get an e-mail. The **Organizations** list gets filters for clubs waiting for approval, without administrator, with applications waiting, with the same short letters, and retired clubs (see [Organizations](/federation/members/#organizations))
 * Scrutineer (Beta): A class left with only one entry, for example after a withdrawal, gets the tag **Only one entry** on **Classes** and is listed on **Problems** when the federation's rules give such a class something else than the rounds it has. **Change the rounds** turns its round into one without judging, or removes it when the couple gets the class's ranking points from the point summary without dancing. In the point summary, a couple alone in its class now gets those points also when it has danced no round (see [Only one entry](/manager-guide/competition-setup/#only-one-entry))
 * Scrutineer (Beta): When more entries and approved sign-ups come in after you planned the rounds, and the federation's rules now give a class more rounds than it has, such as a semifinal before the final, the class gets the tag **More rounds needed** on **Classes** and is listed on **Problems**. **Plan again…** opens **Plan rounds** with just those classes ticked. Only classes that haven't started are checked (see [More rounds needed](/manager-guide/competition-setup/#more-rounds-needed))

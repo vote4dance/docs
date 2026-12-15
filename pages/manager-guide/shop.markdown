@@ -45,7 +45,7 @@ The shop is part of the **Sales** app, the same app that runs the café. Only pe
 
 Above the product list sit two cards that belong to the day itself: **Dancer admission** and **The door**.
 
-A bookmark or link to the old Organizer app still works: it opens the shop in the Sales app.
+A bookmark or link to an event's shop in the old Organizer app still works: it opens that shop in the Sales app.
 
 ## Products
 

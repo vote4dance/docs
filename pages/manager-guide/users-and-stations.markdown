@@ -105,6 +105,7 @@ The helper gets an e-mail from your event with:
 - the event's name, dates and place, and your note
 - each function they have, with one sentence about the job and a link that opens the app, such as **Open Check-in**
 - for the check-in desk, a short video and the [check-in desk staff card](/staff/check-in/), ahead of the link
+- for Speaker and Lineup, a link to the app's demo, such as **Try the Speaker demo**: it works like the real app with practice dancers and changes nothing at the event. Check-in gets one too. The staff cards for the [speaker](/staff/speaker/) and the [floor entrance](/staff/lineup/) are in the docs
 - the address they sign in with
 
 A reply to the e-mail goes to the event's contact address, when the event has one.

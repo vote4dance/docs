@@ -18,7 +18,9 @@ A helper needs to know how their app works and what you have decided for your ev
 |---|---|---|
 | Check-in desk | Check-in | The [check-in desk staff card](/staff/check-in/): short videos, what to do for each person who arrives, and what to do when the screen is not green |
 | Judges | Judging | The demo link in their invitation e-mail, so they can practise marking at home. See [Judges](/manager-guide/users-and-stations/#judges). |
-| Speaker, screen operator, floor entrance, cafe | Speaker, Screens, Lineup, Sales | A walk through their app on the device they will use, at the [venue rehearsal](/manager-guide/test-run/) |
+| Speaker | Speaker | The [speaker staff card](/staff/speaker/): what to say for each heat, **Done**, the hall screen and the results |
+| Floor entrance | Lineup | The [Lineup staff card](/staff/lineup/): lining up each heat, and moving or cancelling a dancer who is missing |
+| Screen operator, cafe | Screens, Sales | A walk through their app on the device they will use, at the [venue rehearsal](/manager-guide/test-run/) |
 
 Which app each position gets, and on which device, is on [Planning your first competition](/manager-guide/first-competition/#functionaries-and-which-app-each-one-gets).
 
@@ -30,9 +32,11 @@ A staff card is one page written for the helper, not for you. **Send invitation*
 
 On the web the card starts with a short video of the job. On paper the videos are left off.
 
+Speaker, Lineup and Check-in also have a demo: **Try the demo** on the app's start page and in its menu. It works like the real app with practice dancers, nothing is saved, and the Speaker demo shows nothing on the hall screens. The invitation links the demo, so a helper can press every button at home before the day.
+
 ## When to brief
 
-1. **At the venue rehearsal:** the person in charge of each station tries their app on the real device.
+1. **At the venue rehearsal:** the person in charge of each station tries their app on the real device. Speaker, Lineup and Check-in can try theirs in the demo first.
 2. **Two or three days before:** send every helper their invitation.
 3. **On the morning:** fifteen minutes together before the doors open.
 
