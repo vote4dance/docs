@@ -84,7 +84,7 @@ Do this before you bring the sign-ups into Participants. The column is there whe
 When a class has a limit on places and more dancers are waiting than fit, you do not have to approve them one by one and count. The **Sign-ups by entry** tab shows how full each class is and approves the waiting dancers that fit, first come, first served, in one go.
 
 1. On the **Registration** page, open the **Sign-ups by entry** tab. **How it works** at the top right of the table opens this section.
-2. Look at the **Places** column of the class. The bar says how many places are taken, for example "11 of 25 · 14 free places", "15 of 15 · Full" or "No limit". The **Waiting** column counts the sign-ups still waiting for approval.
+2. Look at the **Places** column of the class. The bar says how many places are taken, for example "11 of 25 · 14 free places", "15 of 15 · Full" or "No limit". The **Approved** column counts the sign-ups that are in the class, and the **Waiting** column counts the sign-ups still waiting for approval.
 3. Press the button on the row:
    - **Approve the 14 that fit** approves the waiting sign-ups that fit, in the order they registered. Both the places of the class and the places of the registration period count.
    - **Approve all 10** is shown when the class has no limit.

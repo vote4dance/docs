@@ -51,7 +51,7 @@ Open **Registration** from the **Menu** at the top of Scrutineer (under **Compet
 | Tab | What it is for |
 |---|---|
 | **Sign-ups** | Every sign-up in the competition, with its status, payment and the **Imported** check. Here you approve, reject, email and bring sign-ups into Participants. |
-| **Sign-ups by entry** | The sign-ups counted per class and status, the balance of leaders and followers, and the queue of classes that have places. It is **not** the start list: that is the **Participants** page. |
+| **Sign-ups by entry** | The number of approved and waiting sign-ups in each class, the balance of leaders and followers in a Jack & Jill, and the queue of classes that have places. It is **not** the start list: that is the **Participants** page. |
 | **Organizations** | The sign-ups grouped by who pays them, with what is still owed and the reminders. |
 | **Payments** | Expected, paid and refunded totals per currency and period, and who still owes what. |
 | **Registration periods** | The registration windows: dates, payment, acceptance, prices, rules, form and classes. |
@@ -67,7 +67,7 @@ Open **Registration** from the **Menu** at the top of Scrutineer (under **Compet
 - Click a row, or the **+** at its start, to open it. You see the dancers, the answers they gave, the history of the sign-up and, when it has a payment, the **Payment** button.
 - The pen at the end of a row opens **Edit registration**.
 
-**On the Sign-ups by entry tab,** each class shows its number of sign-ups per status: **Approved**, **Signed** (only when the event uses it) and **Preliminary**. Where dancers chose a role, the brackets show the number of **Leader**, **Follower** and **No role** dancers; a couple adds one of each. A **Total** line at the top sums all listed classes. Counts are per class, so a dancer in several classes counts in each. Open a class to list its sign-ups. A class with [places](/manager-guide/registration-periods/#places-for-the-check-in-desk) also shows the queue in registration order and a button that approves the ones that fit, for example **Approve the 3 that fit** (see [Approve up to the class limit](/manager-guide/entries-and-participants/#approve-up-to-the-class-limit)).
+**On the Sign-ups by entry tab,** each class shows how many sign-ups are **Approved** and how many are **Waiting** for approval, whether or not the class has a limit. A couple or a team counts as one sign-up. A Jack & Jill also shows its **Leaders** and **Followers** under each number. A **Total** line at the top sums all listed classes per status: **Approved**, **Signed** (only when the event uses it) and **Preliminary**; signed and preliminary sign-ups are the ones waiting. Counts are per class, so a dancer in several classes counts in each. Open a class to list its sign-ups. A class with [places](/manager-guide/registration-periods/#places-for-the-check-in-desk) also shows the queue in registration order and a button that approves the ones that fit, for example **Approve the 3 that fit** (see [Approve up to the class limit](/manager-guide/entries-and-participants/#approve-up-to-the-class-limit)).
 
 **On the Organizations tab,** each payer has one row per registration period: an organization, or **Self-pay** for dancers who pay for themselves. The row shows **Dancers**, **Entries**, a **Status** such as **Paid** or **Partially paid**, and what is **Outstanding**.
 
