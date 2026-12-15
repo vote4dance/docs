@@ -21,6 +21,7 @@ child_nav_order: reversed
 * Public: A club can pay for more than 100 teams or dancers at once. Before, **Pay now** gave an error instead of the payment page. On such a large payment, some lines on the payment page and the invoice name several teams or dancers together; the total is the same (see [Following up and paying](/school-club/registration-for-event/#following-up-and-paying))
 * Scrutineer (Beta): On a phone, a starter without a start number no longer spills its names over the other starters in a round's **Heats**. The names stay inside their own box, shortened with "…" when they don't fit; press the box to see the full names. Under **Arrange by dragging** and when you pick who to remove, long names go on to a new line instead (see [Run a round](/manager-guide/live-operations/#run-a-round))
 * App: When an iPhone already has a passkey for your account, for example one that followed you from another Apple device, saving one now ends with **Passkey saved**, and the app stops offering it at every sign-in. Before, it said "That didn't work". On an iPhone that isn't set up to save passkeys, the app now says what to check in the phone's settings. Comes with the next version of the app (see [If something goes wrong](/signing-in/#if-something-goes-wrong))
+* Public: Saving a passkey now works on computers where it used to fail at the last step, seen with Firefox on Windows. If it failed for you, try again (see [If something goes wrong](/signing-in/#if-something-goes-wrong))
 
 ## 2026-12-14
  ⭐ **New**
