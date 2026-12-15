@@ -53,7 +53,7 @@ A class is what participants enter, for example "Couple National A". Entries, ro
    - **Import classes and entries from a file**: **Import a file** opens [Data transfer](#data-transfer). A file with one row per entry creates the classes and the entries together.
 3. To add one more class later, use **Create classes**, **Add a Jack & Jill** or **Add a class by hand** above the list.
 
-To change a class, click the pencil next to its name. Drag a class by its handle to change the order the classes are listed in everywhere: results, programme and speaker.
+To change a class, click the pencil next to its name. Drag a class by its handle to change the order the classes are listed in everywhere: results, programme and speaker. With the keyboard, press Tab until you reach the class's handle, press Space, move the class with the arrow keys and press Space again; Escape puts it back.
 
 In Scrutineer (Beta), the new version of the Manager app, a new event's overview asks
 **What will dancers compete in?** in its **Classes** step: **Federation classes** opens the same

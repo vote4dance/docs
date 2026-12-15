@@ -79,7 +79,7 @@ When a final starts, the sponsor with the **Final intro** offer is shown in a ca
 
 ### Uploading a video
 
-You add the video on your sponsor page, which is called **Sponsor Profile**. You come to this page right after you have paid for your sponsor offer. It is the same page where you add your company name, website and logo. Save the address of the page, for example as a bookmark, so that you can come back to it. If you have lost the address, ask the organizer. They can upload the logo and the video for you.
+You add the video on your sponsor page, which is called **Sponsor Profile**. You come to this page right after you have paid for your sponsor offer. It is the same page where you add your company name, website and logo. Save the address of the page, for example as a bookmark, so that you can come back to it. The page opens also while the event is not published. If you have lost the address, ask the organizer. They can upload the logo and the video for you.
 
 What the video needs:
 
