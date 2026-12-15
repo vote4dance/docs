@@ -178,7 +178,7 @@ the Lead round and the Follow round are and their round numbers, or "no round nu
    has, or a new one that fits into the day's numbers.
 
 Rounds that are closed or confirmed are left as they are. See
-[Lead and Follow share a round number](/formats/jack-n-jill/#lead-and-follow-share-a-round-number).
+[Lead and Follow share a round number](/jack-n-jill/#lead-and-follow-share-a-round-number).
 
 ## More rounds needed
 

@@ -74,8 +74,8 @@ organizer that is **Manager**. They can also give you a free-text role title suc
 Two things worth knowing:
 
 - Access is **per app**, not one level: Manager, Supervisor, Speaker, Screens, Lineup,
-  Check-in, Cafe and Organizer (the Shop) are ticked individually. Having Manager does not open
-  the others. See [Users, apps and devices](/manager-guide/users-and-stations/).
+  Check-in and Sales are ticked individually. Having Manager does not open the others, with one
+  exception: Manager also opens Sales, where the event's Shop is. See [Users, apps and devices](/manager-guide/users-and-stations/).
 - For a shared device that nobody signs into personally — a check-in tablet, the cafe till, a
   hall screen — the answer is a connected device, not a user account. Set it up under
   **Screens & devices**, see [Screens and devices](/manager-guide/screens-and-devices/).
@@ -135,7 +135,7 @@ event and per app.
 ### "I can see the event but not the app I need"
 
 Apps are ticked one by one. Somebody with Manager does not automatically have Speaker, Screens,
-Lineup, Check-in, Cafe or Organizer. Ask for the app you actually need to be ticked as well.
+Lineup or Check-in. Ask for the app you actually need to be ticked as well.
 
 ### "I forgot my password"
 

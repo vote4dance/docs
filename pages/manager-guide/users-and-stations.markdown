@@ -29,8 +29,7 @@ Everyone who works at a competition uses one of the Vote4Dance apps. Access is g
 | **Screens** | not ticked for a person | A TV or projector in the hall | The fullscreen displays for the audience and the floor: lineups, heats, results, schedule, sponsors and so on. Display only. A TV is connected on **Screens & devices**, and only someone who runs the event does that. See [Screens and devices](/manager-guide/screens-and-devices/#tvs-and-screens). |
 | **Lineup** | **Lineup** ("Uppställning" in Swedish) | The person at the floor entrance | Calls the next heat, marks who is on the floor, keeps the running order. |
 | **Check-in** | **Check-in** ("Avprickning" in Swedish); the tile on the event page reads "Registration" | The check-in desk | Finds dancers (by name, or by scanning a [Vote4Dance ID](/dancer/vote4dance-id/) or a ticket), assigns and prints start numbers, marks arrivals, uses tickets, takes walk-in registrations, sells for cash, and takes dancers in from a class's waiting list or moves them to another class. See [At the door](/manager-guide/the-door/). |
-| **Cafe** | **Café & sales** | The cafe counter | Products and the live order queue. |
-| **Organizer** | **Organizer** ("Arrangör" in Swedish) | The person who sells to the audience | The event Shop: products, orders, dancer admission and the door checklist. See [Shop](/manager-guide/shop/). |
+| **Sales** | **Sales** ("Försäljning" in Swedish) | The café counter and the till | Selling over the counter, the café's products, and the **Kitchen**: the live queue of café orders. For people with **Scrutineer** it also holds the event **Shop**: products, orders, dancer admission and the door checklist. See [Shop](/manager-guide/shop/). |
 | **Music (DJ)** | **Music (DJ)** | The DJ | Opens the Music page of the event and nothing else: listen to the dancers' own tracks and download them, named by start number. See [Give the DJ their own login](/manager-guide/music/#give-the-dj-their-own-login). |
 
 The event page shows one tile per app the signed-in person has access to. The dancer-facing pages and public results need no access at all.
@@ -38,7 +37,7 @@ The event page shows one tile per app the signed-in person has access to. The da
 Two naming traps:
 
 - **Scrutineer is the app, scrutineer is the job.** The tile on the event page and the tick box on **People & access** both read **Scrutineer**. The [Scrutineer](/scrutineer/) role in this documentation is a description of a job at the event, not a tick box. The scrutineer's own app is Supervisor.
-- **Scrutineer does not open the other apps.** A person with only **Scrutineer** ticked can do everything from the Scrutineer app, but the Speaker, Lineup, Check-in and Cafe apps each check for their own tick. The Organizer app is the exception: **Scrutineer** opens it too. Give the head of scrutineering **Scrutineer** plus the apps they will actually open. At least one person must keep **Scrutineer**.
+- **Scrutineer does not open the other apps.** A person with only **Scrutineer** ticked can do everything from the Scrutineer app, but the Speaker, Lineup and Check-in apps each check for their own tick. The Sales app is the exception: **Scrutineer** opens it too, and only people with **Scrutineer** see its **Shop**. Give the head of scrutineering **Scrutineer** plus the apps they will actually open. At least one person must keep **Scrutineer**.
 
 ### Add a person and give them access
 
@@ -53,7 +52,7 @@ Two naming traps:
 
 To take someone off the event, press **Remove** on their row: "They lose access to the event. Their account stays."
 
-**The person who creates the event starts with every app**, and is marked **Owner** in the list. You see all the tiles on your event page from the start and can open each app to set it up. Take away the ones you will not use yourself with **Edit access** on your own row. With **Café & sales** on, the Vote4Dance app notifies you of each new cafe order, so take it off if someone else runs the cafe.
+**The person who creates the event starts with every app**, and is marked **Owner** in the list. You see all the tiles on your event page from the start and can open each app to set it up. Take away the ones you will not use yourself with **Edit access** on your own row. With **Sales** on, the Vote4Dance app notifies you of each new café order, so take it off if someone else runs the café.
 
 ## The old Scrutineer
 {: #classic-manager-and-the-new-manager }
@@ -77,11 +76,11 @@ The same rule applies when a dancer under 18 creates an event of their own. It d
 
 A helper at the check-in desk or the cafe counter does not need **Scrutineer**, and does not need to wait for the event to open. Their tile is on the event page as soon as they have been given access:
 
-1. On **People & access**, add the helper, press **Edit access** on their row, tick **Check-in** (for the check-in desk) or **Café & sales** (for the cafe counter), and press **Save changes**.
+1. On **People & access**, add the helper, press **Edit access** on their row, tick **Check-in** (for the check-in desk) or **Sales** (for the café counter), and press **Save changes**.
 2. Press **Send invitation** on their row: see [Sending a helper their invitation](#sending-a-helper-their-invitation). Or ask the helper yourself to sign in to Vote4Dance and open your event page.
-3. Under **Functions** they tap **Registration** for check-in, or **Café & sales** for the cafe.
+3. Under **Functions** they tap **Registration** for check-in, or **Sales** for the café.
 
-![The helper's event page, with the Registration and Café & sales tiles](/assets/images/helpers/event-page-helper-tiles.jpg)
+![The helper's event page, with the Registration and Sales tiles](/assets/images/helpers/event-page-helper-tiles.jpg)
 
 The helper can open the app and look around before the day. Marking people as arrived, and the other desk actions, start working once the event is open.
 
@@ -133,7 +132,7 @@ The people who run the event can get a **Registration email**: "A summary of new
 
 ![The Registration email column on People & access](/assets/images/summary-emails/people-and-access.png)
 
-New people start on **Daily** when their access includes **Scrutineer** or **Organizer**, and on **Off** otherwise. Only people who can open the registration list (**Scrutineer** or **Check-in**) can get it; for the others the column shows a dash. Judges never get it ("Not for judges"). Each person can also change it themselves under **Notification Preferences** in their account, or through the link at the bottom of the email.
+New people start on **Daily** when their access includes **Scrutineer**, and on **Off** otherwise. Only people who can open the registration list (**Scrutineer** or **Check-in**) can get it; for the others the column shows a dash. Judges never get it ("Not for judges"). Each person can also change it themselves under **Notification Preferences** in their account, or through the link at the bottom of the email.
 
 ## Judges
 
