@@ -27,6 +27,7 @@ child_nav_order: reversed
 * Screens: The three stars shown as the result of a class without placings are now in the middle of the screen. Before, they sat to the left and near the top (see [What a screen can show](/manager-guide/screens/#what-a-screen-can-show))
 * Scrutineer and Scrutineer (Beta): You can change the order of the classes, and of the items in the schedule, with the keyboard. Press Tab until you reach the handle (☰), press Space to pick the row up, move it with the arrow keys and press Space again to drop it. Escape puts it back (see [Create classes](/manager-guide/competition-setup/#step-1-create-classes))
 * Public: A sponsor can open their **Sponsor Profile** page, and add a logo or a video, also while the event is not published. Before, the page said that the event couldn't be found. The page now also shows which event it is for (see [Uploading a video](/manager-guide/sponsor-videos/#uploading-a-video))
+* App and Check-in: Photos on the **Vote4Dance ID** that had been missing since November are back, in the app and at the check-in desk. You don't need to add yours again (see [What the desk sees](/dancer/vote4dance-id/#what-the-desk-sees))
 
 ## 2026-12-14
  ⭐ **New**
