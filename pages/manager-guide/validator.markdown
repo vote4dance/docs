@@ -14,6 +14,7 @@ help:
   manager.event.validator.even-majority-panel: even-judge-panels
   manager.event.validator.judge-floor-conflicts: judges-on-two-floors
   manager.event.validator.panel-seats-missing: panels-short-of-seats
+  manager.event.validator.rule-breaches: participants-that-break-a-rule
   manager.event.validator.role-pair-timed-apart: lead-and-follow-timed-apart
 ---
 
@@ -209,6 +210,17 @@ The same place lists rounds the rules would no longer give for the entries a cla
 ![The Problems item "1 class has only one entry left" with Change the rounds…](/assets/images/one-entry/problems-one-entry.png)
 
 Click **Change the rounds…** to see what changes for each class, then **Change the rounds** to change them, or **Keep it as it is** to leave them. See [Only one entry](/manager-guide/competition-setup/#only-one-entry).
+
+## Participants that break a rule
+
+**2 participants break a rule** is a warning. It lists participants that could not register for their class today, with the rule in words, for example "This team is already in Standard Par A-klass S. Each team may only dance one age group and one level per category." The rule may have been set after they were entered, event staff may have entered them, or their points, license or dancers may have changed since.
+
+![The warning 2 participants break a rule, with a couple in two age groups of the same category](/assets/images/registration/participants-break-a-rule.png)
+
+1. Click the names to open the participant.
+2. Decide with the dancers what to do: move the participant to another class, withdraw it, or leave it as it is.
+
+The rules are the same as on the **Sign-ups** tab, where [Sign-ups that break a rule](/manager-guide/entries-and-participants/#sign-ups-that-break-a-rule) lists them. Sign-ups that are not on the start list yet show only there. Participants from a file that are not connected to a team in Vote4Dance can't be checked. After you change a participant, it can take a minute before the list follows; reload the page if it still shows.
 
 ## Severity
 

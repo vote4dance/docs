@@ -78,7 +78,8 @@ What dancers, clubs and organizers then see:
   [Doubling: extra classes](/federation/divisions/#doubling-extra-classes) can be entered beside the
   ordinary one.
 - The rule only stops new registrations. A competitor already in two classes stays in both until
-  the organizer cancels one.
+  the organizer cancels one. The organizer sees a tag on those sign-ups (see
+  [Sign-ups that break a rule](/manager-guide/entries-and-participants/#sign-ups-that-break-a-rule)).
 
 ## Lineup changes that follow the club's dancer count
 

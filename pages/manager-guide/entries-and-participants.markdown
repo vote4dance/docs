@@ -79,6 +79,31 @@ To split a class that has grown too big by age, use the **Age** column on the **
 
 Do this before you bring the sign-ups into Participants. The column is there when at least one dancer in the event has a birth date, and it is hidden on narrow screens.
 
+### Sign-ups that break a rule
+
+Dancers can't register for a class the rules don't let them into. A sign-up can still end up there, for example when it was made before the federation set the rule, when you or the check-in desk added it, or when the dancers' points or licenses have changed since. Such sign-ups get an orange tag next to the name: **Two classes in one category**, a tag about points such as **Points too high**, or **Breaks a rule** for anything else.
+
+1. On the **Sign-ups** tab, click **Breaks a rule** above the list. The number in brackets says how many sign-ups it is. Click **All** to see every sign-up again. When no sign-up breaks a rule, the button isn't there.
+
+   ![The Sign-ups tab filtered on Breaks a rule: a solo dancer and a couple, each in two age groups, with the explanation of the tag](/assets/images/registration/breaks-a-rule.png)
+
+2. Hover the tag to read which rule it is. On a phone, press it.
+3. Decide with the dancers what to do. You can move the sign-up to another class, or set it to **Cancelled** (see [Approve, reject or cancel an entry](#approve-reject-or-cancel-an-entry)).
+
+These rules are checked, the same ones as when someone registers:
+
+- **The federation's rules for the class:** age group, number of dancers, class membership, license, club membership and points.
+- **One class per category:** one age group and one level for each dancer or team, where the federation has set it (see [One class per category](/federation/registration-for-event/#one-class-per-category)). An extra class the federation allows, such as a Senior A couple also dancing Adult A, gets no tag.
+- **Your own rules** for the registration period and the class.
+- **A dancer in the same class twice,** with two teams.
+
+Good to know:
+
+- The tag only tells you. Sign-ups stay as they are until someone changes them.
+- Licenses kept in another system are not looked up again; the license saved in Vote4Dance counts.
+- A competition is checked until its day has passed. Points won at the competition itself don't count against its own sign-ups.
+- Participants already on the start list are checked too, on [Problems](/manager-guide/validator/#participants-that-break-a-rule).
+
 ### Approve up to the class limit
 
 When a class has a limit on places and more dancers are waiting than fit, you do not have to approve them one by one and count. The **Sign-ups by entry** tab shows how full each class is and approves the waiting dancers that fit, first come, first served, in one go.
