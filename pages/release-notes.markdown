@@ -9,6 +9,10 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-16
+ ⭐ **New**
+* Scrutineer (Beta): You now see which entries break a rule, such as a couple in two age groups of the same category, or a team without the license its class needs. For example, they were made before the rule was set, or added by event staff. The **Sign-ups** tab tags them and has a **Breaks a rule** button that shows only those, and **Problems** lists the ones on the start list. Nothing is changed or stopped (see [Sign-ups that break a rule](/manager-guide/entries-and-participants/#sign-ups-that-break-a-rule))
+
 ## 2026-12-15
  ⭐ **New**
 * Scrutineer (Beta): A Jack & Jill's Lead and Follow rounds now share one round number, so the schedule starts them together and goes on when the longer one has ended. Before, it timed them one after the other. **Plan rounds** numbers each pair when you arrange the day, **Synchronize heats with …** gives the two rounds one number, and moving one of them on **Schedule** takes the other along. **Problems** warns **Lead and Follow timed apart** with **Put together** (see [Lead and Follow share a round number](/jack-n-jill/#lead-and-follow-share-a-round-number))
