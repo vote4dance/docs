@@ -150,6 +150,10 @@ in the whole event. It does not touch rounds that are not confirmed.
 Still possible on a closed event: opening every page, the downloads, the prints and
 **Statistics**.
 
+For a federation event, the federation's administrators and owners can now open the event too,
+sign-ups and payments included. They can't change anything. See
+[Open a finished event](/federation/competitions/#open-a-finished-event).
+
 ## Download the result files
 
 The downloads are on **Registration**, on the **Import & export** tab, under **Download

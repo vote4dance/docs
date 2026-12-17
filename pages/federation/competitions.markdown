@@ -19,7 +19,8 @@ Open it from the bar at the top of the federation console: `Federation → Compe
 is `/federation/<federation id>/competition`.
 
 The screen is read-only. The organizer owns every competition on it, so all changes are made in
-Manager by the organizer.
+Manager by the organizer. When an event is over, administrators and owners can also
+[open it and look](#open-a-finished-event).
 
 ## Who can open it
 
@@ -89,6 +90,7 @@ bookmark or share one range.
 | **Entries** | Entries that are not cancelled, with the number of clubs they come from underneath. The screen calls a club an organization. |
 | **Classes** | Classes on the event, with how many have finished underneath. A class has finished when it has rounds and none of them is still open or being danced. A class without rounds never counts as finished. |
 | **Federation** | What the event still owes the federation. See [Federation standing](#federation-standing). |
+| **Open in** | Links that open a closed or archived event, for administrators and owners. See [Open a finished event](#open-a-finished-event). |
 
 Click a column heading to sort by it. The list shows 25 rows per page; you can change that at the
 bottom of the table.
@@ -117,6 +119,37 @@ Click the arrow at the start of a row to see more about that event:
 | **Finished** | The organizer has closed the event, or its last day has passed. A closed event whose dates include today still shows **Live**. |
 | **Published** | The event is published and has not started. |
 | **Archived** | The organizer has archived the event. |
+
+## Open a finished event
+
+As an **Administrator** or **Owner** of the federation you can open any of its events once the
+event is closed or archived, for example to check how the judges scored a class. You don't need to
+be added to the event, and you can't change anything in it.
+
+1. Open `Federation → Competitions` and choose the **Completed** tab.
+2. Find the event. The **Open in** column has two links:
+   - **Scrutineer** shows everything the event's own scrutineers see: classes, participants,
+     judges, schedule, results, sign-ups and payments.
+   - **Supervisor** shows the judges' scores and the result analysis, round by round.
+3. Click one. The event opens in a new tab, with the line "You see this event as an administrator
+   of its federation. The event is over, so nothing can be changed here."
+
+![The Completed tab, where each closed or archived event has the links Scrutineer and Supervisor in the Open in column](/assets/images/federation/open-finished-event.png)
+
+**To see the judges' scores of a class:** click **Supervisor**, open **Schedule** and click the
+round. The table shows each judge's scores.
+
+![A finished round in Supervisor, with the line that says nothing can be changed](/assets/images/federation/finished-round-supervisor.png)
+
+Good to know:
+
+- **The event has to be closed or archived.** An event that is only past its last day has no
+  links until the organizer closes it. While an event is being prepared or danced, the organizer
+  decides who has access, on [People & access](/manager-guide/users-and-stations/).
+- **Managers and Viewers** of the federation don't get the links.
+- **Diplomas and music files** can't be opened this way. The event's own scrutineers print the
+  diplomas, and they can download the music.
+- If you also have an app on the event yourself, you keep it as before.
 
 ## Federation standing
 

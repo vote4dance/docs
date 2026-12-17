@@ -31,7 +31,7 @@ opens the **Guide to permissions**, a short list of what each role can do, with 
 |---|---|
 | **Viewer** | Read-only access to all federation data |
 | **Manager** | Day-to-day work: licenses (issue, approve, edit, suspend, remove), clubs, class memberships |
-| **Administrator** | Everything a Manager does, plus structure (divisions, classes, rules, rankings), decisions that move competitors, federation settings, Stripe |
+| **Administrator** | Everything a Manager does, plus structure (divisions, classes, rules, rankings), decisions that move competitors, federation settings, Stripe, and looking into [finished events](/federation/competitions/#open-a-finished-event) |
 | **Owner** | Governance: promoting users to Administrator and Owner |
 
 ---
@@ -100,6 +100,7 @@ Use this role for:
 
 What an Administrator can do:
 - Everything a Manager can do, plus:
+- Open the federation's closed and archived events and look at everything in them (see [Open a finished event](/federation/competitions/#open-a-finished-event))
 - Create and edit divisions, disciplines, categories, age groups, class levels, dances
 - Create and edit federation classes and competition levels
 - Create and edit the license catalog (license items) and class license mappings

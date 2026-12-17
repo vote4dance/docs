@@ -10,6 +10,9 @@ child_nav_order: reversed
 
 # Release notes
 ## 2026-12-17
+ ⭐ **New**
+* Federation: Administrators and owners of a federation can now open its closed and archived events and see everything in them, such as the judges' scores, sign-ups and payments, without being added to the event. Nothing can be changed. The links **Scrutineer** and **Supervisor** are in the new **Open in** column under **Competitions** (see [Open a finished event](/federation/competitions/#open-a-finished-event))
+
  🛠️ **Improvements**
 * Public: The cart now remembers the club you register for under **As coach**. If you reload the page, close the tab or come back from the payment page without paying, the entries come back with the club chosen, so **Pay now** still bills the club and gives it an invoice, and **Send to** your club is still there. Before, the entries came back without the club, and paying gave a receipt in your own name instead of an invoice to the club. If you are no longer a coach, manager or administrator of that club, the cart comes back as your own (see [Register a competitor](/school-club/registration-for-event/#register-a-competitor))
 * Public: Leaving the payment page with its back arrow now takes you straight back to the registration page with your cart, and frees the places those entries held. Before, you landed on an empty page and the entries stayed held for up to an hour (see [Register a competitor](/school-club/registration-for-event/#register-a-competitor))
