@@ -9,6 +9,10 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-17
+ 🛠️ **Improvements**
+* Scrutineer: In a round judged with Yes and alternates, **Marks per judge** now sits right under **Judging type** and says how many marks each judge gives, for example "Each judge gives exactly 5 Yes, 1 Alt1 and 1 Alt2". Click 0 to 3 under **Alternates per judge** to change the alternates; Yes follows **How many go through**. It warns when the marks add up to more than the participants. It replaces **Submit rules** under **More settings** (see [Marks per judge](/manager-guide/competition-setup/#marks-per-judge))
+
 ## 2026-12-16
  ⭐ **New**
 * Scrutineer (Beta): You now see which entries break a rule, such as a couple in two age groups of the same category, or a team without the license its class needs. For example, they were made before the rule was set, or added by event staff. The **Sign-ups** tab tags them and has a **Breaks a rule** button that shows only those, and **Problems** lists the ones on the start list. Nothing is changed or stopped (see [Sign-ups that break a rule](/manager-guide/entries-and-participants/#sign-ups-that-break-a-rule))
