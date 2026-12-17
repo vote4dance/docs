@@ -23,9 +23,10 @@ are entered in their classes, and you can follow, pay and change every entry fro
    to.
 2. Under **Participant**, open the **As coach** tab.
 3. In **Search organization**, choose your club.
-4. In **Select competitors**, choose who you are registering. Not in the list yet? Press
-   **Create competitors** at the bottom of the list. See
-   [Setting up competitors](#setting-up-competitors).
+4. In **Select competitors**, choose who you are registering. You can type a name to search the
+   list. Not in the list yet? Press **Create competitors** at the bottom of the list. See
+   [Setting up competitors](#setting-up-competitors). To enter a member as a single dancer, see
+   [Entering a member as a single dancer](#entering-a-member-as-a-single-dancer).
 5. Press **Add** next to each class. The class list shows whether the competitor may enter each
    class, and the reason if it may not. If a window asks for details, fill them in.
 6. Do steps 4 and 5 again for every competitor. Everything collects in the cart, the box called
@@ -79,6 +80,43 @@ What happens next:
 | **Your club's entries, payment and cancelling** | `Organization → Administration → Registration` | Coach and up |
 | **Confirming who dances on the day** | **Organization check-in**, when the organizer opens it | The person the club has agreed on, for example the team leader |
 
+## Entering a member as a single dancer
+
+Some classes are danced by one dancer, for example Clipdance G-dans. You can enter any member of
+your club in them, also a member who has never competed on their own before.
+
+1. Under **As coach**, choose your club in **Search organization**.
+2. Open **Select competitors**. Under **Competitors** are the club's competitors, and under
+   **Members without a solo competitor** every other approved member of the club. Type a name to
+   find someone quickly.
+
+   ![The competitor list with the club's competitors and, below them, members without a solo competitor](/assets/images/club-registration/coach-member-picker.png)
+
+   On a phone the list looks the same:
+
+   ![The member list on a phone](/assets/images/club-registration/coach-member-picker-phone.png)
+
+3. Pick the member. Their solo competitor is made at once and chosen, and the classes appear
+   below.
+4. Press **Add** next to the class and go on as in [Register a competitor](#register-a-competitor).
+
+   ![The member chosen under As coach and the class in the registration list](/assets/images/club-registration/coach-member-in-cart.png)
+
+Good to know:
+
+- The member's solo competitor belongs to the member, as if they had made it themselves. Next
+  time they are under **Competitors**, and a member is never given a second one.
+- **Members without a solo competitor** only shows when the event has an open class for one
+  dancer that the club may enter. Where only the dancers themselves may register a solo class,
+  the member or a parent registers it, see
+  [Registering on your own](/dancer/registration-for-event/#registering-on-your-own-solo).
+- The class list still checks each class as for any entry: the member's age, licence and the
+  federation's rules. If a class is locked, the reason shows next to it.
+- Only approved members are listed. A dancer whose membership waits for approval is approved
+  first under `Organization → Administration → Members`.
+- In **Create competitors** you can also save a competitor of one dancer where such a class is
+  open. Couples and groups still need all their dancers.
+
 ## Setting up competitors
 
 A competitor is what you register: a couple, a group or a formation. You set it up once and use
@@ -90,12 +128,9 @@ beforehand on the **Competitors** screen (`Organization → Administration → C
 - **Couples** can be created by the dancers themselves, or by you. A couple is normally
   independent, not owned by the club. If you give it a custom name when creating it, you can
   choose to make the club its owner.
-- **Solo dancers** create their own competitor. You cannot create one for a member:
-  **Create competitors** needs at least two dancers before you can save. The member opens the
-  event's **Registration** tab, stays on **As myself**, presses **Create competitor** and then
-  **Save changes**. See
-  [Registering on your own](/dancer/registration-for-event/#registering-on-your-own-solo). A
-  parent does it from the child's account.
+- **Solo dancers** need no setting up when the event has a class for one dancer that the club
+  may enter: you pick the member, and their solo competitor is made for you. See
+  [Entering a member as a single dancer](#entering-a-member-as-a-single-dancer).
 - **A member's solo competitor is in your list.** Once it exists and the member's membership in
   your club is approved, it shows under **Select competitors** on **As coach**, like the couples
   of your members, and you can register it. It is left out when the event has no open class for

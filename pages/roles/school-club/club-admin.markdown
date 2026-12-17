@@ -177,7 +177,7 @@ In the edit window:
 | **Participant name** | **Use participant name** (the dancers' names) or **Assign custom name**. |
 | **Owned by organization** | Only when creating, and only once there are more than two dancers or you choose a custom name. It is ticked by default and makes the club the owner. |
 
-A new competitor made here needs at least two dancers before **Save changes** is enabled. Solo competitors cannot be created on this screen.
+A new competitor made here needs at least two dancers before **Save changes** is enabled. Solo competitors cannot be created on this screen. To enter a member as a single dancer, pick them when you register, see [Entering a member as a single dancer](/school-club/registration-for-event/#entering-a-member-as-a-single-dancer).
 
 Only the owning club's approved coaches, managers and administrators can change a club-owned competitor. Editing the dancers or the name of a competitor that is already registered creates a new version, and the window warns you: "Saving changes will create a new competitor version. Open competition registrations will stay pinned to their current version — review override lists if needed."
 
