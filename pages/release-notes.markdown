@@ -11,6 +11,7 @@ child_nav_order: reversed
 # Release notes
 ## 2026-12-17
  ⭐ **New**
+* Scrutineer: The **Sign-ups** tab has a **Dancers** column that says how many dancers of a small group or formation dance the class, for example **24 · 1 skipped**. Open the team to see who: skipped and replaced dancers are crossed out and tagged, and the dancers who replaced them are listed after the team. Before, the opened team listed every dancer, so a formation with one dancer skipped looked like it had one dancer more than it paid for (see [How many dancers a team has](/manager-guide/entries-and-participants/#how-many-dancers-a-team-has))
 * Federation: Administrators and owners of a federation can now open its closed and archived events and see everything in them, such as the judges' scores, sign-ups and payments, without being added to the event. Nothing can be changed. The links **Scrutineer** and **Supervisor** are in the new **Open in** column under **Competitions** (see [Open a finished event](/federation/competitions/#open-a-finished-event))
 
  🛠️ **Improvements**

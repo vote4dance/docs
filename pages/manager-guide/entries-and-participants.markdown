@@ -79,6 +79,25 @@ To split a class that has grown too big by age, use the **Age** column on the **
 
 Do this before you bring the sign-ups into Participants. The column is there when at least one dancer in the event has a birth date, and it is hidden on narrow screens.
 
+### How many dancers a team has
+
+A small group or formation often signs up its whole squad and then skips the dancers who sit a class out, or replaces one with another dancer. The **Dancers** column on the **Sign-ups** tab says how many dance the class: a skipped dancer is not counted, and a replacement is counted instead of the dancer they replace. It is the same number the payment, the names you see when you hover the team's name, and the **Age** column go by.
+
+![The Sign-ups tab with the Dancers column: 7 for two small groups, and 24 · 2 replaced, 20 · 2 replaced and 24 · 1 replaced for three formations](/assets/images/registration/registration-dancers-column.png)
+
+When dancers were skipped or replaced, the number is followed by how many, for example **24 · 1 skipped**. To see who:
+
+1. Press **+** in front of the team on the **Sign-ups** tab. The line at the top says how many dancers dance this class.
+2. The whole team is listed below it. A dancer who sits the class out is crossed out and tagged **Skipped**.
+
+   ![An opened formation: 24 dancers dance this class, and one dancer of the team is crossed out with the tag Skipped](/assets/images/registration/registration-team-skipped-dancer.png)
+
+3. A dancer who was replaced is crossed out and tagged **Replaced by** with the name of the new dancer. The dancers who came in are listed after the team, tagged **Replaces** with the name of the dancer they took over from, or **Added** when they came in on top.
+
+   ![An opened formation with two dancers crossed out and tagged Replaced by, and the two new dancers at the end tagged Replaces](/assets/images/registration/registration-team-replaced-dancers.png)
+
+The column is there when at least one sign-up has three or more dancers; solos and couples show no number. It is hidden on narrow screens.
+
 ### Sign-ups that break a rule
 
 Dancers can't register for a class the rules don't let them into. A sign-up can still end up there, for example when it was made before the federation set the rule, when you or the check-in desk added it, or when the dancers' points or licenses have changed since. Such sign-ups get an orange tag next to the name: **Two classes in one category**, a tag about points such as **Points too high**, or **Breaks a rule** for anything else.
