@@ -9,6 +9,10 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-17
+ ⭐ **New**
+* Federation: Administrators and owners of a federation can now open its closed and archived events and see everything in them, such as the judges' scores, sign-ups and payments, without being added to the event. Nothing can be changed. The links **Scrutineer** and **Supervisor** are in the new **Open in** column under **Competitions** (see [Open a finished event](/federation/competitions/#open-a-finished-event))
+
 ## 2026-12-16
  ⭐ **New**
 * Scrutineer (Beta): You now see which entries break a rule, such as a couple in two age groups of the same category, or a team without the license its class needs. For example, they were made before the rule was set, or added by event staff. The **Sign-ups** tab tags them and has a **Breaks a rule** button that shows only those, and **Problems** lists the ones on the start list. Nothing is changed or stopped (see [Sign-ups that break a rule](/manager-guide/entries-and-participants/#sign-ups-that-break-a-rule))
