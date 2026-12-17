@@ -89,9 +89,18 @@ your club in them, also a member who has never competed on their own before.
 2. Open **Select competitors**. Under **Competitors** are the club's competitors, and under
    **Members without a solo competitor** every other approved member of the club. Type a name to
    find someone quickly.
+
+   ![The competitor list with the club's competitors and, below them, members without a solo competitor](/assets/images/club-registration/coach-member-picker.png)
+
+   On a phone the list looks the same:
+
+   ![The member list on a phone](/assets/images/club-registration/coach-member-picker-phone.png)
+
 3. Pick the member. Their solo competitor is made at once and chosen, and the classes appear
    below.
 4. Press **Add** next to the class and go on as in [Register a competitor](#register-a-competitor).
+
+   ![The member chosen under As coach and the class in the registration list](/assets/images/club-registration/coach-member-in-cart.png)
 
 Good to know:
 
