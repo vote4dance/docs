@@ -13,6 +13,7 @@ child_nav_order: reversed
  🛠️ **Improvements**
 * Public: The cart now remembers the club you register for under **As coach**. If you reload the page, close the tab or come back from the payment page without paying, the entries come back with the club chosen, so **Pay now** still bills the club and gives it an invoice, and **Send to** your club is still there. Before, the entries came back without the club, and paying gave a receipt in your own name instead of an invoice to the club. If you are no longer a coach, manager or administrator of that club, the cart comes back as your own (see [Register a competitor](/school-club/registration-for-event/#register-a-competitor))
 * Public: Leaving the payment page with its back arrow now takes you straight back to the registration page with your cart, and frees the places those entries held. Before, you landed on an empty page and the entries stayed held for up to an hour (see [Register a competitor](/school-club/registration-for-event/#register-a-competitor))
+* Scrutineer: In a round judged with Yes and alternates, **Marks per judge** now sits right under **Judging type** and says how many marks each judge gives, for example "Each judge gives exactly 5 Yes, 1 Alt1 and 1 Alt2". Click 0 to 3 under **Alternates per judge** to change the alternates; Yes follows **How many go through**. It warns when the marks add up to more than the participants. It replaces **Submit rules** under **More settings** (see [Marks per judge](/manager-guide/competition-setup/#marks-per-judge))
 
 ## 2026-12-16
  ⭐ **New**

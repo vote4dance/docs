@@ -9,6 +9,7 @@ help:
   manager.event.competitions: ""
   manager.comp.classes: step-1-create-classes
   manager.comp.classes.round: step-2-build-rounds-from-classes
+  manager.comp.classes.round.marks: marks-per-judge
   manager.comp.classes.round.second-chance: a-second-chance-in-the-first-round
   manager.comp.classes.heats-not-needed: heats-not-needed
   manager.comp.classes.one-entry: only-one-entry
@@ -333,15 +334,32 @@ On **Classes**, click the class and then a round's name to open it. The round ha
 
 | Part | Settings |
 |---|---|
-| **The round** | **Round name**, **Judging type**, **How many go through** (with **Round for those that qualify** and **Round for non-qualified participants**), **Number of heats**, **Schedule item**, **Round number** |
+| **The round** | **Round name**, **Judging type**, **Marks per judge** (Yes and alternates only), **How many go through** (with **Round for those that qualify** and **Round for non-qualified participants**), **Number of heats**, **Schedule item**, **Round number** |
 | **When and where** | **Heat length**, **Lock per heat**, **Floor**, **Round comment** |
 | **Results** | **Best placement**, **Hide results from position**, **What to hide**, **No placement for non-qualified**, **Judging panel** |
 | **How it's danced** | Parts of a round danced in passes. See [Dance a round in parts](/manager-guide/rounds-by-hand/#dance-a-round-in-parts). |
-| **More settings** (folded) | **Round priority setting**, **Submit rules**, **Weight**, **Tolerance** |
+| **More settings** (folded) | **Round priority setting**, **Weight**, **Tolerance** |
 
 **How many go through** is how many participants go on to the next round. Leave it empty for the final.
 
 Change what you need and click **Save changes**; **Discard** drops your changes. You can change a round while it is **Not started** or **In progress**. Once judging is closed, the settings say "Round can not be edited when closed".
+
+#### Marks per judge
+
+In a round judged with Yes and alternates, each judge gives an exact number of marks: a number of **Yes**, and one **Alt1**, **Alt2** and **Alt3** if the round uses them. A judge with more or fewer marks than this can't hand in. **Marks per judge**, just under **Judging type**, says how many in a sentence, for example "Each judge gives exactly 5 Yes, 1 Alt1 and 1 Alt2".
+
+![Marks per judge: each judge gives exactly 5 Yes, 1 Alt1 and 1 Alt2, with Alternates per judge set to 2](/assets/images/marks-per-judge/marks-per-judge.png)
+
+- **Yes** follows **How many go through**. Change that number, and the number of Yes changes with it.
+- **Alternates per judge** sets how many alternates each judge gives. Click **0**, **1**, **2** or **3**. With **2**, each judge gives one Alt1 and one Alt2, and no Alt3.
+- When the marks add up to more than the participants in the round, a warning says so. A judge then can't give them all, so lower **How many go through** or the alternates. You can still save.
+- **Let judges give any number** takes the counts away: judges hand in however many marks they give. **Set exact counts** brings them back, with Yes from **How many go through**.
+
+Click **Save changes** when you are done.
+
+When you change several rounds together, **Marks per judge** has **Keep as they are** and 0 to 3. A number gives every chosen round that many alternates, and each round keeps its own number of Yes.
+
+Once a round is closed, the sentence says what the judges gave, for example "Each judge gave exactly 6 Yes, 1 Alt1 and 1 Alt2", and can't be changed.
 
 The round's status (start, close, confirm, publish) is not changed here: the round page says **Status changes happen in Live**, with **Run in Live →**. See [Live operations](/manager-guide/live-operations/).
 
