@@ -104,6 +104,18 @@ Good to know:
 - A competition is checked until its day has passed. Points won at the competition itself don't count against its own sign-ups.
 - Participants already on the start list are checked too, on [Problems](/manager-guide/validator/#participants-that-break-a-rule).
 
+### Sign-ups in an extra class (doubling)
+
+When the federation allows doubling, a team can dance an extra class beside its ordinary one, such as a Grand Senior A couple also dancing Senior A. The sign-up in the extra class gets a gray **Doubling** tag next to the name on the **Sign-ups** tab, so you can tell it from two classes entered by mistake.
+
+1. Hover the tag to read which ordinary class it goes with. On a phone, press it.
+
+   ![The Sign-ups tab with a couple in two classes; the extra class has the tag Doubling, which names the ordinary class](/assets/images/registration/doubling-tag.png)
+
+2. Keep the sign-up in the ordinary class for as long as the team dances the extra one. If you cancel or move it, the **Doubling** tag goes away, and the sign-up that is left may get a tag for breaking a rule instead.
+
+Which classes can be doubled is set by the federation (see [Doubling: extra classes](/federation/divisions/#doubling-extra-classes)).
+
 ### Approve up to the class limit
 
 When a class has a limit on places and more dancers are waiting than fit, you do not have to approve them one by one and count. The **Sign-ups by entry** tab shows how full each class is and approves the waiting dancers that fit, first come, first served, in one go.
