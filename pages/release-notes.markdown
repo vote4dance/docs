@@ -12,6 +12,7 @@ child_nav_order: reversed
 ## 2026-12-17
  🛠️ **Improvements**
 * Public: The cart now remembers the club you register for under **As coach**. If you reload the page, close the tab or come back from the payment page without paying, the entries come back with the club chosen, so **Pay now** still bills the club and gives it an invoice, and **Send to** your club is still there. Before, the entries came back without the club, and paying gave a receipt in your own name instead of an invoice to the club. If you are no longer a coach, manager or administrator of that club, the cart comes back as your own (see [Register a competitor](/school-club/registration-for-event/#register-a-competitor))
+* Public: Leaving the payment page with its back arrow now takes you straight back to the registration page with your cart, and frees the places those entries held. Before, you landed on an empty page and the entries stayed held for up to an hour (see [Register a competitor](/school-club/registration-for-event/#register-a-competitor))
 
 ## 2026-12-16
  ⭐ **New**
