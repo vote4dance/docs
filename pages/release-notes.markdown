@@ -10,6 +10,9 @@ child_nav_order: reversed
 
 # Release notes
 ## 2026-12-17
+ ⭐ **New**
+* Scrutineer: The **Sign-ups** tab has a **Dancers** column that says how many dancers of a small group or formation dance the class, for example **24 · 1 skipped**. Open the team to see who: skipped and replaced dancers are crossed out and tagged, and the dancers who replaced them are listed after the team. Before, the opened team listed every dancer, so a formation with one dancer skipped looked like it had one dancer more than it paid for (see [How many dancers a team has](/manager-guide/entries-and-participants/#how-many-dancers-a-team-has))
+
  🛠️ **Improvements**
 * Public: The cart now remembers the club you register for under **As coach**. If you reload the page, close the tab or come back from the payment page without paying, the entries come back with the club chosen, so **Pay now** still bills the club and gives it an invoice, and **Send to** your club is still there. Before, the entries came back without the club, and paying gave a receipt in your own name instead of an invoice to the club. If you are no longer a coach, manager or administrator of that club, the cart comes back as your own (see [Register a competitor](/school-club/registration-for-event/#register-a-competitor))
 * Public: Leaving the payment page with its back arrow now takes you straight back to the registration page with your cart, and frees the places those entries held. Before, you landed on an empty page and the entries stayed held for up to an hour (see [Register a competitor](/school-club/registration-for-event/#register-a-competitor))
