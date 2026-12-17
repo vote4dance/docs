@@ -9,6 +9,10 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-17
+ 🛠️ **Improvements**
+* Public: The cart now remembers the club you register for under **As coach**. If you reload the page, close the tab or come back from the payment page without paying, the entries come back with the club chosen, so **Pay now** still bills the club and gives it an invoice, and **Send to** your club is still there. Before, the entries came back without the club, and paying gave a receipt in your own name instead of an invoice to the club. If you are no longer a coach, manager or administrator of that club, the cart comes back as your own (see [Register a competitor](/school-club/registration-for-event/#register-a-competitor))
+
 ## 2026-12-16
  ⭐ **New**
 * Scrutineer (Beta): You now see which entries break a rule, such as a couple in two age groups of the same category, or a team without the license its class needs. For example, they were made before the rule was set, or added by event staff. The **Sign-ups** tab tags them and has a **Breaks a rule** button that shows only those, and **Problems** lists the ones on the start list. Nothing is changed or stopped (see [Sign-ups that break a rule](/manager-guide/entries-and-participants/#sign-ups-that-break-a-rule))

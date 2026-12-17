@@ -29,7 +29,9 @@ are entered in their classes, and you can follow, pay and change every entry fro
 5. Press **Add** next to each class. The class list shows whether the competitor may enter each
    class, and the reason if it may not. If a window asks for details, fill them in.
 6. Do steps 4 and 5 again for every competitor. Everything collects in the cart, the box called
-   **Registration**.
+   **Registration**. The cart is kept in this browser for a day, together with the club you chose:
+   if you reload the page or come back from the payment page without paying, it opens on
+   **As coach** with your club, and the club is still the one that pays.
 7. Press **Pay now** in the cart and pay. If the event does not take payment on this page, or
    the organizer approves entries first, the button says **Send registration** instead. If the
    club pays and you do not, see [Sending the entries to the club to pay](#sending-the-entries-to-the-club-to-pay).
