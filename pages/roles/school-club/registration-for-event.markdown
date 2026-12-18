@@ -42,7 +42,7 @@ are entered in their classes, and you can follow, pay and change every entry fro
 6. To enter one more in the same class, press **Add another**. The class shows how many you have
    entered, for example **2 groups**. Go on with the other classes and age groups: everything collects
    in the cart.
-7. Check the cart. It is named after your organization, for example **For Dance Passion**, and shows
+7. Check the cart. It is named after your organization, for example **For Example Dance Club**, and shows
    how many dancers you pay for and the **Total**. To take out an entry, press **×** next to it.
 8. Press **Pay** with the amount, and pay. If you don't pay on this page, the button says
    **Register** instead. If the club pays and you do not, see
@@ -54,7 +54,7 @@ Good to know:
 
 - **You dance yourself too?** Press **Myself** to add your own classes. Your own cart and the
   organization's are separate, and you pay them one at a time. A line in the cart tells you what is
-  kept in the other one, for example **Your cart for Dance Passion is kept: 3 entries.**
+  kept in the other one, for example **Your cart for Example Dance Club is kept: 3 entries.**
 - **The cart is kept** in this browser for a day after your last change. If you reload the page or come
   back from the payment page without paying, it opens on your organization, and the organization is
   still the one that pays.
@@ -74,7 +74,7 @@ Sometimes the coach registers the dancers but the club pays. Instead of paying y
 The choice is in the cart. It only appears when the event takes card payments online and accepts entries directly, without the organizer approving them first or the club signing them.
 
 1. Register the competitors as in [Register a competitor](#register-a-competitor), steps 1 to 7, so the cart holds every entry.
-2. In the cart, under the **Pay** button, press **Send to** and your club's name (for example **Send to Dance Passion to pay**). The note under the button says: the entries are registered now, unpaid, and the club's managers and administrators get an e-mail and pay them.
+2. In the cart, under the **Pay** button, press **Send to** and your club's name (for example **Send to Example Dance Club to pay**). The note under the button says: the entries are registered now, unpaid, and the club's managers and administrators get an e-mail and pay them.
 
    ![The organization's cart with the pay button, and Send to the club to pay under it](/assets/images/registration/organization-cart-send.png)
 
