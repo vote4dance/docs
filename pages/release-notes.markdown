@@ -11,6 +11,7 @@ child_nav_order: reversed
 # Release notes
 ## 2026-12-18
  🛠️ **Improvements**
+* Federation: **Season points** now shows the **Date of birth** of solo dancers, couples and duos, on the page and in **Export CSV**. Only the federation's staff see it; the public season ranking does not show it (see [Season points](/federation/class-point-limits/#season-points))
 * Public: When you add a child under **Family** and an account with the same name and birth date already exists, Vote4Dance now tells you and suggests bringing that account in, so your child's results and registrations stay in one place. You can still add a new account. Before, a second account was made without a word (see [If your child may already have an account](/dancer/family/#if-your-child-may-already-have-an-account))
 * Public: The registration page now opens with the right competitor. **Add a class** on **My registration** opens **With partner** with your couple picked when you dance as a couple, and otherwise the page opens on **As myself** with your own name. Before, dancers with both a solo and a couple could land on **With partner** with a number instead of a name, and be offered the solo classes (see [Entering several classes](/dancer/registration-for-event/#entering-several-classes))
 

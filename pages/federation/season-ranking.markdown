@@ -105,6 +105,7 @@ The public page shows less than **Season points**:
 
 - Only competitions that are **closed** or archived, that publish their results and do not hide their competitors.
 - No disqualified results, no correction notes and no entries to check.
+- No dates of birth.
 - A competitor with no points has no position.
 
 Results appear once a competition has closed. Switch **Publish the season ranking** off to take the page away; the button disappears and anyone who opens the address sees "This ranking isn't published."
