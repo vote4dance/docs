@@ -44,7 +44,7 @@ Each period in the list has a mark after its name: an orange clock while it has 
 | **Currency** | **SEK**, **EUR**, **USD** or **NOK**. |
 | **Price per** | **Person, per class**: each dancer pays for each class they enter. **Person, whole competition**: each dancer pays one price for the whole competition; more classes and teams are free. **Registration**: the price is for an entry, a couple or team in one class, however many dancers it has. |
 | Price lines | With one price line, that price is charged for each class (or each entry). With several lines, **1 or more** is the total for one class, **2 or more** the total for two, and so on; the last line also covers every higher number. Example: 200 on the first line and 300 on the second means one class costs 200, and two or more classes cost 300 in total. |
-| **Description** | A text about the period, shown to dancers. With manual payment, say here how to pay: it is shown in the cart. |
+| **Description** | A text about the period, shown to dancers at its classes before they add one. Use it for what they must know first, such as that the fee isn't refunded. With manual payment, say here how to pay: it is also shown in the cart. If different periods have different texts, the period's name is shown in front, so give it a name dancers understand. |
 
 **Online payment needs Stripe.** If the event's Stripe account is not connected, the dialog shows a **Connect Stripe account** warning and **Save changes** stays greyed out. Connect the account under the list of periods on the **Registration periods** tab, then save the period. A practice event takes no payments: it has no Stripe account to connect.
 
@@ -93,7 +93,7 @@ The classes are listed under **Select classes**, each with its own rules. The pe
 **Registration rules** on a period opens the rules for all its classes. The pen on a class under **Select classes** opens the rules of that one class. The dialog has two parts:
 
 - **Registration rules**: conditions an entry must meet. The conditions are **Age**, **Birth year**, **Age span in years**, **Registration count**, **Competitor size**, **Country**, **Level**, **Dance role**, **Organization selection**, **Places** and **Largest difference between roles**.
-- **Requested information**: questions the dancer answers when registering. A question is a **Text**, **Textarea**, **Number** or **Checkbox** field with a label you write, or one of the **Participants** fields: **Participant name**, **Name of show** and the two **Organizations** fields. Each is **Required** or **Optional**. A competitor is asked once, and the answer is used for its other classes that ask the same. If every question left is **Optional**, the page doesn't stop to ask: the dancer can fill them in with **Edit details** in the cart.
+- **Requested information**: questions the dancer answers when registering. A question is a **Text**, **Textarea**, **Number** or **Checkbox** field with a label you write, or one of the **Participants** fields: **Participant name**, **Name of show** and the two **Organizations** fields. Each is **Required** or **Optional**. A competitor is asked once, and the answer is used for its other classes that ask the same. An **Optional** question can be left empty, and can be answered later with **Edit details** in the cart.
 
 Press **OK** to save the period's rules, or **Save changes** when you edit one class.
 

@@ -53,9 +53,10 @@ the total. Press **Review and pay** to open it. There you remove a class with **
 | Question | When you see it | What to do |
 |---|---|---|
 | **When were you born?** | Your account has no birth date. | Enter it and press **Save**. It is saved on your profile, and the list shows the classes that fit your age. |
+| **Which country do you dance for?** | Some of the classes are for dancers from certain countries, and your profile has no country. | Press **Add country** and fill it in on your profile. |
 | **Who are you dancing with?** | The class is for two dancers. | Pick your partner, or add a new one. See [Registering with a partner](#registering-with-a-partner). |
 | **Which price applies?** | The organizer sells the class at more than one price. | Pick the one that is yours. See [A class with more than one price](#a-class-with-more-than-one-price). |
-| **Enter details** | The organizer wants to know something, such as the name of your show. | Fill it in and press **Add class**. Your name and organization are asked for once. Other questions are asked for each class, with your last answer filled in where it can be used. To change an answer, press **Edit details** in the cart. |
+| **Enter details** | The organizer wants to know something, such as the name of your show. | Fill it in and press **Add class**. A question that isn't required can be left empty. Your name and organization are asked for once. Other questions are asked for each class, with your last answer filled in where it can be used. To change an answer, press **Edit details** in the cart. |
 | **Which organization does … represent?** | The event asks for it, and the dancer is a member of more than one organization. | Choose it in the cart. It is used for all of that dancer's classes in the cart. |
 
 ### Classes that don't fit you
@@ -70,7 +71,9 @@ coach enters. Press **Show** on a group to see its classes.
 
 - **Nothing to set up first.** You don't have to create yourself as a competitor before you register.
 - **When registration is open.** The line under **Solo** and **Couple** says when registration closes
-  and what the classes cost. Before registration opens, the tab says **Registration opens** and the
+  and what the classes cost. If the organizer has written something about the registration, such as how
+  to pay or that the fee isn't refunded, it stands there too, or once above the list when it is about
+  all the classes. Before registration opens, the tab says **Registration opens** and the
   date, for example **Registration opens 15 Sep 2026**. After it has closed, it says **Registration
   closed** and the date. **How registration works** is shown above it both times.
 - **In the Vote4Dance app**, the event's **Overview** shows the same in a **Registration** card.
@@ -186,7 +189,11 @@ enter it for you.
   **Remove** to register the rest.
 - **To add a class later**, press **Add a class** on **My registration**. The event's registration
   opens and says whom you are adding a class for, for example **Adding a class for Alex & Sam**.
-  Where the two of you fit the class, you are not asked who dances.
+  Where the two of you fit the class, you are not asked who dances. Where you don't, the page asks who
+  you are dancing with instead.
+- **To enter the same class twice**, for example with two partners, press **Add another** on the class.
+  The button is there when the event lets a dancer take part in a class more than once and another of
+  your couples or groups fits it.
 
 ### A class with more than one price
 
@@ -213,7 +220,9 @@ prices.
   - If the organizer takes payment their own way, for example by bank transfer, the cart shows
     the **Total** and the organizer's instructions. They are on **My registration** too.
   - If the classes are free, there is nothing to pay.
-- **Send to** your organization: your organization signs your entries before they are paid. See
+- **Send to** your organization: your organization signs your entries before they are paid. If
+  only some of the classes in the cart need it, the cart says how many are not included in the total,
+  and you pay the rest now. See
   [When your organization signs your entry](#when-your-organization-signs-your-entry).
 - Where the event charges per dancer, a part that has already been paid is taken into account, so
   nobody pays twice.
@@ -318,8 +327,9 @@ To reach the organizer, see [Reaching the organizer](/getting-help/#reaching-the
 | **You need a license to enter** | The event needs a license, and you have none that counts. | Press **Add your license**. See [Getting a license](/dancer/getting-a-license/). |
 | **Every dancer needs a birthdate to be registered. Missing for: …** | Every dancer you register needs a birth date, whatever the class. The names after **Missing for** have none. | Press **Add birthdate**, enter the date for each dancer named and press **Save birthdates**, then press the pay or register button again. See [A birth date for every dancer](#a-birth-date-for-every-dancer). |
 | **No class fits right now** | None of the event's classes is open to you. | Press the line that counts the classes that don't fit, and read the reasons. |
+| **Country missing for** your partner | The class is for dancers from certain countries, and your partner's profile has none. | Your partner fills in the country on their own profile. |
 | **Set dance role** | The class needs to know if you dance as leader or follower. | See [When a class asks for your dance role](#when-a-class-asks-for-your-dance-role). |
-| **Add country** | The class is for dancers from certain countries, and your profile has none. You find it among the classes that don't fit you. | Press **Add country** and fill it in. |
+| **Add country** | The class is for dancers from certain countries, and your profile has none. | Press **Add country** and fill it in. |
 | **Locked**, with a reason under the class | A rule of the event or of the federation stops you. | Read the reason. The common ones are explained in [Depends on your event](#depends-on-your-event). |
 | **One class per category: you have added …** | Your federation allows only one class per category, and you have another one in the cart. | Press **Switch to this** to take this class instead. See [One class per category](#one-class-per-category). |
 | **A dancer in this team is already in …** or **This team is already in …** | Your federation allows only one class per category at an event: one age group and one level, for each dancer (solo, duo…) or each team (groups, formations). If you are in Solo Juniors 1 Rising Talent, you cannot also enter Solo Juniors 1 Ultimate Talent or Solo Children. Other categories, such as Duo or Clipdance, are not affected. | To switch, withdraw from the other class on **My registration**, and add the one you want. See [One class per category](#one-class-per-category). |
@@ -332,7 +342,7 @@ To reach the organizer, see [Reaching the organizer](/getting-help/#reaching-the
 | "This team does not belong to a club, and only club teams can enter this class." | The class only takes teams owned by a club. This team is independent, even if its dancers are club members. | A coach registers it for the club: they choose the club at the top of the page, create the team there and register that team. See [Setting up competitors](/school-club/registration-for-event/#setting-up-competitors). |
 | "Edit the lineup in the cart before registering", or the cart refuses a group | The rules are checked on the lineup that dances, with skipped and replacement dancers applied. | Use **Edit lineup** in the cart to skip or replace the dancer who does not fit, for example one who is too old. Your club usually does this. |
 | You registered in the wrong class | You do not have to withdraw and register again. | Press **Change class** on **My registration**. See [Changing class](#changing-class). |
-| **Could not check this. Try again.** | The page lost its connection. | Press **Try again**. |
+| **Could not check this. Try again.** | The page lost its connection. | Press **Try again**. If it is your organizations that could not be loaded, you can go on with your own registration under **Myself**. |
 | None of the above | | Ask the organizer. |
 
 ## A birth date for every dancer
