@@ -188,7 +188,7 @@ Once an email has gone out, its date shows under the button: **Invited** and the
 
 ![Notify and Notify again at the end of each judge's row](/assets/images/judges/judge-list-notify.png)
 
-Once a judge has classes to judge, every invitation also lists **Your classes**: each class they judge, with the estimated time of its first round and its number of starters. See [Judge schedules](/manager-guide/judge-schedules/).
+Once a judge has classes to judge, every invitation also lists **Your classes**: the classes they judge each day, finals included, with the estimated start and the rounds. Set the times on the schedule and fill the panels before you send it. See [In the invitation email](/manager-guide/judge-schedules/#in-the-invitation-email).
 
 The button is greyed out if the judge has no email address.
 
