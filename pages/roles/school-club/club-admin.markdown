@@ -234,7 +234,7 @@ When the club has entries to pay, the selected event starts with a **To pay (n)*
 
 Good to know:
 
-- The e-mail goes to the club's managers and administrators, but anyone who can open the club's **Registration** page, coaches included, can press **Pay**. A coach can also choose **Pay now** when registering instead of sending.
+- The e-mail goes to the club's managers and administrators, but anyone who can open the club's **Registration** page, coaches included, can press **Pay**. A coach can also pay when registering instead of sending.
 - An entry that is still unpaid when registration closes stays registered, unpaid. The organizer sees it as unpaid: pay before the closing date.
 - A class with a maximum number of entries counts a sent entry only once it is paid.
 

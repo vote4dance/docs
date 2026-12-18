@@ -21,23 +21,47 @@ are entered in their classes, and you can follow, pay and change every entry fro
 
 1. Open the event on vote4dance.com and go to its **Registration** tab. Sign in if you are asked
    to.
-2. Under **Participant**, open the **As coach** tab.
-3. In **Search organization**, choose your club.
-4. In **Select competitors**, choose who you are registering. You can type a name to search the
-   list. Not in the list yet? Press **Create competitors** at the bottom of the list. See
+2. At the top of the page, next to **Myself**, press your organization's name. If you register for
+   more than one, the button says **Organization**: press it and pick one under **Which
+   organization?**
+
+   ![The registration page for an organization: Myself and the organization's name at the top, the age groups, the classes and the organization's cart](/assets/images/registration/organization-list.png)
+3. If the page shows **Age group**, press the one you are entering. The page starts on one where you
+   have a competitor that fits, or on **All** when the list is short.
+4. Press **Add** next to the class. The page asks **Which group dances this?**, **Which couple dances
+   this?** or **Who dances this?** Pick one. A competitor that can't dance the class is shown with the
+   reason. In a long list, type a name in **Find by name**.
+
+   ![Which group dances this, with the organization's groups, the reason a group can't be picked, and New group](/assets/images/registration/which-group.png)
+
+   Not in the list yet? Press **+ New group** or **+ New competitor**. See
    [Setting up competitors](#setting-up-competitors). To enter a member as a single dancer, see
    [Entering a member as a single dancer](#entering-a-member-as-a-single-dancer).
-5. Press **Add** next to each class. The class list shows whether the competitor may enter each
-   class, and the reason if it may not. If a window asks for details, fill them in.
-6. Do steps 4 and 5 again for every competitor. Everything collects in the cart, the box called
-   **Registration**. The cart is kept in this browser for a day, together with the club you chose:
-   if you reload the page or come back from the payment page without paying, it opens on
-   **As coach** with your club, and the club is still the one that pays.
-7. Press **Pay now** in the cart and pay. If the event does not take payment on this page, or
-   the organizer approves entries first, the button says **Send registration** instead. If the
-   club pays and you do not, see [Sending the entries to the club to pay](#sending-the-entries-to-the-club-to-pay).
-8. You land on your club's **Registration** list, with the event open. Check the status of each
+5. If the page asks **Which price applies?** or **Enter details**, answer it. See
+   [What the page can ask](/dancer/registration-for-event/#what-the-page-can-ask).
+6. To enter one more in the same class, press **Add another**. The class shows how many you have
+   entered, for example **2 groups**. Go on with the other classes and age groups: everything collects
+   in the cart.
+7. Check the cart. It is named after your organization, for example **For Dance Passion**, and shows
+   how many dancers you pay for and the **Total**. To take out an entry, press **×** next to it.
+8. Press **Pay** with the amount, and pay. If you don't pay on this page, the button says
+   **Register** instead. If the club pays and you do not, see
+   [Sending the entries to the club to pay](#sending-the-entries-to-the-club-to-pay).
+9. You land on your club's **Registration** list, with the event open. Check the status of each
    entry. **Only Approved entries dance.**
+
+Good to know:
+
+- **You dance yourself too?** Press **Myself** to add your own classes. Your own cart and the
+  organization's are separate, and you pay them one at a time. A line in the cart tells you what is
+  kept in the other one, for example **Your cart for Dance Passion is kept: 3 entries.**
+- **The cart is kept** in this browser for a day after your last change. If you reload the page or come
+  back from the payment page without paying, it opens on your organization, and the organization is
+  still the one that pays.
+- **If you are no longer a coach, manager or administrator of the organization**, its cart becomes
+  your own.
+- **On a phone**, the cart is a bar at the bottom with the number of classes and the total. Press
+  **Review and pay** to open it.
 
 Dancers can also register themselves. Those entries show up in the club's list too. The dancers'
 own guide is [Registering for an event](/dancer/registration-for-event/). Send it to members who
@@ -49,10 +73,10 @@ Sometimes the coach registers the dancers but the club pays. Instead of paying y
 
 The choice is in the cart. It only appears when the event takes card payments online and accepts entries directly, without the organizer approving them first or the club signing them.
 
-1. Register the competitors as in [Register a competitor](#register-a-competitor), steps 1 to 6, so the cart holds every entry.
-2. In the cart, under **Pay now**, press **Send to** and your club's name (for example **Send to Dance Passion to pay**). The note under the button says: the entries are registered now, unpaid, and the club's managers and administrators get an e-mail and pay them from the club's **Registration** page.
+1. Register the competitors as in [Register a competitor](#register-a-competitor), steps 1 to 7, so the cart holds every entry.
+2. In the cart, under the **Pay** button, press **Send to** and your club's name (for example **Send to Dance Passion to pay**). The note under the button says: the entries are registered now, unpaid, and the club's managers and administrators get an e-mail and pay them.
 
-   ![The cart with Pay now, and Send to the club to pay under it](/assets/images/club-registration/send-to-club-cart.png)
+   ![The organization's cart with the pay button, and Send to the club to pay under it](/assets/images/registration/organization-cart-send.png)
 
 3. The page **Sent to** your club opens. It lists the entries with their prices and the total under **To pay by** your club. It also says that until the club has paid, the entries show **Waiting for** your club **to pay**, and when registration closes.
 
@@ -67,7 +91,7 @@ What happens next:
   ![The e-mail the club's managers and administrators get](/assets/images/club-registration/to-pay-email.png)
 
 - The dancers see **Waiting for** the club **to pay** on **My registration**. They cannot pay these entries themselves.
-- **You can still choose Pay now** and pay yourself. A manager or administrator can pay directly too.
+- **You can still press Pay** and pay yourself. A manager or administrator can pay directly too.
 - A class with a maximum number of entries counts a sent entry only once the club has paid it. Until then it does not take a place.
 - If an entry is still unpaid when registration closes, it stays registered, unpaid, and the organizer sees it as unpaid, as before. Ask the club to pay in good time.
 
@@ -85,36 +109,27 @@ What happens next:
 Some classes are danced by one dancer, for example Clipdance G-dans. You can enter any member of
 your club in them, also a member who has never competed on their own before.
 
-1. Under **As coach**, choose your club in **Search organization**.
-2. Open **Select competitors**. Under **Competitors** are the club's competitors, and under
-   **Members without a solo competitor** every other approved member of the club. Type a name to
-   find someone quickly.
+1. At the top of the registration page, press your organization's name.
+2. Press **Add** next to the class for one dancer.
+3. Under **Who dances this?**, pick the member. All approved members of the club are listed, also those
+   who have never danced alone. Type a name in **Find by name** to find someone quickly.
 
-   ![The competitor list with the club's competitors and, below them, members without a solo competitor](/assets/images/club-registration/coach-member-picker.png)
-
-   On a phone the list looks the same:
-
-   ![The member list on a phone](/assets/images/club-registration/coach-member-picker-phone.png)
-
-3. Pick the member. Their solo competitor is made at once and chosen, and the classes appear
-   below.
-4. Press **Add** next to the class and go on as in [Register a competitor](#register-a-competitor).
-
-   ![The member chosen under As coach and the class in the registration list](/assets/images/club-registration/coach-member-in-cart.png)
+   ![Who dances this, with the members of the club to choose from](/assets/images/registration/member-single-dancer.png)
+4. The member is checked against the class and added to the cart. If the class doesn't fit, the reason
+   shows under the class. Go on as in [Register a competitor](#register-a-competitor).
 
 Good to know:
 
 - The member's solo competitor belongs to the member, as if they had made it themselves. Next
-  time they are under **Competitors**, and a member is never given a second one.
-- **Members without a solo competitor** only shows when the event has an open class for one
-  dancer that the club may enter. Where only the dancers themselves may register a solo class,
-  the member or a parent registers it, see
+  time the same one is used, and a member is never given a second one.
+- Where only the dancers themselves may register a solo class, it says **The dancers enter this class
+  themselves** and is folded below the list. The member or a parent registers it, see
   [Registering on your own](/dancer/registration-for-event/#registering-on-your-own-solo).
-- The class list still checks each class as for any entry: the member's age, licence and the
-  federation's rules. If a class is locked, the reason shows next to it.
+- The class list still checks each class as for any entry: the member's age, license and the
+  federation's rules.
 - Only approved members are listed. A dancer whose membership waits for approval is approved
   first under `Organization → Administration → Members`.
-- In **Create competitors** you can also save a competitor of one dancer where such a class is
+- With **+ New competitor** you can also save a competitor of one dancer where such a class is
   open. Couples and groups still need all their dancers.
 
 ## Setting up competitors
@@ -122,7 +137,8 @@ Good to know:
 A competitor is what you register: a couple, a group or a formation. You set it up once and use
 it again at every event.
 
-You can create one while you register, with **Create competitors** under **As coach**, or
+You can create one while you register, with **+ New group** or **+ New competitor** when the page asks
+who dances: press **Save changes**, and it is added to the class if its size fits. Or create it
 beforehand on the **Competitors** screen (`Organization → Administration → Competitors`).
 
 - **Couples** can be created by the dancers themselves, or by you. A couple is normally
@@ -132,9 +148,8 @@ beforehand on the **Competitors** screen (`Organization → Administration → C
   may enter: you pick the member, and their solo competitor is made for you. See
   [Entering a member as a single dancer](#entering-a-member-as-a-single-dancer).
 - **A member's solo competitor is in your list.** Once it exists and the member's membership in
-  your club is approved, it shows under **Select competitors** on **As coach**, like the couples
-  of your members, and you can register it. It is left out when the event has no open class for
-  one dancer, or when those classes may only be registered by the dancers themselves.
+  your club is approved, it shows when you add a class for one dancer, like the couples of your
+  members do for a couple class.
 - **Groups and formations** are created by the club. Keep **Owned by organization** ticked: a
   group must be owned by the club. Only the club's coaches, managers and administrators can then
   change or cancel it.
@@ -142,7 +157,8 @@ beforehand on the **Competitors** screen (`Organization → Administration → C
 - A dancer who has no account yet can be added by typing their email address and creating an
   account for them.
 - Set **Dance role** (leader or follower) for couples and trios. Some federations require it at
-  registration.
+  registration. If a competitor can't be picked because a role is missing, set it on the
+  **Competitors** screen.
 
 See [Competitors](/school-club/club-admin/#competitors) for every field.
 
@@ -152,7 +168,8 @@ Before registration closes, for every dancer you enter:
 
 - their license is **Active**, if the federation requires one. See
   [Getting a license](/school-club/getting-a-license/).
-- their birth date is on their account.
+- their birth date is on their account. If one is missing, the list of who can dance a class says so and
+  has **Add birthdate** next to the name.
 - the class is right for this season. Age groups and classes can change between seasons. See
   [Class and age moves](/school-club/class-transfer/).
 - if the event asks which club the dancer represents, they have an approved membership in your
@@ -164,9 +181,9 @@ A team does not have to dance with everyone on it. Where the class allows lineup
 skip or replace dancers for one competition:
 
 - A group with backup dancers can skip them for this competition to fit a class.
-- A class that a lineup change can fix, such as a dancer who is too old, is offered with the hint
-  "Edit the lineup in the cart before registering". In the cart, a refused entry says why and has
-  an **Edit lineup** button.
+- You can add a group to a class that a lineup change can fix, for example when one dancer is too old.
+  Then press **Edit lineup** next to the entry in the cart before you pay. If the lineup still does not
+  fit when you press the pay or register button, the entry says why in the cart.
 - A replacement dancer takes over the dance role of the dancer they replace.
 - A skipped dancer is not part of the entry: they get no confirmation e-mail or check-in QR code
   for it, the check-in desk does not let them in as dancing in it, and it is not listed for them.
@@ -353,14 +370,15 @@ To reach the organizer, see [Reaching the organizer](/getting-help/#reaching-the
 
 | What you see | What it means | What to do |
 |---|---|---|
-| Your club is not in **Search organization** | The list only has clubs where you are an approved coach, manager or administrator. | Ask an administrator of your club for the Coach role. See [Permissions](/school-club/club-admin/#permissions). |
-| A competitor is not in **Select competitors** | The list only has your club's competitors whose size fits a class that is open for registration. | Check the team size the classes ask for, or press **Create competitors**. |
-| A solo dancer is not in **Select competitors** | The member has no solo competitor yet, their membership in your club is not approved, or the event has no open class for one dancer that a club may register. | Ask the member to create their competitor under **As myself**: see [Setting up competitors](#setting-up-competitors). Approve the membership under **Members**. |
-| A class is missing or locked for a competitor | A rule stops this competitor: license, age, dance role or team size. A class the team is too big for is not shown. | Read the reason in the class list. |
-| "Edit the lineup in the cart before registering" | A lineup change can make the team fit the class. | Add the class, then use **Edit lineup** in the cart to skip or replace the dancers who do not fit. |
+| Your club is not at the top of the registration page | You can only register for clubs where you are an approved coach, manager or administrator. | Ask an administrator of your club for the Coach role. See [Permissions](/school-club/club-admin/#permissions). |
+| A competitor is not listed when you add a class | Its size does not fit the class, or it is not one of your club's competitors. | Check how many dancers the class is for, or press **+ New group** or **+ New competitor**. |
+| A dancer is not listed for a class for one dancer | Their membership in your club is not approved. | Approve the membership under **Members**. |
+| A competitor is listed but can't be picked | A rule stops it: license, age, dance role or team size. | Read the reason under its name. |
+| A class is not in the list | It is for another age group, or only the dancers themselves may enter it. | Press another **Age group**, or press **… more classes** below the list. |
+| "Edit the lineup in the cart before registering" | A lineup change can make the team fit the class. | Add the class, then press **Edit lineup** in the cart to skip or replace the dancers who do not fit. |
 | A dancer's license is Pending | Pending does not count. | See [Getting a license](/school-club/getting-a-license/). |
 | "Independent competitors can have at most 2 members" | A team with more than two dancers must be owned by a club. | Create the group with **Owned by organization** ticked. |
-| "This team does not belong to a club, and only club teams can enter this class." | The team is independent, even if its dancers are club members. | Under **As coach**, choose your club, create the team there with **Owned by organization** ticked (see [Setting up competitors](#setting-up-competitors)) and register that team. |
+| "This team does not belong to a club, and only club teams can enter this class." | The team is independent, even if its dancers are club members. | At the top of the registration page, choose your club. Press **Add** on the class, create the team there with **Owned by organization** ticked (see [Setting up competitors](#setting-up-competitors)) and register that team. |
 | **A dancer in this team is already in …** | Your federation lets each dancer dance one class per category (solo, duo…): one age group and one level. One of the team's dancers is already in another class of that category, registered or in the cart. The same check applies when you add a dancer to a registered team or bring one in with **Edit lineup**. | Enter the dancer in one class of the category only. See [One class per category](/dancer/registration-for-event/#one-class-per-category). |
 | **This team is already in …** | Your federation lets each group or formation dance one class per category. The team is already in another class of that category; its dancers may still dance in your other teams, in any class. | To switch, remove or withdraw the other class first. |
 | An entry is in the wrong class | You do not have to cancel and register again. | Press **Change class** on the entry while the period is open, and pick the right class. If the class you want is not offered, it is registered separately: cancel the entry and register again. After registration closes, ask the organizer. See [Moving an entry to another class](#moving-an-entry-to-another-class). |
@@ -371,13 +389,13 @@ To reach the organizer, see [Reaching the organizer](/getting-help/#reaching-the
 
 ## Rules that depend on your federation
 
-The class list always shows what applies to the competitor you picked. These rules only exist
-under some federations:
+The page always shows what applies to each of your competitors. These rules only exist under some
+federations:
 
 - **Who may register.** Some federations only let the club register a competitor, or only a
   member of the team. The class list says so.
-- **Team size.** Classes the team is too big for under the federation's rules stay hidden: the
-  team's size decides whether it is a small group or a formation.
+- **Team size.** The team's size decides whether it is a small group or a formation. A group that is
+  too big or too small for a class is listed with the reason and can't be picked.
 - **One class per category.** Some federations let a dancer, or a team, dance only one class of a
   category at an event. See
   [One class per category](/dancer/registration-for-event/#one-class-per-category).

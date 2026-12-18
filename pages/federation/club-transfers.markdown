@@ -31,7 +31,7 @@ and what changes afterwards.
 | **Representation rows** | Which club does a competitor represent when no license says so? | You, on the organization's **Transfers** tab | Yes: immediate |
 
 There is a fifth, narrower record. When the rule **Ask which organization each dancer represents**
-is on, the registrant picks a club per dancer on each registration. That choice lives on the
+is on, the registrant picks a club for each dancer who is a member of more than one. That choice lives on the
 registration only. See [Registration](#registration-which-club-a-dancer-represents).
 
 Couples created by the **result import** also carry their club as a **tag in their name**, for
@@ -423,8 +423,9 @@ the time it is the license.
 
 ## Registration: which club a dancer represents
 
-A dancer who is an approved member of several clubs can be asked, per registration, which club
-they represent.
+A dancer who is an approved member of several clubs can be asked which club they represent when they
+register. The registration page asks once, and uses the answer for all the dancer's classes in the
+cart.
 
 - **Your side:** the rule **Ask which organization each dancer represents**, in the **Federation
   rules** editor of a discipline, a category or a single class under `Federation → Structure`. The

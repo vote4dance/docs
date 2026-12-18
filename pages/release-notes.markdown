@@ -10,6 +10,10 @@ child_nav_order: reversed
 
 # Release notes
 ## 2026-12-18
+ ⭐ **New**
+* Public: The registration page is new. It opens on the classes that fit you, solo and couple classes in one list, instead of **As myself** and **With partner**. **Add** only asks what it needs to know, such as who you are dancing with, and you can add a partner there with their e-mail address, also one without an account. One cart holds all your classes and shows the fee for each dancer and the total before you pay. Classes that don't fit are folded below the list, with the reason. On a phone, the cart is a bar at the bottom. You can look at the classes before you sign in (see [Registering for an event](/dancer/registration-for-event/))
+* Public: Coaches, managers and administrators choose between **Myself** and their organization at the top of the registration page, instead of **As coach**. You choose a class first and then who dances it, and **Add another** enters one more in the same class. Your own cart and the organization's are kept apart (see [Register a competitor](/school-club/registration-for-event/#register-a-competitor))
+
  🛠️ **Improvements**
 * Federation: **Season points** now shows the **Date of birth** of solo dancers, couples and duos, on the page and in **Export CSV**. Only the federation's staff see it; the public season ranking does not show it (see [Season points](/federation/class-point-limits/#season-points))
 * Public: When you add a child under **Family** and an account with the same name and birth date already exists, Vote4Dance now tells you and suggests bringing that account in, so your child's results and registrations stay in one place. You can still add a new account. Before, a second account was made without a word (see [If your child may already have an account](/dancer/family/#if-your-child-may-already-have-an-account))

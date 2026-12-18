@@ -43,13 +43,15 @@ Each period in the list has a mark after its name: an orange clock while it has 
 | **Currency** | **SEK**, **EUR**, **USD** or **NOK**. |
 | **Price per** | **Person, per class**: each dancer pays for each class they enter. **Person, whole competition**: each dancer pays one price for the whole competition; more classes and teams are free. **Registration**: the price is for an entry, a couple or team in one class, however many dancers it has. |
 | Price lines | With one price line, that price is charged for each class (or each entry). With several lines, **1 or more** is the total for one class, **2 or more** the total for two, and so on; the last line also covers every higher number. Example: 200 on the first line and 300 on the second means one class costs 200, and two or more classes cost 300 in total. |
-| **Description** | A text about the period, shown to dancers. With manual payment, say here how to pay. |
+| **Description** | A text about the period, shown to dancers. With manual payment, say here how to pay: it is shown in the cart. |
 
 **Online payment needs Stripe.** If the event's Stripe account is not connected, the dialog shows a **Connect Stripe account** warning and **Save changes** stays greyed out. Connect the account under the list of periods on the **Registration periods** tab, then save the period. A practice event takes no payments: it has no Stripe account to connect.
 
 A club that registers entries pays them with **Pay now** on its registration list.
 
-**Manual acceptance with online payment.** The dancer does not pay when registering. The button is **Send registration**, the dancer reads "Registration completed - pay later", and the entry is **Preliminary** and unpaid. When you have set it to **Approved**, the dancer's own page for the event has a button to pay, **Pay for your classes** or **Pay** with the amount, and the dancer pays by card there. Until then that page says "Waiting for the organizer to approve your registration", and a payment is refused with "Registration must be approved before payment".
+**The same class in two periods.** When a class is in more than one open period, for example one with the ordinary price and one with a lower price for an extra class, the dancer is asked **Which price applies?** and sees the name and the price of each period. Vote4Dance cannot tell which one is right, so give the periods names that say who they are for, such as "Extra class, doubling".
+
+**Manual acceptance with online payment.** The dancer does not pay when registering. The button is **Register**, the dancer reads "Registration completed - pay later", and the entry is **Preliminary** and unpaid. When you have set it to **Approved**, the dancer's own page for the event has a button to pay, **Pay for your classes** or **Pay** with the amount, and the dancer pays by card there. Until then that page says "Waiting for the organizer to approve your registration", and a payment is refused with "Registration must be approved before payment".
 
 ## Choose the classes
 
@@ -65,7 +67,7 @@ The classes are listed under **Select classes**, each with its own rules. The pe
 **Registration rules** on a period opens the rules for all its classes. The pen on a class under **Select classes** opens the rules of that one class. The dialog has two parts:
 
 - **Registration rules**: conditions an entry must meet. The conditions are **Age**, **Birth year**, **Age span in years**, **Registration count**, **Competitor size**, **Country**, **Level**, **Dance role**, **Organization selection**, **Places** and **Largest difference between roles**.
-- **Requested information**: questions the dancer answers when registering. A question is a **Text**, **Textarea**, **Number** or **Checkbox** field with a label you write, or one of the **Participants** fields: **Participant name**, **Name of show** and the two **Organizations** fields. Each is **Required** or **Optional**.
+- **Requested information**: questions the dancer answers when registering. A question is a **Text**, **Textarea**, **Number** or **Checkbox** field with a label you write, or one of the **Participants** fields: **Participant name**, **Name of show** and the two **Organizations** fields. Each is **Required** or **Optional**. A competitor is asked once, and the answer is used for its other classes that ask the same. If every question left is **Optional**, the page doesn't stop to ask: the dancer can fill them in with **Edit details** in the cart.
 
 Press **OK** to save the period's rules, or **Save changes** when you edit one class.
 
@@ -82,7 +84,7 @@ A condition is one of the names below, a comparison such as **Less Than** or **E
 | **Competitor size** | The number of dancers in the entry. |
 | **Country** | The country on each dancer's profile. Every dancer has to pass, and a dancer without a country does not. |
 | **Level** | The level the class is for, written as the federation's own registry writes it. The registration page looks the dancer up in that registry, for example WSDC's, and does not let a dancer enter whose level there requires or allows another level. |
-| **Dance role** | With **All have a role**: every dancer of the entry has a dance role. With **Leader and follower**: the entry has both a leader and a follower. With **All have a role**, a dancer whose entry has no role yet sees the class locked, with **Edit competitors** to choose **Leader** or **Follower**; this works for a dancer registering on their own too. **Leader and follower** needs two dancers, so a dancer on their own cannot enter. A rule only checks new entries: ask dancers who are already registered for their role. |
+| **Dance role** | With **All have a role**: every dancer of the entry has a dance role. With **Leader and follower**: the entry has both a leader and a follower. With **All have a role**, a dancer whose entry has no role yet sees the button **Set dance role** on the class, to choose **Leader** or **Follower**; this works for a dancer registering on their own too. **Leader and follower** needs two dancers, so a dancer on their own cannot enter. A rule only checks new entries: ask dancers who are already registered for their role. |
 | **Organization selection** | With **Required**: each dancer has to choose the organization they represent in the class, among the organizations where they are an approved member. |
 | **Places** | Nothing about the entry: it is the number of places the class has, for the check-in desk. It does not close registration. See [Places for the check-in desk](#places-for-the-check-in-desk). |
 | **Largest difference between roles** | Nothing about the entry: for a Jack & Jill, it is how many more leaders than followers, or followers than leaders, the check-in desk takes in. The smallest value is 1. It does not close registration. |

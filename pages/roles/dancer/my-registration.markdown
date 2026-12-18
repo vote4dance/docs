@@ -155,7 +155,8 @@ a refund, [contact the organizer](/getting-help/#reaching-the-organizer).
 
 ### The buttons at the top
 
-- **Add a class** opens the event's registration with your competitor already picked.
+- **Add a class** opens the event's registration. It already knows who dances: you, or you and your
+  partner.
 - **Add to calendar** downloads your round times, to open in your phone's or computer's calendar.
 - **Vote4Dance ID** shows the QR code the desk scans. See [Your Vote4Dance ID](/dancer/vote4dance-id/).
 
@@ -279,7 +280,7 @@ You can see it before you register: on the class list, a class that dances to yo
 tag such as **Own music · max 1:30**. The limit is a longest length (**max 1:30**), a shortest
 length (**min 2:30**) or both (**2:30–3:00**).
 
-![A class that dances to your own music](/assets/images/my-registration/music-class-tag.png)
+![A class that dances to your own music](/assets/images/registration/own-music-tag.png)
 
 You do not have to upload when you register. After you have registered, upload from **My registration**.
 
