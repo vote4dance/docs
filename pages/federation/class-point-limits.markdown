@@ -91,6 +91,10 @@ When **Points expire** is **Never**, a line under the limits says "These limits 
 
 ![Season points for a discipline and category, with a competitor's results open](/assets/images/class-point-limits/season-points.png)
 
+Lists of solo dancers, couples and duos, such as Clipdance, Solo and Duo, also show each dancer's **Date of birth**, here and in the exported file. Lists of larger teams don't have the column. Only the federation's staff see the dates: the public [season ranking](/federation/season-ranking/) never shows them. Handle an exported file with care, since many of the dancers are children.
+
+![A list of duos with each dancer's date of birth](/assets/images/class-point-limits/season-points-date-of-birth.png)
+
 The **Status** of a result is **Counts**, **Disqualified** or **Corrected**.
 
 The page is up to date when you open it and after you correct a result. It does not change on its own when a round is confirmed, so open it again to see the latest.
