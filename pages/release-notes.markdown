@@ -12,6 +12,11 @@ child_nav_order: reversed
 ## 2026-12-18
  ⭐ **New**
 * Scrutineer: A registration period can be for **Extra entries only**, such as doubling at a lower price. Dancers can then enter a class at that price only beside an ordinary entry: their ordinary class for a doubled class, or a couple class for a solo (and the other way round). Until then the class is locked on the registration page, with a link to the ordinary price. Sign-ups already made without an ordinary entry get the tag **Breaks a rule** (see [A lower price for extra entries](/manager-guide/registration-periods/#a-lower-price-for-extra-entries))
+* Public: **Clubs & schools** in the top menu lists every approved club and dance school. Search by name, short letters or town, or pick a country or a dance. It is open to everyone, and the clubs can be found in search engines too (see [Find your club](/dancer/applying-for-a-school-club/#find-your-club))
+* Public: Clubs have a new public page with the season in numbers, their groups, results and next competitions, all filled in by themselves. Administrators can add a **Logo** and a **Cover photo** under **Edit organization** (see [Your club's public page](/school-club/club-page/))
+* Public: Do you run a club nobody looks after yet? Press **Claim this page** on its page, and its federation decides (see [Claim your club's page](/school-club/account-creation/#claim-your-clubs-page))
+* Public: **Follow results** on a club's page sends you a summary of how the club did after each event (see [Follow a club](/dancer/following-dancers/#follow-a-club))
+* Federation: When a club has no administrator, you can make one of its members **Administrator** yourself with **Make administrator** (see [When the person is already a member](/federation/members/#when-the-person-is-already-a-member))
 
  🛠️ **Improvements**
 * Federation: **Season points** now shows the **Date of birth** of solo dancers, couples and duos, on the page and in **Export CSV**. Only the federation's staff see it; the public season ranking does not show it (see [Season points](/federation/class-point-limits/#season-points))
@@ -19,6 +24,9 @@ child_nav_order: reversed
 * Public: The registration page now opens with the right competitor. **Add a class** on **My registration** opens **With partner** with your couple picked when you dance as a couple, and otherwise the page opens on **As myself** with your own name. Before, dancers with both a solo and a couple could land on **With partner** with a number instead of a name, and be offered the solo classes (see [Entering several classes](/dancer/registration-for-event/#entering-several-classes))
 * Scrutineer: The invitation and **Notify** emails to a judge now list every day the judge is needed, finals included. **Your classes** has one line per class and day with its start and rounds, such as **Round 1, Final**, and each day says when the judge starts. Before, only the first round of each class was listed, so a final on another day was missing (see [In the invitation email](/manager-guide/judge-schedules/#in-the-invitation-email))
 * Scrutineer: A sign-up that was cancelled and then made again in another registration period now belongs to the new period. Before, it stayed in the first one and could get the tag **Breaks a rule** although it was made at the ordinary price
+* Public: A club's address, email address and phone number are no longer shown to visitors. Only the club's coaches, managers and administrators, and its federation, see them (see [What the page shows](/school-club/club-page/#what-the-page-shows))
+* Public: On a club's page, **Join organization** is now called **Join as a dancer**
+* Federation: Someone whose application to a club you decline now gets an email about it (see [Applications to an organization without administrator](/federation/members/#applications-to-an-organization-without-administrator))
 
 ## 2026-12-17
  ⭐ **New**

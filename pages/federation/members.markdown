@@ -224,7 +224,7 @@ What these do to licenses, competitors and representation is covered in [Club tr
 
 ### Applications to an organization without administrator
 
-People join a club by applying on its page. Normally the club's own administrators approve them. A club the federation has approved but that has no approved Administrator has nobody to do that, so its applications come to you instead. This is how a club gets its first administrator.
+People join a club by applying on its page, with **Join as a dancer**, or with **Claim this page** when they run it. Normally the club's own administrators approve them. A club the federation has approved but that has no approved Administrator has nobody to do that, so its applications come to you instead. This is how a club gets its first administrator.
 
 1. Open the club. Its page says **This organization has no administrator**, and the **Membership applications** card lists who is waiting.
 2. Check the person. If they already run another club in the federation, the row says **Also Administrator of …**.
@@ -235,7 +235,20 @@ People join a club by applying on its page. Normally the club's own administrato
 
 4. Click **Approve as …**. The person gets an e-mail, and the card says who approved them.
 
-**Decline** turns an application down.
+**Decline** turns an application down. The person gets an email that says so.
+
+When someone claims the club, your managers, administrators and owners also get an email. It says who it is, how to reach them and what they say they do in the club. If it says that the email address is not confirmed, check who they are in another way before you decide. The list of applications does not show what they do in the club, so keep the email until you have answered.
+
+#### When the person is already a member
+
+A member cannot apply again, so the same card lets you pick them:
+
+1. Under **Does one of the members run it?**, choose the person.
+2. Click **Make administrator**, then confirm. They get an email, and the club handles its own applications from then on.
+
+![Picking a member who runs the club, with Make administrator](/assets/images/club-pages/make-administrator.png)
+
+This is only there while the club has no administrator.
 
 As soon as the club has an approved Administrator, it approves the people who apply to it itself, and the card says so. If it loses its last administrator, its applications come back to you. When two staff members handle the same application, the first one counts; the other is told it was already handled.
 

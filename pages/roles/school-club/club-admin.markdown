@@ -49,7 +49,7 @@ A dancer under 18 can be made **Coach**, **Manager** or **Administrator** only w
 
 Typing the address of a screen your role does not show does not get you further: what your role does not allow is refused. Vote4Dance's own staff can do everything on every screen.
 
-The club's details and its website embeds are not under **Administration**. They are on the club's **Home** page, and only administrators see them: **Edit organization** opens the **Organization details** form, and the **Website embeds** card sits below it. See [Creating your club](/school-club/account-creation/) and [Embed widgets](/school-club/embed-widgets/).
+The club's details and its website embeds are not under **Administration**. They are on the club's **Home** page, and only administrators see them: **Edit organization** opens the **Organization details** form, and the **Website embeds** card sits below it. See [Your club's public page](/school-club/club-page/), [Creating your club](/school-club/account-creation/) and [Embed widgets](/school-club/embed-widgets/).
 
 ## Permissions
 
@@ -62,13 +62,13 @@ This screen lists the club's approved members, each with name, email address and
 | Change a role | Pick a new role in the person's selector. It saves immediately. | Administrator |
 | Remove a person | The delete button on the row, then confirm "Are you sure you want to delete *name*?" | Administrator |
 
-You cannot add people to the club yourself. Dancers, coaches and other staff join by pressing **Join organization** on the club's page; that is also where they agree that the club and its federation can see their details and manage their registrations. If **Member approval** is on, you approve them under **Members**. Give them a role here once they have joined.
+You cannot add people to the club yourself. Dancers, coaches and other staff join by pressing **Join as a dancer** on the club's page; that is also where they agree that the club and its federation can see their details and manage their registrations. If **Member approval** is on, you approve them under **Members**. Give them a role here once they have joined.
 
 Rules the screen follows:
 
 - You cannot change your own role or remove yourself. To leave, use **Leave organization** on **Home**. The last administrator cannot leave ("You are the only administrator. Promote another member to administrator before leaving."). Despite the wording, an administrator cannot make someone else Administrator: [write to Vote4Dance](/getting-help/#writing-to-vote4dance) and ask for a second Administrator first.
-- An administrator can change and remove anyone below **Administrator**, up to **Manager**. The **Administrator** role is not offered. Only Vote4Dance can make someone an Administrator of an existing club, or change or remove another administrator.
-- **A club can end up with no Administrator.** The only administrator cannot leave the club, but deleting their own account is not stopped, and it removes them from the club. The club, its members and its entries stay, and its coaches and managers keep working. Nobody can change roles, edit the club's details, or apply to or detach from a federation until Vote4Dance has made someone Administrator: [write to Vote4Dance](/getting-help/#writing-to-vote4dance) and name the club and the person.
+- An administrator can change and remove anyone below **Administrator**, up to **Manager**. The **Administrator** role is not offered. Only Vote4Dance can add an Administrator to a club that has one, or change or remove another administrator.
+- **A club can end up with no Administrator.** The only administrator cannot leave the club, but deleting their own account is not stopped, and it removes them from the club. The club, its members and its entries stay, and its coaches and managers keep working. Nobody can change roles, edit the club's details, or apply to or detach from a federation until someone is Administrator again. Press **Claim this page** on the club's page and the federation decides (see [Claim your club's page](/school-club/account-creation/#claim-your-clubs-page)). If no federation has approved the club, [write to Vote4Dance](/getting-help/#writing-to-vote4dance) and name the club and the person.
 - Making someone a **Coach**, **Manager** or **Administrator** also approves their membership.
 - A manager sees this screen, but the selectors and delete buttons are disabled, with the note "Changing roles needs a club Administrator."
 
@@ -119,7 +119,7 @@ Use **Search members** to find someone, and **Export CSV** to download the list 
 
 The license column only counts licenses issued through your club. A dancer licensed through another club shows **No license with this club**.
 
-People only wait to join when **Member approval** is on in the club's details. With it off, anyone who presses **Join organization** becomes a member straight away.
+People only wait to join when **Member approval** is on in the club's details. With it off, anyone who presses **Join as a dancer** becomes a member straight away.
 
 | Action | How | Who |
 |---|---|---|
@@ -319,7 +319,7 @@ Coaches do not see this screen. The steps, and what the federation checks before
 
 ### "I cannot find a way to add someone on Permissions"
 
-There is none. People join by pressing **Join organization** on the club's page, and show up here once they have joined. See [Permissions](#permissions).
+There is none. People join by pressing **Join as a dancer** on the club's page, and show up here once they have joined. See [Permissions](#permissions).
 
 ### "I cannot change someone's role"
 

@@ -5,6 +5,8 @@ description: How to join your school or club in Vote4Dance, and why the right cl
 permalink: /dancer/applying-for-a-school-club/
 parent: Dancer
 nav_order: 7
+help:
+  public.organization: find-your-club
 ---
 
 # Joining your club
@@ -24,10 +26,26 @@ Make sure you know:
 - whether you apply for your license yourself, or the club applies for you
 - whether the club has been approved by its federation, if you need a license through the club
 
+## Find your club
+
+1. Open **Clubs & schools** in the top menu on vote4dance.com. On a phone it is under **…**. You do
+   not need to be signed in.
+2. Type the club's name, its short letters or the town. You can also pick a country, or a dance
+   to see who dances it.
+3. Click the club to open its page: the season in numbers, its groups, results and next
+   competitions.
+
+![Find a club or dance school: search, countries, dances and the clubs](/assets/images/club-pages/finder.png)
+
+Clubs you belong to are at the top of the list when you are signed in. **Not set up yet** means
+that nobody has filled in the club's page; you can join it all the same.
+
+The list has the clubs a federation has approved. If yours is missing, ask the club for the
+address of its page. Do you run the club? See [Creating your club](/school-club/account-creation/).
+
 ## How it works
 
-1. Find the club and press **Join organization**. You can find it from your federation's page on
-   vote4dance.com, under **Organizations**. If you are told "Missing profile information", add
+1. Open the club's page and press **Join as a dancer**. If you are told "Missing profile information", add
    your birth date, gender and nationality in your account settings first.
 
    Before you join, the window lists what you agree to: the club, and the federations it belongs
@@ -35,6 +53,7 @@ Make sure you know:
    date, and can register you for events and manage your registrations and licenses. Press
    **Agree and join** to go ahead. You can leave the club at any time with **Leave organization**.
 2. If the club has **Member approval** switched on, a manager or administrator there has to approve you.
+   If the club has no administrator yet, its federation does.
    Your application shows on their members list as "Requires your action"; they can approve people
    one at a time or use **Approve all**. With the setting off, you are a member straight away.
    Open the club's page again to check: once approved, it says "You are a member of this

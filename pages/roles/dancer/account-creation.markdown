@@ -76,7 +76,7 @@ If you are a parent, add your child under [Add a child](/dancer/family/#add-a-ch
    - **Nationality**
 3. Press **Save changes**.
 
-**Join organization** is refused with "Missing profile information" until all three are
+**Join as a dancer** is refused with "Missing profile information" until all three are
 filled in, so do this before you look for your club. Dancers who already had an account should
 check these too.
 

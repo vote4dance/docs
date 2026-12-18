@@ -88,18 +88,22 @@ If a dancer has turned off **Let people follow me**, nobody new can follow them,
 
 Follow a club to see all its dancers at every event, for example as a coach or a team leader.
 
-1. In the app, open a competition the club is at and go to the **Competitors** tab.
+**On the website**, open the club's page (see [Find your club](/dancer/applying-for-a-school-club/#find-your-club)) and click **Follow results**. You get a summary of how the club did after each event. To stop, click **Following**. A club without the button cannot be followed there: no federation has approved it, or another club in the federation has the same short letters.
+
+**In the app:**
+
+1. Open a competition the club is at and go to the **Competitors** tab.
 2. Unfold **Organizations at this event** and tap the heart next to the club. The heart fills.
 
 ![Organizations at this event, with the heart filled next to STHLM DanceCrew (SDC)](/assets/images/following/app-club-followed.png)
 
-The club is then followed at every event of the same federation as the competition where you tapped the heart. Clubs in different federations can use the same short letters, so at an event of another federation a club with the same letters is a different club, and its heart stays empty. Follow it there too if it is the club you mean.
+The club is then followed at every event of the same federation as the competition where you tapped the heart, or of the federation the club belongs to when you followed it on its page. Clubs in different federations can use the same short letters, so at an event of another federation a club with the same letters is a different club, and its heart stays empty. Follow it there too if it is the club you mean.
 
 ![An event of another federation: Starlight Dance Company, also SDC, with an empty heart](/assets/images/following/app-club-other-federation.png)
 
 *At an event of another federation, a club with the same letters (SDC) is not followed.*
 
-To stop following the club, tap the filled heart again. On the website, the heart next to a club on the event's **Competitors** tab follows the club at that event only, and needs Premium. [Find your club's rounds](/spectator/following-the-schedule/#find-your-clubs-rounds) shows how to see when its dancers are on.
+To stop following the club, tap the filled heart again. On the website, an event is different: the heart next to a club on the event's **Competitors** tab follows the club at that event only, and needs Premium. [Find your club's rounds](/spectator/following-the-schedule/#find-your-clubs-rounds) shows how to see when its dancers are on.
 
 ## See everyone you follow
 
