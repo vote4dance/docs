@@ -270,6 +270,7 @@ To reach the organizer, see [Reaching the organizer](/getting-help/#reaching-the
 | A class is locked, or **Add** is greyed out | A rule of the event or of the federation stops this competitor. | Read the reason next to the class. The common ones are explained in [Depends on your event](#depends-on-your-event). |
 | **A dancer in this team is already in …** or **This team is already in …** | Your federation allows only one class per category at an event: one age group and one level, for each dancer (solo, duo…) or each team (groups, formations). If you are in Solo Juniors 1 Rising Talent, you cannot also enter Solo Juniors 1 Ultimate Talent or Solo Children. Other categories, such as Duo or Clipdance, are not affected. | To switch, remove the other class from your cart, or withdraw from it on **My registration**, and add the one you want. See [One class per category](#one-class-per-category). |
 | **Add … first to also dance this class (doubling)** | This is an extra class. You can dance it only if you also dance your ordinary class at the event. | Add the class named in the message first. See [Dancing an extra class (doubling)](#dancing-an-extra-class-doubling). |
+| **This price is for an extra entry only.** | The organizer has a lower price for extra entries, and you have no ordinary entry yet. | Press **Ordinary price: …** under the message and add the class there. See [A lower price for an extra entry](#a-lower-price-for-an-extra-entry). |
 | **Closed** and "This team has … points this season" | Your team has too many points this season for that class level, so it moves up. | Enter the next level up instead. See [A class closed by your season points](#a-class-closed-by-your-season-points). |
 | A class you expected is missing | The organizer may not offer it in this registration period. | Ask the organizer. |
 | Your partner blocks the registration | Something is missing on your partner's account, such as a birth date or a license. | They fix it on their own account. |
@@ -377,6 +378,20 @@ which classes can be combined, and at which events.
   long as registration is open.
 - **No extra class is offered?** Then your federation doesn't allow it for your class at this event,
   or the two classes are danced on different days. Ask your federation about its doubling rules.
+
+### A lower price for an extra entry
+
+Some organizers have a lower price for an extra entry, under a heading of its own in the list. You
+can use it when you double a class and have entered your ordinary class, or when every dancer in the
+entry also dances in the other format: a couple class beside your solo, or a solo class beside your
+couple. Enter the ordinary class at the ordinary price first. Both can be in the same cart.
+
+Until then the class is locked:
+
+![A locked class that says the price is for an extra entry only, with a link to the ordinary price](/assets/images/registration/extra-entry-locked.png)
+
+Press **Ordinary price: …** to open the heading where the class has its ordinary price. Two solo
+classes, such as one in Latin and one in Standard, are two ordinary entries.
 
 ### A class closed by your season points
 
