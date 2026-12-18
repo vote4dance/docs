@@ -49,7 +49,7 @@ A dancer under 18 can be made **Coach**, **Manager** or **Administrator** only w
 
 Typing the address of a screen your role does not show does not get you further: what your role does not allow is refused. Vote4Dance's own staff can do everything on every screen.
 
-The club's details and its website embeds are not under **Administration**. They are on the club's **Home** page, and only administrators see them: **Edit organization** opens the **Organization details** form, and the **Website embeds** card sits below it. See [Your club's public page](/school-club/club-page/), [Creating your club](/school-club/account-creation/) and [Embed widgets](/school-club/embed-widgets/).
+The club's details and its website embeds are not under **Administration**. They are on the club's **Home** page, and only administrators see them: **Get your club ready** lists what is left to do, **Edit organization** opens the **Organization details** form, **Invite dancers** holds a ready-written message to your dancers, and the **Website embeds** card sits below it. See [Your club's public page](/school-club/club-page/), [Creating your club](/school-club/account-creation/) and [Embed widgets](/school-club/embed-widgets/).
 
 ## Permissions
 
@@ -271,7 +271,7 @@ Cancelling does not refund a payment by itself. New registrations are made from 
 
 This screen lists the federation your club is linked to, tagged **Approved** or **Waiting for approval**. Click the row to open the federation's page.
 
-While the federation has not approved the club, a notice above the list says what is on hold. Another notice, "Your organization is a draft", shows while the club is a draft, which dancers cannot find in the lists of organizations.
+While the federation has not approved the club, a notice above the list says what is on hold. Another notice, "Your organization is a draft", shows while the club is a draft: it then does not show on its federation's page.
 
 | Action | How | Who |
 |---|---|---|

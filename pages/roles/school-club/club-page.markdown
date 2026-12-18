@@ -16,6 +16,24 @@ Every club and dance school on Vote4Dance has a public page. Dancers find it whe
 
 ![A club's page with its cover photo and logo, the season in numbers, groups, results and next competitions](/assets/images/club-pages/club-page.png)
 
+## Get your club ready
+
+When you open your club's page as an **Administrator**, the list **Get your club ready** shows what is left to do. Nobody else sees it. Each task ticks itself off as soon as it is done, and the first one you can do now is marked.
+
+![Get your club ready: seven tasks, with the first one ticked off and Add your logo next](/assets/images/club-pages/get-your-club-ready.png)
+
+| Task | What to do | Ticked off when |
+|---|---|---|
+| **Get approved by your federation** | Click **Apply** and pick your federation. Then wait for its answer (see [Joining a federation](/school-club/joining-a-federation/)). | The federation has approved the club and **State** is **Active**. If the club is approved but still a draft, the button is **Open state**: choose **Active** and save. |
+| **Add your logo** | Click **Add logo** | There is a logo |
+| **Add a cover photo** | Click **Add photo** | There is a photo |
+| **Write a few words about the club** | Click **Write** and fill in **About** | There is a text |
+| **Tell your dancers to join** | Click **Get the message** and send it (see [Invite your dancers](/school-club/applying-for-a-school-club/#invite-your-dancers)). If people have already applied, the button is **Open members** instead, so that you can approve them. | The first dancer is in the club |
+| **Give your coaches their role** | Ask them to join first. Then click **Open permissions** and pick **Coach** or **Manager** (see [Roles](/school-club/club-admin/#roles)). | The club has a coach or a manager |
+| **Have a second administrator** | Click **Write to us** and fill in the person's name and email address. Only Vote4Dance can add another administrator. | The club has two administrators |
+
+When everything is done, the page says **Your club is ready** once, and the list goes away. It comes back if something is missing again, for example when your only coach leaves.
+
 ## Add a logo and a cover photo
 
 You need to be an **Administrator** of the club.
