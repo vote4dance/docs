@@ -50,7 +50,7 @@ The card at the top tells you what is left, and counts it (**1 thing left**). It
 
 | What it says | What it means | What you do |
 |---|---|---|
-| **Pay** and an amount | The organizer has approved classes you have not paid for yet. | Press **Pay now** and pay by card. Everything still unpaid at the event is paid at once. Once paid, your registration is final. |
+| **Pay** and an amount | The organizer has approved classes you have not paid for yet. | Press **Pay now** and pay by card. Everything still unpaid at the event is paid at once. If you withdraw, the payment isn't refunded automatically. |
 | **Pay as the organizer describes** | The organizer takes payment their own way, for example by bank transfer or at the desk. Their instructions are shown below. | Follow the instructions. |
 | **Payment in progress** | You have paid by card and the payment is being confirmed. | Wait a minute: the class turns **Paid** on its own. |
 | **Waiting for the organizer to approve your registration** | The organizer approves registrations by hand. | Nothing yet. If the event takes card payment, you can pay once you are approved. |

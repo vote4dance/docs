@@ -205,7 +205,7 @@ and payment.
 - **Only Approved entries dance.** Preliminary means the organizer has not accepted it yet.
 - **To sign** lists entries your members registered that wait for your signature. See [Signing your members' entries](#signing-your-members-entries).
 - **Get cost** shows the price. **Pay now** pays online, when the event takes online payment.
-  Once paid, the registration is final. With manual payment you see the amount and the
+  If you withdraw, the payment isn't refunded automatically. With manual payment you see the amount and the
   organizer's payment details instead.
 - When the club pays, the payment is billed to the club, and the club gets a receipt and an invoice.
   Find your paid invoices under **View invoice**.

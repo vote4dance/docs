@@ -204,8 +204,8 @@ prices.
 ## Paying
 
 - **The cart shows what you pay before you pay it:** the fee for each dancer and the **Total**.
-- **Pay** with the amount pays for everything in the cart at once. Once paid, your registration is
-  final. If the cart can't show the exact price, the button says **Pay now**, and you see the amount
+- **Pay** with the amount pays for everything in the cart at once. If you withdraw, the
+  payment isn't refunded automatically. If the cart can't show the exact price, the button says **Pay now**, and you see the amount
   on the payment page.
 - **Register** registers you without paying on this page:
   - If the organizer approves entries first, you pay from **My registration** once you are
