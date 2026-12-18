@@ -28,6 +28,7 @@ child_nav_order: reversed
 * Scrutineer: A sign-up that was cancelled and then made again in another registration period now belongs to the new period. Before, it stayed in the first one and could get the tag **Breaks a rule** although it was made at the ordinary price
 * Public: A club's address, email address and phone number are no longer shown to visitors. Only the club's coaches, managers and administrators, and its federation, see them (see [What the page shows](/school-club/club-page/#what-the-page-shows))
 * Public: On a club's page, **Join organization** is now called **Join as a dancer**
+* Public: When you join a club, you can now fill in a missing birth date, gender or nationality right there, instead of being told "Missing profile information". The window also says who is joining, and a parent can open their child's account from it, so that the child becomes the member and not the parent (see [Joining your club](/dancer/applying-for-a-school-club/#how-it-works))
 * Federation: Someone whose application to a club you decline now gets an email about it (see [Applications to an organization without administrator](/federation/members/#applications-to-an-organization-without-administrator))
 
 ## 2026-12-17

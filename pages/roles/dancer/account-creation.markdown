@@ -76,9 +76,8 @@ If you are a parent, add your child under [Add a child](/dancer/family/#add-a-ch
    - **Nationality**
 3. Press **Save changes**.
 
-**Join as a dancer** is refused with "Missing profile information" until all three are
-filled in, so do this before you look for your club. Dancers who already had an account should
-check these too.
+You cannot join a club without all three. If one is missing, **Join as a dancer** asks for it, so you
+can fill it in there too. Dancers who already had an account should check these too.
 
 Your birth date, your e-mail address and your phone number are not shown on your public dancer
 page. What other people can see of an account is listed under

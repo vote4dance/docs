@@ -40,7 +40,7 @@ role under **Permissions**.
 Vote4Dance has written the message for you. You need to be an **Administrator** of the club.
 
 1. Open your club's page and click **Invite dancers**.
-2. Read the message and change the words if you like. It holds the address of your club's page, the steps to join, and what a parent does for a dancer under 18.
+2. Read the message and change the words if you like. It holds the address of your club's page, the steps to join, and what a parent does when it is their child who dances.
 3. Click **Copy message** and paste it where you already talk to your dancers, such as a group chat or a newsletter. Or click **Send by email** to open it in your email program, and fill in who gets it.
 4. In class, show the code under **In class** and let the dancers scan it with their phones. It opens the club's page, where they press **Join as a dancer**.
 

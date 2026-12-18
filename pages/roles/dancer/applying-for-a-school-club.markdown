@@ -45,8 +45,15 @@ address of its page. Do you run the club? See [Creating your club](/school-club/
 
 ## How it works
 
-1. Open the club's page and press **Join as a dancer**. If you are told "Missing profile information", add
-   your birth date, gender and nationality in your account settings first.
+1. Open the club's page and press **Join as a dancer**. The window says who is joining: **You join as**
+   and your name. If your account lacks your birth date, gender or nationality, fill it in there. It is
+   saved in your account.
+
+   **Is it your child who dances?** Then the child joins, not you. Press **Open** *name*'s **account** in the
+   window. The club's page opens again in the child's account, and you press **Join as a dancer** there. If
+   your child is not in your family yet, press **Add a child** first (see [Family](/dancer/family/)).
+
+   ![Joining a club: who is joining, the button that opens the child's account, and the missing gender](/assets/images/club-pages/join-a-club.png)
 
    Before you join, the window lists what you agree to: the club, and the federations it belongs
    to, can see your personal details on Vote4Dance, such as your name, email address and birth
