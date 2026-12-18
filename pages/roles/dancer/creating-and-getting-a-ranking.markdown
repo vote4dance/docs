@@ -5,6 +5,8 @@ description: Where to find your results, and how promotion points, season points
 permalink: /dancer/creating-and-getting-a-ranking/
 parent: Dancer
 nav_order: 10
+help:
+  public.dancer.added-results: when-your-club-added-your-results
 ---
 
 # Results, points and rankings
@@ -67,6 +69,23 @@ Each ranking has its own rules, set by the federation:
 - **License rules.** Some rankings only include dancers with an active license.
 
 Many rankings are recalculated every night, so a result can take a day to appear.
+
+## When your club added your results
+
+Results from earlier competitions can have your name but no link to your account. A coach at your club can add you to them. The results and the ranking then show on your profile, and you get an e-mail that says who added them and lists the results. If you are under 18, a parent linked to you under [Family](/dancer/family/) gets it too.
+
+Are the results yours? Then there is nothing to do.
+
+If they are not yours, or you do not want them on your profile:
+
+1. In the e-mail, press **Take the results off my profile**. You do not need to sign in. The link works for 30 days.
+2. Check the list, then press **Take them off**. Nothing changes until you do.
+
+![The page that lists the results your club added, with Take them off and Keep them](/assets/images/dancer-results/take-results-off.png)
+
+Only you are taken off. Your partner keeps the results. Your club sees that you took them off and cannot add you to them again. If you change your mind, add them yourself with **Claim past results** on **Profile** in the app.
+
+If the page says **This link cannot take these results off**, you have since been entered in a competition as that couple or team, or your club has made it one of its own teams. The page says who to ask.
 
 ## If something is missing or looks wrong
 
