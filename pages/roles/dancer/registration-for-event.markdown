@@ -55,7 +55,7 @@ the total. Press **Review and pay** to open it. There you remove a class with **
 | **When were you born?** | Your account has no birth date. | Enter it and press **Save**. It is saved on your profile, and the list shows the classes that fit your age. |
 | **Who are you dancing with?** | The class is for two dancers. | Pick your partner, or add a new one. See [Registering with a partner](#registering-with-a-partner). |
 | **Which price applies?** | The organizer sells the class at more than one price. | Pick the one that is yours. See [A class with more than one price](#a-class-with-more-than-one-price). |
-| **Enter details** | The organizer wants to know something, such as the name of your show. | Fill it in and press **Add class**. You are asked once: your other classes get the same answer. To change it, press **Edit details** in the cart. |
+| **Enter details** | The organizer wants to know something, such as the name of your show. | Fill it in and press **Add class**. Your name and organization are asked for once. Other questions are asked for each class, with your last answer filled in where it can be used. To change an answer, press **Edit details** in the cart. |
 | **Which organization does … represent?** | The event asks for it, and the dancer is a member of more than one organization. | Choose it in the cart. It is used for all of that dancer's classes in the cart. |
 
 ### Classes that don't fit you
