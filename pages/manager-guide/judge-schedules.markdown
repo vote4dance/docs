@@ -68,7 +68,17 @@ At an event over several days, the list opens at today: each earlier day is fold
 
 ## In the invitation email
 
-Every [invitation](/manager-guide/judges/#invitations) sent once the judge has classes to judge lists **Your classes**, with the start time of each class's first round and its starters. Send **Notify** again after you change panels or the schedule, so the judge has the latest list.
+Every [invitation](/manager-guide/judges/#invitations) sent once the judge has classes to judge lists **Your classes**, so the judge can see which days they are needed and plan their travel:
+
+- Each day has its own list. The line above it says how many classes the judge has that day and when they start, such as **from 18:50**.
+- A class has one line for each day the judge has it: **Starts** (the estimated start of the judge's first round in it that day), **Class** and **Rounds**, such as **Round 1, Round 2, Final**. A class with its final on another day is listed on both days.
+- **–** means the rounds have no time yet.
+
+![Your classes in the invitation email, with preliminary rounds on Sunday and finals on Monday](/assets/images/judges/judge-invitation-classes.png)
+
+The email gives one time per class and day. The time of every round is in the Judging app and on the printed schedule.
+
+The times are the schedule's estimate when you send the email, and the email doesn't change afterwards. Send **Notify** again after you change panels or the schedule, so the judge has the latest list.
 
 ## Related pages
 
