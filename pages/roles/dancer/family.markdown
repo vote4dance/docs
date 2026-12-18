@@ -65,7 +65,27 @@ Use this when your child has no Vote4Dance account yet.
 
 Nothing is created until the code is right.
 
-If the code never arrives, look in your spam folder. If it is not there, check the address for a
+### If your child may already have an account
+
+If an account with the same name and birth date exists, pressing **Add Anna** shows **Anna may
+already have an account** instead of sending a code. Two accounts would split your child's results
+and registrations, so choose:
+
+- **Bring in the account** if it is your child's. This opens
+  [My child already has an account](#my-child-already-has-an-account), where you type the address of
+  that account. If another parent or the club made it, ask them for the address, and for the code
+  that is mailed there.
+- **Add a new account anyway** if it is another child with the same name and birth date. The code is
+  then sent as usual.
+
+To keep accounts private, Vote4Dance does not say whose account it is or which address it has. If
+the child is already in your own family, no second account can be added.
+
+![The message Anna may already have an account, with the buttons Add a new account anyway and Bring in the account](/assets/images/family/add-child-existing.png)
+
+### If the code never arrives
+
+Look in your spam folder. If it is not there, check the address for a
 typing mistake: press **Back**, correct it and send the code again.
 
 ## First, confirm your own address
