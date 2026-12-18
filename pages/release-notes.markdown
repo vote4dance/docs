@@ -10,6 +10,9 @@ child_nav_order: reversed
 
 # Release notes
 ## 2026-12-18
+ ⭐ **New**
+* Scrutineer: A registration period can be for **Extra entries only**, such as doubling at a lower price. Dancers can then enter a class at that price only beside an ordinary entry: their ordinary class for a doubled class, or a couple class for a solo (and the other way round). Until then the class is locked on the registration page, with a link to the ordinary price. Sign-ups already made without an ordinary entry get the tag **Breaks a rule** (see [A lower price for extra entries](/manager-guide/registration-periods/#a-lower-price-for-extra-entries))
+
  🛠️ **Improvements**
 * Federation: **Season points** now shows the **Date of birth** of solo dancers, couples and duos, on the page and in **Export CSV**. Only the federation's staff see it; the public season ranking does not show it (see [Season points](/federation/class-point-limits/#season-points))
 * Public: When you add a child under **Family** and an account with the same name and birth date already exists, Vote4Dance now tells you and suggests bringing that account in, so your child's results and registrations stay in one place. You can still add a new account. Before, a second account was made without a word (see [If your child may already have an account](/dancer/family/#if-your-child-may-already-have-an-account))
