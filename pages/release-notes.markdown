@@ -9,6 +9,10 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-18
+ 🛠️ **Improvements**
+* Public: When you add a child under **Family** and an account with the same name and birth date already exists, Vote4Dance now tells you and suggests bringing that account in, so your child's results and registrations stay in one place. You can still add a new account. Before, a second account was made without a word (see [If your child may already have an account](/dancer/family/#if-your-child-may-already-have-an-account))
+
 ## 2026-12-17
  ⭐ **New**
 * Scrutineer: The **Sign-ups** tab has a **Dancers** column that says how many dancers of a small group or formation dance the class, for example **24 · 1 skipped**. Open the team to see who: skipped and replaced dancers are crossed out and tagged, and the dancers who replaced them are listed after the team. Before, the opened team listed every dancer, so a formation with one dancer skipped looked like it had one dancer more than it paid for (see [How many dancers a team has](/manager-guide/entries-and-participants/#how-many-dancers-a-team-has))
