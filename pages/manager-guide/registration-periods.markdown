@@ -7,6 +7,7 @@ parent: Registration and sales
 nav_order: 3
 help:
   manager.comp.registration.periods: registration-periods
+  manager.comp.registration.extra-entries: a-lower-price-for-extra-entries
 ---
 
 # Registration periods
@@ -49,9 +50,34 @@ Each period in the list has a mark after its name: an orange clock while it has 
 
 A club that registers entries pays them with **Pay now** on its registration list.
 
-**The same class in two periods.** When a class is in more than one open period, for example one with the ordinary price and one with a lower price for an extra class, the dancer is asked **Which price applies?** and sees the name and the price of each period. Vote4Dance cannot tell which one is right, so give the periods names that say who they are for, such as "Extra class, doubling".
+**The same class in two periods.** When a class is in more than one open period, for example one with the ordinary price and one with a lower price for an extra class, the dancer is asked **Which price applies?** and sees the name and the price of each period. If the lower price is for an extra entry, turn on **Extra entries only** (see [A lower price for extra entries](#a-lower-price-for-extra-entries)). Otherwise Vote4Dance cannot tell which one is right, so give the periods names that say who they are for, such as "Extra class, doubling".
 
 **Manual acceptance with online payment.** The dancer does not pay when registering. The button is **Register**, the dancer reads "Registration completed - pay later", and the entry is **Preliminary** and unpaid. When you have set it to **Approved**, the dancer's own page for the event has a button to pay, **Pay for your classes** or **Pay** with the amount, and the dancer pays by card there. Until then that page says "Waiting for the organizer to approve your registration", and a payment is refused with "Registration must be approved before payment".
+
+## A lower price for extra entries
+
+You can sell an extra entry, such as doubling, at a lower price than an ordinary one. Put the lower price in a period of its own and turn on **Extra entries only**, so that nobody enters their ordinary class at the extra price.
+
+1. Create the ordinary period with its price and classes, or open the one you have.
+2. Press **Add registration period** and give it a name that says it is the extra price, for example "Solo A/B, doubling".
+3. Turn on **Extra entries only**.
+
+   ![The Extra entries only switch, turned on, with its explanation](/assets/images/registration/extra-entries-only-setting.png)
+4. Set the lower price and press **Save changes**.
+5. Add the classes that can be danced as an extra entry. They can be the same classes as in the ordinary period.
+
+A class in this period can be entered when one of these is true:
+
+- **The class is a doubled class**, and the same dancer, couple or team has entered their ordinary class in an ordinary period. Your federation's doubling rule decides which classes go together.
+- **Every dancer in the entry also has an entry in the other format** in an ordinary period: a couple class when the extra entry is a solo, or a solo class when the extra entry is a couple.
+
+Two classes danced in the same format are two ordinary entries. A solo dancer in Latin C and Standard B pays the ordinary price for both.
+
+The ordinary and the extra entry can be in the same cart. An ordinary entry that someone has in an unpaid checkout doesn't count until it is paid.
+
+- **You and the check-in desk can make exceptions.** You see the same warning, but can add the entry anyway.
+- **Entries made before you turned it on stay.** An extra entry without an ordinary one, also when the ordinary entry is withdrawn later, gets the tag **Breaks a rule** on the **Sign-ups** tab. Nothing is withdrawn and no price is changed. See [Sign-ups that break a rule](/manager-guide/entries-and-participants/#sign-ups-that-break-a-rule).
+- **A dancer with two accounts** can be stopped, because the ordinary entry is on the other account. Add that entry yourself.
 
 ## Choose the classes
 

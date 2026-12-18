@@ -324,6 +324,7 @@ To reach the organizer, see [Reaching the organizer](/getting-help/#reaching-the
 | **One class per category: you have added …** | Your federation allows only one class per category, and you have another one in the cart. | Press **Switch to this** to take this class instead. See [One class per category](#one-class-per-category). |
 | **A dancer in this team is already in …** or **This team is already in …** | Your federation allows only one class per category at an event: one age group and one level, for each dancer (solo, duo…) or each team (groups, formations). If you are in Solo Juniors 1 Rising Talent, you cannot also enter Solo Juniors 1 Ultimate Talent or Solo Children. Other categories, such as Duo or Clipdance, are not affected. | To switch, withdraw from the other class on **My registration**, and add the one you want. See [One class per category](#one-class-per-category). |
 | **Not yet**, and **Add … first to also dance this class** | This is an extra class. You can dance it only if you also dance your ordinary class at the event. | Add the class named in the message first. See [Dancing an extra class (doubling)](#dancing-an-extra-class-doubling). |
+| **This price is for an extra entry only.** | The organizer has a lower price for extra entries, and you have no ordinary entry to go with it. | If the class is in your cart, press **Ordinary price: …** under the message, or add your ordinary class again. If the class is locked in the list, add your ordinary class first. See [A lower price for an extra entry](#a-lower-price-for-an-extra-entry). |
 | **Closed** and "This team has … points this season" | Your team has too many points this season for that class level, so it moves up. | Enter the next level up instead. See [A class closed by your season points](#a-class-closed-by-your-season-points). |
 | A class you expected is missing | It is another level, or it is among the classes that don't fit you. | Press another level at the top, or open the line that counts the classes that don't fit. If it is not there either, the organizer does not offer it: ask the organizer. |
 | **No license yet** under your partner's name | Your partner has no license that counts for the class. | They sort it out on their own account. |
@@ -440,6 +441,31 @@ which classes can be combined, and at which events.
   long as registration is open.
 - **No extra class is offered?** Then your federation doesn't allow it for your class at this event,
   or the two classes are danced on different days. Ask your federation about its doubling rules.
+
+### A lower price for an extra entry
+
+Some organizers have a lower price for an extra entry. You can use it when you double a class and
+have entered your ordinary class, or when every dancer in the entry also dances in the other format:
+a couple class beside your solo, or a solo class beside your couple.
+
+1. Press **Add** on your ordinary class first. It is added at the ordinary price.
+2. Press **Add** on the extra class. The page asks **Which price applies?** if the class has both
+   prices. Pick the one for the extra entry.
+3. Pay for both together. If you already are registered in your ordinary class, you can add the extra
+   one on its own.
+
+Good to know:
+
+- **Without an ordinary entry**, **Add** takes the ordinary price without asking. A class that is only
+  sold as an extra entry stays locked until you have added your ordinary class.
+- **If you remove the ordinary class from the cart**, the extra entry can no longer have the lower
+  price, and you cannot pay yet. Press **Ordinary price: …** under the message to keep the class at the
+  ordinary price.
+
+  ![The cart says that the price is for an extra entry only, with a button for the ordinary price](/assets/images/registration/extra-entry-cart.png)
+- **Two solo classes**, such as one in Latin and one in Standard, are two ordinary entries.
+- **Myself and an organization have a cart each.** The ordinary and the extra entry must be in the
+  same cart, or the ordinary one already registered.
 
 ### A class closed by your season points
 
