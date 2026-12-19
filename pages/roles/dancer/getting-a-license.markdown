@@ -233,7 +233,7 @@ not an approved member of. If in doubt, ask the club or the federation.
 
 ### "It says my date of birth is missing"
 
-Add your birth date under **My account** → **Settings**, then apply. A club that applies for you
+Add your birth date and nationality under **Your details** on **My account**, then apply: the license page asks for them on the spot if they are missing. A club that applies for you
 is stopped in the same way.
 
 ### "My federation ID will not verify"

@@ -163,10 +163,12 @@ Next time, the phone lists the accounts by the child's name. Tap the right child
 
 You can see and change your passkeys in your profile.
 
-1. Sign in, open your name at the top right and choose **My account**, then **Settings**.
-2. Find the box **How you sign in**.
+1. Sign in, open your name at the top right and choose **My account**.
+2. Under **Account**, choose **How you sign in**.
 
-![The How you sign in box in the profile](/assets/images/sign-in/profile-how-you-sign-in.png)
+![The How you sign in page](/assets/images/my-account/sign-in.png)
+
+You can also get there from **Your details**: next to your e-mail address it says **Change it under How you sign in**.
 
 It has three parts:
 
@@ -186,11 +188,11 @@ Your e-mail address is your sign-in name, and the sign-in code is sent to it. Yo
 
 On the website:
 
-1. Sign in, open your name at the top right and choose **My account**, then **Settings**.
-2. Under **User details**, type the new address in **Email**.
-3. Press **Save changes**.
+1. Sign in, open your name at the top right and choose **My account**, then **How you sign in** under **Account**.
+2. Next to **Your e-mail address**, press **Change**.
+3. Type the new address and save it.
 
-In the app, open the **Profile** tab, choose **Settings**, then **Account**. Change **Email** and press **Save**.
+In the app, open the **Profile** tab and choose **Your details**. Change **Email** and press **Save**.
 
 Good to know:
 
@@ -203,7 +205,7 @@ Good to know:
 
 You can delete your own account. It cannot be undone.
 
-- **On the website:** open **My account**, then **Settings**, and press **Delete my account** at the bottom of the page. You are asked to confirm: "WARNING! This action cannot be undone. Be careful."
+- **On the website:** open **My account**, then **How you sign in**, and press **Delete my account** at the bottom of the page. You are asked to confirm: "WARNING! This action cannot be undone. Be careful."
 - **In the app:** open the **Profile** tab, choose **Settings**, and tap **Delete my account**. Confirm with **Delete my account**.
 
 What deleting does:

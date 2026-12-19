@@ -342,7 +342,7 @@ Birth dates are compared like this:
 - **Matches**: the birth dates are the same.
 - **One day apart**: usually the register holds the date one day too early. Correct it in the member register. Do not ask the dancer to change their date in Vote4Dance; their account would then be wrong.
 - **Different**: the dates differ by more. One of them has a typing mistake; check with the dancer which one.
-- **Missing**: the dancer's account has no date of birth. They add it under their account settings.
+- **Missing**: the dancer's account has no date of birth. They add it under **Your details** on **My account**.
 
 ### From a club's page
 
@@ -366,7 +366,7 @@ When you are already looking at a club, open its `Teams & integration` tab and p
 | "Search for the person again and pick them from the list." | The name in **User** was typed but not picked. | Type at least three characters and click the person in the list. |
 | "This license item is no longer available — it has reached its maximum number of applications." | The person already holds this item as often as **Maximum uses per season** allows. | Raise the number on the license item, or cancel a license that should not count. |
 | A license shows a number where the license item's name should be | The license item was removed. | Press **Edit** and choose a current **License item**. Next time, set an item to **inactive** in place of removing it. |
-| **No birthdate** under a person's name | The person's account has no date of birth. | They add it under their account settings. |
+| **No birthdate** under a person's name | The person's account has no date of birth. | They add it under **Your details** on **My account**. |
 | There is no **Member check** tab | No member register is connected for your federation, or you are a Viewer. | See [9. Check a member number](#9-check-a-member-number). |
 | There is no **Add** on **License items**, or in a class's **License rules** | Changing either needs the Administrator role. | Ask an Administrator or Owner. |
 | Applicants cannot pay for a license | The federation's Stripe account is not connected, or the item's price or currency is wrong. | See ["Payment will not go through"](/federation/getting-a-license/#payment-will-not-go-through). |

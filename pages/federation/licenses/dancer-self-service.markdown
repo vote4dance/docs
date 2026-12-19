@@ -20,7 +20,7 @@ The page has two parts: **Your current licenses** at the top, and **Apply for a 
 ## Before you start
 
 - You know which license item you need, and for which season. Ask your club or your federation if you do not.
-- Your birth date is on your account. Without it the form says "A date of birth is required before applying for a license." Press **Add it in account settings** to add it.
+- Your birth date is on your account. Without it the form says "A date of birth is required before applying for a license." Add it there on the page and it is saved on your account, or under **Your details** on **My account**.
 - If the license has to name a club, you are already an approved member of that club. See [Joining your club](/dancer/applying-for-a-school-club/).
 - If the license asks for your federation ID, you have the number at hand. See [Your federation ID](/dancer/getting-a-license/#your-federation-id).
 

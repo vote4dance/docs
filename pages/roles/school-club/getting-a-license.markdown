@@ -65,7 +65,7 @@ Pick the season at the top of the list, or **All seasons**.
 1. Open `Organization → Administration → Licenses`
 2. Select the **federation**
 3. Select the **Member**. If they have no birth date on their account you are warned here and
-   cannot go on. Ask them to add it under **My account** → **Settings**.
+   cannot go on. Ask them to add it under **Your details** on **My account**.
 4. Select the **License item**
 5. Set the **Season year**. For an item that asks for the member's number in the federation's own
    register, a **Federation ID** field takes its place. For an item that covers a single
