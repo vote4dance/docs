@@ -170,6 +170,9 @@ Before registration closes, for every dancer you enter:
   [Getting a license](/school-club/getting-a-license/).
 - their birth date is on their account. If one is missing, the list of who can dance a class says so and
   has **Add birthdate** next to the name.
+- they are an approved member of your club, if the event only takes dancers in a club of the
+  federation. A member who is waiting cannot be registered, so approve new members before registration
+  closes.
 - the class is right for this season. Age groups and classes can change between seasons. See
   [Class and age moves](/school-club/class-transfer/).
 - if the event asks which club the dancer represents, they have an approved membership in your
@@ -376,6 +379,7 @@ To reach the organizer, see [Reaching the organizer](/getting-help/#reaching-the
 | A competitor is listed but can't be picked | A rule stops it: license, age, dance role or team size. | Read the reason under its name. |
 | A class is not in the list | It is for another age group, or only the dancers themselves may enter it. | Press another **Age group**, or press **… more classes** below the list. |
 | "Edit the lineup in the cart before registering" | A lineup change can make the team fit the class. | Add the class, then press **Edit lineup** in the cart to skip or replace the dancers who do not fit. |
+| **No license yet**, **Not in a club yet** or **License doesn’t cover this season**, with dancers' names | Those dancers in the group lack what the class needs. | Where the class allows lineup changes, add it and press **Edit lineup** in the cart to skip or replace them. Otherwise they must be ready first: approve them under **Members**, or see [Getting a license](/school-club/getting-a-license/). |
 | A dancer's license is Pending | Pending does not count. | See [Getting a license](/school-club/getting-a-license/). |
 | "Independent competitors can have at most 2 members" | A team with more than two dancers must be owned by a club. | Create the group with **Owned by organization** ticked. |
 | "This team does not belong to a club, and only club teams can enter this class." | The team is independent, even if its dancers are club members. | At the top of the registration page, choose your club. Press **Add** on the class, create the team there with **Owned by organization** ticked (see [Setting up competitors](#setting-up-competitors)) and register that team. |

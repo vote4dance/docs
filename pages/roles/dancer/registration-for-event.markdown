@@ -329,6 +329,7 @@ To reach the organizer, see [Reaching the organizer](/getting-help/#reaching-the
 | **When were you born?**, and classes that say **Needs birthdate** | Your account has no birth date. | Enter it on the page and press **Save**. |
 | **Birthdate missing for** a dancer, when you choose who dances | Your partner has no birth date on their account. | Press **Add birthdate** next to the name and enter it. |
 | **You need a license to enter** | The event needs a license, and you have none that counts. | Press **Add your license**. See [Getting a license](/dancer/getting-a-license/). |
+| **You need to be in a club to enter**, **Waiting for** your club, **Your license doesn’t cover this season** or **Two things before you can enter** | Every dancer in the event needs an approved club, a license, or both. | See [When a club or a license is missing](#when-a-club-or-a-license-is-missing). |
 | **Every dancer needs a birthdate to be registered. Missing for: …** | Every dancer you register needs a birth date, whatever the class. The names after **Missing for** have none. | Press **Add birthdate**, enter the date for each dancer named and press **Save birthdates**, then press the pay or register button again. See [A birth date for every dancer](#a-birth-date-for-every-dancer). |
 | **No class fits right now** | None of the event's classes is open to you. | Press the line that counts the classes that don't fit, and read the reasons. |
 | **Country missing for** your partner | The class is for dancers from certain countries, and your partner's profile has none. | Your partner fills in the country on their own profile. |
@@ -341,13 +342,67 @@ To reach the organizer, see [Reaching the organizer](/getting-help/#reaching-the
 | **This price is for an extra entry only.** | The organizer has a lower price for extra entries, and you have no ordinary entry to go with it. | If the class is in your cart, press **Ordinary price: …** under the message, or add your ordinary class again. If the class is locked in the list, add your ordinary class first. See [A lower price for an extra entry](#a-lower-price-for-an-extra-entry). |
 | **Closed** and "This team has … points this season" | Your team has too many points this season for that class level, so it moves up. | Enter the next level up instead. See [A class closed by your season points](#a-class-closed-by-your-season-points). |
 | A class you expected is missing | It is another level, or it is among the classes that don't fit you. | Press another level at the top, or open the line that counts the classes that don't fit. If it is not there either, the organizer does not offer it: ask the organizer. |
-| **No license yet** under your partner's name | Your partner has no license that counts for the class. | They sort it out on their own account. |
+| **No license yet**, **Not in a club yet** or **Waiting for …’s club to approve** under your partner's name | Your partner lacks something the class needs. | Your partner sorts it out on their own account. Press **Copy a link for …** and send it. See [When it is your partner](#when-it-is-your-partner). |
 | **Your organization's coach enters this class** | Only the club can register for the class, or it is for a group. | Ask your club's coach to register you. |
 | "This team does not belong to a club, and only club teams can enter this class." | The class only takes teams owned by a club. This team is independent, even if its dancers are club members. | A coach registers it for the club: they choose the club at the top of the page, create the team there and register that team. See [Setting up competitors](/school-club/registration-for-event/#setting-up-competitors). |
 | "Edit the lineup in the cart before registering", or the cart refuses a group | The rules are checked on the lineup that dances, with skipped and replacement dancers applied. | Use **Edit lineup** in the cart to skip or replace the dancer who does not fit, for example one who is too old. Your club usually does this. |
 | You registered in the wrong class | You do not have to withdraw and register again. | Press **Change class** on **My registration**. See [Changing class](#changing-class). |
 | **Could not check this. Try again.** | The page lost its connection. | Press **Try again**. If it is your organizations that could not be loaded, you can go on with your own registration under **Myself**. |
 | None of the above | | Ask the organizer. |
+
+## When a club or a license is missing
+
+At some championships every dancer must be a member of a club that belongs to the federation, and
+many events need a license. When one is missing, a box at the top of the **Registration** tab says
+what it is, and when registration closes. The classes stay locked until it is sorted out.
+
+### You are not in a club
+
+1. Press **Find your club**, in the box or with **Join a club** on a class. You see the clubs that
+   belong to the federation.
+2. Open your club and press **Join as a dancer**. See
+   [Applying for a school or club](/dancer/applying-for-a-school-club/).
+3. Wait for the club to approve you. Until then the box says **Waiting for** and the club's name, and
+   the classes say **Waiting for club**. If registration closes soon, contact the club:
+   **Go to the club’s page** takes you there.
+4. Come back to the **Registration** tab. The classes are open.
+
+![The box You need to be in a club to enter with Find your club, and the locked classes with Join a club](/assets/images/registration/club-missing.png)
+
+![The box Waiting for the club, and the classes that say Waiting for club](/assets/images/registration/club-waiting.png)
+
+If the box says that your club **doesn’t belong to** the federation, ask your club about it, or join
+one that does.
+
+### Your license doesn't count
+
+- **Your license doesn’t cover this season:** it has expired or is for another season. Press
+  **Go to your licenses** and renew it.
+- **Your license isn’t valid at this level:** ask the federation which license you need.
+
+![The box Your license doesn't cover this season with Go to your licenses, and the classes with Renew license](/assets/images/registration/license-not-this-season.png)
+
+### Both are missing
+
+The box says **Two things before you can enter** and lists them in order: the club first, then the
+license. On a class, press **See what’s missing** to come back to the box.
+
+![Two things before you can enter: 1 Join a club, 2 Add your license](/assets/images/registration/club-and-license-missing.png)
+
+### When it is your partner
+
+When you press **Add** on a couple class, each partner who lacks something is shown with what it is.
+Only they can sort it out, on their own account.
+
+1. Press **Copy a link for** and your partner's name.
+2. Send the link to them. It opens the page where they find a club or renew their license.
+3. When they are done, add the class.
+
+![Who are you dancing with, with two partners who lack a club and a license, and Copy a link under each](/assets/images/registration/partner-missing.png)
+
+Some organizers want every dancer in a class to represent a club. Then you can add the class, but the
+cart says who is not in a club, and the button to pay or register is grey until they are, or until you
+remove the class. Your cart is kept.
 
 ## A birth date for every dancer
 
