@@ -133,7 +133,7 @@ Two dancers who have WDSF licenses but have never danced together can be made a 
 When a class is done, open its WDSF panel and go to **Send results to WDSF**. Vote4Dance sends every round's marks and the final places in one go.
 
 1. Look at the checks. Each one must be green before **Send results** can be clicked:
-   - **All rounds closed**
+   - **All rounds confirmed**. A round that is closed but not confirmed doesn't count. If you re-opened a round to correct it, confirm it again first, so WDSF gets the corrected places.
    - **Adjudicator letters match WDSF**
    - **Marks complete for every judge**
    - **Every round names dances WDSF knows**. WDSF only takes its own dance names, such as Waltz or Cha Cha Cha. A final judged as one round without dances is refused; add the dances to the round.
@@ -145,7 +145,7 @@ When a class is done, open its WDSF panel and go to **Send results to WDSF**. Vo
 
 5. **WDSF's answer** shows how many couples were saved, any couple that was skipped and why, and where the competition is on WDSF now. When WDSF keeps the competition where it was, the answer says why, for example a missing chairperson.
 
-You can send again after a correction. Sending again replaces what WDSF has for these couples.
+You can send again after a correction, once the corrected round is confirmed. Sending again replaces what WDSF has for these couples.
 
 When the chairperson has signed the results, click **Close on WDSF…** and confirm. WDSF works out the world ranking points, and the results can't be changed from Vote4Dance after that. If WDSF refuses to close, its reason stays on screen, for example that no DJ is registered or that the panel has too few adjudicators.
 
@@ -155,7 +155,7 @@ WDSF shows a public timetable of each competition. On the run sheet in **Live**,
 
 ## When WDSF says no
 
-When WDSF refuses something, Vote4Dance shows what WDSF said and what to do:
+When WDSF refuses something, Vote4Dance shows what WDSF said and what to do. One message comes from Vote4Dance itself, before anything is sent: **Every round must be confirmed first**.
 
 | Message | What to do |
 |---|---|
@@ -165,4 +165,5 @@ When WDSF refuses something, Vote4Dance shows what WDSF said and what to do:
 | WDSF starts, processes and closes a competition only once it has a chairperson | Add a chairperson under [Officials](#officials). |
 | WDSF wants another official on this competition first | WDSF's message names who, often the DJ. Add them under [Officials](#officials). |
 | WDSF has worked out ranking points, so results can't be changed from here | The competition is closed on WDSF. Contact WDSF to change it. |
+| Every round must be confirmed first | A round was re-opened or is only closed. Confirm it, then send again. Nothing was sent to WDSF. |
 | WDSF can't be reached | Nothing is lost. Try again in a moment. |
