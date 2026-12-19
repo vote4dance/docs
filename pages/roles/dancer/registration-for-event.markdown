@@ -77,7 +77,11 @@ coach enters. Press **Show** on a group to see its classes.
   date, for example **Registration opens 15 Sep 2026**. After it has closed, it says **Registration
   closed** and the date. **How registration works** is shown above it both times.
 - **In the Vote4Dance app**, the event's **Overview** shows the same in a **Registration** card.
-  Registering happens on the website: tap the card to open the event's registration there.
+  While registration is open, the card has a **Register** button. Registering happens on the
+  website: tap **Register** to open the event's registration there, and sign in on the website to
+  add your classes.
+
+  ![The Registration card in the app: open until a date, with the Register button](/assets/images/registration/app-register-card.png){: width="360" }
 - **Already registered for something?** The list opens on the level of your latest class at the event.
   Press another level to see its classes.
 - **Not sure which class to enter?** Ask your club, or
