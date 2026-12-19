@@ -110,6 +110,8 @@ Two actions per order:
 
 Refunds are always made in Stripe, on your own account. Vote4Dance mirrors the refunded amount back onto the order so the shop does not keep reading as fully paid.
 
+A refund can fail after it was made, for example when the buyer's card has been closed. The amount is then taken off the order again, and an order that was refunded in full goes back to **Paid**. Its tickets stay cancelled, so they can't be used at the door. The money is back in your Stripe account: agree with the buyer on another way to pay it back.
+
 When a buyer deletes their Vote4Dance account, their orders stay but lose the buyer's name, e-mail and note, so the order shows no buyer and there is no address to resend tickets to. The status, amounts, refunds and tickets are kept, and the tickets still work at the door.
 
 ## The door
