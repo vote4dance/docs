@@ -100,4 +100,4 @@ approved.
 
 They are either not a member of the club yet, or they have no **birth date** on their account.
 The form then shows "No birthdate" and you cannot apply. They add it themselves under
-**My account** → **Settings**.
+**Your details** on **My account**.

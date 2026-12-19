@@ -127,7 +127,7 @@ Do not remove an application that is already paid. Ask the federation to correct
 | What you see | What to do |
 |---|---|
 | The license item you need is not in the list | See [What the page hides automatically](#what-the-page-hides-automatically). |
-| The member is not in **Member**, or shows "No birthdate" | They are not an approved member of the club yet, or they have no birth date on their account. They add it themselves under **My account** → **Settings**. |
+| The member is not in **Member**, or shows "No birthdate" | They are not an approved member of the club yet, or they have no birth date on their account. They add it themselves under **Your details** on **My account**. |
 | The license is paid but still pending | The federation has not approved it yet. Do not apply again. |
 | **Pay** cannot be pressed | The license waits for an approval, or the federation has not set up online payments. |
 

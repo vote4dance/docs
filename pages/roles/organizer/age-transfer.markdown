@@ -41,7 +41,7 @@ classes is right, registration enforces the rest.
 1. **Early in a season**, dancers may not have been moved yet, or may register in the class they
    have just left. Look over the entries in each class before you import participants.
 2. **Birth dates.** A dancer with no birth date on their account can be blocked from classes that
-   need one. They add it themselves in their account settings.
+   need one. They add it themselves under **Your details** on **My account**.
 3. **Classes you run** for each age group and level. If a couple has moved up and your event has no
    class for their new age group or level, they have nowhere to register.
 

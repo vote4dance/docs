@@ -49,7 +49,7 @@ federation's side, including what blocks a move: [Age moves](/federation/age-mov
 ### Before the season
 
 1. Make sure every dancer has a **birth date** on their account. Dancers add it themselves under
-   **My account** → **Settings**. Without it, you also cannot apply for their license.
+   **Your details** on **My account**. Without it, you also cannot apply for their license.
 2. Tell couples close to an age limit which age group they will be in, and to ask the federation
    if they are unsure.
 
