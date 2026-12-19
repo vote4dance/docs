@@ -30,6 +30,7 @@ child_nav_order: reversed
 * Public: When you join a club, you can now fill in a missing birth date, gender or nationality right there, instead of being told "Missing profile information". The window also says who is joining, and a parent can open their child's account from it, so that the child becomes the member and not the parent (see [Joining your club](/dancer/applying-for-a-school-club/#how-it-works))
 * Federation: Someone whose application to a club you decline now gets an email about it (see [Applications to an organization without administrator](/federation/members/#applications-to-an-organization-without-administrator))
 * Federation: **Club membership required** can now be set for a competition level too, so you can require a club at your championships and still let dancers without one enter other competitions (see [Club membership required](/federation/divisions/#club-membership-required))
+* Federation: In the **Federation rules** editor, a rule's name and description stay readable in a narrow window. When there isn't room for both, the rule's field goes under the text instead of squeezing it (see [Setting federation rules](/federation-rules/editor/))
 
 ## 2026-12-18
  ⭐ **New**
