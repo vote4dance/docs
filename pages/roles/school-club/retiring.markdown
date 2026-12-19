@@ -39,8 +39,8 @@ the federation is set by the federation. See [If you stop competing](/dancer/#if
 
 ## An administrator leaves
 
-1. Make sure another Administrator is in place first. Only Vote4Dance can make someone
-   an Administrator, and the last administrator cannot leave the club:
+1. Make sure another Administrator is in place first. Only Vote4Dance can add
+   an Administrator to a club that has one, and the last administrator cannot leave the club:
    [write to Vote4Dance](/getting-help/#writing-to-vote4dance) in good time.
 2. Check that someone else, with the **Manager** role or higher, now approves and pays the
    licenses they handled.

@@ -111,7 +111,7 @@ Press the red delete button on the row and confirm. The same limits apply: an Ad
 | **Rankings** | The rankings menu item and page. It only appears once the federation has at least one active ranking. |
 | **Divisions** | The divisions menu item and page. |
 | **Getting started** | The getting started page. |
-| **Organizations** | The list of approved clubs. Vote4Dance calls a club an organization. |
+| **Organizations** | The list of your approved clubs, which visitors can search by name, town and dance. Vote4Dance calls a club an organization. You can link to this page from your own website. |
 | **Licenses** | The public license catalog. It only appears once the federation has at least one active license item. |
 
 A disabled section is hidden for all visitors. Signed-in federation staff still see buttons for the hidden sections in the admin box on the public federation home page, so you can check a section before you turn it on.
@@ -123,8 +123,9 @@ See [Public rankings](/federation-rankings/public/) for what the public rankings
 ### Registration help
 
 The **Registration help** card below the switches holds your federation's own text for people
-registering. It is shown at the top of the **Registration** card on the registration page of every
-competition in your federation, above the Vote4Dance registration guide. Use it to point dancers
+registering. It is shown on the registration page of every competition in your federation, above the
+links to the Vote4Dance guide: in the **Help** box while registration is open, and under **How
+registration works** before it opens and after it has closed. Use it to point dancers
 and clubs to your own rules and documentation.
 
 - Write it in Markdown, for example `[our rules](https://example.org/rules)` for a link. Raw HTML

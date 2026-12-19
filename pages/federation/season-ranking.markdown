@@ -41,7 +41,7 @@ A competitor that does not meet a rule cannot add the class, and the reason says
 - "This team has 18 points this season. This event takes teams with at most 14 points in this class."
 - "Competitions danced in this category this season: 1. This event requires at least 2."
 
-![A class that needs more points than the competitor has](/assets/images/season-ranking/entry-locked.png)
+![A class that needs more points than the competitor has](/assets/images/registration/too-few-points.png)
 
 Event staff get a warning instead of being stopped and may still add or move the competitor. Entries made before a competitor's points changed stay, and show under **Entries to check** on **Season points**, with the reason, for example "Too few points for this event: 10, at least 15".
 

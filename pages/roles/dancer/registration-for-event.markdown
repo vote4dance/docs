@@ -5,6 +5,8 @@ description: "How a dancer or a parent registers for a competition: solo, with a
 permalink: /dancer/registration-for-event/
 parent: Dancer
 nav_order: 4
+help:
+  public.event.registration: ""
 ---
 
 # Registering for an event
@@ -12,56 +14,87 @@ nav_order: 4
 For dancers, and for parents who register a child. When you have followed the steps, you are
 entered in a class at the competition, and you know how to check that you are in.
 
-Dancing with a partner? Go to [Registering with a partner](#registering-with-a-partner).
+Dancing with a partner? Start the same way. [Registering with a partner](#registering-with-a-partner)
+explains what is different.
 
 ## Registering on your own (solo)
 
-1. Open the event on vote4dance.com and go to its **Registration** tab. If you are not signed in,
-   press **Sign in or create account**. You come back to the same page.
+1. Open the event on vote4dance.com and go to its **Registration** tab. You see the classes straight
+   away, also before you sign in.
+2. If the page asks you to **choose your level**, press your level at the top, next to **Level**. The
+   list then shows the classes of that level that fit you, solo and couple classes together.
 
-   ![The Registration tab when you are not signed in: how registration works, and a Sign in button](/assets/images/registration/signed-out-registration.png)
-2. Under **Participant**, stay on the **As myself** tab. The first time, press
-   **Create competitor**: your name is already filled in, so just press **Save changes**. Next
-   time you are already picked. If you have more than one competitor of your own, pick one under
-   **Select competitor**.
-3. Press **Add** next to each class you want to enter. You can add several. If a window asks for
-   details, fill them in. The classes collect in the cart, the box called **Registration**.
-4. Press **Pay now** in the cart and pay. If the event does not take payment on this page, or
-   the organizer approves entries first, the button says **Send registration** instead.
-5. You land on **My registration**. Look at the status of each class. **Only Approved means you
+   ![The registration page: the level at the top, the classes that fit in a Solo and a Couple list, the classes that don't fit folded below, and the cart to the right](/assets/images/registration/class-list.png)
+3. Press **Add** next to each class you want to dance. If you are not signed in, press **Sign in or
+   create account**. You come back to the same page and go on
+   with the class you chose.
+
+   ![Add asks a signed-out visitor to sign in or create an account](/assets/images/registration/signed-out-add.png)
+4. Answer what the page asks. It only asks when there is more than one answer, so often it asks
+   nothing. See [What the page can ask](#what-the-page-can-ask).
+5. Check the cart, the box called **Your registration**. It shows your classes and the **Total**.
+6. Press **Pay** with the amount, and pay. If you don't pay on this page, the button says
+   **Register** instead.
+7. You land on **My registration**. Look at the status of each class. **Only Approved means you
    are in.** See [What your status means](#what-your-status-means).
 
-Good to know:
+### On a phone
 
-- **A competitor** is who dances: you alone, you and a partner, or a group. You set it up once
-  and use it again at every event.
-- **When registration is open.** The event's **Registration** tab says when it opens and closes.
-  Before it opens, the tab says **Registration opens** and the date, for example
-  **Registration opens 15 Sep 2026**. After it has closed, it says **Registration closed** and the
-  date it closed, for example **Registration closed 1 Nov 2026**. **How registration works** is
-  shown above it both times.
+The steps are the same. The cart is a bar at the bottom of the screen, with the number of classes and
+the total. Press **Review and pay** to open it. There you remove a class with **×**, go back with
+**Add more classes**, or pay.
+
+![The registration page on a phone, with the bar at the bottom: the number of classes, the total and Review and pay](/assets/images/registration/class-list-phone.png){: width="360" }
+
+![The cart opened on a phone, with the classes, each dancer's fee, the total and the pay button](/assets/images/registration/review-and-pay-phone.png){: width="360" }
+
+### What the page can ask
+
+| Question | When you see it | What to do |
+|---|---|---|
+| **When were you born?** | Your account has no birth date. | Enter it and press **Save**. It is saved on your profile, and the list shows the classes that fit your age. |
+| **Which country do you dance for?** | Some of the classes are for dancers from certain countries, and your profile has no country. | Press **Add country** and fill it in on your profile. |
+| **Who are you dancing with?** | The class is for two dancers. | Pick your partner, or add a new one. See [Registering with a partner](#registering-with-a-partner). |
+| **Which price applies?** | The organizer sells the class at more than one price. | Pick the one that is yours. See [A class with more than one price](#a-class-with-more-than-one-price). |
+| **Enter details** | The organizer wants to know something, such as the name of your show. | Fill it in and press **Add class**. A question that isn't required can be left empty. Your name and organization are asked for once. Other questions are asked for each class, with your last answer filled in where it can be used. To change an answer, press **Edit details** in the cart. |
+| **Which organization does … represent?** | The event asks for it, and the dancer is a member of more than one organization. | Choose it in the cart. It is used for all of that dancer's classes in the cart. |
+
+### Classes that don't fit you
+
+Below the list, one line counts the rest, for example **97 classes don't fit you right now**. Press
+it to see them, grouped by the reason: another level, another age group, or a class your organization's
+coach enters. Press **Show** on a group to see its classes.
+
+![The classes that don't fit, opened: each reason with the number of classes and Show](/assets/images/registration/folded-classes.png)
+
+### Good to know
+
+- **Nothing to set up first.** You don't have to create yourself as a competitor before you register.
+- **When registration is open.** The line under **Solo** and **Couple** says when registration closes
+  and what the classes cost. If the organizer has written something about the registration, such as how
+  to pay or that the fee isn't refunded, it stands there too, or once above the list when it is about
+  all the classes. Before registration opens, the tab says **Registration opens** and the
+  date, for example **Registration opens 15 Sep 2026**. After it has closed, it says **Registration
+  closed** and the date. **How registration works** is shown above it both times.
 - **In the Vote4Dance app**, the event's **Overview** shows the same in a **Registration** card.
   Registering happens on the website: tap the card to open the event's registration there.
-- **Your birth date must be on your account.** Classes often depend on age. If it is missing,
-  the page says **Age missing**: press **User details** and add it.
-- **Several registration periods?** If the page lists more than one, open the one you want to
-  see its classes.
+- **Already registered for something?** The list opens on the level of your latest class at the event.
+  Press another level to see its classes.
 - **Not sure which class to enter?** Ask your club, or
   [ask the organizer](/getting-help/#reaching-the-organizer).
-- **A class you cannot enter is locked**, with the reason next to it. See
-  [If you cannot register](#if-you-cannot-register).
+- **A class you cannot enter says why.** See [If you cannot register](#if-you-cannot-register).
 
 ## Registering with a partner
 
-A couple registers as **one competitor with two dancers**. You set up the couple once and use it
-again for every event. The first time takes a few extra minutes. After that it is quick.
+A couple registers together: one of you adds the class for both. The first time you enter your
+partner's e-mail address. After that the page knows your partner.
 
 ### Step 1: Agree who registers
 
 Only one of you needs to do it. The other dancer does not register separately. Both of you
 receive the confirmation and status emails.
 
-**Whoever registers the couple pays for both of you.**
+**Whoever registers the couple pays for both of you.** The cart shows the fee for each of you.
 
 **If one of you is under 18,** either of you can still register and pay, or a parent can do it
 from their own account. See
@@ -69,45 +102,43 @@ from their own account. See
 
 ### Step 2: Create the couple
 
-1. On the event's **Registration** tab, open **With partner**. When an event only has classes for
-   couples, the page opens on this tab for you.
-2. If your couple is in the list, pick it and go to Step 3. Otherwise press **Create competitors**.
-3. Press **Add a partner**. Under **Search for partner with email**, type the email address of
-   your partner's Vote4Dance account and press **Search**. Your partner appears in the list.
-4. **Your partner has no Vote4Dance account yet?** When the search finds nobody, a
-   **Create account for partner** section appears. Fill in their first and last name, country and
-   language, and their birth date if you know it, and press **Create account for partner**. They
-   are added to the couple straight away, so your partner does not need to sign up first. Use their
-   real email address: it is where their emails go. They get a welcome email with a **Sign in**
-   button, and sign in with their email address and a code sent to it. There is no password to
-   choose. See [Signing in](/signing-in/).
-5. Choose the couple's name: **Use participant name** (your two names) or, if it is offered,
-   **Assign custom name**.
-6. Press **Save changes**.
+1. On the event's **Registration** tab, press **Add** next to the couple class.
+2. What happens next depends on your partners:
+   - **You have one partner who fits the class:** the class is added for the two of you.
+   - **You have several:** the page asks **Who are you dancing with?** Pick your partner. Someone who
+     can't dance the class with you is shown with the reason.
 
-You may also see a **Dance role** field for each dancer (**Leader**, **Follower** or
-**No role**). You can leave it at **No role**. Only some events need roles; if a class does, it
-tells you, and you can add them then.
+     ![Who are you dancing with, with two partners to choose from and New partner](/assets/images/registration/who-dances.png)
+   - **You have no partner yet, or it is someone new:** go on to point 3. If other partners are
+     listed, press **+ New partner** first.
+3. Type **Your partner's e-mail address** and press **Find partner**. If your partner has a
+   Vote4Dance account, you are now a couple and the class is added.
+4. **Your partner has no account?** The page then asks for **Firstname**, **Lastname** and **Your
+   partner's birthdate**. Press **Create account and add class**. Your partner does not need to sign up
+   first. Use their real e-mail address: it is where their emails go. They get a welcome email with a
+   **Sign in** button, and sign in with their email address and a code sent to it. There is no
+   password to choose. See [Signing in](/signing-in/).
+
+   ![A new partner without an account: the e-mail address, the name, the birthdate and Create account and add class](/assets/images/registration/new-partner.png)
+
+Next time your partner is in the list, at every event.
 
 If you have danced together before, your couple may already exist, for example from imported
-results. Use it rather than creating a new one, so your results stay together. Your competitors
-are listed on your account page.
+results. Use it rather than creating a new one, so your results stay together. If it says **No
+Vote4Dance account yet**, pick it and fill in your partner's details.
 
 ### Step 3: Pick the class and pay
 
-1. Pick the couple under **Select competitors**.
-2. Press **Add** next to the class. If a class is locked or **Add** is greyed out, read the
-   reason next to it, and see [If you cannot register](#if-you-cannot-register).
-3. If a window asks for details, fill them in.
-4. Press **Pay now**, or **Send registration** if that is the button you see. If you are also
-   entering classes on your own, add those to the same cart first.
-5. Check your [status](#what-your-status-means), and tell your partner it is done. They get the
+1. Add the other classes you want, also your own solo classes. They go in the same cart.
+2. Check the cart. It shows who dances what, the fee for each dancer and the **Total**.
+
+   ![The cart with a couple class and a solo class, the fee for each dancer, the total and the pay button](/assets/images/registration/cart-total.png)
+3. Press **Pay** with the amount, or **Register** if that is the button you see.
+4. Check your [status](#what-your-status-means), and tell your partner it is done. They get the
    emails too.
 
-Classes your competitor cannot enter are hidden to keep the list short. If the list says **No
-classes fit this competitor right now**, press **Show more** to see them. Each locked class says
-why. For example, **This class needs a competitor with 2 people** means you have picked a solo
-competitor for a couples class: open **With partner** and pick or create your couple.
+**Picked the wrong partner?** On a computer, press **Change** next to the class and pick the right one.
+On a phone, remove the class in the cart and add it again.
 
 ### Changing a couple after registering
 
@@ -121,7 +152,8 @@ competitor for a couples class: open **With partner** and pick or create your co
 ## Registering in a group or formation
 
 - **Your club registers the team.** A team with more than two dancers is created by a club, not
-  by a dancer on their own. Ask your club's coach. The club's guide is
+  by a dancer on their own. On the registration page such a class says **Your organization's coach
+  enters this class**. Ask your club's coach. The club's guide is
   [Registering your dancers for an event](/school-club/registration-for-event/).
 - Teams your club entered you in are listed on your **My registration**, with the names of
   everyone on the team.
@@ -143,32 +175,59 @@ A parent can also do it for their child:
    the entry yourself.
 3. Pick the competitor and the class and pay, as above.
 
-Staff of the dancers' club can register it under **As coach**, and the event's organizer can
-always enter it for you.
+The coaches of the dancers' club can register it for the club, and the event's organizer can always
+enter it for you.
 
 ## Entering several classes
 
-- **Add them all before you pay**, including a couple or duo class. One payment covers the whole
+- **Add them all before you pay**, solo and couple classes together. One payment covers the whole
   cart.
-- A class added by mistake can be removed from the cart with **×** before you pay.
-- The cart stays on screen when you switch between **As myself**, **With partner** and
-  **As coach**, and it is kept in the same browser for a day after your last change. Entries whose
-  registration period has closed, or that are already registered, are dropped from it.
-- **To add a class later**, press **Add a class** on **My registration**. It opens the event's
-  registration with your competitor already picked.
+- **To remove a class** before you pay, press **×** next to it. If you dance an extra class that needs
+  the one you remove, the extra class is removed too, and the cart says so.
+- **The cart is kept** in the same browser for a day after your last change, also if you close the
+  page. If registration for one of the classes has closed meanwhile, the cart says so: press
+  **Remove** to register the rest.
+- **To add a class later**, press **Add a class** on **My registration**. The event's registration
+  opens and says whom you are adding a class for, for example **Adding a class for Alex & Sam**.
+  Where the two of you fit the class, you are not asked who dances. Where you don't, the page asks who
+  you are dancing with instead.
+- **To enter the same class twice**, for example with two partners, press **Add another** on the class.
+  The button is there when the event lets a dancer take part in a class more than once and another of
+  your couples or groups fits it.
+
+### A class with more than one price
+
+Some organizers sell the same class at two prices, for example one ordinary price and a lower one for
+an extra class. Then **Add** asks **Which price applies?** and lists the organizer's own names and
+prices.
+
+![Which price applies, with the two prices the organizer sells the class at](/assets/images/registration/which-price.png)
+
+1. Pick the price that is yours. Vote4Dance cannot know which one it is.
+2. Not sure? [Ask the organizer](/getting-help/#reaching-the-organizer) before you pay.
+3. The name of the price shows under the class in the cart. To change it, remove the class and add it
+   again.
 
 ## Paying
 
-- **Pay now** pays for everything in the cart at once. Once paid, your registration is final.
-- **Send registration** registers you without paying on this page:
+- **The cart shows what you pay before you pay it:** the fee for each dancer and the **Total**.
+- **Pay** with the amount pays for everything in the cart at once. If you withdraw, the
+  payment isn't refunded automatically. If the cart can't show the exact price, the button says **Pay now**, and you see the amount
+  on the payment page.
+- **Register** registers you without paying on this page:
   - If the organizer approves entries first, you pay from **My registration** once you are
     approved.
   - If the organizer takes payment their own way, for example by bank transfer, the cart shows
-    the **Total**, and **My registration** shows the organizer's instructions.
+    the **Total** and the organizer's instructions. They are on **My registration** too.
+  - If the classes are free, there is nothing to pay.
+- **Send to** your organization: your organization signs your entries before they are paid. If
+  only some of the classes in the cart need it, the cart says how many are not included in the total,
+  and you pay the rest now. See
+  [When your organization signs your entry](#when-your-organization-signs-your-entry).
 - Where the event charges per dancer, a part that has already been paid is taken into account, so
   nobody pays twice.
-- If you pay online and leave the checkout before paying, the registration is removed
-  automatically. Nothing is left half-done; just start again.
+- If you leave the payment page without paying, you are not registered. Go back with the arrow on the
+  payment page, and you are on the registration page again with your cart.
 - **Nothing is refunded automatically.** See
   [Cancelling a registration](#cancelling-a-registration).
 - **The receipt comes by e-mail**, to the account that paid. See
@@ -230,7 +289,7 @@ The full account, with what you can move to and when the button is missing, is i
 ## When your organization signs your entry
 
 Some events want your club or organization to sign the entries before they count. Then you do not
-pay when you register. You see **Registration sent. Your organization signs it next, nothing is
+pay when you register: the button in the cart says **Send to** and your organization's name. Then you see **Registration sent. Your organization signs it next, nothing is
 paid yet.**, the entry shows **Waiting for the organization**, and you get an email that says the
 same. If you have no organization, your entry is not held up.
 
@@ -262,22 +321,28 @@ To reach the organizer, see [Reaching the organizer](/getting-help/#reaching-the
 |---|---|---|
 | **Registration opens** and a date | Registration has not opened yet. The date is the day it opens. | Come back on that day. |
 | **Registration closed** and a date | Registration is over. The date is the day it closed. | Late entries are up to the organizer: ask the organizer. |
-| **You must first select/create competitors to register** | Nobody is picked yet, so no classes are shown. | Pick yourself under **Select competitor**, or press **Create competitor**. With a partner, open **With partner**. |
-| **Age missing** | A dancer has no birth date on their account. | Press **User details** and add your birth date. Your partner adds theirs on their own account. |
-| **Every dancer needs a birthdate to be registered. Missing for: …** | Every dancer you register needs a birth date, whatever the class. The names after **Missing for** have none. | Press **Add birthdate**, enter the date for each dancer named and press **Save birthdates**, then press **Send registration** again. See [A birth date for every dancer](#a-birth-date-for-every-dancer). |
-| **No classes fit this competitor right now** | Classes your competitor cannot enter are hidden to keep the list short. | Press **Show more**. The classes that do not fit are listed there, each with the reason it is locked. |
-| **This class needs a competitor with 2 people** | You picked a solo competitor for a couples class. | Open **With partner** and pick your couple, or press **Create competitors** and add your partner. If your partner has no Vote4Dance account, you can create it there. |
-| A class is locked, or **Add** is greyed out | A rule of the event or of the federation stops this competitor. | Read the reason next to the class. The common ones are explained in [Depends on your event](#depends-on-your-event). |
-| **A dancer in this team is already in …** or **This team is already in …** | Your federation allows only one class per category at an event: one age group and one level, for each dancer (solo, duo…) or each team (groups, formations). If you are in Solo Juniors 1 Rising Talent, you cannot also enter Solo Juniors 1 Ultimate Talent or Solo Children. Other categories, such as Duo or Clipdance, are not affected. | To switch, remove the other class from your cart, or withdraw from it on **My registration**, and add the one you want. See [One class per category](#one-class-per-category). |
-| **Add … first to also dance this class (doubling)** | This is an extra class. You can dance it only if you also dance your ordinary class at the event. | Add the class named in the message first. See [Dancing an extra class (doubling)](#dancing-an-extra-class-doubling). |
-| **This price is for an extra entry only.** | The organizer has a lower price for extra entries, and you have no ordinary entry yet. | Press **Ordinary price: …** under the message and add the class there. See [A lower price for an extra entry](#a-lower-price-for-an-extra-entry). |
+| **Choose your level to see your classes** | Many classes fit you, so the list waits for your level. | Press your level at the top. |
+| **When were you born?**, and classes that say **Needs birthdate** | Your account has no birth date. | Enter it on the page and press **Save**. |
+| **Birthdate missing for** a dancer, when you choose who dances | Your partner has no birth date on their account. | Press **Add birthdate** next to the name and enter it. |
+| **You need a license to enter** | The event needs a license, and you have none that counts. | Press **Add your license**. See [Getting a license](/dancer/getting-a-license/). |
+| **Every dancer needs a birthdate to be registered. Missing for: …** | Every dancer you register needs a birth date, whatever the class. The names after **Missing for** have none. | Press **Add birthdate**, enter the date for each dancer named and press **Save birthdates**, then press the pay or register button again. See [A birth date for every dancer](#a-birth-date-for-every-dancer). |
+| **No class fits right now** | None of the event's classes is open to you. | Press the line that counts the classes that don't fit, and read the reasons. |
+| **Country missing for** your partner | The class is for dancers from certain countries, and your partner's profile has none. | Your partner fills in the country on their own profile. |
+| **Set dance role** | The class needs to know if you dance as leader or follower. | See [When a class asks for your dance role](#when-a-class-asks-for-your-dance-role). |
+| **Add country** | The class is for dancers from certain countries, and your profile has none. | Press **Add country** and fill it in. |
+| **Locked**, with a reason under the class | A rule of the event or of the federation stops you. | Read the reason. The common ones are explained in [Depends on your event](#depends-on-your-event). |
+| **One class per category: you have added …** | Your federation allows only one class per category, and you have another one in the cart. | Press **Switch to this** to take this class instead. See [One class per category](#one-class-per-category). |
+| **A dancer in this team is already in …** or **This team is already in …** | Your federation allows only one class per category at an event: one age group and one level, for each dancer (solo, duo…) or each team (groups, formations). If you are in Solo Juniors 1 Rising Talent, you cannot also enter Solo Juniors 1 Ultimate Talent or Solo Children. Other categories, such as Duo or Clipdance, are not affected. | To switch, withdraw from the other class on **My registration**, and add the one you want. See [One class per category](#one-class-per-category). |
+| **Not yet**, and **Add … first to also dance this class** | This is an extra class. You can dance it only if you also dance your ordinary class at the event. | Add the class named in the message first. See [Dancing an extra class (doubling)](#dancing-an-extra-class-doubling). |
+| **This price is for an extra entry only.** | The organizer has a lower price for extra entries, and you have no ordinary entry to go with it. | If the class is in your cart, press **Ordinary price: …** under the message, or add your ordinary class again. If the class is locked in the list, add your ordinary class first. See [A lower price for an extra entry](#a-lower-price-for-an-extra-entry). |
 | **Closed** and "This team has … points this season" | Your team has too many points this season for that class level, so it moves up. | Enter the next level up instead. See [A class closed by your season points](#a-class-closed-by-your-season-points). |
-| A class you expected is missing | The organizer may not offer it in this registration period. | Ask the organizer. |
-| Your partner blocks the registration | Something is missing on your partner's account, such as a birth date or a license. | They fix it on their own account. |
-| You are not allowed to register this competitor | Some events let only the club, or only a member of the team, register. | Ask your club to register you. |
-| "This team does not belong to a club, and only club teams can enter this class." | The class only takes teams owned by a club. This team is independent, even if its dancers are club members. | A coach registers it under **As coach**: they choose the club, create the team there and register that team. See [Setting up competitors](/school-club/registration-for-event/#setting-up-competitors). |
-| "Edit the lineup in the cart before registering", or the cart refuses a team entry | The rules are checked on the lineup that dances, with skipped and replacement dancers applied. | Use **Edit lineup** in the cart to skip or replace the dancer who does not fit, for example one who is too old. Your club usually does this. |
+| A class you expected is missing | It is another level, or it is among the classes that don't fit you. | Press another level at the top, or open the line that counts the classes that don't fit. If it is not there either, the organizer does not offer it: ask the organizer. |
+| **No license yet** under your partner's name | Your partner has no license that counts for the class. | They sort it out on their own account. |
+| **Your organization's coach enters this class** | Only the club can register for the class, or it is for a group. | Ask your club's coach to register you. |
+| "This team does not belong to a club, and only club teams can enter this class." | The class only takes teams owned by a club. This team is independent, even if its dancers are club members. | A coach registers it for the club: they choose the club at the top of the page, create the team there and register that team. See [Setting up competitors](/school-club/registration-for-event/#setting-up-competitors). |
+| "Edit the lineup in the cart before registering", or the cart refuses a group | The rules are checked on the lineup that dances, with skipped and replacement dancers applied. | Use **Edit lineup** in the cart to skip or replace the dancer who does not fit, for example one who is too old. Your club usually does this. |
 | You registered in the wrong class | You do not have to withdraw and register again. | Press **Change class** on **My registration**. See [Changing class](#changing-class). |
+| **Could not check this. Try again.** | The page lost its connection. | Press **Try again**. If it is your organizations that could not be loaded, you can go on with your own registration under **Myself**. |
 | None of the above | | Ask the organizer. |
 
 ## A birth date for every dancer
@@ -286,13 +351,17 @@ Every dancer in an entry needs a birth date on their account before the entry ca
 
 1. In the cart, press **Add birthdate** under the entry.
 
-   ![The cart names the dancer without a birth date](/assets/images/registration/birthdate-missing-cart.jpg)
+   ![The cart names the dancer without a birth date](/assets/images/registration/birthdate-missing-in-cart.png)
 
 2. Enter the birth date of each dancer named and press **Save birthdates**.
 
-   ![Add birthdate](/assets/images/registration/birthdate-dialog.jpg)
+   ![Add birthdate](/assets/images/registration/birthdate-dialog.png)
 
-3. Press **Send registration** again.
+3. Press the pay or register button again.
+
+If your own birth date is missing, the page asks for it at the top as soon as you open it:
+
+![When were you born, at the top of the registration page](/assets/images/registration/birthdate-question.png)
 
 A birth date that is already on an account cannot be changed here: the dancer, or their guardian, changes it on their own account.
 
@@ -301,36 +370,36 @@ A birth date that is already on an account cannot be changed here: the dancer, o
 **Not every event works the same way.** Each organizer sets up their own event, and events under a
 federation also follow that federation's rules. The steps above work everywhere. The things below
 only apply to some events. The event's registration page always shows what applies to you: a class
-you cannot enter is shown as locked, with the reason. A federation can also put its own
-registration help at the top of the **Registration** tab, above the Vote4Dance guide.
+you cannot enter says why. A federation can also put its own registration help in the **Help** box,
+next to the list on a computer and below it on a phone.
 
 | Only if… | What it means for you |
 |---|---|
-| **…the event requires a license** | You, and your partner, need an **Active** license from the event's federation before you can enter. Pending and expired licenses do not count. See [Getting a license](/dancer/getting-a-license/). |
-| **…a class requires dance roles** | Set your dance role before you add the class. The locked class has a button that opens the roles, also when you register on your own. See [When a class asks for your dance role](#when-a-class-asks-for-your-dance-role). |
+| **…the event requires a license** | You, and your partner, need an **Active** license from the event's federation before you can enter. Pending and expired licenses do not count. Until you have one, the page says **You need a license to enter**. See [Getting a license](/dancer/getting-a-license/). |
+| **…a class requires dance roles** | Set your dance role before you add the class. The class has a button for it, **Set dance role**. See [When a class asks for your dance role](#when-a-class-asks-for-your-dance-role). |
 | **…only certain people may register** | Some events let only a member of the team, or only the club, register a competitor. If you are not allowed, ask your club to register you. |
-| **…the event asks which club you represent** | Pick the club from your approved club memberships. If you belong to more than one club, you are asked for every class you add, since you can dance for a different club in each class; the club you picked last is already filled in. |
+| **…the event asks which club you represent** | If you are an approved member of one club, you represent it and nothing is asked. If you belong to more than one, the cart asks once, and your answer is used for all your classes in the cart. A dancer without an approved club cannot enter such a class. |
 | **…a group or formation class only accepts club teams** | Only a team owned by a club can enter. Ask your club to register the team. |
-| **…custom team names are not allowed** | Custom names are off unless the federation allows them for the class or the registration form asks for a team name. The custom name option is hidden, and your own names are used. |
+| **…custom team names are not allowed** | Custom names are off unless the federation allows them for the class or the registration form asks for a team name. Your own names are used. |
 | **…the event uses classes you move up through** | You can only enter the class you are in. Classes and age groups can change between seasons without you applying. See [Class transfer](/dancer/class-transfer/) and [Age transfer](/dancer/age-transfer/). |
 | **…your club checks in its dancers on the day** | If the organizer uses **Organization check-in**, your club marks each of its entries as **Participating** or **Cancelled**, and signs. An entry your club marks **Cancelled** is cancelled when the organizer applies the check-in, even if you are in the hall. An entry is not cancelled just because your club has not signed. Make sure your club knows you are coming. |
 
 ### When a class asks for your dance role
 
 Some classes, for example a Jack & Jill or a mix & match, need to know whether you dance as
-**Leader** or **Follower**. Until your competitor has a role, the class is locked with
-**Dance role** above it.
+**Leader** or **Follower**. Until you have a role, the class says **Choose if you dance as leader or
+follower**.
 
-![A class locked until the dancer has a dance role, with the Edit competitors button](/assets/images/registration/dance-role-locked-class.png)
+![A class with the button Set dance role](/assets/images/registration/set-dance-role.png)
 
-1. Press **Edit competitors** above the locked class.
+1. Press **Set dance role** on the class.
 2. Next to your name, change **No role** to **Leader** or **Follower**. In a couple, choose a
    role for each of you.
 
-   ![Edit competitors with the dance role next to the dancer's name](/assets/images/registration/dance-role-solo-edit.png)
+   ![The dance role next to the dancer's name](/assets/images/registration/dance-role-solo-edit.png)
 3. Press **Save changes**. The class opens, and you can press **Add**.
 
-The role is saved on your competitor, so you can change it the same way later.
+The role is saved, and is used the next time you register too.
 
 ### One class per category
 
@@ -339,10 +408,11 @@ event: one age group and one level. You choose which level to dance, for example
 Ultimate Talent, but not both. For solos, duos and similar categories this applies to each
 dancer; for groups and formations it applies to each team.
 
-Once one of these classes is in your cart or registered, the other classes of that category are
-greyed out and say which class you, or your team, are already in.
+Once one of these classes is in your cart, the other classes of that category say **One class per
+category: you have added** and which one. Press **Switch to this** to take another one instead. If you
+are already registered in one, the others are locked and say which class you, or your team, are in.
 
-![A class locked because the dancer is already in another level of the same category](/assets/images/registration/one-class-per-category.png)
+![A class that says one class per category, with the button Switch to this](/assets/images/registration/switch-class.png)
 
 - **Some federations allow an extra class.** See
   [Dancing an extra class (doubling)](#dancing-an-extra-class-doubling).
@@ -350,7 +420,8 @@ greyed out and say which class you, or your team, are already in.
   Duo, Clipdance or Freestyle, in the class that fits.
 - **Groups and formations:** each team may be in only one class of the category, but its dancers
   may also dance in your club's other teams, in any class.
-- **To change your mind**, remove the class from your cart, or withdraw from it on
+- **To change your mind** before you pay, press **Switch to this** on the class you want. After you
+  have registered, withdraw from the class on
   [My registration](/dancer/my-registration/#withdrawing-from-a-class), and then add the other.
 
 ### Dancing an extra class (doubling)
@@ -359,19 +430,21 @@ Some federations let you dance one more class at the same event, beside your ord
 called doubling. A Junior couple in A may also dance Youth A, for example. Your federation decides
 which classes can be combined, and at which events.
 
-1. Find the extra class in the list. Until you have added your ordinary class, it says **Add …
-   first to also dance this class (doubling)**.
+1. Find the extra class in the list, tagged **Doubling**. Until you have added your ordinary class, it
+   says **Not yet**, and **Add … first to also dance this class**.
 
-   ![Youth A says to add Junior A first](/assets/images/registration/doubling-add-first.png)
+   ![The extra class says which class to add first](/assets/images/registration/doubling-not-yet.png)
 2. Press **Add** on your ordinary class.
-3. The extra class now says **Doubling — with …** and the name of your ordinary class. Press
-   **Add** on it too.
+3. The extra class now has an **Add** button and says which class it goes with, for example **An older
+   age group, as an extra class with Junior A**. Press **Add** on it too.
 
-   ![Junior A is added and Youth A is open as doubling](/assets/images/registration/doubling-open.png)
-4. Send the registration as usual.
+   ![The ordinary class is added and the extra class can be added](/assets/images/registration/doubling-open-to-add.png)
+4. Pay or register as usual.
 
-- **The organizer may have a separate price for doubling**, under a heading of its own in the list.
-  Then add your ordinary class under the usual heading and the extra class under the doubling one.
+- **The organizer may have a separate price for doubling.** Then the page asks **Which price
+  applies?** when you add a class. See
+  [A class with more than one price](#a-class-with-more-than-one-price).
+- **If you remove your ordinary class from the cart,** the extra class is removed with it.
 - **You have to dance your ordinary class too.** To withdraw from it, or change to another class,
   withdraw from the extra class first.
 - **If you are already registered** in your ordinary class, you can add the extra class later, as
@@ -381,42 +454,49 @@ which classes can be combined, and at which events.
 
 ### A lower price for an extra entry
 
-Some organizers have a lower price for an extra entry, under a heading of its own in the list. You
-can use it when you double a class and have entered your ordinary class, or when every dancer in the
-entry also dances in the other format: a couple class beside your solo, or a solo class beside your
-couple. Enter the ordinary class at the ordinary price first. Both can be in the same cart.
+Some organizers have a lower price for an extra entry. You can use it when you double a class and
+have entered your ordinary class, or when every dancer in the entry also dances in the other format:
+a couple class beside your solo, or a solo class beside your couple.
 
-Until then the class is locked:
+1. Press **Add** on your ordinary class first. It is added at the ordinary price.
+2. Press **Add** on the extra class. The page asks **Which price applies?** if the class has both
+   prices. Pick the one for the extra entry.
+3. Pay for both together. If you already are registered in your ordinary class, you can add the extra
+   one on its own.
 
-![A locked class that says the price is for an extra entry only, with a link to the ordinary price](/assets/images/registration/extra-entry-locked.png)
+Good to know:
 
-Press **Ordinary price: …** to open the heading where the class has its ordinary price. Two solo
-classes, such as one in Latin and one in Standard, are two ordinary entries.
+- **Without an ordinary entry**, **Add** takes the ordinary price without asking. A class that is only
+  sold as an extra entry stays locked until you have added your ordinary class.
+- **If you remove the ordinary class from the cart**, the extra entry can no longer have the lower
+  price, and you cannot pay yet. Press **Ordinary price: …** under the message to keep the class at the
+  ordinary price.
+
+  ![The cart says that the price is for an extra entry only, with a button for the ordinary price](/assets/images/registration/extra-entry-cart.png)
+- **Two solo classes**, such as one in Latin and one in Standard, are two ordinary entries.
+- **Myself and an organization have a cart each.** The ordinary and the extra entry must be in the
+  same cart, or the ordinary one already registered.
 
 ### A class closed by your season points
 
 Some federations close a class level to a team once it has earned enough points this season. A
 team in Rising Talent that reaches 18 points, for example, dances Ultimate Talent from then on.
 
-When you pick the team, the registration page shows how many points it has this season, next to
-the team picker. The points are counted on the day of the event, the same way the class list counts
-them.
+Above the class list, the registration page shows the points you have this season as a solo dancer. If
+you came from **Add a class** on **My registration**, it shows the points of the couple or solo you came
+from. The points are counted on the day of the event, the same way the class list counts them.
 
-A class the team's points have closed stays in the list, so you can see why it is not open:
+A class the points have closed stays in the list, so you can see why it is not open:
 
-- It has a grey **Closed** tag next to its name, and the **Add** button is off.
+- It has the tag **Closed** next to its name, and no **Add** button.
 - The reason names the level: "This team has 18 points this season. From 18 points, it can no
   longer enter Rising Talent."
-- The line under it says which federation's rule it is. Questions about the rule go to your club or
-  the federation.
 - **See the season ranking** opens the federation's season ranking, where you can check the results
   behind the points. The link is only there when the federation publishes its season ranking.
 
-![A class closed by the team's season points, with the points next to the team picker and the note under the list](/assets/images/registration/season-points-closed-class.png)
+![A class closed by season points, with the reason and the points above the list](/assets/images/registration/closed-by-points.png)
 
-Under the list a note says: "An entry made before the team reached 18 points stays. Only new
-entries follow the limit." So a class you entered before your team reached the limit is not taken
-away. Only new entries are refused.
+A class you entered before your team reached the limit is not taken away. Only new entries are refused.
 
 **What to do:** enter the next level up, which is still open. If the points look wrong, ask your
 club or the federation.

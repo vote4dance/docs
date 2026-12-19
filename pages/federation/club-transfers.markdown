@@ -25,13 +25,13 @@ and what changes afterwards.
 
 | Record | What it answers | Who changes it | Federation step? |
 |---|---|---|---|
-| **Club membership** | Is this dancer a member of the club? | The dancer (**Join organization** / **Leave organization**) and the club's staff | None. You are not involved. |
+| **Club membership** | Is this dancer a member of the club? | The dancer (**Join as a dancer** / **Leave organization**) and the club's staff | None. You are not involved. |
 | **License organization** | Which club does this dancer's federation license name? | You, with **Change organization** on the license | Yes: an immediate reissue |
 | **Team ownership** | Which club owns this group or formation? | You (**Move**, **Release to independent**), or the owning club files a request that you **Approve** | Yes: immediate, or approved and dated |
 | **Representation rows** | Which club does a competitor represent when no license says so? | You, on the organization's **Transfers** tab | Yes: immediate |
 
 There is a fifth, narrower record. When the rule **Ask which organization each dancer represents**
-is on, the registrant picks a club per dancer on each registration. That choice lives on the
+is on, the registrant picks a club for each dancer who is a member of more than one. That choice lives on the
 registration only. See [Registration](#registration-which-club-a-dancer-represents).
 
 Couples created by the **result import** also carry their club as a **tag in their name**, for
@@ -400,7 +400,7 @@ status.
 
 ## Club membership changes
 
-A dancer joins a club with **Join organization** and leaves with **Leave organization**. The club's
+A dancer joins a club with **Join as a dancer** and leaves with **Leave organization**. The club's
 Manager or Administrator approves joins where the club requires it. **You get no queue item and
 set no dates.**
 
@@ -423,8 +423,9 @@ the time it is the license.
 
 ## Registration: which club a dancer represents
 
-A dancer who is an approved member of several clubs can be asked, per registration, which club
-they represent.
+A dancer who is an approved member of several clubs can be asked which club they represent when they
+register. The registration page asks once, and uses the answer for all the dancer's classes in the
+cart.
 
 - **Your side:** the rule **Ask which organization each dancer represents**, in the **Federation
   rules** editor of a discipline, a category or a single class under `Federation → Structure`. The
@@ -542,7 +543,7 @@ For couples created by the result import, see
    **Release to independent**.
 3. If neither partner has an active dancer license: **Assign organization** on the new club's
    Transfers tab instead of step 1
-4. Tell the dancers to **Join organization** at the new club and leave the old one. Registration
+4. Tell the dancers to **Join as a dancer** at the new club and leave the old one. Registration
    club choice uses membership.
 5. Record the decision
 6. Check upcoming entries: existing ones still show the old club
