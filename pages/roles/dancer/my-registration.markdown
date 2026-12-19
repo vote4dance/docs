@@ -50,7 +50,7 @@ The card at the top tells you what is left, and counts it (**1 thing left**). It
 
 | What it says | What it means | What you do |
 |---|---|---|
-| **Pay** and an amount | The organizer has approved classes you have not paid for yet. | Press **Pay now** and pay by card. Everything still unpaid at the event is paid at once. Once paid, your registration is final. |
+| **Pay** and an amount | The organizer has approved classes you have not paid for yet. | Press **Pay now** and pay by card. Everything still unpaid at the event is paid at once. If you withdraw, the payment isn't refunded automatically. |
 | **Pay as the organizer describes** | The organizer takes payment their own way, for example by bank transfer or at the desk. Their instructions are shown below. | Follow the instructions. |
 | **Payment in progress** | You have paid by card and the payment is being confirmed. | Wait a minute: the class turns **Paid** on its own. |
 | **Waiting for the organizer to approve your registration** | The organizer approves registrations by hand. | Nothing yet. If the event takes card payment, you can pay once you are approved. |
@@ -155,7 +155,8 @@ a refund, [contact the organizer](/getting-help/#reaching-the-organizer).
 
 ### The buttons at the top
 
-- **Add a class** opens the event's registration with your competitor already picked.
+- **Add a class** opens the event's registration. It already knows who dances: you, or you and your
+  partner.
 - **Add to calendar** downloads your round times, to open in your phone's or computer's calendar.
 - **Vote4Dance ID** shows the QR code the desk scans. See [Your Vote4Dance ID](/dancer/vote4dance-id/).
 
@@ -279,7 +280,7 @@ You can see it before you register: on the class list, a class that dances to yo
 tag such as **Own music · max 1:30**. The limit is a longest length (**max 1:30**), a shortest
 length (**min 2:30**) or both (**2:30–3:00**).
 
-![A class that dances to your own music](/assets/images/my-registration/music-class-tag.png)
+![A class that dances to your own music](/assets/images/registration/own-music-tag.png)
 
 You do not have to upload when you register. After you have registered, upload from **My registration**.
 

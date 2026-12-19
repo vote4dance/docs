@@ -64,7 +64,8 @@ event: one age group and one class level. You choose who it applies to, per cate
 What dancers, clubs and organizers then see:
 
 - On the registration page, the other classes of the category are locked as soon as one is in the
-  cart or registered, with the class the dancer or team is already in. See
+  cart or registered, with the class the dancer or team is already in. Before paying, **Switch to
+  this** takes the other class instead. See
   [One class per category](/dancer/registration-for-event/#one-class-per-category).
 - Each category counts on its own: a dancer can still dance Solo, Duo and Clipdance.
 - **Per dancer:** adding a dancer to a registered team, or bringing one into a lineup, is checked
