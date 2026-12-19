@@ -31,6 +31,7 @@ child_nav_order: reversed
 * Federation: Someone whose application to a club you decline now gets an email about it (see [Applications to an organization without administrator](/federation/members/#applications-to-an-organization-without-administrator))
 * Federation: **Club membership required** can now be set for a competition level too, so you can require a club at your championships and still let dancers without one enter other competitions (see [Club membership required](/federation/divisions/#club-membership-required))
 * Federation: In the **Federation rules** editor, a rule's name and description stay readable in a narrow window. When there isn't room for both, the rule's field goes under the text instead of squeezing it (see [Setting federation rules](/federation-rules/editor/))
+* Federation: On a phone or in a narrow window, the rule search and the list of topics in the **Federation rules** editor no longer cover the rules while you scroll (see [Setting federation rules](/federation-rules/editor/))
 
 ## 2026-12-18
  ⭐ **New**
