@@ -9,6 +9,7 @@ help:
   public.organization.admin: permissions
   public.organization.member: members
   public.organization.teams: competitors
+  public.organization.teams.without-dancers: results-without-dancers
   public.organization.registrations: registration
   public.organization.registrations-to-pay: paying-entries-your-coaches-sent
   public.organization.federation: federation
@@ -150,6 +151,7 @@ The list opens on **This season**. Switch with the buttons above it:
 | **This season** | Competitors entered in a competition that has not ended yet, competitors that competed since the season started, and new competitors that have not competed yet |
 | **Entered** | Competitors entered in a competition that has not ended yet |
 | **Earlier seasons** | The rest: competitors that last competed before this season and are not entered. These are often old partnerships from claimed results. |
+| **Without dancers** | Results where the dancers started for your club, but no account is linked to them. Only there when the club has such results. See [Results without dancers](#results-without-dancers). |
 
 The season starts on the date your club's federation sets. A club without a federation sees the last twelve months as this season.
 
@@ -167,6 +169,7 @@ The list is sorted by name. Click a column heading to sort by it. Use **Search b
 | Create a competitor | **Create competitors** below the list | Coach, Manager, Administrator |
 | Edit a competitor | **Edit competitors** on the row | Coach, Manager, Administrator |
 | Delete a competitor | **Delete** in the edit window. It is disabled once the competitor has registrations. | Coach, Manager, Administrator |
+| Add dancers to results | **Add dancers** on a row under **Without dancers** | Coach, Manager, Administrator |
 
 In the edit window:
 
@@ -182,6 +185,35 @@ A new competitor made here needs at least two dancers before **Save changes** is
 Only the owning club's approved coaches, managers and administrators can change a club-owned competitor. Editing the dancers or the name of a competitor that is already registered creates a new version, and the window warns you: "Saving changes will create a new competitor version. Open competition registrations will stay pinned to their current version — review override lists if needed."
 
 Moving a competitor to another club is done by the federation. See [Club transfers](/federation/club-transfers/).
+
+### Results without dancers
+
+Some results from earlier competitions only have the dancers' names, with no Vote4Dance account behind them. The dancers then do not see those results or their ranking on their profiles. If the dancers are members of your club, you can add them yourself.
+
+1. Open **Competitors** and choose **Without dancers** above the list.
+2. Look for a row marked **1 member matches** or **2 members match**. Those rows come first.
+3. Press **Add dancers** (**Add dancer** for a single dancer).
+4. Check each name. The window shows what the results say and which member it found. Is it someone else? Press **Not this person**, and that place stays empty.
+5. Press **Add 2 dancers**. The button says how many you are adding.
+
+![The Competitors screen opened on Without dancers, with two rows where members match](/assets/images/club-admin/without-dancers.png)
+
+![The window that asks who the two dancers are, with a matching member for each](/assets/images/club-admin/add-dancers-to-results.png)
+
+The results and the ranking now show on the dancers' profiles. Each dancer gets an e-mail that says who added the results, with a link to [take them off again](/dancer/creating-and-getting-a-ranking/#when-your-club-added-your-results). If the dancer is under 18, a parent linked to them under [Family](/dancer/family/) gets the e-mail too.
+
+Vote4Dance suggests a member only when it is sure enough:
+
+- The member has the same member number as in the results, or
+- nobody has that number, or the results have none, and the member has the same name **and** birth year.
+
+| What you see | What it means |
+|---|---|
+| **Nobody in the club matches** | No approved member fits. Is the dancer in your club? Ask them to join it, and check that their name and birth date in Vote4Dance are right. |
+| **1 member matches** on a couple | Only one of the two is a member who fits. Add that one now. The row stays until the other place has its dancer. |
+| **Taken off by the dancer** | The dancer took the results off their profile. You cannot add them again; they can add the results themselves. |
+
+Dancers who are not members of your club can add the results themselves in the Vote4Dance app, with **Claim past results** on their **Profile**.
 
 ## Registration
 
