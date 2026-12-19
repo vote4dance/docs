@@ -9,9 +9,8 @@ child_nav_order: reversed
 ---
 
 # Release notes
-## 2026-12-18
+## 2026-12-19
  ⭐ **New**
-* Scrutineer: A registration period can be for **Extra entries only**, such as doubling at a lower price. Dancers can then enter a class at that price only beside an ordinary entry: their ordinary class for a doubled class, or a couple class for a solo (and the other way round). Until then the class is locked on the registration page, with a link to the ordinary price. Sign-ups already made without an ordinary entry get the tag **Breaks a rule** (see [A lower price for extra entries](/manager-guide/registration-periods/#a-lower-price-for-extra-entries))
 * Public: **Clubs & schools** in the top menu lists every approved club and dance school. Search by name, short letters, town or federation, or pick a country or a dance. **Organizations** on a federation's page now opens the same list with only that federation's clubs. It is open to everyone, and the clubs can be found in search engines too (see [Find your club](/dancer/applying-for-a-school-club/#find-your-club))
 * Public: Clubs have a new public page with the season in numbers, their groups, results and next competitions, all filled in by themselves. Administrators can add a **Logo** and a **Cover photo** under **Edit organization** (see [Your club's public page](/school-club/club-page/))
 * Public: Administrators of a club now see **Get your club ready** on the club's page: a list of what is left to do, such as adding a logo, telling the dancers to join and having a second administrator. Each task has a button and ticks itself off (see [Get your club ready](/school-club/club-page/#get-your-club-ready))
@@ -21,15 +20,21 @@ child_nav_order: reversed
 * Federation: When a club has no administrator, you can make one of its members **Administrator** yourself with **Make administrator** (see [When the person is already a member](/federation/members/#when-the-person-is-already-a-member))
 
  🛠️ **Improvements**
+* Public: A club's address, email address and phone number are no longer shown to visitors. Only the club's coaches, managers and administrators, and its federation, see them (see [What the page shows](/school-club/club-page/#what-the-page-shows))
+* Public: On a club's page, **Join organization** is now called **Join as a dancer**
+* Public: When you join a club, you can now fill in a missing birth date, gender or nationality right there, instead of being told "Missing profile information". The window also says who is joining, and a parent can open their child's account from it, so that the child becomes the member and not the parent (see [Joining your club](/dancer/applying-for-a-school-club/#how-it-works))
+* Federation: Someone whose application to a club you decline now gets an email about it (see [Applications to an organization without administrator](/federation/members/#applications-to-an-organization-without-administrator))
+
+## 2026-12-18
+ ⭐ **New**
+* Scrutineer: A registration period can be for **Extra entries only**, such as doubling at a lower price. Dancers can then enter a class at that price only beside an ordinary entry: their ordinary class for a doubled class, or a couple class for a solo (and the other way round). Until then the class is locked on the registration page, with a link to the ordinary price. Sign-ups already made without an ordinary entry get the tag **Breaks a rule** (see [A lower price for extra entries](/manager-guide/registration-periods/#a-lower-price-for-extra-entries))
+
+ 🛠️ **Improvements**
 * Federation: **Season points** now shows the **Date of birth** of solo dancers, couples and duos, on the page and in **Export CSV**. Only the federation's staff see it; the public season ranking does not show it (see [Season points](/federation/class-point-limits/#season-points))
 * Public: When you add a child under **Family** and an account with the same name and birth date already exists, Vote4Dance now tells you and suggests bringing that account in, so your child's results and registrations stay in one place. You can still add a new account. Before, a second account was made without a word (see [If your child may already have an account](/dancer/family/#if-your-child-may-already-have-an-account))
 * Public: The registration page now opens with the right competitor. **Add a class** on **My registration** opens **With partner** with your couple picked when you dance as a couple, and otherwise the page opens on **As myself** with your own name. Before, dancers with both a solo and a couple could land on **With partner** with a number instead of a name, and be offered the solo classes (see [Entering several classes](/dancer/registration-for-event/#entering-several-classes))
 * Scrutineer: The invitation and **Notify** emails to a judge now list every day the judge is needed, finals included. **Your classes** has one line per class and day with its start and rounds, such as **Round 1, Final**, and each day says when the judge starts. Before, only the first round of each class was listed, so a final on another day was missing (see [In the invitation email](/manager-guide/judge-schedules/#in-the-invitation-email))
 * Scrutineer: A sign-up that was cancelled and then made again in another registration period now belongs to the new period. Before, it stayed in the first one and could get the tag **Breaks a rule** although it was made at the ordinary price
-* Public: A club's address, email address and phone number are no longer shown to visitors. Only the club's coaches, managers and administrators, and its federation, see them (see [What the page shows](/school-club/club-page/#what-the-page-shows))
-* Public: On a club's page, **Join organization** is now called **Join as a dancer**
-* Public: When you join a club, you can now fill in a missing birth date, gender or nationality right there, instead of being told "Missing profile information". The window also says who is joining, and a parent can open their child's account from it, so that the child becomes the member and not the parent (see [Joining your club](/dancer/applying-for-a-school-club/#how-it-works))
-* Federation: Someone whose application to a club you decline now gets an email about it (see [Applications to an organization without administrator](/federation/members/#applications-to-an-organization-without-administrator))
 
 ## 2026-12-17
  ⭐ **New**
