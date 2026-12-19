@@ -11,6 +11,7 @@ help:
   manager.comp.registration.organization-signing.reminders: send-reminders
   manager.comp.registration.places: approve-up-to-the-class-limit
   manager.comp.registration.paid-twice: paid-twice-after-cancelling
+  manager.comp.registration.paid-twice.cancelled: refund-a-cancelled-sign-up
   manager.comp.registration.data: data-transfer
   manager.comp.registration.start-list: when-the-start-list-and-a-registration-differ
   manager.comp.registration.start-list.refused: when-applying-is-refused
@@ -197,7 +198,7 @@ Cancelling never refunds anything by itself, whoever cancels: you decide whether
 
 An example, in a registration period where one class costs SEK 250 and two or more cost SEK 375:
 
-| The dancer paid SEK 375 for four classes and | The remaining classes cost | Suggested refund |
+| The dancer paid SEK 375 for four classes and | The remaining classes cost | Suggested refund in all |
 |---|---|---|
 | cancels two of them | SEK 375 | Nothing |
 | cancels three of them | SEK 250 | SEK 125 |
@@ -207,18 +208,20 @@ An example, in a registration period where one class costs SEK 250 and two or mo
 
 1. On the **Sign-ups** tab, open the filter on the **Status** column, tick **Cancelled** and press **OK**.
 2. Click **+** on the sign-up to open it, then **Payment**.
-3. Press **Refund…** if the form is folded away. The suggested amount is filled in, and a line above says how it was worked out. When the remaining classes cost as much as was paid, the line says there is nothing to refund and the amount is empty.
+3. Read the suggestion for this class, then press **Refund…**. The suggested amount is filled in. When nothing is suggested, the amount is empty.
 4. Change the amount if you have agreed on something else, for example to keep a fee. You can refund up to the amount after **Max**.
 5. Press the **Refund** button and confirm.
+6. If another class of the same payment was cancelled too, open it through its link in the dialog and refund its part as well.
 
 ![The Payment dialog of a cancelled sign-up: one payment of SEK 375 for 4 entries, each with the price it was sold for, and SEK 125 filled in as the refund](/assets/images/registration/refund-cancelled-dialog.png)
 
 Good to know:
 
-- **Each class shows what it was sold for.** With a price for several classes, the classes are priced in the order they were registered: the first at the full price, the next at what it added. In the example they are SEK 250, 125, 0 and 0, so a class can cost SEK 0 without being free of charge.
-- **Several cancelled classes in one payment.** The suggestion is put on the classes that were cancelled, so one of them can say there is nothing to refund while another has an amount. A line such as "Latin Solo E-klass A was cancelled too: SEK 125 if you refund it." has a link to that one.
+- **Each class shows what it was sold for.** With a price for several classes, the classes are priced in the order they were registered: the first at the full price, the next at what it added. In the example they are SEK 250, 125, 0 and 0, so a class can cost SEK 0 without being free of charge. For a couple, the prices of both dancers are added together.
+- **Several cancelled classes in one payment.** Each cancelled class gets its own part of the suggestion. In the example, a dancer who cancels all four gets SEK 250, 125, 0 and 0: SEK 375 in all. A line such as "Latin Solo E-klass A was cancelled too: SEK 125 if you refund it." has a link to the other class. You can also refund everything from one class: type the whole sum, up to **Max**.
 - **Older payments** are shown as they were recorded: the payment split evenly over its classes, or **Amount not recorded**. The suggestion works for them too.
 - **If you have changed the prices** of the registration period since the dancer paid, check the suggestion. It uses the prices the period has now.
+- **If a dancer in a couple was replaced** after the payment, check the suggestion too. It counts the classes of the dancers who are in the couple now, and can be too high.
 
 ### Paid twice after cancelling
 
@@ -234,7 +237,7 @@ To list only these sign-ups, open the filter on the **Payment** column, tick **P
 
 ![The Payment column's filter with Yes, No and Paid twice, to refund](/assets/images/registration/paid-twice-payment-filter.png)
 
-Once you have refunded it, the tag turns grey and reads, for example, **Paid twice · SEK 150 refunded**. A cancelled sign-up that kept its payment gets a grey tag such as **Cancelled · paid SEK 150**. That money is not marked as owed: the cancellation e-mail told the dancer that cancelling does not refund. Refund it only if you decide to (see [Refund a cancelled sign-up](#refund-a-cancelled-sign-up)).
+Once you have refunded it, the tag turns grey and reads, for example, **Paid twice · SEK 150 refunded**. A cancelled sign-up that kept its payment gets a grey tag such as **Cancelled · paid SEK 150**. The amount is what that class was sold for, which can be more than the suggested refund; a class sold for SEK 0 gets no tag. That money is not marked as owed: the cancellation e-mail told the dancer that cancelling does not refund. Refund it only if you decide to (see [Refund a cancelled sign-up](#refund-a-cancelled-sign-up)).
 
 **Refund the first payment:**
 
