@@ -223,6 +223,22 @@ Good to know:
 - **If you have changed the prices** of the registration period since the dancer paid, check the suggestion. It uses the prices the period has now.
 - **If a dancer in a couple was replaced** after the payment, check the suggestion too. It counts the classes of the dancers who are in the couple now, and can be too high.
 
+### When a refund doesn't go through
+
+A refund can look done and still fail afterwards, sometimes days later. The usual reason is that the card has been closed. The dancer then gets nothing, and the money goes back to your Stripe account.
+
+Vote4Dance takes the failed refund off the sign-up's payment, so it no longer counts as refunded. If you made other refunds of the same payment, they stay. You don't get a message about it, so look at the sign-up if a dancer says that the money never came.
+
+**To see what happened:**
+
+1. Find the sign-up on the **Sign-ups** tab and click **+** to open it.
+2. Look for **refund-failed** in its history, with the date, the amount and, when Stripe gives one, the reason. The amount is in the currency's smallest unit: 12500 is SEK 125. Press **Show more** if the line isn't there.
+
+**To pay the dancer back:**
+
+- If the card has been closed, refunding to it again will fail again. Agree with the dancer on another way, such as a bank transfer. Vote4Dance doesn't know about money you pay outside it, so the payment is still shown as not refunded.
+- Otherwise, refund it again from **Payment**, as above.
+
 ### Paid twice after cancelling
 
 A dancer who cancels a paid sign-up and registers for the same class again ends up with one sign-up, not two: the cancelled one is reused, so the dancer does not appear under **Cancelled**. If the dancer paid again, both payments belong to that sign-up, and the first one is money you should give back. The amount is worked out as for [any cancelled sign-up](#refund-a-cancelled-sign-up): what was paid in all, less what the classes the dancer still has cost.

@@ -39,6 +39,7 @@ child_nav_order: reversed
 * Scrutineer: The **Payment** dialog of a cancelled sign-up now suggests what to refund: what was paid, less what the remaining classes cost. You can change the amount, and cancelling still doesn't refund by itself. The amount under **Paid twice** is worked out the same way (see [Refund a cancelled sign-up](/manager-guide/entries-and-participants/#refund-a-cancelled-sign-up))
 * Scrutineer: When one payment covers several classes, the **Payment** dialog now shows what each class was sold for, instead of the payment split evenly. This goes for new payments; older ones are shown as before, with **Amount not recorded** where nothing is known (see [Refund a cancelled sign-up](/manager-guide/entries-and-participants/#refund-a-cancelled-sign-up))
 * Scrutineer: Results can now be sent to WDSF only when every round is confirmed, not just closed. A final you re-opened and corrected can no longer go out with its old places (see [Send results and close on WDSF](/manager-guide/wdsf/#send-results-and-close-on-wdsf))
+* Scrutineer: When a refund you made doesn't go through, for example because the dancer's card has been closed, the sign-up no longer stays refunded. The amount is taken off again and **refund-failed** is added to the sign-up's history, so you can see that the dancer still hasn't got the money. A shop order that was refunded in full goes back to **Paid**, and its tickets stay cancelled (see [When a refund doesn't go through](/manager-guide/entries-and-participants/#when-a-refund-doesnt-go-through))
 
 ## 2026-12-18
  ⭐ **New**
