@@ -44,7 +44,8 @@ federation shows its clubs.
 
 ![One federation's clubs: the label with the federation's name above the list](/assets/images/club-pages/federation-clubs.png)
 
-Clubs you belong to are at the top of the list when you are signed in. **Not set up yet** means
+Clubs you belong to are at the top of the list when you are signed in. After them come the clubs in your own
+country, then all the others. **Not set up yet** means
 that nobody has filled in the club's page; you can join it all the same.
 
 The list has the clubs a federation has approved. If yours is missing, ask the club for the
