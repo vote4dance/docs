@@ -32,9 +32,9 @@ federation wants are arranged with the federation, outside Vote4Dance.
 
 ![The Federation screen while the federation has not approved the club yet, with the draft notice above it](/assets/images/club-admin/federation-waiting-for-approval.png)
 
-**Dancers cannot find a draft club.** A new club starts as a draft. While it is one, the screen
-also says "Your organization is a draft", and dancers cannot find the club in the list of
-organizations or on the federation's page. When the club is ready, an **Administrator** of the club
+**A draft club does not show on its federation's page.** A new club starts as a draft. While it is
+one, the screen also says "Your organization is a draft", and dancers do not see the club on the
+federation's page. When the club is ready, an **Administrator** of the club
 opens its home page, chooses **Edit organization** and sets **State** to **Active**.
 
 **A club belongs to one federation at a time.** Applying to a second is refused with "The

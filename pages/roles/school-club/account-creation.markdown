@@ -1,10 +1,13 @@
 ---
 layout: page
 title: Creating your club
-description: Create your school or club as an organization in Vote4Dance, which can have several administrators.
+description: Claim the page your school or club already has in Vote4Dance, or create a new one, and give other people a role.
 permalink: /school-club/account-creation/
 parent: School/Club
 nav_order: 1
+help:
+  public.organization.setup: step-2-find-or-create-the-organization
+  public.organization.claim: claim-your-clubs-page
 ---
 
 # Creating your club
@@ -27,18 +30,18 @@ Dancers do not create a club. They create a personal account instead, see [Creat
 ## Where to go
 
 You need a personal Vote4Dance account first. The club has no login of its own: you reach it
-from your own account. Then you create the organization, or, if your federation has
-already created it, you ask to be made its administrator.
+from your own account. Most clubs that compete already have a page, because their federation
+made one. Then you [claim it](#claim-your-clubs-page). Otherwise you create the organization.
 
 ## Before you start
 
 - The club's official name, and a short tag in capitals (like `V4D` or `DSF`) used where space is tight
 - A contact email, phone and website for the club
 - Its address, city and country
-- A short **About** text
+- A short **About** text, a logo and a wide photo of your dancers
 - Who else should administer it. Decide this now, not later
 
-## Step-by-step: Create the organization
+## Step-by-step: Put your club on Vote4Dance
 
 ### Step 1: Personal account first
 
@@ -48,29 +51,37 @@ code. There is no password to invent; an older account may still have one. See
 [Creating your account](/dancer/account-creation/) for the form that follows a new address. It is
 the same one for everybody.
 
-### Step 2: Create the organization
+### Step 2: Find or create the organization
 
-1. Open your federation's page on vote4dance.com and open **Organizations**. If you are not in
-   any club yet, **Browse federations** on **My account** takes you to the federations.
-2. Look for your club in the list first. If it is there, do not create it again: see
-   [If your club was created by your federation](#if-your-club-was-created-by-your-federation).
-3. Press **Add organization**. The **Organization details** form opens.
-4. Fill in the fields below and press **Save changes**.
+1. Open **Clubs & schools** in the top menu on vote4dance.com and press **Set up your club** at
+   the bottom of the page.
+2. Type at least two letters of the club's name or its short letters.
+3. If your club is in the list, do not create it again: press **Claim it**, or
+   **Ask to help run it** when it already has an administrator. See
+   [Claim your club's page](#claim-your-clubs-page).
+4. If it is not there, press **Add a new club**. The **Organization details** form opens.
+5. Fill in the fields below and press **Save changes**. The club's page opens, with you as its
+   first Administrator.
+6. Apply to your federation from the club's **Federation** screen. Until the federation approves
+   the club, it is not listed under **Clubs & schools**. See
+   [Joining a federation](/school-club/joining-a-federation/).
 
-A club you create from a federation's page also applies to that federation, so it shows there as
-**Pending** until the federation approves it. See [Joining a federation](/school-club/joining-a-federation/).
+![Put your club on Vote4Dance: one club to claim, and one that already has an administrator](/assets/images/club-pages/set-up-your-club.png)
 
-Once you are a member of a club, **Organization** in the menu under your name opens the list of
-organizations, which has the same **Add organization** button.
+You can also create the club from your federation's page, under **Organizations**, with
+**Add organization**. It then applies to that federation at the same time and shows there as
+**Pending** until the federation approves it.
 
 | Field | Notes |
 |---|---|
 | **Short letters** | A short capital tag, such as `V4D` or `DSF`. It shows in start lists and results where the full name will not fit. Required. |
 | **Organization name** | The full name of the club. Required. |
-| **Country**, **City**, **Address** | Where the club is. Required. |
-| **Email** | The club's contact address. Required. |
-| **Phone**, **Website** | Other contact details. |
-| **About** | A short description. |
+| **Country**, **City**, **Address** | Where the club is. Required. The public page shows the town and country, not the address. |
+| **Email** | The club's contact address. Required. Not shown to visitors. |
+| **Phone** | Not shown to visitors. |
+| **Website** | Shown on the club's public page. |
+| **Logo**, **Cover photo** | The pictures on the club's public page. See [Add a logo and a cover photo](/school-club/club-page/#add-a-logo-and-a-cover-photo). |
+| **About** | A short description. It shows on the club's public page. |
 | **Member approval** | **Disabled** when you create the club: anyone who asks to join is a member at once. Choose **Enable** and "New users need to be approved before becoming members": a manager or administrator approves each application. |
 | **State** | **Draft** while you set the club up, **Active** when it is in use. **Retired** is for a club that has stopped. |
 
@@ -82,7 +93,7 @@ You change these later with **Edit organization** on the club's **Home** page.
 and **Administrator**. Each includes what the role below it can do. What each role can do, and
 which screens it sees, is listed once, under [Roles](/school-club/club-admin/#roles).
 
-1. Ask the other people to open the club's page and press **Join organization**. You cannot add
+1. Ask the other people to open the club's page and press **Join as a dancer**. You cannot add
    them yourself. See [How members join](/school-club/applying-for-a-school-club/).
 2. If **Member approval** is on, approve them under **Members**. People who wait show there as
    **Requires your action**, with **Approve all** when several arrive at once.
@@ -96,12 +107,12 @@ Good to know:
   use, it says which role is needed.
 - The person who creates the club becomes its first Administrator.
 - An administrator cannot make another person **Administrator**, and cannot change or remove
-  another administrator. Only Vote4Dance can do that for a club that already exists:
+  another administrator. Only Vote4Dance can do that for a club that has an administrator:
   [write to Vote4Dance](/getting-help/#writing-to-vote4dance) and name the club and the person.
 - **Ask for a second Administrator early.** You sign in with a code to your e-mail address, so a
   club with one administrator is stuck the day that person loses that address. The only
   administrator cannot leave the club, but can delete their own account: the club then stays,
-  with no Administrator, until Vote4Dance makes someone Administrator. See
+  with no Administrator, until its federation or Vote4Dance makes someone Administrator. See
   [Permissions](/school-club/club-admin/#permissions).
 
 ### Step 4: Verify the setup
@@ -146,23 +157,46 @@ account** for both.
 A club role gives you nothing in Manager, and Manager on an event gives you nothing in the club.
 See [Organizer](/organizer/).
 
-## If your club was created by your federation
+## Claim your club's page
 
-Federations often create their clubs themselves. In that case do not create a second one with the
-same name: two clubs split the club's dancers, results and licenses.
+Federations often create their clubs themselves, so your club may have a page that nobody looks
+after yet. Claim it instead of creating a second one with the same name: two clubs split the
+club's dancers, results and licenses.
 
-1. Sign in and look for the club on **My account**.
-2. If it is not there, [write to Vote4Dance](/getting-help/#writing-to-vote4dance) and ask to be
-   made its **Administrator**. Only Vote4Dance can make someone an Administrator of a club that
-   already exists.
-3. Ask for a second Administrator at the same time.
+1. Open the club's page. You find it under **Clubs & schools**. When nobody looks after it, the
+   page asks "Do you run …?".
+
+   ![The question on a club's page, with Claim this page](/assets/images/club-pages/claim-card.png)
+
+2. Press **Claim this page**. If you are not signed in, press **Sign in / Create account** first.
+3. Choose what you do in the club: **On the board**, **I own the school**, **Coach** or
+   **Something else**.
+4. Read what you agree to, and press **Send to the federation**.
+
+   ![Claiming a club: what you do in the club, and Send to the federation](/assets/images/club-pages/claim-form.png)
+
+Your federation knows who runs its clubs, so it decides. Its managers get an email with your name,
+your email address and what you do in the club. You get an email when they answer. Until then your
+application waits on the club's page.
+
+| If | Then |
+|---|---|
+| The club already has an administrator | The button says **Send to the club**. The administrator gets the email, and can give you a role up to **Manager**. |
+| You are already a member of the club | You can claim it all the same. The federation makes you Administrator from its own page. |
+| The page says **Write to us** | No federation has approved the club, so nobody can answer. Press it to write to Vote4Dance. |
+| You are under 18 | You can claim the club only when a parent or guardian is linked to your account, under [Family](/dancer/family/#my-child-already-has-an-account). |
+| You have claimed five clubs today | Try again tomorrow. |
+
+Once you are Administrator, fill in the club's details and
+[ask Vote4Dance](/getting-help/#writing-to-vote4dance) for a second Administrator.
 
 ## Common issues
 
 ### "I do not see the club"
 
-Either nobody has made you a member of it yet, or it was never created. Ask your federation which
-of the two it is before you create one, so you do not end up with two.
+Look for it under **Clubs & schools** in the top menu. If it is there, [claim it](#claim-your-clubs-page).
+The list only has clubs a federation has approved, so if it is missing, ask your federation before
+you create one. Then you do not end up with two.
 
 ### "The person I gave a role to cannot do what they need"
 

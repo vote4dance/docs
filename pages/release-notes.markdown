@@ -9,6 +9,22 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-19
+ ⭐ **New**
+* Public: **Clubs & schools** in the top menu lists every approved club and dance school. Search by name, short letters, town or federation, or pick a country or a dance. **Organizations** on a federation's page now opens the same list with only that federation's clubs. It is open to everyone, and the clubs can be found in search engines too (see [Find your club](/dancer/applying-for-a-school-club/#find-your-club))
+* Public: Clubs have a new public page with the season in numbers, their groups, results and next competitions, all filled in by themselves. Administrators can add a **Logo** and a **Cover photo** under **Edit organization** (see [Your club's public page](/school-club/club-page/))
+* Public: Administrators of a club now see **Get your club ready** on the club's page: a list of what is left to do, such as adding a logo, telling the dancers to join and having a second administrator. Each task has a button and ticks itself off (see [Get your club ready](/school-club/club-page/#get-your-club-ready))
+* Public: **Invite dancers** on a club's page gives its administrators a ready-written message to copy or email, and a code the dancers can scan in class (see [Invite your dancers](/school-club/applying-for-a-school-club/#invite-your-dancers))
+* Public: Do you run a club nobody looks after yet? Press **Claim this page** on its page, and its federation decides (see [Claim your club's page](/school-club/account-creation/#claim-your-clubs-page))
+* Public: **Follow results** on a club's page sends you a summary of how the club did after each event (see [Follow a club](/dancer/following-dancers/#follow-a-club))
+* Federation: When a club has no administrator, you can make one of its members **Administrator** yourself with **Make administrator** (see [When the person is already a member](/federation/members/#when-the-person-is-already-a-member))
+
+ 🛠️ **Improvements**
+* Public: A club's address, email address and phone number are no longer shown to visitors. Only the club's coaches, managers and administrators, and its federation, see them (see [What the page shows](/school-club/club-page/#what-the-page-shows))
+* Public: On a club's page, **Join organization** is now called **Join as a dancer**
+* Public: When you join a club, you can now fill in a missing birth date, gender or nationality right there, instead of being told "Missing profile information". The window also says who is joining, and a parent can open their child's account from it, so that the child becomes the member and not the parent (see [Joining your club](/dancer/applying-for-a-school-club/#how-it-works))
+* Federation: Someone whose application to a club you decline now gets an email about it (see [Applications to an organization without administrator](/federation/members/#applications-to-an-organization-without-administrator))
+
 ## 2026-12-18
  ⭐ **New**
 * Public: The registration page is new. It opens on the classes that fit you, solo and couple classes in one list, instead of **As myself** and **With partner**. **Add** only asks what it needs to know, such as who you are dancing with, and you can add a partner there with their e-mail address, also one without an account. One cart holds all your classes and shows the fee for each dancer and the total before you pay. Classes that don't fit are folded below the list, with the reason. On a phone, the cart is a bar at the bottom. You can look at the classes before you sign in (see [Registering for an event](/dancer/registration-for-event/))
