@@ -37,6 +37,7 @@ child_nav_order: reversed
 * Federation: On a phone or in a narrow window, the rule search and the list of topics in the **Federation rules** editor no longer cover the rules while you scroll (see [Setting federation rules](/federation-rules/editor/))
 * Scrutineer: The **Payment** dialog of a cancelled sign-up now suggests what to refund: what was paid, less what the remaining classes cost. You can change the amount, and cancelling still doesn't refund by itself. The amount under **Paid twice** is worked out the same way (see [Refund a cancelled sign-up](/manager-guide/entries-and-participants/#refund-a-cancelled-sign-up))
 * Scrutineer: When one payment covers several classes, the **Payment** dialog now shows what each class was sold for, instead of the payment split evenly. This goes for new payments; older ones are shown as before, with **Amount not recorded** where nothing is known (see [Refund a cancelled sign-up](/manager-guide/entries-and-participants/#refund-a-cancelled-sign-up))
+* Scrutineer: Results can now be sent to WDSF only when every round is confirmed, not just closed. A final you re-opened and corrected can no longer go out with its old places (see [Send results and close on WDSF](/manager-guide/wdsf/#send-results-and-close-on-wdsf))
 
 ## 2026-12-18
  ⭐ **New**
