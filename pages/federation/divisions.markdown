@@ -268,7 +268,7 @@ To undo a setting, choose **Inherited** again, or click **Reset**, and save.
 
 A federation can require that everyone who competes belongs to one of its clubs. Turn this on with **Club membership required**:
 
-1. Open the federation rules of the federation, a division, a discipline or a category, wherever the requirement should start (see [Where to find each editor](/federation-rules/editor/#where-to-find-each-editor)).
+1. Open the federation rules of the federation, a division, a discipline, a category or a competition level, wherever the requirement should start (see [Where to find each editor](/federation-rules/editor/#where-to-find-each-editor)).
 2. Under **Club membership required**, choose **Required**. **Disabled** is the default and checks nothing.
 3. Press **Save rules**.
 
@@ -277,6 +277,18 @@ A federation can require that everyone who competes belongs to one of its clubs.
 From then on, every dancer in an entry must be an approved member of a club that the federation has approved. A club that is retired doesn't count. If one dancer in a couple or group isn't, the entry is refused when they register, with the message "Every dancer must be a member of a club that belongs to the federation." The dancer can ask a club to approve them as a member, and the club can apply to the federation if it isn't approved yet (see [Joining a federation](/school-club/joining-a-federation/)).
 
 Entries made before you turned the rule on stay as they are.
+
+**Only at some competitions.** To require a club at your championships but not elsewhere, set the rule on the competition level instead:
+
+1. Open the division and go to **Competition Levels**, then the **Federation rules** tab.
+2. Pick the level, for example your national championship.
+3. Under **Club membership required**, choose **Required**, and press **Save rules**.
+
+![Club membership required set to Required for a national championship level](/assets/images/federation-rules/club-membership-required-level.png)
+
+What a competition level says goes before the other rules. **Required** asks for a club at every event of that level, also in classes that don't ask for one otherwise. **Disabled** lets dancers without a club enter at that level, even when the federation or the division requires one.
+
+The level only counts for classes in its own division. Check that the organizer has chosen a level from the same division as the classes: an event in one division that uses another division's championship level isn't covered.
 
 ### Doubling: extra classes
 
