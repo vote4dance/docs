@@ -34,6 +34,8 @@ child_nav_order: reversed
 * Federation: **Club membership required** can now be set for a competition level too, so you can require a club at your championships and still let dancers without one enter other competitions (see [Club membership required](/federation/divisions/#club-membership-required))
 * Federation: In the **Federation rules** editor, a rule's name and description stay readable in a narrow window. When there isn't room for both, the rule's field goes under the text instead of squeezing it (see [Setting federation rules](/federation-rules/editor/))
 * Federation: On a phone or in a narrow window, the rule search and the list of topics in the **Federation rules** editor no longer cover the rules while you scroll (see [Setting federation rules](/federation-rules/editor/))
+* Scrutineer: The **Payment** dialog of a cancelled sign-up now suggests what to refund: what was paid, less what the remaining classes cost. You can change the amount, and cancelling still doesn't refund by itself. The amount under **Paid twice** is worked out the same way (see [Refund a cancelled sign-up](/manager-guide/entries-and-participants/#refund-a-cancelled-sign-up))
+* Scrutineer: When one payment covers several classes, the **Payment** dialog now shows what each class was sold for, instead of the payment split evenly. This goes for new payments; older ones are shown as before, with **Amount not recorded** where nothing is known (see [Refund a cancelled sign-up](/manager-guide/entries-and-participants/#refund-a-cancelled-sign-up))
 
 ## 2026-12-18
  ⭐ **New**
