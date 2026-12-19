@@ -61,6 +61,7 @@ event with the [Quickstart](/quickstart/).
 | [Judges on the day](/manager-guide/judges-on-the-day/) | Replacing a judge who can't come or can't judge a class, and separating tied positions. |
 | [Schedule and conflicts](/manager-guide/schedule/) | The running order, times, publishing, printing and dancer conflicts. |
 | [WDSF competitions](/manager-guide/wdsf/) | Importing competitions and couples from WDSF, and sending the results back. |
+| [DanceSport Europe competitions](/manager-guide/dse/) | Sending a class's judges and final places to DanceSport Europe. |
 | [Battle bracket](/battle-bracket/) | 1v1 elimination brackets: placing round, seeding, B-final. |
 | [Jack'n'Jill](/jack-n-jill/) | The random-partner format, with callbacks and finals. |
 | [Point summary](/point-summary/) | Combined point totals across rounds or classes. |

@@ -123,7 +123,7 @@ Each row has:
 | **Photo** | A photo used for this competition only, shown for the judge on screens and in judge lists. A judge without one shows a placeholder; their Vote4Dance ID photo is never shown here. |
 | **Account** | See [Statuses](#statuses). |
 | **Needs** | **None**, or **Set by supervisor**, **Sent by judge** or **New from judge** when the judge has [needs](/manager-guide/judge-panels/#judge-needs). Click it to open them. |
-| **WDSF MIN** | Only in WDSF competitions. The judge's WDSF MIN, with a lookup button. |
+| **WDSF MIN** | Only in WDSF and [DanceSport Europe](/manager-guide/dse/) competitions. The judge's WDSF number. In WDSF competitions there is a lookup button too. |
 | **⋯** | **Print schedule**, **Reset PIN** and **Remove from this competition**. See [Judge schedules](/manager-guide/judge-schedules/), [PIN](#pin) and [Removing a judge](#removing-a-judge). |
 | Last | **Send invitation**, **Resend invitation**, **Notify** or **Notify again**, with the date of the last email under it. See [Invitations](#invitations). |
 
