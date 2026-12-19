@@ -178,7 +178,7 @@ It has three parts:
 - **Code to your e-mail** is marked **Always on**. It works on any device and is your way back in if a phone is lost.
 - **Password** has **Set password**, for people who want a password too or had one before.
 
-**In the app.** Open the **Profile** tab, choose the settings cog, then **How you sign in**. It shows the same **Passkeys** list with **Add a passkey on this device**, and **Code to your e-mail**, marked **Always on**. To remove a passkey, choose the bin icon at the end of its row and confirm with **Remove**. Setting or changing a password is done on the website.
+**In the app.** Open the **Profile** tab, choose **Settings**, then **How you sign in**. It shows the same **Passkeys** list with **Add a passkey on this device**, and **Code to your e-mail**, marked **Always on**. To remove a passkey, choose the bin icon at the end of its row and confirm with **Remove**. Setting or changing a password is done on the website.
 
 ![How you sign in in the app](/assets/images/sign-in/app-how-you-sign-in.png)
 
@@ -206,7 +206,7 @@ Good to know:
 You can delete your own account. It cannot be undone.
 
 - **On the website:** open **My account**, then **How you sign in**, and press **Delete my account** at the bottom of the page. You are asked to confirm: "WARNING! This action cannot be undone. Be careful."
-- **In the app:** open the **Profile** tab, choose the settings cog, and tap **Delete my account**. Confirm with **Delete my account**.
+- **In the app:** open the **Profile** tab, choose **Settings**, and tap **Delete my account**. Confirm with **Delete my account**.
 
 What deleting does:
 

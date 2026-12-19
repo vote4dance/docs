@@ -157,7 +157,7 @@ The Vote4Dance app has all of them except Spanish.
   saved to your account, so it follows you to other devices. You can also change it under
   **Language** under **Your details** on **My account**.
 - **In the Vote4Dance app**, the first language in your phone's language list that Vote4Dance has is
-  used. You can pick another on the first screen, before you sign in, or under **Settings** → **Language** (the cog on the **Profile** tab).
+  used. You can pick another on the first screen, before you sign in, or under **Settings** → **Language**.
 
 ## If something goes wrong
 
