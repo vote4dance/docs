@@ -37,7 +37,7 @@ Speaker, Lineup and Check-in also have a demo: **Try the demo** on the app's sta
 ## When to brief
 
 1. **At the venue rehearsal:** the person in charge of each station tries their app on the real device. Speaker, Lineup and Check-in can try theirs in the demo first.
-2. **Two or three days before:** send every helper their invitation.
+2. **Two or three days before:** send every helper their invitation. A helper without a Vote4Dance account can be [invited too](/manager-guide/users-and-stations/#inviting-someone-without-an-account).
 3. **On the morning:** fifteen minutes together before the doors open.
 
 ## Fifteen minutes before the doors open
