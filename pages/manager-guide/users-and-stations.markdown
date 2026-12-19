@@ -48,6 +48,8 @@ Two naming traps:
 5. If you like, fill in **Shown as (optional)**: "A title for this person on the list, for example Head judge. It doesn't change what they can do."
 6. Press **Save changes**.
 
+Someone who has no account yet cannot be found there: see [Inviting someone without an account](#inviting-someone-without-an-account).
+
 ![The Edit access window for one person, with the access options and the Shown as field](/assets/images/helpers/people-and-access.png)
 
 To take someone off the event, press **Remove** on their row: "They lose access to the event. Their account stays."
@@ -76,7 +78,7 @@ The same rule applies when a dancer under 18 creates an event of their own. It d
 
 A helper at the check-in desk or the cafe counter does not need **Scrutineer**, and does not need to wait for the event to open. Their tile is on the event page as soon as they have been given access:
 
-1. On **People & access**, add the helper, press **Edit access** on their row, tick **Check-in** (for the check-in desk) or **Sales** (for the café counter), and press **Save changes**.
+1. On **People & access**, add the helper (or [invite them](#inviting-someone-without-an-account) if they have no account), press **Edit access** on their row, tick **Check-in** (for the check-in desk) or **Sales** (for the café counter), and press **Save changes**.
 2. Press **Send invitation** on their row: see [Sending a helper their invitation](#sending-a-helper-their-invitation). Or ask the helper yourself to sign in to Vote4Dance and open your event page.
 3. Under **Functions** they tap **Registration** for check-in, or **Sales** for the café.
 
@@ -88,7 +90,7 @@ The helper can open the app and look around before the day. Marking people as ar
 
 **Send invitation** e-mails a helper what they need before the day: which event it is, which function they have, and a link that opens their app.
 
-The helper needs a Vote4Dance account and at least one app ticked. Until they have an app, the button is greyed out and says **Give them an app first**.
+The helper needs at least one app ticked. Until they have one, the button is greyed out and says **Give them an app first**. Someone who has no Vote4Dance account yet is invited from [a button of its own](#inviting-someone-without-an-account).
 
 1. Open **People & access** and press **Send invitation** on the person's row.
 
@@ -119,6 +121,35 @@ Good to know:
 - You can send the invitation again, for example after ticking another app. One person can be sent three invitations for an event in a day, and an event can send 200 in a day.
 - A shared device, such as a desk tablet or a TV connected on **Screens & devices**, has no person behind it and gets no invitation.
 - Judges have an invitation of their own: see [Judges](/manager-guide/judges/).
+
+### Inviting someone without an account
+
+A helper who has never used Vote4Dance does not have to create an account first. You fill in who they are and what they will do, and the e-mail lets them set a password.
+
+1. Open **People & access** and press **Invite someone without an account**, under **Add a person**.
+2. Fill in **Email**, **First name**, **Last name** and **Nationality**. **Language** is the language of their account and of the e-mail.
+3. Under **Access**, tick the apps they need.
+
+   ![The Invite someone to help dialog, with the person's details filled in and Check-in ticked](/assets/images/helpers/invite-new-form.png)
+
+4. Press **Continue**. **Check the address and the access** shows the name, the address and the apps together. Read the address once more: whoever reads that inbox can set a password and use the access. Press **Back** to change something.
+
+   ![The check before access is given: the person, their e-mail address and Check-in](/assets/images/helpers/invite-new-check.png)
+
+5. Press **Give access**. The person is now on the list, and nothing has been sent yet.
+6. The e-mail opens. Add a note if you like, read it under **Preview** and press **Send**. If you close it instead, send it later with **Send invitation** on their row.
+
+While you type, the dialog looks for accounts the person may already have, under **Possible existing accounts**:
+
+- If one of them is the person, tick their apps under **Access** and press **Use this account**. You get the same check before they are given access.
+- If the address already belongs to an account, you cannot create a new one for it. Use the account.
+- If none of them is the person, tick "I have reviewed the list above — none of these is the person I want to invite." to go on.
+
+The e-mail is the same as for other helpers, but its button says **Set your password**. When the helper has set one and signed in, they are in the app you gave them, or on your event page if you gave them several.
+
+![The invitation e-mail for a helper without an account, with the Set your password button](/assets/images/helpers/invite-new-email.png)
+
+The button works for 7 days. After that, press **Send invitation** on their row again to send a new one. The helper can also choose **Forgot your password?** on the sign-in page, or sign in with a code sent to their e-mail: see [Signing in](/signing-in/).
 
 ## The registration email
 
