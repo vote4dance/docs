@@ -30,12 +30,19 @@ Make sure you know:
 
 1. Open **Clubs & schools** in the top menu on vote4dance.com. On a phone it is under **…**. You do
    not need to be signed in.
-2. Type the club's name, its short letters or the town. You can also pick a country, or a dance
-   to see who dances it.
+2. Type the club's name, its short letters or the town. A federation's short or full name lists
+   that federation's clubs. You can also pick a country, or a dance to see who dances it.
 3. Click the club to open its page: the season in numbers, its groups, results and next
    competitions.
 
 ![Find a club or dance school: search, countries, dances and the clubs](/assets/images/club-pages/finder.png)
+
+**Only one federation's clubs:** open the federation's page under **Federation** and press
+**Organizations** in its menu. You get the same list with that federation's clubs only. Press the label
+with the federation's name to see the clubs of all federations again. The menu item is there when the
+federation shows its clubs.
+
+![One federation's clubs: the label with the federation's name above the list](/assets/images/club-pages/federation-clubs.png)
 
 Clubs you belong to are at the top of the list when you are signed in. **Not set up yet** means
 that nobody has filled in the club's page; you can join it all the same.
