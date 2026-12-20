@@ -65,7 +65,7 @@ Click the name of a price group in the table. Everything about it is on one page
 | Part | What you change there |
 |---|---|
 | **Open** | When it opens and closes, with **Change dates…**. See [Change when registration is open](#change-when-registration-is-open). |
-| **Who can enter** | The rules for all its classes, and whether it is for extra classes only. Press **Edit rules**. See [Who can enter](#registration-rules-and-requested-information). |
+| **Who can enter** | The rules for all its classes, and whether it is for extra classes only. Press **Edit rules** to open the drawer **Who can enter**. See [Who can enter](#registration-rules-and-requested-information). |
 | **Classes** | Which classes it has. Click a class to give it rules or questions of its own. See [Choose the classes](#choose-the-classes). |
 | **Price** | What dancers pay. See [Set the price](#set-the-price). |
 | **Payment** | How it is paid, whether organizations sign, and how sign-ups are approved. See [Payment and approval](#what-each-choice-means). |
@@ -179,10 +179,8 @@ You can sell an extra class, such as doubling, at a lower price than an ordinary
 
 1. Create the ordinary price group with its price and classes, or use the one you have.
 2. Add another price group with the lower price. Give it a name that says it is the extra price, for example "Solo A/B, doubling".
-3. On its page, press **Edit rules** beside **Who can enter**.
+3. On its page, press **Edit rules** beside **Who can enter**. The drawer **Who can enter** opens.
 4. Turn on **Extra classes only** and press **Save**.
-
-   ![Who can enter, with Extra classes only turned on and its explanation](/assets/images/registration/price-group-rules.png)
 5. Add the classes that can be danced as an extra class. They can be the same classes as in the ordinary price group.
 
 Turn it on before you add the classes if the price group is already open.

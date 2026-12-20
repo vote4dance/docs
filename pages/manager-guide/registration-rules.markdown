@@ -20,7 +20,7 @@ A dancer who doesn't fit a rule is stopped when they sign up, and is told why. S
 
 ## The Rules tab
 
-<!-- SHOT OWED: the Rules tab with a rule on a price group, the badge in the tab title and the Right now section. Save as /assets/images/registration-rules/rules-tab.png -->
+![The Rules tab: a rule on a price group, the badge in the tab title and Right now](/assets/images/registration-rules/rules-tab.png)
 
 The tab has five sections:
 
@@ -45,7 +45,7 @@ If you have no price group yet, the tab says so: add one under **Prices & dates*
 7. Read the note at the bottom of the drawer. It says how many of today's sign-ups would break the rules, and what a dancer reads on the registration page when they don't fit.
 8. Press **Save**.
 
-<!-- SHOT OWED: the drawer "Who can enter" with an age condition ("Every dancer is under 16"), an "Or when something else is true…" box and the note at the bottom. Save as /assets/images/registration-rules/rule-drawer.png -->
+![The drawer Who can enter: an age condition, a second box for another way in, and the note at the bottom](/assets/images/registration-rules/rule-drawer.png)
 
 A price group with no rules lets in anyone who fits the class. The drawer asks before you leave it with changes that are not saved.
 
