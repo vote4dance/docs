@@ -15,6 +15,7 @@ help:
   manager.comp.classes.one-entry: only-one-entry
   manager.comp.classes.plan-rounds: plan-the-rounds-of-many-classes-at-once
   manager.comp.classes.plan-blocks: choose-what-goes-in-each-of-your-blocks
+  manager.comp.classes.plan-cuts: change-how-many-go-through
   manager.comp.classes.more-rounds-needed: more-rounds-needed
   manager.comp.teams: step-3-add-participants
   manager.comp.teams.participants-verify: verify-entries
@@ -146,7 +147,7 @@ For battle disciplines, the plan creates the whole structure: the placing round,
 2. Check the **Planned for** number of each class. It starts from the class's entries in **Participants** plus its approved sign-ups that are not on the start list yet. Under the number, the guide says how many of them are sign-ups, for example "2 are sign-ups", until you type a number of your own. When nobody has signed up yet, enter how many you expect.
 
    ![A class planned for 9: 8 entries and 1 approved sign-up, which gives a semifinal and a final](/assets/images/plan-rounds/planned-for-signups.png)
- The class is ticked as soon as you enter a number. **Plan** shows the rounds each class gets, **Rounds** how many, and **Time** how long they take.
+ The class is ticked as soon as you enter a number. **Plan** shows the rounds each class gets, **Rounds** how many, and **Time** how long they take. To send another number through than the rules give, see [Change how many go through](#change-how-many-go-through).
 3. In **Panel**, you can choose each class's judging panel now (**Assign by discipline** sets one for a whole discipline), or later on [Judges](/manager-guide/judge-panels/#classes).
 4. Click **Next: arrange the day →** to place the rounds in your blocks, or **Create without arranging** to create them now and place them later on the **Schedule** page.
 5. In **Arrange the day**, check the blocks, then click **Create *N* rounds on the schedule**. Every round gets a floor, a block (a stretch of the day) and an estimated start. Later changes go on the [Schedule](/manager-guide/schedule/) page.
@@ -158,6 +159,35 @@ A Jack & Jill counts its sign-ups the same way, for leaders and followers apart:
 ![A Jack & Jill planned for 40 leaders and 40 followers, all of them sign-ups](/assets/images/plan-rounds/jnj-signups.png)
 
 The plan also fills in where each round sends its participants: the next round, a B-final or a second chance. If some of these links could not be set, Scrutineer says so: see [Change where a round sends its participants](/manager-guide/rounds-by-hand/#change-where-a-round-sends-its-participants).
+
+#### Change how many go through
+
+The plan starts from your federation's numbers, or from the standard rounds when the rules have none for the class. You can change how many go through each round before you create the rounds, for example because you have floor time for more dancers in the quarterfinal.
+
+1. In **Plan rounds…**, click **Change how many go through** under the class's plan. A table opens with the class's rounds.
+2. Under **How many go through**, type the number for each round you want to change. The next round's **Dancing** and **Heats** follow, and so does the number of marks each judge gives. The class is ticked when you change a number.
+3. Click **Done**, and create the rounds as usual.
+
+![A Jack & Jill in Plan rounds where 93 and 41 go through instead of 80 and 39, with the rules' number and a Use link under each](/assets/images/plan-rounds/change-how-many-go-through.png)
+
+When your number is not the one in the rules, the table says so, for example "WSDC's rules give 80." You can still create the rounds. Click **Use 80** to take that number back, or **Use WSDC's numbers** to take them all back. For the standard rounds, the button is **Use the standard numbers**.
+
+Two things stop a class from being created, and only that class: a number you left empty, and a number that cuts nobody, such as 60 through when 50 dance. The number is marked in red, and the table says what is wrong.
+
+If you plan the class again on the same computer, it starts from the numbers you chose.
+
+In a Jack & Jill, one number counts for both leaders and followers. Click **Different numbers for Lead and Follow** to give each their own. When the final is judged as couples, the last number before it is always the same for both, because they dance one final together (see [The same number of leaders and followers to the final](/jack-n-jill/#the-same-number-of-leaders-and-followers-to-the-final)).
+
+![The same Jack & Jill with one number for leaders and one for followers in the first two rounds, and one shared number to the final](/assets/images/plan-rounds/different-numbers-lead-follow.png)
+
+#### A class without a ready-made class
+
+When no class in your federation's rules matches, the class shows **No ready-made class** and can't be planned yet. You can:
+
+- Choose a class to plan from under **Base on…**, and check that its rounds suit your class.
+- Click **Add rounds by hand** to set up the class's first round yourself (see [Add a round](/manager-guide/rounds-by-hand/#add-a-round)).
+
+![A class with no ready-made class, with Base on, Choose and Add rounds by hand](/assets/images/plan-rounds/no-ready-made-class.png)
 
 #### Plan a class again
 
