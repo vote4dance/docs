@@ -132,6 +132,8 @@ If you open **Plan rounds** again before anyone is in the rounds, it keeps the n
 
 Scrutineer (Beta) doesn't say which number is right. Check your federation's rules, or ask the
 chief judge. The rounds before that can still send on different numbers of leaders and followers.
+To change how many go through those rounds, click **Change how many go through** (see
+[Change how many go through](/manager-guide/competition-setup/#change-how-many-go-through)).
 
 You can mix: a Jack & Jill can sit next to the federation's couple classes in the same event.
 
