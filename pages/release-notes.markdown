@@ -38,6 +38,7 @@ child_nav_order: reversed
 * Federation: Dragging a discipline's dances into a new order under **Structure** now saves. Before, the list went back to the old order (see [Discipline sections](/federation/divisions/#discipline-sections))
 * Public: When you register, results you danced before you had an account are now added to your profile, and your points and class count from the start. It happens when every dancer's name and birth year match the earlier results in the same federation. Before, you could end up with a second, empty team (see [When you register and have earlier results](/dancer/creating-and-getting-a-ranking/#when-you-register-and-have-earlier-results))
 * Scrutineer: Price groups can now be dragged into a new order at an event with several days, also when they belong to the separate days
+* Public: If an entry can't be paid, for example because you are no longer part of the team, **Pay now** now says why and names the entry. Before, you could end up on a page that doesn't exist (see [My registration](/dancer/my-registration/))
 
 ## 2026-12-19
  ⭐ **New**
