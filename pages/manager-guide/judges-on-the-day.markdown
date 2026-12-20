@@ -8,6 +8,7 @@ nav_order: 6
 help:
   manager.comp.judges.absent: a-judge-who-cant-come
   manager.comp.judges.cantJudgeClass: a-judge-who-cant-judge-one-class
+  manager.comp.judges.scoresIn: a-judge-leaves-while-a-round-is-being-judged
 ---
 
 # Judges on the day
@@ -64,6 +65,25 @@ When every round of the class already has scores or is closed, nothing can be sw
 Your panels are not changed. Each panel the judge sits on in those rounds gets a copy named after it with **(substitute)** at the end, with the replacement in the judge's seat, and the class's rounds are given that copy as their own panel. Other classes that use the same panel, and the judge's rounds in other classes and competitions, keep the judge. On the [Classes](/manager-guide/judge-panels/#classes) tab the rounds are then tagged **Own panel**. To undo it for a round that has no scores yet, choose **Class panel** for it again.
 
 The Supervisor app does not have this button. There, add the replacement to a new panel yourself and give the class's rounds that panel in the **Rounds** column of the **Classes** tab.
+
+## A judge leaves while a round is being judged
+
+Once the first scores are in, the judges of that round can't be swapped. If a judge has to leave before submitting, close the round without their marks:
+
+1. Open the **Judges** page in **Live**. Under the round in **Next rounds** it says that scores are in, in the place where **Swap who rests** was.
+2. Press **Close without their marks…**. The round opens and asks whether to close without the judge, with their name.
+3. Confirm. The round closes with the marks of the judges who have submitted, and you go on from there as usual.
+
+![The reason and the button under a round that already has scores](/assets/images/judges/scores-in-close-round.png)
+
+Then choose **Judge absent** in the judge's **⋮** menu to give their coming rounds to someone else.
+
+The line under the round can also say:
+
+- **Part of this round has scores.** Some dances or battles are judged and some are not. Choose **Judge absent** to give the rest of the round to another judge.
+- **This panel has scores from another round.** The round itself has no scores yet. Choose **Judge absent** to take the judge off it: the round then gets a panel of its own.
+
+If the first scores arrive while you are swapping, the swap is not made. A message says **Nothing was changed**, names the round and has the same button. **Replace for the rest of the day** and **Remove from this competition** name the rounds the judge has to stay on in the same way.
 
 ## Replacing a judge who has already given marks
 
