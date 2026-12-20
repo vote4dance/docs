@@ -161,6 +161,21 @@ In the list of dancers:
 - **Replaced by**, with a name, is a dancer who was replaced. The new dancer is tagged **Replaces** with the name of the dancer they took over from.
 - **Added** is a dancer who came in on top of the team.
 
+### When a team has changed after signing up
+
+A sign-up keeps the dancers the team had when it signed up. If the team then replaces a dancer, or changes its name, you can let the sign-up use the team as it is now:
+
+1. Click the sign-up on the **Sign-ups** tab and press **Edit…**.
+2. Go to **Use another lineup**, the last field in the form.
+3. Type at least three letters of a dancer's name, or of the team's name, in the search box under the field. The list shows the dancers of each team; choose the one with the right dancers.
+4. Check the names after **The sign-up will use:** and press **Ok**.
+
+The search doesn't find teams that belong to a club. To change who dances in such a sign-up, ask the club to use **Edit lineup** (see [Following up and paying](/school-club/registration-for-event/#following-up-and-paying)).
+
+If the sign-up is already on the start list, the entry there gets the new dancers too, unless it is already in a heat.
+
+It has to be the same team, only with the change made to it. A different team or couple can't take over a sign-up: when you press **Ok**, Vote4Dance says "Only another version of the same dance team can replace this one." A dancer who now competes with a new partner, as a new couple, needs a new sign-up. Leave the field empty when nothing has changed.
+
 ### Sign-ups that break a rule
 
 Dancers can't register for a class the rules don't let them into. A sign-up can still end up there, for example when it was made before the federation set the rule, when you or the check-in desk added it, or when the dancers' points or licenses have changed since. Such sign-ups get an orange tag under the class: **Breaks a rule**, **Two classes in one category**, or a tag about points such as **Points too high**.
