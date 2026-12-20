@@ -89,7 +89,7 @@ Age Groups, Categories, Class Levels and Competition Levels each have two tabs, 
 | Section in the menu | `tab` | What it holds |
 |---|---|---|
 | **Classes** | `list` (default) | The discipline's classes |
-| **Dances** | `dances` | The dances |
+| **Dances** | `dances` | The dances. Drag rows to reorder |
 | **Round setup** | `rules` | Round rules for the classes. See [How the round setup works](/federation-rules/reference/). |
 | **Federation rules** | `discipline-rules` | The discipline's own rule overrides. Administrators only. |
 
