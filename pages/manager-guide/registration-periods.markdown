@@ -286,6 +286,8 @@ An entry has to pass every condition, also the ones you add with **+ OR**. An en
 
 1. Open the rules: press **Edit rules** on the price group's page, or click a class under **Classes**.
 2. Press **+ Registration rules** (or **+ AND**), choose **Places**, and type the number of places. The comparison is always **Less Than Or Equal To**.
+
+   ![Who can enter, with Largest difference between roles, Less Than Or Equal To and 1](/assets/images/registration/rules-places.png)
 3. For a Jack & Jill, set **Places** on the leader class and on the follower class, and add **Largest difference between roles** on the price group.
 4. Press **Save**.
 
@@ -310,8 +312,10 @@ Dancers can give their team a name of its own. That name is used in group and fo
 
 To collect team names in a class that doesn't use them, for example a crew class at an event without a federation:
 
-1. On the **Prices & dates** tab, open the price group. Press **Edit** beside **Asked at sign-up** to cover all its classes, or click one class under **Classes**.
+1. On the **Prices & dates** tab, open the price group and click the class under **Classes**.
 2. Press **+ Requested information** (or **+ AND**), choose **Participants** and pick **Participant name**.
+
+   ![Rules and questions of a class, with Participant name asked for under Requested information](/assets/images/registration/requested-information-participant-name.png)
 3. Press **Save**. Dancers registering for the class are now asked for the name, and it shows on the **Sign-ups** tab and on the start list once you have updated the start list.
 
 A name you type on a sign-up yourself always shows and goes onto the start list. If the start list shows a team under its dancers while the **Sign-ups** tab shows its name, [update the start list](/manager-guide/entries-and-participants/#updateimport-participants) again: it updates the entries already on the start list. Asking for **Name of show** collects a show title and doesn't turn team names on. A federation can switch team names on or off for its categories; where it switches them off, the start list always shows the dancers.
