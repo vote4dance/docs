@@ -70,6 +70,19 @@ Each ranking has its own rules, set by the federation:
 
 Many rankings are recalculated every night, so a result can take a day to appear.
 
+## When you register and have earlier results
+
+Have you competed before you got an account? Then your earlier results may already be in Vote4Dance, with your name but no link to you. When you register, Vote4Dance looks for them and adds them to the couple or team you register with. Your points, class and ranking follow, so the registration checks see the right class.
+
+It happens by itself when all of this is true:
+
+- The earlier results are from the same federation as the competition you register for.
+- They name exactly the dancers you register: you alone for a solo, or both of you for a duo or couple.
+- Every dancer's birth year is the same as on their account.
+- Only one earlier solo, duo or team fits.
+
+If anything is uncertain, for example a name that is spelled differently, nothing is added. Then use **Claim past results** on **Profile** in the app, or ask your federation.
+
 ## When your club added your results
 
 Results from earlier competitions can have your name but no link to your account. A coach at your club can add you to them. The results and the ranking then show on your profile, and you get an e-mail that says who added them and lists the results. If you are under 18, a parent linked to you under [Family](/dancer/family/) gets it too.
