@@ -11,6 +11,7 @@ child_nav_order: reversed
 # Release notes
 ## 2026-12-20
  ⭐ **New**
+* Scrutineer: Autopilot can settle a tie at the cut, and the order of the alternates, with the scores the chief judge gave in the round. Set **If a tie doesn't fit** to **Use the chief judge's scores**, for the whole event or for one round. It is off until you choose it, and autopilot still stops and asks when the scores don't settle the tie (see [Let the chief judge's scores settle ties](/manager-guide/live-operations/#let-the-chief-judges-scores-settle-ties))
 * Scrutineer: When a Jack & Jill dancer who went through withdraws, the next round now offers the first alternate: press **Fill the place…** and the alternate dances in the heat that is short, while the other alternates move up. Before, you had to re-open the round before and decide the cut again (see [A dancer withdraws after going through](/manager-guide/live-operations/#a-dancer-withdraws-after-going-through))
 
  🛠️ **Improvements**

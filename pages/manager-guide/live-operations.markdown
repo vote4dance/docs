@@ -749,7 +749,9 @@ confirmed, autopilot starts it.
    ![Autopilot takes over this round: what it will do, Confirm who goes through, and Turn on](/assets/images/autopilot/try-confirm.png)
 
 You stay in control: press any of the round's buttons yourself whenever you want. At a tie it
-can't settle, autopilot stops and asks you. **How autopilot works** opens the **Autopilot** tab,
+can't settle, autopilot stops and asks you, unless you
+[let the chief judge's scores settle ties](#let-the-chief-judges-scores-settle-ties).
+**How autopilot works** opens the **Autopilot** tab,
 with everything autopilot is doing and has done.
 
 **Let autopilot do it** isn't shown for a round autopilot can't start by itself: the first round
@@ -803,6 +805,42 @@ Good to know:
   that is already on is not offered by **Autopilot on…**: switch it off with **Autopilot off**
   first.
 - A change on a round's own **Autopilot** tab goes before the event's settings too.
+
+### Let the chief judge's scores settle ties
+
+When a tie doesn't fit the round's limits on more or fewer going through, autopilot stops and
+asks you. If the chief judge scores every participant in the round, autopilot can settle the tie
+with those scores instead. It then also settles the order of the alternates. Nobody dances again,
+and the chief judge doesn't have to do anything more. You choose this once for the whole event:
+
+1. Open **Autopilot** in the menu under your name at the top right.
+2. Under **Event defaults**, set **If a tie doesn't fit** to **Use the chief judge's scores**.
+
+   ![If a tie doesn't fit, with the choices Ask me, Redance everyone tied and Use the chief judge's scores](/assets/images/autopilot/chief-judge-choice.png)
+
+3. Click **Save changes**.
+
+To choose it for one round only, set it on the round's own **Autopilot** tab.
+
+When autopilot has settled a tie this way, the round's status card says so, for example "Place 31
+settled by the chief judge: 540 ahead of 118 ahead of 121 ahead of 571". The places the chief
+judge settled are marked **CJ**. If you want to look at this before the round is confirmed, set
+**Confirm preliminary rounds** to **Wait for me to press Confirm**.
+
+![Ready to confirm: place 31 settled by the chief judge, and the alternates marked CJ](/assets/images/autopilot/chief-judge-settled.png)
+
+Autopilot still stops and asks you when:
+
+- **The chief judge's scores don't settle the tie**: a score is missing, or the scores leave
+  participants level at the cut or among the alternates.
+- **Someone is withdrawn, or comes back, after the tie was settled**. The places the chief judge
+  settled no longer fit. Press **Undo** on the status card, settle the tie again, then resume
+  autopilot.
+- **You undo the chief judge's decision.** Settle the tie another way, then resume. If you resume
+  with the tie still open, autopilot uses the chief judge's scores again.
+
+Without a chief judge on the panel it works like **Ask me**. In a final, shared places are always
+yours to settle.
 
 ## When things go wrong
 
