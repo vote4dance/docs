@@ -44,6 +44,9 @@ child_nav_order: reversed
 * Scrutineer: Price groups can now be dragged into a new order at an event with several days, also when they belong to the separate days
 * Scrutineer: A price group that nobody has signed up in, such as a copy made by mistake, can now be emptied of its classes and deleted, also when other price groups have sign-ups in the same classes (see [Delete a price group](/manager-guide/registration-periods/#delete-a-price-group))
 * Scrutineer: **Extra entries only** on a price group is now called **Extra classes only** (see [A lower price for extra classes](/manager-guide/registration-periods/#a-lower-price-for-extra-entries))
+* Public: If an entry can't be paid, for example because you are no longer part of the team, **Pay now** now says why and names the entry. Before, you could end up on a page that doesn't exist (see [My registration](/dancer/my-registration/))
+* Public: If an entry in your cart can no longer be accepted when you check out, for example because the class was removed from registration a moment before, the cart now names the entry and says why. Before, a free entry could be shown as registered although it wasn't, and a paid one ended in an error about another payment page (see [If you cannot register](/dancer/registration-for-event/#if-you-cannot-register))
+* Scrutineer: Deleting an event where a team had changed its lineup could fail with an error and leave the event half deleted. It now works (see [Can I delete an event?](/manager-guide/event-setup/#can-i-delete-an-event))
 
 ## 2026-12-19
  ⭐ **New**
