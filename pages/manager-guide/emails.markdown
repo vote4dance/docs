@@ -88,7 +88,7 @@ What happens when it is scanned:
 
 Scanning the QR code is arrival at the door. It does not replace [club check-in](/manager-guide/organization-check-in/), where the club confirms which of its entries dance: the QR code only speeds up the desk.
 
-Do not confuse it with the two other QR codes in the product: the **registration poster** QR on the **Overview** tab of the Registration page, also under the price groups on **Prices & dates** ("Scan to register", it opens the public registration form), and the **setup** code on **vote4dance.com/setup** that connects a shared device.
+Do not confuse it with the two other QR codes in the product: the **registration poster** QR on the **Overview** tab of the Registration page (it opens the public registration form), and the **setup** code on **vote4dance.com/setup** that connects a shared device.
 
 ## If an email does not arrive
 

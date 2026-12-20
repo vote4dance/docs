@@ -430,7 +430,7 @@ cart.
 - **Your side:** the rule **Ask which organization each dancer represents**, in the **Federation
   rules** editor of a discipline, a category or a single class under `Federation → Structure`. The
   most specific level wins.
-- **Organizer side:** **Organization selection = Required** on a registration period or class.
+- **Organizer side:** **Organization selection = Required** on a price group or class.
 
 The choice is stored on that registration and shown to you and the organizer. It does not change
 who is billed, and it does not move a license or a team. Club-owned teams are never asked: they

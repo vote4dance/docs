@@ -234,26 +234,21 @@ Dancers enter the leader class or the follower class. Nobody enters the final cl
 are drawn on the day.
 
 1. In Scrutineer, open **Registration** and the **Prices & dates** tab.
-2. Open the price group and click **Select classes**.
-3. Tick the leader class and the follower class, and add them.
+2. Open the price group and press **Edit** beside **Classes**.
+3. Tick the leader class and the follower class, and press **Save**. The price group counts the two as one class.
 
 For an event where a dancer's level decides which class they may enter, as in WSDC events, add a
 rule to each class:
 
-1. Click the pen on the class under **Select classes**.
-2. Add a rule with the condition **Level**, for example **Level** **Equal To** `NOV`.
-3. Click **Save changes**.
+1. On the price group's page, click the class under **Classes**.
+2. Press **+ Registration rules** and choose the condition **Level**, for example **Level** **Equal To** `NOV`.
+3. Press **Save**.
 
 Vote4Dance reads the dancer's level from the federation's own register, such as the WSDC
 registry, with the federation ID on the dancer's account. A dancer the rule keeps out is told
 "Denied, your *role* level is *level*", with their own role and level filled in.
 
-![The registration rules of a follower class, opened with the pen, with a Level rule](/assets/images/jack-n-jill/registration-external-id.png)
-
-*The picture is from an earlier version of Manager. Its first rule, **Personal ID**, is no longer
-in the list of conditions. The **Level** rule is set the same way today.*
-
-See [Registration rules and requested information](/manager-guide/registration-periods/#registration-rules-and-requested-information).
+See [Who can enter](/manager-guide/registration-periods/#registration-rules-and-requested-information).
 For a WSDC competition, **Verify** on the participants compares each leader's and follower's
 level with the class they entered: see [Verify entries](/manager-guide/competition-setup/#verify-entries).
 

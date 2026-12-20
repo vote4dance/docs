@@ -10,7 +10,7 @@ nav_order: 1
 # Setting up registration for your event
 
 Dancers and clubs register themselves on your event's public page. Your job is to open a
-**price group** (dancers see it as a registration period), approve what comes in, and put the
+**price group**, approve what comes in, and put the
 approved sign-ups on the start list.
 
 For every screen in detail, see [Registration and check-in](/manager-guide/registration-checkin/).
@@ -34,18 +34,29 @@ nobody can register until a price group is open.
 ## Step 1: Create a price group
 {: #step-1-create-a-registration-period }
 
-A price group is one registration window. You can have several, for example an early and a late
-one at different prices. On **Prices & dates**, press **Add registration period** and set:
+A price group is a set of classes with one price and one pair of dates. You can have several, for
+example one for solo dancers and one for couples. On **Prices & dates**, press **Add price group**
+and set:
 
 | Setting | Choices |
 |---|---|
-| **Name and dates** | When it opens and closes. |
-| **Payment mode** | **Free of charge**, **Manual payment**, or **Online payment** with Stripe. A club that registers entries pays them with **Pay now** on its registration list, and gets a receipt and an invoice made out to the club. |
+| **Name** and **Open** | What it is called, and when it opens and closes. |
+| **How is it paid?** | **By card, online** with Stripe, **Outside Vote4Dance**, or **Free**. An organization that registers entries pays them with **Pay now** on its registration list, and gets a receipt and an invoice made out to the organization. |
 | **The organization signs the entries** | Optional. Dancers' entries wait until their club or organization has signed them, and the organization can pay them together. See [Organizations sign their dancers' entries](/manager-guide/entries-and-participants/#organizations-sign-their-dancers-entries). |
-| **Acceptance mode** | **Manual**: you approve each registration. **Direct**: registrations are approved automatically (with online payment, once paid). |
-| **Currency and prices** | The price ladder. |
-| **Rules and form** | What the registration asks for, and which rules apply. |
-| **Allowed classes** | Which classes can be entered in this price group. |
+| **How are sign-ups approved?** | **By you**: you approve each sign-up. **Directly**: sign-ups are approved without you (with card payment, once paid). |
+| **What is the price for?**, **Currency** and **Price** | What dancers pay, with steps for more classes if you like. |
+
+Press **Add price group** again, and its own page opens. There you set the rest:
+
+| Part of the page | What to do |
+|---|---|
+| **Classes** | Press **Edit** and tick the classes that can be entered. Nobody can sign up until there is a class. |
+| **Who can enter** | Press **Edit rules** if only some may sign up. |
+| **Asked at sign-up** | Press **Edit** to ask the dancers for more. |
+| **Shown to dancers** | Press **Add** to write what dancers must know before they sign up. |
+
+Every part is explained on [Prices and dates](/manager-guide/registration-periods/), also how to make
+[early-bird and late prices](/manager-guide/registration-periods/#early-bird-and-late-prices).
 
 ## Step 2: Test it yourself
 
@@ -71,7 +82,7 @@ On the **Sign-ups** tab:
 
 | Status | What it means |
 |---|---|
-| **To approve** | Registered, not yet accepted. With manual acceptance, every sign-up starts here. The dancer sees it as preliminary. |
+| **To approve** | Registered, not yet accepted. When you approve them yourself, every sign-up starts here. The dancer sees it as preliminary. |
 | **Signed** | An optional step for your own bookkeeping, never set automatically. When the organization signs the entries, **Signed** means the organization has signed and the entry waits for payment. |
 | **Approved** | Accepted. **Only approved sign-ups go onto the start list.** |
 | **Rejected** | Declined by you. |
@@ -98,10 +109,10 @@ Then assign start numbers and add the participants to the first rounds. See
 | Problem | Fix |
 |---|---|
 | Nobody can register | Check that the event is published **and** that a price group is open today. You need both. |
-| A dancer cannot see or enter a class | Check the price group's **allowed classes**. Then check the class's Federation Class: the dancer's age, license or dance role may not fit. The class list shows the dancer the reason. |
+| A dancer cannot see or enter a class | Check the **Classes** of the price group. Then check the class's Federation Class: the dancer's age, license or dance role may not fit. The class list shows the dancer the reason. |
 | Entries stay on **Waiting for the organization** | The organization has not signed them. On the **Payments** tab, press **By organization**, then **Remind** with the number of organizations. Dancers without an organization are not held up. |
 | A club says it paid, but the entry is still **Signed** | With manual payment, press **Mark paid…** on the club's row under **Payments**, **By organization**, once the money has arrived. See [Mark an organization as paid](/manager-guide/entries-and-participants/#mark-an-organization-as-paid-manual-payment). |
-| A sign-up is stuck on **To approve** | With manual acceptance you approve it yourself. With manual payment, approve it once you have received the payment. |
+| A sign-up is stuck on **To approve** | The price group says that sign-ups are approved **By you**. If it is paid outside Vote4Dance, approve it once you have received the payment. |
 | An online payment was abandoned | The registration is removed automatically. The dancer starts again. |
 | An approved sign-up is not on the start list | Press **Update the start list…** on **Import & export** again. The chip **Not on the start list** on the **Sign-ups** tab shows which ones are missing. |
 | A dancer wants a refund after cancelling | Cancelling does not refund. You refund from the **Payments** tab, which suggests an amount: see [Refund a cancelled sign-up](/manager-guide/entries-and-participants/#refund-a-cancelled-sign-up). If the dancer registered again and paid twice, see [Paid twice after cancelling](/manager-guide/entries-and-participants/#paid-twice-after-cancelling). |

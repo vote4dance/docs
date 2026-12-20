@@ -26,12 +26,12 @@ help:
 
 For organizers and their helpers who handle what comes in while registration is open. Here you approve, reject and correct sign-ups, follow the payments and the organizations that sign for their dancers, and put the approved sign-ups on the start list, the **Participants** page.
 
-You do this on the **Registration** page, mostly on its **Sign-ups** and **Payments** tabs; every tab is described on [Registration and check-in](/manager-guide/registration-checkin/#the-registration-page). Opening registration is on [Registration periods](/manager-guide/registration-periods/).
+You do this on the **Registration** page, mostly on its **Sign-ups** and **Payments** tabs; every tab is described on [Registration and check-in](/manager-guide/registration-checkin/#the-registration-page). Opening registration is on [Prices and dates](/manager-guide/registration-periods/).
 
 Some words on this page:
 
 - A **sign-up** is one entry in one class, made by a dancer or an organization. The **start list** is who actually dances.
-- A **price group** says which classes can be signed up for, when and at what price. Dancers see it as a registration period.
+- A **price group** says which classes can be signed up for, when and at what price. A few messages that dancers see call it a registration period.
 - An **organization** is the club, school or other group that the dancers represent.
 
 ## Entries coming in
@@ -82,10 +82,10 @@ At the bottom are **Open competitor** (the entry on the start list), **Edit…**
 
 | Status | Meaning | How a sign-up gets there |
 |---|---|---|
-| **To approve** | Registered, not yet accepted. Not on the start list. The dancer sees it as preliminary. | Automatic when the dancer or organization signs up in a price group with **Manual** acceptance. |
+| **To approve** | Registered, not yet accepted. Not on the start list. The dancer sees it as preliminary. | Automatic when the dancer or organization signs up in a price group where sign-ups are approved **By you**. |
 | **Waiting for the organization** | The dancer's organization has not signed it yet. | Automatic where [organizations sign](#organizations-sign-their-dancers-entries). |
 | **Signed** | Where organizations sign: the organization has signed and the sign-up waits for payment. Elsewhere it is an optional step for your own bookkeeping; no email is sent for it. | When the organization signs, or by you. |
-| **Approved** | Accepted. Only approved sign-ups go onto the start list. | Automatic when the card payment is completed, when you mark an organization's signed sign-ups as paid, when the price group uses **Direct** acceptance, or when you or the check-in desk make the sign-up, paid or not. Otherwise by you. |
+| **Approved** | Accepted. Only approved sign-ups go onto the start list. | Automatic when the card payment is completed, when you mark an organization's signed sign-ups as paid, when the price group approves sign-ups **Directly** and nothing is paid by card, or when you or the check-in desk make the sign-up, paid or not. Otherwise by you. |
 | **Rejected** | Declined by the organizer. | By you. |
 | **Cancelled** | Withdrawn by the dancer or organization, or set by the organizer. The row is kept. | The dancer or organization cancels from their account, or by you. |
 | **Deleted** | Removed. Unpaid rows disappear; paid rows are kept under the **Deleted** chip. | By you. |
@@ -207,7 +207,7 @@ Good to know:
 
 ### Sign-ups in an extra class (doubling)
 
-A team can dance an extra class beside its ordinary one, such as a Grand Senior A couple also dancing Senior A. The sign-up in the extra class gets a gray **Extra class** tag under the class, so you can tell it from two classes entered by mistake. A sign-up gets the tag when the federation's rules allow it as a doubled class, or when its price group is for [extra entries only](/manager-guide/registration-periods/#a-lower-price-for-extra-entries).
+A team can dance an extra class beside its ordinary one, such as a Grand Senior A couple also dancing Senior A. The sign-up in the extra class gets a gray **Extra class** tag under the class, so you can tell it from two classes entered by mistake. A sign-up gets the tag when the federation's rules allow it as a doubled class, or when its price group is for [extra classes only](/manager-guide/registration-periods/#a-lower-price-for-extra-entries).
 
 1. On the **Sign-ups** tab, press the chip **Extra class** to see only these.
 
@@ -450,20 +450,18 @@ This is about clubs vouching for sign-ups before the event. Confirming on the da
 ### Set it up
 
 1. On the **Registration** page, open the **Prices & dates** tab.
-2. Click the price group and press **Edit registration period**.
-3. Pick the **Payment type**: **Online payment** (marked **Recommended**) or **Manual payment**. Online payment checks payments off automatically.
+2. Click the price group, and press **Edit** beside **Payment**. To set it for all price groups at once, press **Change for all…** on **The same in all price groups** instead, and choose **Change** beside **Payment and approval**.
+3. Under **How is it paid?**, choose **By card, online** (marked **Recommended**) or **Outside Vote4Dance**. Card payments are checked off automatically.
 4. Switch on **The organization signs the entries**. The text under it says: "Dancers' entries wait until their organization signs."
 5. Under **Who pays?**, choose:
-   - **The organization, together**: the organization pays all its signed sign-ups in one payment, by card when it signs with online payment, or to you with manual payment.
-   - **Each dancer**: dancers pay one by one, by card with online payment, or as you describe in **Description** with manual payment.
-6. With **Manual payment** and **The organization, together**, fill in **Payment instructions to organizations**, for example an account number, IBAN or Swish number and what to write as the reference. Organizations see the text when they sign, together with the amount and their reference.
-7. Press **Save changes**.
+   - **The organization, together**: the organization pays all its signed sign-ups in one payment, by card when it signs, or to you outside Vote4Dance.
+   - **Each dancer**: dancers pay one by one, by card, or as you describe under **Shown to dancers** on the price group's page.
+6. With **Outside Vote4Dance** and **The organization, together**, fill in **Payment instructions to organizations**, for example an account number, IBAN or Swish number and what to write as the reference. Organizations see the text when they sign, together with the amount and their reference.
+7. Press **Save**.
 
-**Who pays?** is not shown for a price group that is **Free of charge**.
+**Who pays?** is not shown for a price group that is **Free**.
 
-![A price group with Manual payment, The organization signs the entries switched on, Who pays? set to The organization, together, and payment instructions](/assets/images/organization-signing/1-period-signing.png)
-
-*The organization signs the entries, and pays them together by manual payment.*
+A sign-up is then approved by the signing and the payment, whatever you chose under **How are sign-ups approved?**: when it is paid by card, when you have registered the payment, or, if it is free, when the organization has signed.
 
 The **Set up payment** step of the overview checklist offers the same two ways: **Take payment online (Stripe)** or **Take payment manually**.
 

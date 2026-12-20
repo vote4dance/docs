@@ -82,10 +82,10 @@ A scan box sits at the top of the screen and takes focus back after **Arrived**,
 
 {% include video.html key="checkin-walkup" %}
 
-When a registration period is paid manually — at the door, by Swish or in cash — the person screen tells the desk what to collect:
+When a price group is paid outside Vote4Dance (at the door, by Swish or in cash), the person screen tells the desk what to collect:
 
 - Each registration carries a **Payment** tag: red while unpaid, green once paid. Registrations in a free period have no tag.
-- Above the registrations, **To pay at the door** shows the amount still owed, priced the same way as online checkout (per person or per entry, with any price ladder and what has already been paid taken into account), with the payment note from the registration period underneath.
+- Above the registrations, **To pay at the door** shows the amount still owed, priced the same way as online checkout (per person or per entry, with any price ladder and what has already been paid taken into account), with the text from **Shown to dancers** on the price group underneath.
 - Entries whose online checkout is in progress are left out: the dancer is paying for them by card right now, and collecting cash as well would charge them twice.
 - **Payment collected** asks the desk to confirm the amount, then marks all of the person's unpaid registrations paid. The amount disappears and the tags turn green.
 
@@ -93,7 +93,7 @@ The amount covers the whole entry, so for a couple or a group it includes the pa
 
 ## Adding classes at the door
 
-A dancer who wants to dance one more class can be entered at the desk. **Add classes** on the person screen (above the registrations, shown when the event has a registration period) opens the desk's registration with the dancer already filled in; the desk picks the team and the classes. Classes the desk registers are approved straight away, paid or not.
+A dancer who wants to dance one more class can be entered at the desk. **Add classes** on the person screen (above the registrations, shown when the event has a price group) opens the desk's registration with the dancer already filled in; the desk picks the team and the classes. Classes the desk registers are approved straight away, paid or not.
 
 - **The class list warns but does not block.** A class whose round has started, or whose heats are drawn, says so under its name: *Already started* or *Heats are drawn*, with the note that the organizer adds late entries to the start list by hand. The desk can still register the dancer; tell the organizer so they can place the entry.
 - **The review collects everything still owed.** The new classes are priced together with the dancer's entries that are still unpaid from before, and the review says how much of the amount is earlier: "Includes … still unpaid from earlier entries". **Payment collected** marks both paid; **Register without payment** registers the new classes and leaves them owed.
@@ -105,15 +105,15 @@ A dancer who wants to dance one more class can be entered at the desk. **Add cla
 
 {% include video.html key="checkin-places" %}
 
-When a class has a limited number of places, the desk decides on the day who on the waiting list gets in. **Classes**, next to **People** under the search box, shows every class of the event's registration periods with its places, who is waiting in each, and who is in it.
+When a class has a limited number of places, the desk decides on the day who on the waiting list gets in. **Classes**, next to **People** under the search box, shows every class of the event's price groups with its places, who is waiting in each, and who is in it.
 
 ![The Classes view: a table of classes with places, approved, waiting and arrived, and beside it the Balboa Mix & Match Amateur panel with the tabs Queue · 68 and In the class · 80, and one line per waiting dancer with Take in](/assets/images/door/class-places.png)
 
 *Balboa Mix & Match Amateur has 52 places for each role, 40 leaders and 40 followers in, and 68 waiting. The first leader and the first follower fit.*
 
-The places come from the registration rules: the organizer sets **Places** on a registration period or on a class (see [What each condition checks](/manager-guide/registration-periods/#what-each-condition-checks)). A class with no places set shows **No limit**. Places never close registration, so more dancers can be registered than there are places; the ones who are not approved yet are the waiting list.
+The places come from the registration rules: the organizer sets **Places** on a price group or on a class (see [What each condition checks](/manager-guide/registration-periods/#what-each-condition-checks)). A class with no places set shows **No limit**. Places never close registration, so more dancers can be registered than there are places; the ones who are not approved yet are the waiting list.
 
-Who is waiting: entries that are not approved yet, or that an organization has signed but nobody has paid. They wait when the registration period uses **Manual** acceptance, while an entry is unpaid, or while it waits for its club to sign. An entry that is paid online, or registered in a period with **Direct** acceptance, is approved at once, whatever the places.
+Who is waiting: entries that are not approved yet, or that an organization has signed but nobody has paid. They wait when you approve the sign-ups yourself (**By you** on the price group), while an entry is unpaid, or while it waits for its club to sign. An entry that is paid online, or made in a price group that approves sign-ups **Directly** without card payment, is approved at once, whatever the places.
 
 **To take dancers in:**
 
@@ -158,7 +158,7 @@ A Jack & Jill is one row, with a bar for leaders and one for followers. In its p
 
 ### Changing class at the desk
 
-A dancer who is late for one class, or cannot get a place, can be moved to another class of the same registration period.
+A dancer who is late for one class, or cannot get a place, can be moved to another class of the same price group.
 
 1. In the class's panel, press **⋮** on the entry and choose **Change class**. This works on the **Queue** and on **In the class**. On the person screen, press **Change class** on the registration.
 2. Choose the class under **Move to**. Each class shows its places and how many are waiting. Only classes of the same kind are listed: a couple moves between couple classes, a leader between leader classes and a follower between follower classes.
