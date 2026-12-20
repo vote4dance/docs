@@ -39,6 +39,8 @@ child_nav_order: reversed
 * Public: When you register, results you danced before you had an account are now added to your profile, and your points and class count from the start. It happens when every dancer's name and birth year match the earlier results in the same federation. Before, you could end up with a second, empty team (see [When you register and have earlier results](/dancer/creating-and-getting-a-ranking/#when-you-register-and-have-earlier-results))
 * Scrutineer: Price groups can now be dragged into a new order at an event with several days, also when they belong to the separate days
 * Public: If an entry can't be paid, for example because you are no longer part of the team, **Pay now** now says why and names the entry. Before, you could end up on a page that doesn't exist (see [My registration](/dancer/my-registration/))
+* Public: If an entry in your cart can no longer be accepted when you check out, for example because the class was removed from registration a moment before, the cart now names the entry and says why. Before, a free entry could be shown as registered although it wasn't, and a paid one ended in an error about another payment page (see [If you cannot register](/dancer/registration-for-event/#if-you-cannot-register))
+* Scrutineer: Deleting an event where a team had changed its lineup could fail with an error and leave the event half deleted. It now works (see [Can I delete an event?](/manager-guide/event-setup/#can-i-delete-an-event))
 
 ## 2026-12-19
  ⭐ **New**
