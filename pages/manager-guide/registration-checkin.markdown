@@ -16,7 +16,7 @@ For organizers and their helpers: the people who open registration, approve what
 
 The path from an online sign-up to a dancer on the floor:
 
-1. [Create a price group](/manager-guide/registration-periods/) on the **Prices & dates** tab: its dates, the payment, the prices and the classes.
+1. [Add a price group](/manager-guide/registration-periods/#create-a-registration-period) on the **Prices & dates** tab: its dates, the payment, the prices and the classes.
 2. [Sign-ups come in](/manager-guide/entries-and-participants/#entries-coming-in) on the **Sign-ups** tab. Approve the ones that should dance.
 3. [Put the approved sign-ups on the start list](/manager-guide/entries-and-participants/#updateimport-participants), the **Participants** page, once registration has closed. Each one becomes an entry there. You can [plan the rounds](/manager-guide/competition-setup/#plan-the-rounds-of-many-classes-at-once) before this: the plan counts approved sign-ups too.
 4. [Assign and print start numbers](/manager-guide/start-numbers/), before the entries go into rounds.
@@ -35,7 +35,7 @@ A **sign-up** (or registration) is what a dancer or club submits. An **entry** o
 | Page | What is on it |
 |---|---|
 | **Registration and check-in** (this page) | The whole path, and the Registration page with its five tabs. |
-| [Registration periods](/manager-guide/registration-periods/) | Creating a price group, payment and prices, choosing the classes, registration rules, places, team names, and changing or deleting a price group. |
+| [Prices and dates](/manager-guide/registration-periods/) | Price groups: when registration is open, prices, early-bird and late prices, payment, the classes, who can enter, places and team names. |
 | [Entries and participants](/manager-guide/entries-and-participants/) | Approving sign-ups, payments and refunds, which club a dancer represents, organizations that sign and pay for their dancers, and keeping the sign-ups and the start list in step. |
 | [Start numbers](/manager-guide/start-numbers/) | Numbering one class or the whole competition, the options, and printing. |
 | [Emails and the check-in QR code](/manager-guide/emails/) | The emails Vote4Dance sends, emailing dancers yourself, and the dancer's QR code. |
@@ -86,6 +86,6 @@ When there is nothing to do, it says "Nothing needs you right now."
 
 1. Press **Copy link** to copy the address of the registration page, for an email or a post.
 2. Press **Print poster** for a page with the QR code.
-3. Press **Change closing date…** to go to the price groups and change when registration closes.
+3. Press **Change closing date…** to [change when registration closes](/manager-guide/registration-periods/#change-when-registration-is-open).
 
 The sign-ups themselves are on [Entries and participants](/manager-guide/entries-and-participants/), and so are the [payments](/manager-guide/entries-and-participants/#payments).

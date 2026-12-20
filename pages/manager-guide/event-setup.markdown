@@ -119,13 +119,13 @@ A **practice event** shows no status tag while it is hidden. Press **More** (**â
 
 There is a fourth status, **Archived**. Only Vote4Dance's own administrators can set it. An archived event is read-only.
 
-Registration is **not** a status. Dancers can register while one of your registration periods is open, and they have to be able to find the event, so publish it before the period opens. See [Registration and check-in](/manager-guide/registration-checkin/).
+Registration is **not** a status. Dancers can register while one of your price groups is open, and they have to be able to find the event, so publish it before registration opens. See [Registration and check-in](/manager-guide/registration-checkin/).
 
 **Timeline example:**
 
 ```
 Today:              Hidden (you are building)
-8 weeks before:     Published, registration period opens
+8 weeks before:     Published, registration opens
 Competition day:    Published (rounds run, results publish per round)
 After the event:    Closed (ends the competition, works out promotion points)
 ```
@@ -156,7 +156,7 @@ The overview shows the event's name, dates, venue and country at the top. To cha
 
 When you change a field, a bar at the bottom says **Unsaved changes** and names the fields. Press **Save changes**, or **Discard** to undo. Leaving the page with unsaved changes asks "Leave without saving?" first.
 
-**Billing information.** Your own recent customers are shown under **Your customers**, each with the competition it was last used for: pick one. For anybody else's customer, use **Search for another customer by name** (type at least 4 letters; if more customers match, type more of the name). If the customer does not exist yet, choose **New customer**: pick **Club or company** or **Private person**, and fill in name, email and country. The form starts from the organizer, contact email and country of the event, and an address can be added with **Add address**. **Save changes** saves the new customer and the event in one press. Taking payment for registrations with Stripe is described in [Registration periods](/manager-guide/registration-periods/).
+**Billing information.** Your own recent customers are shown under **Your customers**, each with the competition it was last used for: pick one. For anybody else's customer, use **Search for another customer by name** (type at least 4 letters; if more customers match, type more of the name). If the customer does not exist yet, choose **New customer**: pick **Club or company** or **Private person**, and fill in name, email and country. The form starts from the organizer, contact email and country of the event, and an address can be added with **Add address**. **Save changes** saves the new customer and the event in one press. Taking payment for registrations with Stripe is described in [Prices and dates](/manager-guide/registration-periods/#what-each-choice-means).
 
 To turn a practice event into a live competition, change **Kind** to **Live competition** and confirm. The **Billing** part appears, and the checklist on the overview asks for the billing information.
 
@@ -194,7 +194,7 @@ The overview lists every other page under **Everything else**, and the **Menu** 
 | **Screens & devices** | Connect the TVs, judge tablets, tills and other shared devices, and decide what each screen shows. | [Screens and devices](/manager-guide/screens-and-devices/) |
 | **Schedule** | Build the day. Each round is placed on a **schedule item** and, if you use them, a [**floor**](/manager-guide/floors/). That is what gives the public schedule, the speaker and the screens their times. | [Schedule and conflicts](/manager-guide/schedule/) |
 | **Classes** | Create classes and their rounds. Classes belong to a competition, not to the event, and each one maps to a **Federation Class** that carries its age and level rules. Rounds live inside a class. | [Competition setup](/manager-guide/competition-setup/) |
-| **Registration** | Set up price groups, approve sign-ups and follow the payments. Fees are not set on the event: they belong to the **price group** (registration period), which also decides the payment mode (free of charge, manual, or online through Stripe), the currency and the price ladder. | [Registration and check-in](/manager-guide/registration-checkin/) |
+| **Registration** | Set up price groups, approve sign-ups and follow the payments. Fees are not set on the event: they belong to the **price group**, which also decides how it is paid (by card through Stripe, outside Vote4Dance, or free), the currency and the price steps. | [Registration and check-in](/manager-guide/registration-checkin/) |
 | **Sponsors** | Set up sponsors and sponsor sales. Not in practice events. | [Sponsors](/manager-guide/sponsors/) |
 | **Results online** | Decide what the public sees: live placings, the judges' marks, who judges each class, the list of entries and audience voting. | [What the audience sees](/manager-guide/live-operations/#what-the-audience-sees) |
 

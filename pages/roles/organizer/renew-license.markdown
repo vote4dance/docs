@@ -30,7 +30,7 @@ your **dancers** need, and what the **federation** has changed.
 ## What to check in your event
 
 - Each class maps to the right **Federation Class** for the new season.
-- The registration period's dates, prices and allowed classes are new, not copied from last year.
+- The dates, prices and classes of your price groups are new, not copied from last year.
 - [Problems](/manager-guide/validator/) in Manager shows nothing you have not dealt with.
 
 Test one registration yourself before you open it. See

@@ -13,7 +13,7 @@ help:
 
 For organizers and their helpers on the day of the competition. Here each organization (club) says which of its entries dance today and signs, and you apply the signed answers, so that the entries that have withdrawn are out before the first round.
 
-You do this on the **Check-in** page of Scrutineer: open it from the **Menu** at the top (under **Competition**), or from **Everything else** on the event overview. The steps before it, from the registration period to the start numbers, are on [Registration and check-in](/manager-guide/registration-checkin/).
+You do this on the **Check-in** page of Scrutineer: open it from the **Menu** at the top (under **Competition**), or from **Everything else** on the event overview. The steps before it, from the price group to the start numbers, are on [Registration and check-in](/manager-guide/registration-checkin/).
 
 ## Check-in
 

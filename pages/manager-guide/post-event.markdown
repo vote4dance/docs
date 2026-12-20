@@ -77,8 +77,8 @@ the ceremony, and its result goes online when you publish the ceremony's results
   share and no diploma there.
 
 - **A hidden event** is in no public list, and nobody outside your team can see its results.
-  Its registration page still opens for someone who has the link while a registration period is
-  open: see [Registration periods](/manager-guide/registration-periods/).
+  Its registration page still opens for someone who has the link while a price group is
+  open: see [Prices and dates](/manager-guide/registration-periods/).
 - **A practice event** never has public results.
 
 The settings on **Results online** cannot be changed once the competition is closed.

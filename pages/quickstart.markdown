@@ -65,7 +65,7 @@ On top of what the new event already contains, work through these in order:
 
 1. **[Event setup](/manager-guide/event-setup/)**: verify competitions, floors, user access, schedule
 2. **[Competition setup](/manager-guide/competition-setup/)**: define classes, rounds, participants, judges
-3. **[Registration and check-in](/manager-guide/registration-checkin/)**: enable registration periods, check-in windows
+3. **[Registration and check-in](/manager-guide/registration-checkin/)**: price groups, check-in windows
 
 ## 4. Dry run before event day
 

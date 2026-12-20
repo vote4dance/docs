@@ -12,6 +12,10 @@ child_nav_order: reversed
 ## 2026-12-20
  ⭐ **New**
 * Scrutineer: The **Registration** page has been rebuilt. It opens on an **Overview** that shows how registration is going and, under **Needs you**, what only you can decide, with a button to each list. The other tabs are **Sign-ups**, **Payments**, **Prices & dates** and **Import & export** (see [The Registration page](/manager-guide/registration-checkin/#the-registration-page))
+* Scrutineer: **Prices & dates** has been rebuilt. A timeline shows when registration is open, a table shows every price group with its price and sign-ups, and **Checks** points out what may be wrong, such as classes in no price group. Each price group now has a page of its own (see [Prices and dates](/manager-guide/registration-periods/))
+* Scrutineer: Make an early-bird or a late price by duplicating a price group: give the copy its own dates, then change its price. You can duplicate several at once (see [Early-bird and late prices](/manager-guide/registration-periods/#early-bird-and-late-prices))
+* Scrutineer: Change the dates of all price groups in one go, or of the ones you tick, and read what dancers will see before you save (see [Change when registration is open](/manager-guide/registration-periods/#change-when-registration-is-open))
+* Scrutineer: Tick several price groups and give them all the same price with **Change prices…** (see [Change the price of several at once](/manager-guide/registration-periods/#change-the-price-of-several-at-once))
 * Scrutineer: The new **Payments** tab shows what was paid, refunded and is still to pay: payment by payment, by organization or by price group (see [Payments](/manager-guide/entries-and-participants/#payments))
 * Scrutineer: Switch **Sign-ups** to **By class** to see every class with its sign-ups and places. Open a class with few places and press one button to approve the ones that fit, in the order they came (see [Approve up to the class limit](/manager-guide/entries-and-participants/#approve-up-to-the-class-limit))
 * Scrutineer: At events that are paid outside Vote4Dance, **By organization** shows what each organization has left to pay and when it was last reminded (see [When the money is paid to you](/manager-guide/entries-and-participants/#when-the-money-is-paid-to-you-outside-vote4dance))
@@ -38,6 +42,8 @@ child_nav_order: reversed
 * Federation: Dragging a discipline's dances into a new order under **Structure** now saves. Before, the list went back to the old order (see [Discipline sections](/federation/divisions/#discipline-sections))
 * Public: When you register, results you danced before you had an account are now added to your profile, and your points and class count from the start. It happens when every dancer's name and birth year match the earlier results in the same federation. Before, you could end up with a second, empty team (see [When you register and have earlier results](/dancer/creating-and-getting-a-ranking/#when-you-register-and-have-earlier-results))
 * Scrutineer: Price groups can now be dragged into a new order at an event with several days, also when they belong to the separate days
+* Scrutineer: A price group that nobody has signed up in, such as a copy made by mistake, can now be emptied of its classes and deleted, also when other price groups have sign-ups in the same classes (see [Delete a price group](/manager-guide/registration-periods/#delete-a-price-group))
+* Scrutineer: **Extra entries only** on a price group is now called **Extra classes only** (see [A lower price for extra classes](/manager-guide/registration-periods/#a-lower-price-for-extra-entries))
 
 ## 2026-12-19
  ⭐ **New**

@@ -38,7 +38,7 @@ The words these pages and the apps use, grouped by where you meet them.
 
 | Term | What it means |
 |---|---|
-| **Registration period** | A window in which a competition takes entries, with its own dates, prices and rules. Scrutineer calls it a **price group**. |
+| **Registration period** | A set of classes that dancers can enter between two dates, with its own price and rules. Scrutineer calls it a **price group**. |
 | **Entry** | One competitor registered in one class. Also called a registration. |
 | **License** | A federation's permission to compete for a season. Not every federation requires one. An entry is for one event; a license covers a season. |
 | **Vote4Dance ID** | Your account shown as a QR code, scanned at the entrance. See [Your Vote4Dance ID](/dancer/vote4dance-id/). |
