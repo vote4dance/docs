@@ -539,7 +539,7 @@ If no sign-up is approved, the message is "There are no approved sign-ups to add
 What it does:
 
 - It creates one entry per approved sign-up, with the dancers' names, clubs, years of birth, federation ids and class, and no start number.
-- It updates entries whose sign-up changed (a new partner, a new club, a renamed team). Only the fields the sign-up knows about are touched, so start numbers and check-in state survive, and unchanged entries keep their order in the class.
+- It updates entries whose sign-up changed (a new partner, a new club, a renamed team). Only the fields the sign-up knows about are touched: the check-in state survives, and so does the start number unless the sign-up has a start number of its own, and unchanged entries keep their order in the class.
 - Taking out never touches an entry that is already in a round, or that dances in a couple or team made by partnering: take it out of its rounds first if it really should go.
 - It sends no email.
 
