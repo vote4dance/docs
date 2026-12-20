@@ -26,6 +26,8 @@ child_nav_order: reversed
 * Scrutineer: **Email dancers when I change a status** now starts ticked, so you are asked before each email instead of having to remember to switch it on (see [Email dancers when you change a status](/manager-guide/emails/#email-dancers-when-you-change-a-status))
 * Email: A payment reminder to a dancer now says what that dancer can pay. What the organization pays is left out, and entries that wait for the organization to sign are named (see [Send reminders](/manager-guide/entries-and-participants/#send-reminders))
 * Scrutineer: After a withdrawal, the last one in the result can now be added to the next round too. Before, **Fill the place…** could offer them and then refuse (see [A dancer withdraws after going through](/manager-guide/live-operations/#a-dancer-withdraws-after-going-through))
+* Scrutineer: **Plan rounds** now says when a Jack & Jill would send different numbers of leaders and followers to the same couple final, and lets you choose one number for both (see [The same number of leaders and followers to the final](/jack-n-jill/#the-same-number-of-leaders-and-followers-to-the-final))
+* Scrutineer: When you run the leaders' and followers' rounds of a Jack & Jill together, the top of the page now says when alternates are tied, before you press **Confirm both** (see [When alternates are tied](/jack-n-jill/#when-alternates-are-tied))
 
 ## 2026-12-19
  ⭐ **New**
