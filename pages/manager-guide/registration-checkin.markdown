@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Registration and check-in
-description: "A map for organizers of registration and check-in: the path from sign-up to the floor, and the five tabs of the Registration page."
+description: "A map for organizers of registration and check-in: the path from sign-up to the floor, and the six tabs of the Registration page."
 permalink: /manager-guide/registration-checkin/
 parent: Registration and sales
 nav_order: 2
@@ -34,8 +34,9 @@ A **sign-up** (or registration) is what a dancer or club submits. An **entry** o
 
 | Page | What is on it |
 |---|---|
-| **Registration and check-in** (this page) | The whole path, and the Registration page with its five tabs. |
+| **Registration and check-in** (this page) | The whole path, and the Registration page with its six tabs. |
 | [Prices and dates](/manager-guide/registration-periods/) | Price groups: when registration is open, prices, early-bird and late prices, payment, the classes, who can enter, places and team names. |
+| [Registration rules](/manager-guide/registration-rules/) | Who can sign up: age, size, country, level, sign-up limits, questions, and the sign-ups that break a rule. |
 | [Entries and participants](/manager-guide/entries-and-participants/) | Approving sign-ups, payments and refunds, which club a dancer represents, organizations that sign and pay for their dancers, and keeping the sign-ups and the start list in step. |
 | [Start numbers](/manager-guide/start-numbers/) | Numbering one class or the whole competition, the options, and printing. |
 | [Emails and the check-in QR code](/manager-guide/emails/) | The emails Vote4Dance sends, emailing dancers yourself, and the dancer's QR code. |
@@ -47,7 +48,7 @@ What to prepare and test before you open registration is on [Setting up registra
 
 ## The Registration page
 
-Open **Registration** from the **Menu** at the top of Scrutineer (under **Competition**), or from **Everything else** on the event overview. It opens on the **Overview** tab and has five tabs:
+Open **Registration** from the **Menu** at the top of Scrutineer (under **Competition**), or from **Everything else** on the event overview. It opens on the **Overview** tab and has six tabs:
 
 | Tab | What it is for |
 |---|---|
@@ -55,6 +56,7 @@ Open **Registration** from the **Menu** at the top of Scrutineer (under **Compet
 | **Sign-ups** | Every sign-up with its status and payment, as a list or class by class. Here you approve, correct, move, cancel and email. |
 | **Payments** | What was paid, refunded and is still to pay: payment by payment, by organization or by price group. Refunds and reminders are here. |
 | **Prices & dates** | The price groups: when dancers can sign up, what it costs, how they pay, the rules and the classes. |
+| **Rules** | Who can sign up: the rules on price groups and classes, the federation's rules, the questions asked, and the sign-ups that break a rule. See [Registration rules](/manager-guide/registration-rules/). |
 | **Import & export** | Updating the start list from the sign-ups, importing entries from a file, downloading results, and resetting or deleting. See [Data transfer](/manager-guide/competition-setup/#data-transfer). |
 
 ![The top of the Registration page: whether registration is open, how many sign-ups there are, the buttons Registration page and Add sign-up, and the five tabs](/assets/images/registration/registration-tabs.png)

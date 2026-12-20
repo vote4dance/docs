@@ -65,7 +65,7 @@ Click the name of a price group in the table. Everything about it is on one page
 | Part | What you change there |
 |---|---|
 | **Open** | When it opens and closes, with **Change dates…**. See [Change when registration is open](#change-when-registration-is-open). |
-| **Who can enter** | The rules for all its classes, and whether it is for extra classes only. Press **Edit rules**. See [Who can enter](#registration-rules-and-requested-information). |
+| **Who can enter** | The rules for all its classes, and whether it is for extra classes only. Press **Edit rules** to open the drawer **Who can enter**. See [Who can enter](#registration-rules-and-requested-information). |
 | **Classes** | Which classes it has. Click a class to give it rules or questions of its own. See [Choose the classes](#choose-the-classes). |
 | **Price** | What dancers pay. See [Set the price](#set-the-price). |
 | **Payment** | How it is paid, whether organizations sign, and how sign-ups are approved. See [Payment and approval](#what-each-choice-means). |
@@ -179,10 +179,8 @@ You can sell an extra class, such as doubling, at a lower price than an ordinary
 
 1. Create the ordinary price group with its price and classes, or use the one you have.
 2. Add another price group with the lower price. Give it a name that says it is the extra price, for example "Solo A/B, doubling".
-3. On its page, press **Edit rules** beside **Who can enter**.
+3. On its page, press **Edit rules** beside **Who can enter**. The drawer **Who can enter** opens.
 4. Turn on **Extra classes only** and press **Save**.
-
-   ![Who can enter, with Extra classes only turned on and its explanation](/assets/images/registration/price-group-rules.png)
 5. Add the classes that can be danced as an extra class. They can be the same classes as in the ordinary price group.
 
 Turn it on before you add the classes if the price group is already open.
@@ -247,64 +245,18 @@ Where the price groups differ today, saving gives them all the same. Changing th
 ## Who can enter
 {: #registration-rules-and-requested-information }
 
-A rule limits who can sign up, for example by age or by the number of dancers. You can set rules in two places:
-
-- **For the whole price group:** press **Edit rules** beside **Who can enter** on its page.
-- **For one class:** click the class under **Classes**. The window **Rules and questions** opens, with the rules at the top and the questions below. They apply besides those of the price group. Classes with something of their own have a small shield.
-
-To add a rule:
-
-1. Press **+ Registration rules**, or **+ AND** when there is a rule already.
-2. Choose a condition, such as **Age**, a comparison, such as **Less Than** or **Equal To**, and a value.
-3. Press **Save**.
-
-For a price group for solo dancers, use **Competitor size**, **Equal To** and 1. For couples, use 2. The table then says **Solo** or **Couple** under **For**.
-
-### What each condition checks
-
-A class's own rules are added to the rules of its price group.
-
-| Condition | What is compared with your value |
-|---|---|
-| **Age** | The age of each dancer on the competition date. Every dancer of the entry has to pass, and a dancer without a date of birth does not. |
-| **Birth year** | The year each dancer was born. Every dancer has to pass. |
-| **Age span in years** | The difference in age between the oldest and the youngest dancer of the entry. |
-| **Registration count** | The number of registrations the class already has, whatever their status. With **Less Than** and 20, the class takes registrations until it has 20. This one is checked on the registration page, when the dancer picks classes. |
-| **Competitor size** | The number of dancers in the entry. |
-| **Country** | The country on each dancer's profile. Every dancer has to pass, and a dancer without a country does not. |
-| **Level** | The level the class is for, written as the federation's own registry writes it. The registration page looks the dancer up in that registry, for example WSDC's, and does not let a dancer enter whose level there requires or allows another level. |
-| **Dance role** | With **All have a role**: every dancer of the entry has a dance role. With **Leader and follower**: the entry has both a leader and a follower. With **All have a role**, a dancer whose entry has no role yet sees the button **Set dance role** on the class, to choose **Leader** or **Follower**; this works for a dancer registering on their own too. **Leader and follower** needs two dancers, so a dancer on their own cannot enter. A rule only checks new entries: ask dancers who are already registered for their role. |
-| **Organization selection** | With **Required**: each dancer has to choose the organization they represent in the class, among the organizations where they are an approved member. |
-| **Places** | Nothing about the entry: it is the number of places the class has, for the check-in desk. It does not close registration. See [Places for the check-in desk](#places-for-the-check-in-desk). |
-| **Largest difference between roles** | Nothing about the entry: for a Jack & Jill, it is how many more leaders than followers, or followers than leaders, the check-in desk takes in. The smallest value is 1. It does not close registration. |
-
-An entry has to pass every condition, also the ones you add with **+ OR**. An entry that does not pass is refused, and nothing is saved. The dancer reads why, for example "A dancer in this lineup doesn't meet the class's age requirements. Edit the lineup to skip or replace them.", "This lineup has more dancers than the class allows. Edit the lineup to skip dancers for this competition." or "This team doesn't meet the organizer's requirements for this class."
+A rule limits who can sign up, for example by age or by the number of dancers. Press **Edit rules** beside **Who can enter** on the price group's page, or click a class under **Classes** to give that class rules of its own. Both open the drawer **Who can enter**, the same one the **Rules** tab opens. It is described once, on [Registration rules](/manager-guide/registration-rules/): [add or change a rule](/manager-guide/registration-rules/#add-or-change-a-rule), [what you can check](/manager-guide/registration-rules/#what-you-can-check), and [copy the rules to other price groups](/manager-guide/registration-rules/#copy-the-rules-to-other-price-groups). A class's own rules are added to those of its price group.
 
 ### Places for the check-in desk
+{: #places-for-the-check-in-desk }
 
-**Places** and **Largest difference between roles** are not requirements on an entry. Nobody is refused because of them, and registration stays open when the places are taken. They tell the check-in desk how many dancers a class has room for, so the desk can see who on the waiting list fits and take them in (see [Places and the waiting list](/manager-guide/the-door/#places-and-the-waiting-list)).
-
-1. Open the rules: press **Edit rules** on the price group's page, or click a class under **Classes**.
-2. Press **+ Registration rules** (or **+ AND**), choose **Places**, and type the number of places. The comparison is always **Less Than Or Equal To**.
-
-   ![Who can enter, with Largest difference between roles, Less Than Or Equal To and 1](/assets/images/registration/rules-places.png)
-3. For a Jack & Jill, set **Places** on the leader class and on the follower class, and add **Largest difference between roles** on the price group.
-4. Press **Save**.
+**Places** and **Largest difference between roles** are for the check-in desk. Nobody is refused because of them, and registration stays open when the places are taken. They tell the desk how many dancers a class has room for, so it can see who on the waiting list fits (see [Places and the waiting list](/manager-guide/the-door/#places-and-the-waiting-list)). Set them in the drawer, as described under [what you can check](/manager-guide/registration-rules/#what-you-can-check). For a Jack & Jill, set **Places** on the leader class and on the follower class, and the balance on the price group.
 
 Places on a class replace the places on its price group. A waiting list only forms when entries are not approved at once: choose **By you** under **How are sign-ups approved?** for a price group whose classes have places. The **Sign-ups** tab then shows each class's queue under **By class**, and approves the ones that fit in one go (see [Approve up to the class limit](/manager-guide/entries-and-participants/#approve-up-to-the-class-limit)).
 
 ## What dancers are asked
 
-Besides who signs up and for which classes, you can ask for more.
-
-1. Open the price group and press **Edit** beside **Asked at sign-up**. To ask in one class only, click the class under **Classes** and go to **Requested information**.
-2. Press **+ Requested information**, or **+ AND** when there is a question already.
-3. Choose what kind of answer it is:
-   - **Text**, **Textarea**, **Number** or **Checkbox**, with a label you write.
-   - **Participants**, with **Participant name**, **Name of show** or one of the two **Organizations** fields (short names or full names).
-4. Choose **Required** or **Optional**, and press **Save**.
-
-A competitor is asked once, and the answer is used for its other classes that ask the same. An **Optional** question can be left empty, and can be answered later with **Edit details** in the cart.
+Besides who signs up and for which classes, you can ask for more: press **Edit** beside **Asked at sign-up** on the price group's page, or click a class under **Classes** to ask in that class only. The drawer opens, and the questions are described on [Registration rules](/manager-guide/registration-rules/#ask-a-question-at-sign-up). A competitor is asked once, and the answer is used for its other classes that ask the same. An **Optional** question can be left empty, and can be answered later with **Edit details** in the cart.
 
 ## Team names
 
@@ -313,9 +265,7 @@ Dancers can give their team a name of its own. That name is used in group and fo
 To collect team names in a class that doesn't use them, for example a crew class at an event without a federation:
 
 1. On the **Prices & dates** tab, open the price group and click the class under **Classes**.
-2. Press **+ Requested information** (or **+ AND**), choose **Participants** and pick **Participant name**.
-
-   ![Rules and questions of a class, with Participant name asked for under Requested information](/assets/images/registration/requested-information-participant-name.png)
+2. In the drawer, under **Asked at sign-up**, press **Add a question** and choose the competitor's name. See [Ask a question at sign-up](/manager-guide/registration-rules/#ask-a-question-at-sign-up).
 3. Press **Save**. Dancers registering for the class are now asked for the name, and it shows on the **Sign-ups** tab and on the start list once you have updated the start list.
 
 A name you type on a sign-up yourself always shows and goes onto the start list. If the start list shows a team under its dancers while the **Sign-ups** tab shows its name, [update the start list](/manager-guide/entries-and-participants/#updateimport-participants) again: it updates the entries already on the start list. Asking for **Name of show** collects a show title and doesn't turn team names on. A federation can switch team names on or off for its categories; where it switches them off, the start list always shows the dancers.

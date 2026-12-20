@@ -111,7 +111,7 @@ When a class has a limited number of places, the desk decides on the day who on 
 
 *Balboa Mix & Match Amateur has 52 places for each role, 40 leaders and 40 followers in, and 68 waiting. The first leader and the first follower fit.*
 
-The places come from the registration rules: the organizer sets **Places** on a price group or on a class (see [What each condition checks](/manager-guide/registration-periods/#what-each-condition-checks)). A class with no places set shows **No limit**. Places never close registration, so more dancers can be registered than there are places; the ones who are not approved yet are the waiting list.
+The places come from the registration rules: the organizer sets **Places** on a price group or on a class (see [What each condition checks](/manager-guide/registration-rules/#what-you-can-check)). A class with no places set shows **No limit**. Places never close registration, so more dancers can be registered than there are places; the ones who are not approved yet are the waiting list.
 
 Who is waiting: entries that are not approved yet, or that an organization has signed but nobody has paid. They wait when you approve the sign-ups yourself (**By you** on the price group), while an entry is unpaid, or while it waits for its club to sign. An entry that is paid online, or made in a price group that approves sign-ups **Directly** without card payment, is approved at once, whatever the places.
 
