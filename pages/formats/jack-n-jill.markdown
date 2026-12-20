@@ -288,6 +288,17 @@ The buttons in the header act on both rounds at once:
 Each button also has a version for one role only, such as **Start the leaders only**. The class chain
 above the header shows the rounds of both roles, the draw and the couple final; click one to open it.
 
+#### When a dancer who went through withdraws
+
+If a leader or a follower withdraws before the semifinal, or another round before the draw, open
+that round for their role in Scrutineer (Beta). It offers the first alternate, for example
+**Fill the place with 626 (Alt 1)?** Press **Fill the place…** and then **Add 1**. The alternate
+dances in the heat that is short, so the leaders and the followers still match, and the other
+alternates move up. See
+[A dancer withdraws after going through](/manager-guide/live-operations/#a-dancer-withdraws-after-going-through).
+
+Before the couple final, you bring in the alternate in the partner draw instead.
+
 ### On the floor: the Lineup and Speaker apps
 
 A leader round and the follower round with the same round number are danced together, so the

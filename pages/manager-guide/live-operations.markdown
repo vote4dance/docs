@@ -14,6 +14,7 @@ help:
   manager.comp.live.autopilot-try: let-autopilot-run-a-round
   manager.comp.live.heats-after-cut: when-the-cut-puts-more-on-the-floor-than-allowed
   manager.comp.live.round-passes: a-class-danced-in-passes
+  manager.comp.live.change-through: change-how-many-go-through   # the help button in the dialog
   manager.comp.live.withdrawals: withdrawals-the-clubs-report-during-the-day
   manager.comp.live.day-limited-by-event: a-day-shows-no-more-than-its-event
   manager.live.programme-items: programme-items-on-the-run-sheet
@@ -389,6 +390,36 @@ out of the heats, choose **Take out of this round** in the same menu.
 If you withdrew the wrong participant after its round was closed, take back the withdrawal and
 add the participant to the round again.
 
+### A dancer withdraws after going through
+
+When a participant that went through withdraws before the next round is judged, you can fill the
+place without re-opening the round before. In Jack & Jill the first alternate is the one who comes
+in.
+
+1. Open the round they were going to dance, in **Live**. For Jack & Jill, open the round of the
+   dancer's own role: the offer does not show on the other role's page.
+2. Under the round's status it says who withdrew and who is next, for example **Fill the place with
+   626 (Alt 1)?** Press **Fill the place…**.
+
+   ![The round page after a withdrawal: 465 withdrew after going through, with Fill the place with 626 (Alt 1)?](/assets/images/live-operations/fill-place-offer.png)
+
+3. Check that the right one joins, and press **Add 1**.
+
+   ![The dialog with 626 added to those who go through, and the note that the other alternates move up](/assets/images/live-operations/fill-place-dialog.png)
+
+The one who comes in dances in the heat that is short, and everyone else stays in their heat. The
+other alternates move up: Alt 2 becomes Alt 1. If Alt 1 has withdrawn too, the next alternate is
+offered. In a round without alternates, the next one in the result is offered.
+
+If the next round is under way, its heat lists have changed: print or show them again.
+
+You cannot fill the place this way when:
+
+- **The next round has marks.** The judges have to remove them first; the dialog says how.
+- **The order of the alternates was set by hand**, or the round also sends those who did not go
+  through to another round. Re-open the round before instead: see
+  [A round was closed, confirmed or published too early](#a-round-was-closed-confirmed-or-published-too-early).
+
 ### Withdrawals the clubs report during the day
 
 A club that has signed its check-in can report a participant withdrawn later, one at a time (see
@@ -468,7 +499,8 @@ On a round's page in **Live**:
    number from the result. **Choose how many go through…** in the status card opens it too.
 
 On a confirmed round, **Change how many go through…** in the **⋯** menu says who comes out of the
-next round or joins it. See also
+next round or joins it. To replace someone who has withdrawn, see
+[A dancer withdraws after going through](#a-dancer-withdraws-after-going-through). See also
 [A round was closed, confirmed or published too early](#a-round-was-closed-confirmed-or-published-too-early).
 
 ### When the cut puts more on the floor than allowed
@@ -717,7 +749,9 @@ confirmed, autopilot starts it.
    ![Autopilot takes over this round: what it will do, Confirm who goes through, and Turn on](/assets/images/autopilot/try-confirm.png)
 
 You stay in control: press any of the round's buttons yourself whenever you want. At a tie it
-can't settle, autopilot stops and asks you. **How autopilot works** opens the **Autopilot** tab,
+can't settle, autopilot stops and asks you, unless you
+[let the chief judge's scores settle ties](#let-the-chief-judges-scores-settle-ties).
+**How autopilot works** opens the **Autopilot** tab,
 with everything autopilot is doing and has done.
 
 **Let autopilot do it** isn't shown for a round autopilot can't start by itself: the first round
@@ -771,6 +805,42 @@ Good to know:
   that is already on is not offered by **Autopilot on…**: switch it off with **Autopilot off**
   first.
 - A change on a round's own **Autopilot** tab goes before the event's settings too.
+
+### Let the chief judge's scores settle ties
+
+When a tie doesn't fit the round's limits on more or fewer going through, autopilot stops and
+asks you. If the chief judge scores every participant in the round, autopilot can settle the tie
+with those scores instead. It then also settles the order of the alternates. Nobody dances again,
+and the chief judge doesn't have to do anything more. You choose this once for the whole event:
+
+1. Open **Autopilot** in the menu under your name at the top right.
+2. Under **Event defaults**, set **If a tie doesn't fit** to **Use the chief judge's scores**.
+
+   ![If a tie doesn't fit, with the choices Ask me, Redance everyone tied and Use the chief judge's scores](/assets/images/autopilot/chief-judge-choice.png)
+
+3. Click **Save changes**.
+
+To choose it for one round only, set it on the round's own **Autopilot** tab.
+
+When autopilot has settled a tie this way, the round's status card says so, for example "Place 31
+settled by the chief judge: 540 ahead of 118 ahead of 121 ahead of 571". The places the chief
+judge settled are marked **CJ**. If you want to look at this before the round is confirmed, set
+**Confirm preliminary rounds** to **Wait for me to press Confirm**.
+
+![Ready to confirm: place 31 settled by the chief judge, and the alternates marked CJ](/assets/images/autopilot/chief-judge-settled.png)
+
+Autopilot still stops and asks you when:
+
+- **The chief judge's scores don't settle the tie**: a score is missing, or the scores leave
+  participants level at the cut or among the alternates.
+- **Someone is withdrawn, or comes back, after the tie was settled**. The places the chief judge
+  settled no longer fit. Press **Undo** on the status card, settle the tie again, then resume
+  autopilot.
+- **You undo the chief judge's decision.** Settle the tie another way, then resume. If you resume
+  with the tie still open, autopilot uses the chief judge's scores again.
+
+Without a chief judge on the panel it works like **Ask me**. In a final, shared places are always
+yours to settle.
 
 ## When things go wrong
 
