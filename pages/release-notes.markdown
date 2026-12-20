@@ -28,6 +28,8 @@ child_nav_order: reversed
 * Scrutineer: After a withdrawal, the last one in the result can now be added to the next round too. Before, **Fill the place…** could offer them and then refuse (see [A dancer withdraws after going through](/manager-guide/live-operations/#a-dancer-withdraws-after-going-through))
 * Scrutineer: **Plan rounds** now says when a Jack & Jill would send different numbers of leaders and followers to the same couple final, and lets you choose one number for both (see [The same number of leaders and followers to the final](/jack-n-jill/#the-same-number-of-leaders-and-followers-to-the-final))
 * Scrutineer: When you run the leaders' and followers' rounds of a Jack & Jill together, the top of the page now says when alternates are tied, before you press **Confirm both** (see [When alternates are tied](/jack-n-jill/#when-alternates-are-tied))
+* Scrutineer: When a round being judged already has scores, the **Judges** page in **Live** now says why its judges can't be swapped and has a button, **Close without their marks…**, for when a judge has to leave before submitting. Before, the swap was offered and then refused (see [A judge leaves while a round is being judged](/manager-guide/judges-on-the-day/#a-judge-leaves-while-a-round-is-being-judged))
+* Scrutineer: **Judge absent** in **Live** now starts on the round being judged, also when it runs late, and no longer lists rounds that are already judged
 
 ## 2026-12-19
  ⭐ **New**
