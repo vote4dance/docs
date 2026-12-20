@@ -17,38 +17,53 @@ A dancer gets **one registration email per event**, not one per class. Every ema
 
 | When | Who gets it | What it says |
 |---|---|---|
-| A registration is created and lands on **Preliminary** or **Approved** | Every dancer on the registered team | The registration summary, sent at once. |
+| A registration is created, waiting for approval or **Approved** | Every dancer on the registered team | The registration summary, sent at once. |
 | An online payment is completed | Every dancer on the team | The summary, now as Approved. The person who paid also gets the card **receipt** link, and when a club paid, a link to the **invoice** made out to the club. |
 | A manager changes the status to Approved, Rejected or Cancelled | Every dancer on the team | The summary with the change highlighted. Sent only when the manager chooses **Change and email** (see [Email dancers when you change a status](#email-dancers-when-you-change-a-status)). Changes are gathered for about a minute, so approving several classes for the same dancer sends one email. |
 | A dancer or club coach cancels a class from their registrations | Every dancer on the team | The summary with the class crossed out. If the class was paid, an **About your payment** note says that cancelling does not refund the payment and how to reach the organizer. |
-| A manager sends a reminder from the **Organizations** tab | The club, the dancers or both, as the manager chooses | What is still owed, with a link to pay. When the club signs its dancers' entries, also what is left to sign. |
+| A manager sends a reminder from **Payments**, **By organization** | The organization, the dancers or both, as the manager chooses | To the organization, one email with everything it has to pay, and to sign when organizations sign. To a dancer, what that dancer can pay. What the organization pays is left out, and entries that wait for the organization to sign are named. A dancer with nothing to pay or wait for gets no email. See [Send reminders](/manager-guide/entries-and-participants/#send-reminders). |
 
 Every registration email also contains:
 
 - the dancer's **personal check-in QR code**, as long as at least one class is still active;
 - when and where the event is, with calendar and map links;
-- **How to pay**, from the registration period's payment note, while a manually paid registration is unpaid;
+- **How to pay**, from the price group's payment note, while a manually paid registration is unpaid;
 - a button that opens the dancer's registrations for this event on their account page;
 - a **Questions?** box: replies go to the competition's **contact email** when one is set, a link to the event info when the event has a description, and a link to the [registration guide](/dancer/registration-for-event/). Use the event description for an FAQ; it is what the email links to.
 
-Not sent: nothing goes out for **Signed**, nothing is sent when you bring sign-ups into Participants, and there is no reminder before the event. A team with no linked user accounts (a name-only entry) gets no email at all. The registration code is not shown in the emails.
+Not sent: nothing goes out for **Signed**, nothing is sent when you put sign-ups on the start list, and there is no reminder before the event. A team with no linked user accounts (a name-only entry) gets no email at all. The registration code is not shown in the emails.
 
 Stripe no longer sends its own receipt for a registration paid by card, since the receipt link is in the registration email. Your connected Stripe account's own setting for emailing customers about successful payments can still send one.
 
 ## Email dancers when you change a status
 
-Below the list on the **Sign-ups** tab of the **Registration** page is the box **Email dancers when I change a status**. It is unticked every time you open the page, and it is not saved per competition.
+When you change the status of a sign-up on the **Sign-ups** tab of the **Registration** page, a window asks, for example, "Email Mia Lund that the sign-up is approved?".
 
-- **Unticked:** a status change sends no email.
-- **Ticked:** each status change asks, for example, "Email Mia Lund that the sign-up is approved?". Press **Change and email** to send the email, or **Change only** to change the status without one. **Cancel** changes nothing.
+- Press **Change and email** to send the email. This is how the dancers get their QR code when you approve them.
+- Press **Change only** to change the status without an email.
+- **Cancel** changes nothing.
 
-Leave it unticked while you tidy up statuses and do not want dancers told about every step. Tick it for the final approval, so the dancers get their QR code.
+To change many statuses without being asked each time, switch the question off:
 
-When you approve the queue of a class with places on the **Sign-ups by entry** tab, the dialog has its own box: **Email the dancers that their sign-up is approved**.
+1. Tick at least one sign-up. The bar below the list appears.
+2. Untick **Email dancers when I change a status**.
+
+Until you tick it again or leave the page, a status change sends no email. The box starts ticked every time you open the page. You are still asked when the dancers' organization has not signed the sign-up yet.
+
+![Sign-ups ticked, with the box Email dancers when I change a status in the bar below the list](/assets/images/registration/sign-ups-selected.png)
+
+When you approve the queue of a [class with places](/manager-guide/entries-and-participants/#approve-up-to-the-class-limit), the window has its own box: **Email the dancers that their sign-up is approved**.
 
 ## Email participants
 
-The **Email participants** button below the list on the **Sign-ups** tab sends a free-text message to the dancers of the **ticked rows**. It is greyed out until at least one row is ticked. Tick the header checkbox to select every row in the current filter.
+You can write to the dancers of the sign-ups you choose:
+
+1. On the **Sign-ups** tab, tick the sign-ups. To reach everyone in a class, choose it in **All classes**, tick one sign-up and press **Select all** (with the number).
+2. Press **Email…** in the bar below the list.
+3. Write the message and send it.
+
+To write to the dancers of one sign-up that breaks a rule, open it and press **Email** in the orange box.
+
 
 - You write a **Subject** and a **Message**. The email uses the standard Vote4Dance layout with the competition name as heading.
 - Write the message as plain text. Line breaks are kept, and a web address that starts with `https://` becomes a link the dancer can press, for example a link to a guide page.
@@ -73,7 +88,7 @@ What happens when it is scanned:
 
 Scanning the QR code is arrival at the door. It does not replace [club check-in](/manager-guide/organization-check-in/), where the club confirms which of its entries dance: the QR code only speeds up the desk.
 
-Do not confuse it with the two other QR codes in the product: the **registration poster** QR under the periods on the **Registration periods** tab ("Scan to register", it opens the public registration form), and the **setup** code on **vote4dance.com/setup** that connects a shared device.
+Do not confuse it with the two other QR codes in the product: the **registration poster** QR on the **Overview** tab of the Registration page, also under the price groups on **Prices & dates** ("Scan to register", it opens the public registration form), and the **setup** code on **vote4dance.com/setup** that connects a shared device.
 
 ## If an email does not arrive
 

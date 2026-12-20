@@ -205,8 +205,8 @@ If a pair still ends up apart, for example after you typed a number by hand, **P
 Dancers enter the leader class or the follower class. Nobody enters the final class: its couples
 are drawn on the day.
 
-1. In Manager, open **Registration** and the **Registration period** tab.
-2. Open the period and click **Select classes**.
+1. In Scrutineer, open **Registration** and the **Prices & dates** tab.
+2. Open the price group and click **Select classes**.
 3. Tick the leader class and the follower class, and add them.
 
 For an event where a dancer's level decides which class they may enter, as in WSDC events, add a

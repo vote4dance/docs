@@ -39,7 +39,7 @@ classes is right, registration enforces the rest.
 ## Things to check yourself
 
 1. **Early in a season**, dancers may not have been moved yet, or may register in the class they
-   have just left. Look over the entries in each class before you import participants.
+   have just left. Look over the entries in each class before you update the start list.
 2. **Birth dates.** A dancer with no birth date on their account can be blocked from classes that
    need one. They add it themselves under **Your details** on **My account**.
 3. **Classes you run** for each age group and level. If a couple has moved up and your event has no
@@ -49,7 +49,7 @@ classes is right, registration enforces the rest.
 
 | Situation | What to do |
 |---|---|
-| The dancer registered in the wrong class by mistake | While the period is open they move the entry with **Change class** (see [Changing class](/dancer/my-registration/#changing-class)), or cancel and register again if the right class is not offered there. Or you correct the registration in Manager. |
+| The dancer registered in the wrong class by mistake | While the period is open they move the entry with **Change class** (see [Changing class](/dancer/my-registration/#changing-class)), or cancel and register again if the right class is not offered there. Or you move the sign-up with **Move to class…** in Scrutineer. |
 | The dancer thinks the federation has them in the wrong class or age group | Send them to their federation. You cannot change a couple's class or age group. |
-| It is found after you imported participants | Correct the participant in Manager, check the rounds it is in, and run **Update/import participants** again if you changed the registration. |
+| It is found when the sign-up is on the start list | Correct the participant in Scrutineer, check the rounds it is in, and [update the start list](/manager-guide/entries-and-participants/#updateimport-participants) again if you changed the registration. |
 | It is found on the day | Decide with the federation's representative or chief scrutineer before you move anyone. |

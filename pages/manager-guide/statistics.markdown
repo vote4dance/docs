@@ -77,7 +77,7 @@ Organizers use these numbers for insurance, fire safety, the venue or city, cate
 - **Everyone in a group or formation counts.** A formation of 24 brings 24 dancers. The count follows the line-up the club sent for each class: a dancer the club left out of a class does not count for it, and a replacement or an added dancer does. A couple put together on the start list, such as a Jack & Jill final couple, counts its two dancers.
 - **Participants imported from a file** only have the names on the start list, at most three per entry, so a group imported from a file counts at most three dancers.
 - **Coaches, team staff, judges, volunteers and spectators are not included.** Add them yourself if your insurance or venue needs the full number of people in the building.
-- **Organizations** is the number of **different clubs** these dancers dance for. A club with several registration periods is still one club, so this can be lower than the number of rows on the **Organizations** tab of **Registration**, which lists a club once per registration period.
+- **Organizations** is the number of **different clubs** these dancers dance for. **By organization** on the **Payments** tab of **Registration** can have another number of rows: it counts a club by the name the dancers typed, so a club spelled in two ways has two rows, and it has a row for dancers without one.
 
 The same explanation is shown above the numbers on the **Dressing rooms** tab, under **What these numbers count**.
 
@@ -117,7 +117,7 @@ The day columns come from the [**schedule**](/manager-guide/schedule/). Each sch
 
 1. Check that the rounds are placed in the [schedule](/manager-guide/schedule/) under a dated day.
    The report reads every schedule item, whether or not the schedule is published.
-2. Run [**Update/import participants**](/manager-guide/entries-and-participants/#updateimport-participants) if the registrations have not been imported yet, so the lineup is complete.
+2. [Update the start list](/manager-guide/entries-and-participants/#updateimport-participants) if the sign-ups are not on it yet, so the lineup is complete.
 
 A yellow warning above the table tells you how many entries are in classes that are not scheduled yet.
 

@@ -1,30 +1,31 @@
 ---
 layout: page
 title: Registration and check-in
-description: "A map for organizers of registration and check-in: the path from sign-up to the floor, and the six tabs of the Registration page."
+description: "A map for organizers of registration and check-in: the path from sign-up to the floor, and the five tabs of the Registration page."
 permalink: /manager-guide/registration-checkin/
 parent: Registration and sales
 nav_order: 2
 help:
   manager.comp.registration: the-registration-page
+  manager.comp.registration.overview: the-overview
 ---
 
 # Registration and check-in
 
-For organizers and their helpers: the people who open registration, approve what comes in, bring it onto the start list, hand out start numbers and have the clubs confirm who dances. This page is the map; each step has its own page.
+For organizers and their helpers: the people who open registration, approve what comes in, put it on the start list, hand out start numbers and have the clubs confirm who dances. This page is the map; each step has its own page.
 
 The path from an online sign-up to a dancer on the floor:
 
-1. [Open a registration period](/manager-guide/registration-periods/): its dates, the payment, the prices and the classes.
+1. [Create a price group](/manager-guide/registration-periods/) on the **Prices & dates** tab: its dates, the payment, the prices and the classes.
 2. [Sign-ups come in](/manager-guide/entries-and-participants/#entries-coming-in) on the **Sign-ups** tab. Approve the ones that should dance.
-3. [Bring the approved sign-ups into Participants](/manager-guide/entries-and-participants/#updateimport-participants) once registration has closed. Each one becomes an entry on the start list. You can [plan the rounds](/manager-guide/competition-setup/#plan-the-rounds-of-many-classes-at-once) before this: the plan counts approved sign-ups too.
+3. [Put the approved sign-ups on the start list](/manager-guide/entries-and-participants/#updateimport-participants), the **Participants** page, once registration has closed. Each one becomes an entry there. You can [plan the rounds](/manager-guide/competition-setup/#plan-the-rounds-of-many-classes-at-once) before this: the plan counts approved sign-ups too.
 4. [Assign and print start numbers](/manager-guide/start-numbers/), before the entries go into rounds.
 5. [Put the entries in their first rounds and plan the schedule](/manager-guide/entries-and-participants/#after-the-import).
 6. [Let the clubs confirm who dances](/manager-guide/organization-check-in/) on the day, and apply their answers before the first round.
 
 The checklist on the event overview follows the same path: it has the steps **Approve sign-ups**, **Bring in sign-ups** and **Assign start numbers**, each with a button that takes you to the right place.
 
-A **sign-up** (or registration) is what a dancer or club submits. An **entry** on the **Participants** page is what rounds, start numbers, heats and results are built on. Nothing moves from one to the other until you bring the sign-ups in.
+A **sign-up** (or registration) is what a dancer or club submits. An **entry** on the **Participants** page is what rounds, start numbers, heats and results are built on. Nothing moves from one to the other until you update the start list.
 
 **Two kinds of check-in.** "Check-in" means two different things in Vote4Dance:
 
@@ -33,9 +34,9 @@ A **sign-up** (or registration) is what a dancer or club submits. An **entry** o
 
 | Page | What is on it |
 |---|---|
-| **Registration and check-in** (this page) | The whole path, and the Registration page with its six tabs. |
-| [Registration periods](/manager-guide/registration-periods/) | Creating a period, payment and prices, choosing the classes, registration rules, places, team names, and changing or deleting a period. |
-| [Entries and participants](/manager-guide/entries-and-participants/) | Approving sign-ups, which club a dancer represents, clubs that sign and pay for their dancers, bringing sign-ups into Participants, and keeping sign-ups and the start list in step. |
+| **Registration and check-in** (this page) | The whole path, and the Registration page with its five tabs. |
+| [Registration periods](/manager-guide/registration-periods/) | Creating a price group, payment and prices, choosing the classes, registration rules, places, team names, and changing or deleting a price group. |
+| [Entries and participants](/manager-guide/entries-and-participants/) | Approving sign-ups, payments and refunds, which club a dancer represents, organizations that sign and pay for their dancers, and keeping the sign-ups and the start list in step. |
 | [Start numbers](/manager-guide/start-numbers/) | Numbering one class or the whole competition, the options, and printing. |
 | [Emails and the check-in QR code](/manager-guide/emails/) | The emails Vote4Dance sends, emailing dancers yourself, and the dancer's QR code. |
 | [Music from the dancers](/manager-guide/music/) | Following up the dancers' own music and handing it to the DJ. |
@@ -46,37 +47,45 @@ What to prepare and test before you open registration is on [Setting up registra
 
 ## The Registration page
 
-Open **Registration** from the **Menu** at the top of Scrutineer (under **Competition**), or from **Everything else** on the event overview. It opens on the **Sign-ups** tab and has six tabs:
+Open **Registration** from the **Menu** at the top of Scrutineer (under **Competition**), or from **Everything else** on the event overview. It opens on the **Overview** tab and has five tabs:
 
 | Tab | What it is for |
 |---|---|
-| **Sign-ups** | Every sign-up in the competition, with its status, payment and the **Imported** check. Here you approve, reject, email and bring sign-ups into Participants. |
-| **Sign-ups by entry** | The number of approved and waiting sign-ups in each class, the balance of leaders and followers in a Jack & Jill, and the queue of classes that have places. It is **not** the start list: that is the **Participants** page. |
-| **Organizations** | The sign-ups grouped by who pays them, with what is still owed and the reminders. |
-| **Payments** | Expected, paid and refunded totals per currency and period, and who still owes what. |
-| **Registration periods** | The registration windows: dates, payment, acceptance, prices, rules, form and classes. |
-| **Import & export** | Importing entries from a file, downloading results, and resetting or deleting. See [Data transfer](/manager-guide/competition-setup/#data-transfer). |
+| **Overview** | How registration is going, what needs you, and the link, QR code and poster for the dancers. |
+| **Sign-ups** | Every sign-up with its status and payment, as a list or class by class. Here you approve, correct, move, cancel and email. |
+| **Payments** | What was paid, refunded and is still to pay: payment by payment, by organization or by price group. Refunds and reminders are here. |
+| **Prices & dates** | The price groups: when dancers can sign up, what it costs, how they pay, the rules and the classes. |
+| **Import & export** | Updating the start list from the sign-ups, importing entries from a file, downloading results, and resetting or deleting. See [Data transfer](/manager-guide/competition-setup/#data-transfer). |
 
-![The top of the Registration page with its six tabs: Sign-ups, Sign-ups by entry, Organizations, Payments, Registration periods and Import & export](/assets/images/registration/registration-tabs.png)
+![The top of the Registration page: whether registration is open, how many sign-ups there are, the buttons Registration page and Add sign-up, and the five tabs](/assets/images/registration/registration-tabs.png)
 
-**On the Sign-ups tab:**
+The line next to the title is there on every tab. It says whether registration is **Open**, **Closed** or **Not open yet** and until when, how many sign-ups are approved and how many are to approve, and how much has been paid by card. **Registration page** opens the page your dancers see. **Add sign-up** opens the registration form of the Check-in app in a new tab.
 
-- Click a column header such as **Participant name** to sort. The name column sorts by the team name, or by the dancers' names when the sign-up has no team name.
-- Type in **Filter by name** above the table to find a sign-up by its team name or any dancer's name. It combines with the class, status and payment filters in the column headers.
-- When the sign-ups carry clubs, the **Organization** column shows the club each one represents (see [Which club a dancer represents](/manager-guide/entries-and-participants/#which-club-a-dancer-represents)). Sort on it, or filter it to list one club's sign-ups. Hover a long class or club name to read it in full.
-- Click a row, or the **+** at its start, to open it. You see the dancers, the answers they gave, the history of the sign-up and, when it has a payment, the **Payment** button.
-- The pen at the end of a row opens **Edit registration**.
+### The overview
 
-**On the Sign-ups by entry tab,** each class shows how many sign-ups are **Approved** and how many are **Waiting** for approval, whether or not the class has a limit. A couple or a team counts as one sign-up. A Jack & Jill also shows its **Leaders** and **Followers** under each number. A **Total** line at the top sums all listed classes per status: **Approved**, **Signed** (only when the event uses it) and **Preliminary**; signed and preliminary sign-ups are the ones waiting. Counts are per class, so a dancer in several classes counts in each. Open a class to list its sign-ups. A class with [places](/manager-guide/registration-periods/#places-for-the-check-in-desk) also shows the queue in registration order and a button that approves the ones that fit, for example **Approve the 3 that fit** (see [Approve up to the class limit](/manager-guide/entries-and-participants/#approve-up-to-the-class-limit)).
+![The Overview tab: four cards with the figures, Needs you with a button on each row, Sign-ups per week, and the Registration page card with the QR code](/assets/images/registration/registration-overview.png)
 
-**On the Organizations tab,** each payer has one row per registration period: an organization, or **Self-pay** for dancers who pay for themselves. The row shows **Dancers**, **Entries**, a **Status** such as **Paid** or **Partially paid**, and what is **Outstanding**.
+**The cards at the top** count the sign-ups, the dancers and couples behind them, the classes that have sign-ups, and what has been received. At an event where dancers pay you themselves, the last card says **Paid outside Vote4Dance**.
 
-- To remind payers of what they still owe, open **Send reminder to all**, or tick rows and open **Send reminder to selected**. Choose **Email the organization**, **Email each dancer** or **Email both**, check the count and confirm. A message says how many were sent and how many were skipped. Payers pay with **Pay now** on their registration list. **Last sent (organization)** and **Last sent (dancer)** show when a row was last reminded.
-- A red tag such as **1 cancelled (paid 300 SEK)** means sign-ups were cancelled after they had been paid, which you may need to refund. Hover it to see which ones.
-- The dancer counts here are per payer. For the number of different dancers per organization, see [Dressing rooms](/manager-guide/statistics/#dressing-rooms) in Statistics.
+**Needs you** lists what only you can decide. Each row has a button that opens the list it is about:
 
-**On the Payments tab,** the totals are **Expected total**, **Marked paid** and **Refunded**, followed by a table per registration period and one **By payer**. The tab says "These figures are estimates": the amounts are worked out from each period's price list and the sign-ups registered now. Only the refunded amount is exact.
+| Row | What to do |
+|---|---|
+| **sign-ups to approve** | [Approve the ones that should dance](/manager-guide/entries-and-participants/#approve-reject-or-cancel-an-entry). |
+| **sign-ups break a rule** | [Read which rule, and decide with the dancers](/manager-guide/entries-and-participants/#sign-ups-that-break-a-rule). |
+| **approved sign-ups are not on the start list yet** | [Put them on the start list](/manager-guide/entries-and-participants/#updateimport-participants) when registration has closed. |
+| **classes are in no price group** | Nobody can sign up for them. [Add them to a price group](/manager-guide/registration-periods/#choose-the-classes), unless you fill them another way. |
+| **cancelled sign-ups were paid** | [Decide whether to refund](/manager-guide/entries-and-participants/#refund-a-cancelled-sign-up). |
+| **sign-ups were paid twice** | [Refund the first payment](/manager-guide/entries-and-participants/#paid-twice-after-cancelling). |
 
-When sign-ups were cancelled after payment, then registered and paid again, an orange box below that notice says how much was paid twice and not refunded, for example **SEK 150 paid twice, not refunded**. Press **Show in Sign-ups** to open the **Sign-ups** tab with only those sign-ups, and refund the first payment of each (see [Paid twice after cancelling](/manager-guide/entries-and-participants/#paid-twice-after-cancelling)).
+When there is nothing to do, it says "Nothing needs you right now."
 
-![The Payments tab with the notice These figures are estimates and, below it, the orange box SEK 150 paid twice, not refunded with Show in Sign-ups](/assets/images/registration/paid-twice-payments-alert.png)
+**Sign-ups per week** shows how fast they come in. **Sign-ups by price group** shows where they are, with a link to **Prices & dates**.
+
+**Registration page** is for telling the dancers:
+
+1. Press **Copy link** to copy the address of the registration page, for an email or a post.
+2. Press **Print poster** for a page with the QR code.
+3. Press **Change closing date…** to go to the price groups and change when registration closes.
+
+The sign-ups themselves are on [Entries and participants](/manager-guide/entries-and-participants/), and so are the [payments](/manager-guide/entries-and-participants/#payments).

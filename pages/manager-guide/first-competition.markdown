@@ -64,7 +64,7 @@ This is the minimum. Everything else is optional polish.
 | 7 | Schedule | **Schedule** | Each round sits on a schedule item, which gives it a time and an order and feeds the public schedule, the speaker and the screens. A dated day header is also what the dressing-room and admission-per-day features need. See [Schedule and conflicts](/manager-guide/schedule/). |
 | 8 | Judges and panels | **Judges** | Without a panel, **Start judging** is refused: "Assign a judging panel to this class or round before starting judging." |
 | 9 | Judge invitations | **Judges** | Judges are invited by email and show as **Not invited**, **Invited** or **Active**. Each judge sets their own PIN on their own device the first time they open the Judging app — there is no event-wide code for you to hand out, and you can reset a forgotten PIN from the judge's row. |
-| 10 | Registration period | **Registration**, the **Registration periods** tab | Without an open period nobody can register. See [Registration and check-in](/manager-guide/registration-checkin/). |
+| 10 | Price group | **Registration**, the **Prices & dates** tab | Without an open price group nobody can register. See [Registration and check-in](/manager-guide/registration-checkin/). |
 | 11 | People and devices | **People & access** and **Screens & devices** | Each functionary gets exactly the apps they need; shared devices are connected under Screens & devices. See [Users, apps and devices](/manager-guide/users-and-stations/) and [Screens and devices](/manager-guide/screens-and-devices/). |
 | 12 | Screens | **Screens & devices** | One screen per place, each with a label, a floor and what it shows, and the TVs that show it. One device drives one screen, so count your displays. See [Screens, projectors and venue technology](/manager-guide/screens/). |
 | 13 | Event status | The overview | An event starts **Hidden**. **Publish event…** makes it **Published**, which needs the event image and, for a live competition, billing information. See [Event status](/manager-guide/event-setup/#step-2-event-status). |
@@ -79,11 +79,11 @@ conflicts — and re-runs them whenever you change something.
 | When | Do this |
 |---|---|
 | **8–10 weeks before** | Create the event, under your federation if it has one. Ask the federation whether it needs anything from you. Upload the event image. Decide classes. |
-| **6–8 weeks before** | Build classes, rounds and the schedule. Set prices and the registration period. Publish the event with **Publish event…** and announce it. |
+| **6–8 weeks before** | Build classes, rounds and the schedule. Set prices and dates for registration. Publish the event with **Publish event…** and announce it. |
 | **4 weeks before** | Book functionaries and judges. Count the devices you need and borrow what is missing. Send the [venue questions](/manager-guide/screens/#what-to-ask-the-venue-technician) to the venue's technician. |
 | **2–3 weeks before** | Add judges and panels. Do a desk rehearsal on your own computer with a practice event. See [Test run and venue rehearsal](/manager-guide/test-run/). |
 | **1–2 weeks before** | Book the venue rehearsal: projector, Wi-Fi and the real devices. Registration closes. |
-| **Registration closed** | Approve registrations, import participants, assign start numbers, check licenses. |
+| **Registration closed** | Approve sign-ups, update the start list, assign start numbers, check licenses. |
 | **2–3 days before** | Final schedule. Print heat lists and judging sheets as backup. Charge every tablet. Nothing to print for the devices: on the day each one shows a code and you connect it under Screens & devices. |
 | **Day before / morning** | Set up screens and devices, run one live round with test data if you still can, clear **Problems**, and check that the event is **Published**. |
 | **On the day** | Follow [Live operations](/manager-guide/live-operations/). |

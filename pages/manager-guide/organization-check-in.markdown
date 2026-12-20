@@ -29,7 +29,7 @@ For a paper list of every organization's dancers at the entrance, in case the ne
 
 {% include video.html key="manager-club-signs" %}
 
-Club check-in works on the entries in **Participants**, so [bring the sign-ups into Participants](/manager-guide/entries-and-participants/#updateimport-participants) first. It has two halves.
+Club check-in works on the entries in **Participants**, so [put the sign-ups on the start list](/manager-guide/entries-and-participants/#updateimport-participants) first. It has two halves.
 
 **1. The club answers and signs.** For each of its entries it chooses **Participating** or **Cancelled**, and then signs. This changes nothing in the competition yet.
 
@@ -122,9 +122,10 @@ Both buttons are greyed out until a check-in has been applied.
 
 To bring back one entry, do not undo. Open the entry on the **Participants** page, set **Status** to **Competing** and save. Then add it to its round again if it was taken out.
 
-## The Arrived today column
+## Who has arrived
+{: #the-arrived-today-column }
 
-Once anybody has been marked arrived at the door, the **Sign-ups** tab of the Registration page gets an **Arrived today** column: `n/m` of the sign-up's dancers arrived today. Its filter has **Everyone arrived**, **Some arrived** and **Nobody arrived**. It is a live view of arrival at the door, not club check-in.
+Once anybody has been marked arrived at the door, the **Sign-ups** tab of the Registration page has the chip **Not arrived**: the sign-ups with a dancer who has not arrived today. Click a sign-up to open it; under **Dancers**, those who are here have the tag **Arrived**. It is a live view of arrival at the door, not club check-in.
 
 ## Dancer admission
 
