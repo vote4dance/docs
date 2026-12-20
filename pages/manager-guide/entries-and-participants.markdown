@@ -163,18 +163,21 @@ In the list of dancers:
 
 ### When a team has changed after signing up
 
-A sign-up keeps the dancers the team had when it signed up. If the team then replaces a dancer, or changes its name, you can let the sign-up use the team as it is now:
+A sign-up keeps the dancers the team had when it signed up. If the team has since replaced a dancer or changed its name, you can let the sign-up use the team as it is now:
 
 1. Click the sign-up on the **Sign-ups** tab and press **Edit…**.
-2. Go to **Use another lineup**, the last field in the form.
-3. Type at least three letters of a dancer's name, or of the team's name, in the search box under the field. The list shows the dancers of each team; choose the one with the right dancers.
-4. Check the names after **The sign-up will use:** and press **Ok**.
+2. Go to **Changed since sign-up** at the bottom of the form. It shows who joined, who left and everyone in the new lineup.
+3. Tick **Use the new lineup** and press **Ok**.
 
-The search doesn't find teams that belong to a club. To change who dances in such a sign-up, ask the club to use **Edit lineup** (see [Following up and paying](/school-club/registration-for-event/#following-up-and-paying)).
+If the dancers are the same and only the team's name is new, the choice is called **Use the team as it is now**. The sign-up keeps its own name until you change it under **Participant name** in the same form.
 
-If the sign-up is already on the start list, the entry there gets the new dancers too, unless it is already in a heat.
+**Changed since sign-up** is only there when there is something to choose. You don't see it when the team is unchanged, or when the team as it is now already has its own sign-up in the class.
 
-It has to be the same team, only with the change made to it. A different team or couple can't take over a sign-up: when you press **Ok**, Vote4Dance says "Only another version of the same dance team can replace this one." A dancer who now competes with a new partner, as a new couple, needs a new sign-up. Leave the field empty when nothing has changed.
+Good to know before you tick it:
+
+- If the sign-up is already on the start list, the entry there gets the new dancers too, unless it is already in a heat.
+- Dancers who were skipped, replaced or added for this class only (see [How many dancers a team has](#how-many-dancers-a-team-has)) go back to how the team is now. A skipped dancer who is still in the team is listed under **Joined** and dances again once you save.
+- It is always the same team. A different team, or a dancer who now competes with a new partner, needs a new sign-up.
 
 ### Sign-ups that break a rule
 
