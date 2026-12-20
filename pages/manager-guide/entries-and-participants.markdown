@@ -55,7 +55,7 @@ These chips are always there: **All**, **Approved**, **To approve** and **Cancel
 | **Breaks a rule** | [Sign-ups that break a rule](#sign-ups-that-break-a-rule) |
 | **Extra class** | [Sign-ups in an extra class](#sign-ups-in-an-extra-class-doubling) |
 | **Not on the start list** | Approved sign-ups that you have not [put on the start list](#updateimport-participants) yet |
-| **Cancelled, not refunded** | [Cancelled sign-ups](#refund-a-cancelled-sign-up) that were paid by card and have not been refunded in full |
+| **Cancelled, not refunded** | [Cancelled or rejected sign-ups](#refund-a-cancelled-sign-up) that were paid by card and have not been refunded in full |
 | **Waiting for the organization**, **Signed by the organization**, **Declined by the organization** | Where each sign-up stands when [organizations sign](#organizations-sign-their-dancers-entries) |
 | **Differs from the start list** | Sign-ups whose entry [says something else](#when-the-start-list-and-a-registration-differ) |
 | **Paid twice** | Sign-ups with a [first payment to refund](#paid-twice-after-cancelling) |
@@ -337,7 +337,7 @@ A box at the top, for example **1 organization has more dancers than it paid for
 
 ### Refund a cancelled sign-up
 
-Cancelling never refunds anything by itself, whoever cancels: you decide whether the dancer gets money back. When you open the payment of a cancelled sign-up, Scrutineer suggests an amount: **what was paid, less what the remaining classes cost**.
+Cancelling or rejecting a sign-up never refunds anything by itself: you decide whether the dancer gets money back. A paid sign-up that you rejected is under the chip **Cancelled, not refunded** too, marked **Rejected, not refunded**, and you refund it in the same way. When you open the payment of a cancelled sign-up, Scrutineer suggests an amount: **what was paid, less what the remaining classes cost**.
 
 An example, in a price group where one class costs SEK 250 and two or more cost SEK 375:
 
@@ -362,7 +362,7 @@ Good to know:
 
 - **Each class shows what it was sold for.** With a price for several classes, the classes are priced in the order they were registered: the first at the full price, the next at what it added. In the example they are SEK 250, 125, 0 and 0, so a class can cost SEK 0 without being free of charge. For a couple, the prices of both dancers are added together.
 - **Several cancelled classes in one payment.** Each cancelled class gets its own part of the suggestion. In the example, a dancer who cancels all four gets SEK 250, 125, 0 and 0: SEK 375 in all. A line such as "Latin Solo E-klass A was cancelled too: SEK 125 if you refund it." has a link to the other class. You can also refund everything from one class: type the whole sum, up to **Max**.
-- **Older payments** are shown as they were recorded: the payment split evenly over its classes, or **Amount not recorded**. The suggestion works for them too.
+- **Older payments** are shown as they were recorded: the payment split evenly over its classes, or **Amount not recorded**. The suggestion works for them too. When some of a payment without a recorded amount has been refunded, the list shows only **Refunded** with the sum, because it cannot tell whether that was all of it. Press the name under **Paid by** to see what was paid, and to refund more.
 - **If you have changed the prices** of the price group since the dancer paid, check the suggestion. It uses the prices it has now.
 - **If a dancer in a couple was replaced** after the payment, check the suggestion too. It counts the classes of the dancers who are in the couple now, and can be too high.
 
