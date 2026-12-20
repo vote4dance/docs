@@ -165,7 +165,7 @@ The plan also fills in where each round sends its participants: the next round, 
 The plan starts from your federation's numbers, or from the standard rounds when the rules have none for the class. You can change how many go through each round before you create the rounds, for example because you have floor time for more dancers in the quarterfinal.
 
 1. In **Plan rounds…**, click **Change how many go through** under the class's plan. A table opens with the class's rounds.
-2. Under **How many go through**, type the number for each round you want to change. The next round's **Dancing** and **Heats** follow, and so does the number of marks each judge gives. The class is ticked when you change a number.
+2. Under **How many go through**, type the number for each round you want to change. The next round's **Dancing** and **Heats** follow, and so does the number of marks when each judge gives a set number of them. The class is ticked when you change a number.
 3. Click **Done**, and create the rounds as usual.
 
 ![A Jack & Jill in Plan rounds where 93 and 41 go through instead of 80 and 39, with the rules' number and a Use link under each](/assets/images/plan-rounds/change-how-many-go-through.png)
