@@ -108,7 +108,7 @@ The page lists the event's notifications in two lists: **Posted, not sent** and 
 
 ## Related pages
 
-- [Emails and the check-in QR code](/manager-guide/emails/): the emails Vote4Dance sends, and **Email participants**
+- [Emails and the check-in QR code](/manager-guide/emails/): the emails Vote4Dance sends, and writing to the dancers
 - [Live operations](/manager-guide/live-operations/): using notifications on the day
 - [Building blocks](/building-blocks/#notifications): how followers control what they receive
 - [Screens, projectors and venue technology](/manager-guide/screens/): messages for the people in the hall

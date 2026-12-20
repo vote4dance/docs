@@ -1116,7 +1116,7 @@ What the public then sees:
 - A registration in a class that you later joined with another class is shown under the joined
   class.
 - A couple or team already on the start list of the competition is shown only there. A
-  registration of theirs in another class that the import did not bring in is not listed
+  registration of theirs in another class that is not on the start list is not listed
   publicly; it stays flagged on the **Sign-ups** list for you to deal with.
 - Nothing is shown while the event is hidden, or for a practice event.
 

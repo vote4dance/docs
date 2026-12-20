@@ -99,7 +99,7 @@ A dancer who wants to dance one more class can be entered at the desk. **Add cla
 - **The review collects everything still owed.** The new classes are priced together with the dancer's entries that are still unpaid from before, and the review says how much of the amount is earlier: "Includes … still unpaid from earlier entries". **Payment collected** marks both paid; **Register without payment** registers the new classes and leaves them owed.
 - **A missing birth date warns but does not block.** Every dancer needs a birth date to register online. At the desk, the review names any dancer in the entry who has none: "No birthdate for …". You can register them anyway, so a walk-up is not held up. Ask for the birth date and press **Add birthdate** to enter it.
 - If the earlier entries cannot be marked paid, the new classes are still registered and paid, and the desk goes back to the dancer with a warning; what is still owed shows on the person screen as before.
-- The desk's registration does not reach the start lists by itself. On the person screen an approved entry is tagged **Not imported** once that competition's participants have been imported but this entry has not; the organizer brings it onto the start list in Scrutineer (see [Update/import participants](/manager-guide/entries-and-participants/#updateimport-participants)).
+- The desk's registration does not reach the start lists by itself. On the person screen an approved entry is tagged **Not imported** once that competition's participants have been imported but this entry has not; the organizer brings it onto the start list in Scrutineer (see [Update the start list](/manager-guide/entries-and-participants/#updateimport-participants)).
 
 ## Places and the waiting list
 
@@ -113,7 +113,7 @@ When a class has a limited number of places, the desk decides on the day who on 
 
 The places come from the registration rules: the organizer sets **Places** on a registration period or on a class (see [What each condition checks](/manager-guide/registration-periods/#what-each-condition-checks)). A class with no places set shows **No limit**. Places never close registration, so more dancers can be registered than there are places; the ones who are not approved yet are the waiting list.
 
-Who is waiting: entries that are **Preliminary** or **Signed**. They wait when the registration period uses **Manual** acceptance, while an entry is unpaid, or while it waits for its club to sign. An entry that is paid online, or registered in a period with **Direct** acceptance, is approved at once, whatever the places.
+Who is waiting: entries that are not approved yet, or that an organization has signed but nobody has paid. They wait when the registration period uses **Manual** acceptance, while an entry is unpaid, or while it waits for its club to sign. An entry that is paid online, or registered in a period with **Direct** acceptance, is approved at once, whatever the places.
 
 **To take dancers in:**
 
@@ -178,7 +178,7 @@ What happens depends on the entry's status:
 
 **Arrived** is recorded per person and per day, so a two-day event is marked each morning; earlier days are shown as history. Each arrival records who marked it — the staff member by name, or the device.
 
-In Scrutineer, the **Sign-ups** list on the **Registration** page gains an **Arrived** column once anybody has arrived, showing how many of each registration's members have arrived, such as 1/2, with a filter for everyone, some or nobody. That is the list to watch from the office while the desk works.
+In Scrutineer, the **Sign-ups** list on the **Registration** page gets the chip **Not arrived** once anybody has arrived: the sign-ups with a dancer who is not here yet. Open a sign-up to see which of its dancers have the tag **Arrived**. That is the list to watch from the office while the desk works.
 
 Arrival is recorded for every dancer, whatever the admission policy says, and it never stops anybody: a dancer who is admitted is admitted whether or not the desk pressed the button.
 

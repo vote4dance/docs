@@ -11,7 +11,7 @@ nav_order: 5
 
 For organizers and their helpers who give the entries their start numbers. Here you number one class or the whole competition, choose how the series runs, and print the numbers.
 
-Assign start numbers after you have [brought the sign-ups into Participants](/manager-guide/entries-and-participants/#updateimport-participants) and **before** you put the entries in rounds. Once an entry of the class is in a round (for the whole competition: any entry), numbering is refused with "This can't be done while competitors are in rounds. Take them out of the rounds first."
+Assign start numbers after you have [put the sign-ups on the start list](/manager-guide/entries-and-participants/#updateimport-participants) and **before** you put the entries in rounds. Once an entry of the class is in a round (for the whole competition: any entry), numbering is refused with "This can't be done while competitors are in rounds. Take them out of the rounds first."
 
 1. Open **Participants** (from the **Menu**, under **Competition**). The **Assign start numbers** step of the overview checklist opens the same dialog.
 2. Press **Assign start numbers** at the top of the page to number the whole competition, or **Number this class** under a class's list to number that class only. **Number this class** is greyed out while entries in the class are ticked.

@@ -9,6 +9,21 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-20
+ ⭐ **New**
+* Scrutineer (Beta): The **Registration** page has been rebuilt. It opens on an **Overview** that shows how registration is going and, under **Needs you**, what only you can decide, with a button to each list. The other tabs are **Sign-ups**, **Payments**, **Prices & dates** and **Import & export** (see [The Registration page](/manager-guide/registration-checkin/#the-registration-page))
+* Scrutineer (Beta): The new **Payments** tab shows what was paid, refunded and is still to pay: payment by payment, by organization or by price group (see [Payments](/manager-guide/entries-and-participants/#payments))
+* Scrutineer (Beta): Switch **Sign-ups** to **By class** to see every class with its sign-ups and places. Open a class with few places and press one button to approve the ones that fit, in the order they came (see [Approve up to the class limit](/manager-guide/entries-and-participants/#approve-up-to-the-class-limit))
+* Scrutineer (Beta): At events that are paid outside Vote4Dance, **By organization** shows what each organization has left to pay and when it was last reminded (see [When the money is paid to you](/manager-guide/entries-and-participants/#when-the-money-is-paid-to-you-outside-vote4dance))
+
+ 🛠️ **Improvements**
+* Scrutineer (Beta): Click a sign-up to see everything about it beside the list: payment, start list, other entries, dancers, answers and history. Chips above the list, such as **To approve**, **Not paid** and **Paid twice**, show only those sign-ups (see [Entries coming in](/manager-guide/entries-and-participants/#entries-coming-in))
+* Scrutineer (Beta): What was called a registration period is now called a price group on the **Registration** page, and **Participants** is called the start list there. The button that puts approved sign-ups on the start list is now **Update the start list…** (see [Update the start list](/manager-guide/entries-and-participants/#updateimport-participants))
+* Scrutineer (Beta): At an event with sign-ups, **Import & export** starts with **Update the start list…**, and the upload of a file is folded away under **Import from a CSV file instead** (see [Data transfer](/manager-guide/competition-setup/#data-transfer))
+* Scrutineer (Beta): When organizations sign for their dancers, each organization now has one row over all price groups. You mark it paid once for everything, and it gets one reminder email instead of one per price group (see [Organizations sign their dancers' entries](/manager-guide/entries-and-participants/#organizations-sign-their-dancers-entries))
+* Scrutineer (Beta): **Email dancers when I change a status** now starts ticked, so you are asked before each email instead of having to remember to switch it on (see [Email dancers when you change a status](/manager-guide/emails/#email-dancers-when-you-change-a-status))
+* Email: A payment reminder to a dancer now says what that dancer can pay. What the organization pays is left out, and entries that wait for the organization to sign are named (see [Send reminders](/manager-guide/entries-and-participants/#send-reminders))
+
 ## 2026-12-19
  ⭐ **New**
 * Public: **My account** has been rebuilt. Your details are on the page and you change them in place with **Edit** and **Save changes**, and the page now runs in the order coming up, teams, organizations, children, licenses and Premium (see [Your details](/dancer/account-creation/#your-details))

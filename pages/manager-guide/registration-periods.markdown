@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Registration periods
-description: "Create the registration periods of a competition: how dancers pay and what it costs, which classes they can enter and what the form asks for."
+description: "Create the price groups (registration periods) of a competition: how dancers pay and what it costs, which classes they can enter and what the form asks for."
 permalink: /manager-guide/registration-periods/
 parent: Registration and sales
 nav_order: 3
@@ -12,17 +12,19 @@ help:
 
 # Registration periods
 
-For organizers who open registration for a competition. Here you create the registration periods, choose how dancers pay and what it costs, pick the classes they can enter, and decide what the registration form asks for.
+For organizers who open registration for a competition. Here you create the price groups, choose how dancers pay and what it costs, pick the classes they can enter, and decide what the registration form asks for.
 
-You do this on the **Registration periods** tab of the **Registration** page. The whole path, from the first period to the start list, is on [Registration and check-in](/manager-guide/registration-checkin/). To have clubs sign their dancers' entries and pay for them together, see [Organizations sign their dancers' entries](/manager-guide/entries-and-participants/#organizations-sign-their-dancers-entries).
+You do this on the **Prices & dates** tab of the **Registration** page. The whole path, from the first price group to the start list, is on [Registration and check-in](/manager-guide/registration-checkin/). To have clubs sign their dancers' entries and pay for them together, see [Organizations sign their dancers' entries](/manager-guide/entries-and-participants/#organizations-sign-their-dancers-entries).
 
-A registration period is one window in which dancers and clubs can register. It decides when they can register, how they pay, what it costs and which classes they can enter. You can have several periods, for example an early one and a late one at different prices. An entry can be made from the period's start time to its end time.
+**A price group is the same thing as a registration period.** The Registration page calls it a price group; the buttons on the **Prices & dates** tab, and the pages that dancers see, still say registration period.
+
+A price group is one window in which dancers and clubs can register. It decides when they can register, how they pay, what it costs and which classes they can enter. You can have several, for example an early one and a late one at different prices. An entry can be made from its start time to its end time.
 
 ## Create a registration period
 
-1. Open **Registration** (from the **Menu**, under **Competition**) and the **Registration periods** tab.
-2. Press **Add registration period** below the list of periods.
-3. Type a name for the period in the first field.
+1. Open **Registration** (from the **Menu**, under **Competition**) and the **Prices & dates** tab.
+2. Press **Add registration period** below the list.
+3. Type a name for the price group in the first field.
 4. In the date field, pick the start date and time, then the end date and time.
 5. Choose the **Payment type**: **Online payment** (marked **Recommended**), **Manual payment** or **Free of charge**.
 6. Choose the **Registration acceptance**: **Manual** or **Direct**.
@@ -40,19 +42,19 @@ Each period in the list has a mark after its name: an orange clock while it has 
 | Field | Choices |
 |---|---|
 | **Payment type** | **Free of charge**: nothing to pay; the currency and price fields are hidden. **Manual payment**: dancers pay you outside Vote4Dance, and you record each payment yourself. **Online payment**: dancers pay by card through Stripe, and payments are checked off automatically. Online payment is recommended. The dialog says "Cost for online payment is 5%" plus Stripe's own fee. |
-| **Registration acceptance** | **Manual**: an entry starts as **Preliminary** and you approve it. **Direct**: an entry is **Approved** without you; with online payment, once it is paid. **Auto** is greyed out and cannot be chosen. |
+| **Registration acceptance** | **Manual**: a sign-up starts as **To approve** and you approve it. The dancer sees it as preliminary. **Direct**: an entry is **Approved** without you; with online payment, once it is paid. **Auto** is greyed out and cannot be chosen. |
 | **Currency** | **SEK**, **EUR**, **USD** or **NOK**. |
 | **Price per** | **Person, per class**: each dancer pays for each class they enter. **Person, whole competition**: each dancer pays one price for the whole competition; more classes and teams are free. **Registration**: the price is for an entry, a couple or team in one class, however many dancers it has. |
 | Price lines | With one price line, that price is charged for each class (or each entry). With several lines, **1 or more** is the total for one class, **2 or more** the total for two, and so on; the last line also covers every higher number. Example: 200 on the first line and 300 on the second means one class costs 200, and two or more classes cost 300 in total. |
 | **Description** | A text about the period, shown to dancers at its classes before they add one. Use it for what they must know first, such as that the fee isn't refunded. With manual payment, say here how to pay: it is also shown in the cart. If different periods have different texts, the period's name is shown in front, so give it a name dancers understand. |
 
-**Online payment needs Stripe.** If the event's Stripe account is not connected, the dialog shows a **Connect Stripe account** warning and **Save changes** stays greyed out. Connect the account under the list of periods on the **Registration periods** tab, then save the period. A practice event takes no payments: it has no Stripe account to connect.
+**Online payment needs Stripe.** If the event's Stripe account is not connected, the dialog shows a **Connect Stripe account** warning and **Save changes** stays greyed out. Connect the account under the list on the **Prices & dates** tab, then save the period. A practice event takes no payments: it has no Stripe account to connect.
 
 A club that registers entries pays them with **Pay now** on its registration list.
 
 **The same class in two periods.** When a class is in more than one open period, for example one with the ordinary price and one with a lower price for an extra class, the dancer is asked **Which price applies?** and sees the name and the price of each period. If the lower price is for an extra entry, turn on **Extra entries only** (see [A lower price for extra entries](#a-lower-price-for-extra-entries)). Otherwise Vote4Dance cannot tell which one is right, so give the periods names that say who they are for, such as "Extra class, doubling".
 
-**Manual acceptance with online payment.** The dancer does not pay when registering. The button is **Register**, the dancer reads "Registration completed - pay later", and the entry is **Preliminary** and unpaid. When you have set it to **Approved**, the dancer's own page for the event has a button to pay, **Pay for your classes** or **Pay** with the amount, and the dancer pays by card there. Until then that page says "Waiting for the organizer to approve your registration", and a payment is refused with "Registration must be approved before payment".
+**Manual acceptance with online payment.** The dancer does not pay when registering. The button is **Register**, the dancer reads "Registration completed - pay later", and the sign-up is **To approve** and unpaid. When you have set it to **Approved**, the dancer's own page for the event has a button to pay, **Pay for your classes** or **Pay** with the amount, and the dancer pays by card there. Until then that page says "Waiting for the organizer to approve your registration", and a payment is refused with "Registration must be approved before payment".
 
 ## A lower price for extra entries
 
@@ -81,7 +83,7 @@ The ordinary and the extra entry can be in the same cart. An ordinary entry that
 
 ## Choose the classes
 
-1. On the **Registration periods** tab, click the period's name to open it.
+1. On the **Prices & dates** tab, click the name of the price group to open it.
 2. Click **Select classes**.
 3. Open the **Select classes** list and tick the classes dancers can enter in this period, or press **Select all**.
 4. Press **Add**. The button shows how many classes you ticked.
@@ -128,7 +130,7 @@ An entry has to pass every condition, also the ones you add with **+ OR**. An en
 
 ![The Registration rules dialog with Largest difference between roles, Less Than Or Equal To and 1](/assets/images/registration/rules-places.png)
 
-Places on a class replace the places on its period. A waiting list only forms when entries are not approved at once: use **Manual** acceptance for a period whose classes have places. The **Sign-ups by entry** tab then shows each class's queue, and approves the ones that fit in one go (see [The Registration page](/manager-guide/registration-checkin/#the-registration-page)).
+Places on a class replace the places on its period. A waiting list only forms when entries are not approved at once: use **Manual** acceptance for a period whose classes have places. The **Sign-ups** tab then shows each class's queue under **By class**, and approves the ones that fit in one go (see [Approve up to the class limit](/manager-guide/entries-and-participants/#approve-up-to-the-class-limit)).
 
 ## Team names
 
@@ -136,14 +138,14 @@ Dancers can give their team a name of its own. That name is used in group and fo
 
 To collect team names in a class that doesn't use them, for example a crew class at an event without a federation:
 
-1. On the **Registration periods** tab, open the period and click **Registration rules** to cover all its classes, or open **Select classes** and edit the rules of one class.
+1. On the **Prices & dates** tab, open the price group and click **Registration rules** to cover all its classes, or open **Select classes** and edit the rules of one class.
 2. Under **Requested information**, add a field, choose **Participants** and pick **Participant name**.
 
    ![Registration rules with Participant name asked for under Requested information](/assets/images/registration/requested-information-participant-name.png)
 
-3. Click **OK**. Dancers registering for the class are now asked for the name, and it shows on the **Sign-ups** tab and on the start list once the sign-ups are brought in.
+3. Click **OK**. Dancers registering for the class are now asked for the name, and it shows on the **Sign-ups** tab and on the start list once you have updated the start list.
 
-A name you type on a sign-up yourself always shows and is brought in. If the start list shows a team under its dancers while the **Sign-ups** tab shows its name, press **Update/import participants** again: it updates the entries already on the start list. Asking for **Name of show** collects a show title and doesn't turn team names on. A federation can switch team names on or off for its categories; where it switches them off, the start list always shows the dancers.
+A name you type on a sign-up yourself always shows and goes onto the start list. If the start list shows a team under its dancers while the **Sign-ups** tab shows its name, [update the start list](/manager-guide/entries-and-participants/#updateimport-participants) again: it updates the entries already on the start list. Asking for **Name of show** collects a show title and doesn't turn team names on. A federation can switch team names on or off for its categories; where it switches them off, the start list always shows the dancers.
 
 The **Sign-ups** tab shows the dancers who dance the entry, with lineup changes applied, not the team's whole roster.
 
@@ -153,7 +155,7 @@ The **Sign-ups** tab shows the dancers who dance the entry, with lineup changes 
 - **Reorder:** drag a period up or down in the list. This is the order the periods are shown in.
 - **Delete:** press the red **Delete** button in the **Edit registration period** dialog. A period that has entries or classes cannot be deleted; the message is "Cannt delete registration period with competitors or classes".
 
-Under the list of periods is a QR code, **Scan to register**, that leads to the competition's registration page. **Print** opens a printable version.
+Under the list is a QR code, **Scan to register**, that leads to the competition's registration page. **Print** opens a printable version. The same poster, and the link to copy, are on the **Overview** tab.
 
 ## Troubleshooting
 

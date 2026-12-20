@@ -25,7 +25,7 @@ help:
 
 This page is for the organizer who sets up a competition in Scrutineer. When you have done the four steps, every class has its rounds, the participants are in their classes with start numbers, and the setup is checked.
 
-Do the steps in order: classes, then rounds, then participants, then the check. Rounds are planned from the number of dancers in each class: its entries in **Participants** and its approved sign-ups that are not brought in yet. So you can plan the rounds while registration is still open, and bring the sign-ups in once it has closed (see [Step 3](#step-3-add-participants)). Judges and panels have their own page, [Judges](/manager-guide/judges/).
+Do the steps in order: classes, then rounds, then participants, then the check. Rounds are planned from the number of dancers in each class: its entries in **Participants** and its approved sign-ups that are not on the start list yet. So you can plan the rounds while registration is still open, and bring the sign-ups in once it has closed (see [Step 3](#step-3-add-participants)). Judges and panels have their own page, [Judges](/manager-guide/judges/).
 
 ## Before you start
 
@@ -143,7 +143,7 @@ For battle disciplines, the plan creates the whole structure: the placing round,
 **Plan rounds…** on the **Classes** page creates the rounds of many classes in one go. Each class gets the rounds its federation's rules give for its number of entries; an event without a federation gets the standard rounds. It has two steps: **1 · Rounds**, where you check each class's plan, and **2 · Arrange the day**, where the rounds are put in the blocks of your schedule.
 
 1. On **Classes**, click **Plan rounds…**. While sign-ups are waiting, the **Rounds** step of the overview checklist offers **Plan rounds…** as well.
-2. Check the **Planned for** number of each class. It starts from the class's entries in **Participants** plus its approved sign-ups that are not brought in yet. Under the number, the guide says how many of them are sign-ups, for example "2 are sign-ups", until you type a number of your own. When nobody has signed up yet, enter how many you expect.
+2. Check the **Planned for** number of each class. It starts from the class's entries in **Participants** plus its approved sign-ups that are not on the start list yet. Under the number, the guide says how many of them are sign-ups, for example "2 are sign-ups", until you type a number of your own. When nobody has signed up yet, enter how many you expect.
 
    ![A class planned for 9: 8 entries and 1 approved sign-up, which gives a semifinal and a final](/assets/images/plan-rounds/planned-for-signups.png)
  The class is ticked as soon as you enter a number. **Plan** shows the rounds each class gets, **Rounds** how many, and **Time** how long they take.
@@ -151,7 +151,7 @@ For battle disciplines, the plan creates the whole structure: the placing round,
 4. Click **Next: arrange the day →** to place the rounds in your blocks, or **Create without arranging** to create them now and place them later on the **Schedule** page.
 5. In **Arrange the day**, check the blocks, then click **Create *N* rounds on the schedule**. Every round gets a floor, a block (a stretch of the day) and an estimated start. Later changes go on the [Schedule](/manager-guide/schedule/) page.
 
-You don't need to bring the sign-ups into **Participants** before you plan. Plan while registration is open; if the numbers change, plan again (see [More rounds needed](#more-rounds-needed)). Bring the sign-ups in once registration has closed: they need to be in **Participants** to get start numbers.
+You don't need to put the sign-ups on the start list before you plan. Plan while registration is open; if the numbers change, plan again (see [More rounds needed](#more-rounds-needed)). [Update the start list](/manager-guide/entries-and-participants/#updateimport-participants) once registration has closed: they need to be in **Participants** to get start numbers.
 
 A Jack & Jill counts its sign-ups the same way, for leaders and followers apart:
 
@@ -451,7 +451,19 @@ For step 3, someone has to mark as a judge. Marks are only given in the Judging 
 
 ## Data transfer
 
-The **Import & export** tab of **Registration** imports participants from a file and downloads the results. Use it for a competition without online registration, and do not mix participants from a file and participants from sign-ups in the same competition. Its parts, including **Reset results** and **Delete all entries** under **Danger zone**, are described in [Entries and participants](/manager-guide/entries-and-participants/#data-transfer).
+The **Import & export** tab of **Registration** fills the start list and downloads the results. What it shows first depends on where your entries come from.
+
+**When the event has sign-ups,** the tab starts with **Update the start list from the sign-ups**. Press **Update the start list…** to bring over every approved sign-up (see [Update the start list](/manager-guide/entries-and-participants/#updateimport-participants)). Importing a file is folded away below it, because you should not mix entries from a file and entries from sign-ups in the same competition. If you do need it, press **Import from a CSV file instead** and the upload opens.
+
+![Import & export at an event with sign-ups: Update the start list from the sign-ups comes first, and the file import is folded away](/assets/images/registration/import-folded.png)
+
+![The same tab with Import from a CSV file instead pressed: the upload of a file has opened](/assets/images/registration/import-open.png)
+
+**When nobody has signed up,** the tab starts with **Import registrations**, where you upload a file. Use it for a competition without online registration.
+
+![Import & export at an event without sign-ups, with the upload of a file first](/assets/images/registration/import-no-sign-ups.png)
+
+Further down are the downloads, and **Danger zone — reset results, delete all entries**.
 
 **Import registrations** shows a preview of what will be added and updated before anything is saved. You can upload the same file again: participants already there are updated and new ones are added. Participants no longer in the file leave their classes only when you tick **Take out *N* entries that are not in the file**; entries with marks are kept.
 
@@ -493,7 +505,7 @@ The import is refused when a participant it should add or change has no class in
 |---|---|---|
 | A round can't be started: "Add participants to put them in the round". | The round has no participants yet. | Click **Add participants** on the round. See [Put the participants in their first round](#put-the-participants-in-their-first-round). |
 | **Start judging** is greyed out, with "Assign a judging panel to this class or round before starting judging." | Neither the class nor the round has a judging panel. | Give the class a panel on the **Classes** tab of **Judges**. See [Judge panels](/manager-guide/judge-panels/#classes). |
-| A participant is not in the class. | The sign-up is not approved, or it was approved after you last brought sign-ups in. | Approve it and bring it in. For a participant added by hand, check the class on the entry. |
+| A participant is not in the class. | The sign-up is not approved, or it was approved after you last updated the start list. | Approve it and [update the start list](/manager-guide/entries-and-participants/#updateimport-participants). For a participant added by hand, check the class on the entry. |
 | A panel cannot be changed. | A panel locks once a round that uses it has scores. | See [When assignment locks](/manager-guide/judge-panels/#when-assignment-locks). |
 | A file import put participants in the wrong class. | The file names the wrong class for them. | Correct the file and upload it again on **Import & export**. The preview shows what will change. |
 
@@ -502,6 +514,6 @@ The import is refused when a participant it should add or change has no class in
 - [Adding rounds by hand](/manager-guide/rounds-by-hand/): single rounds, second chance and B-final
 - [Judges](/manager-guide/judges/): judges, panels and which panel judges each class
 - [Schedule and conflicts](/manager-guide/schedule/): when each round is danced
-- [Registration and check-in](/manager-guide/registration-checkin/): sign-ups, bringing them into Participants, and start numbers
+- [Registration and check-in](/manager-guide/registration-checkin/): sign-ups, putting them on the start list, and start numbers
 - [Problems](/manager-guide/validator/): every setup check and how to fix it
 - [Test run and venue rehearsal](/manager-guide/test-run/): proving the setup with real devices

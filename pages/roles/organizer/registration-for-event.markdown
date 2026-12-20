@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Setting up registration for your event
-description: Open a registration period, test it, approve what comes in and import the approved registrations as participants.
+description: Open registration with a price group, test it, approve what comes in and put the approved sign-ups on the start list.
 permalink: /organizer/registration-for-event/
 parent: Registration and sales
 nav_order: 1
@@ -10,17 +10,17 @@ nav_order: 1
 # Setting up registration for your event
 
 Dancers and clubs register themselves on your event's public page. Your job is to open a
-**registration period**, approve what comes in, and import the approved registrations as
-participants.
+**price group** (dancers see it as a registration period), approve what comes in, and put the
+approved sign-ups on the start list.
 
 For every screen in detail, see [Registration and check-in](/manager-guide/registration-checkin/).
 
 ## Where it is
 
-`Manager → Competition → Registration`. The tab you set it up on is **Registration period**.
+Open your event in Scrutineer, then **Registration** in the **Menu** at the top. You set it up on the **Prices & dates** tab.
 
 Registration is **not** the same as publishing the event. A published event can be seen, but
-nobody can register until a registration period is open.
+nobody can register until a price group is open.
 
 ## Before you open registration
 
@@ -29,12 +29,13 @@ nobody can register until a registration period is open.
 2. Prices are decided.
 3. If you take online payment, Stripe is connected to the competition. Connecting it needs the
    Manager role.
-4. [Problems](/manager-guide/validator/) in Manager shows nothing you have not dealt with.
+4. [Problems](/manager-guide/validator/) in Scrutineer shows nothing you have not dealt with.
 
-## Step 1: Create a registration period
+## Step 1: Create a price group
+{: #step-1-create-a-registration-period }
 
-A period is one registration window. You can have several, for example an early and a late
-period at different prices. For each period, set:
+A price group is one registration window. You can have several, for example an early and a late
+one at different prices. On **Prices & dates**, press **Add registration period** and set:
 
 | Setting | Choices |
 |---|---|
@@ -44,7 +45,7 @@ period at different prices. For each period, set:
 | **Acceptance mode** | **Manual**: you approve each registration. **Direct**: registrations are approved automatically (with online payment, once paid). |
 | **Currency and prices** | The price ladder. |
 | **Rules and form** | What the registration asks for, and which rules apply. |
-| **Allowed classes** | Which classes can be entered in this period. |
+| **Allowed classes** | Which classes can be entered in this price group. |
 
 ## Step 2: Test it yourself
 
@@ -53,51 +54,54 @@ Register once as a dancer, the way your dancers will. Check:
 - your class shows up and can be entered
 - the price is right
 - payment works, if you take it
-- the registration appears on the **Registrations** tab with the status you expect
+- the sign-up is on the **Sign-ups** tab with the status you expect
 - the email arrives. See [Emails and the check-in QR code](/manager-guide/emails/).
 
 Then cancel the test registration.
 
 ## Step 3: Open it and tell people
 
-Registration opens once the event is **published** and the period's start date has passed. Tell dancers and clubs, and link to
+Registration opens once the event is **published** and the price group's start date has passed. **Copy link** and **Print poster** on the **Overview** tab help you tell dancers and clubs. Link to
 the guide for dancers: [Registering for an event](/dancer/registration-for-event/). It explains
 registering with a partner and what each status means.
 
 ## Step 4: Approve registrations
 
-On the **Registrations** tab:
+On the **Sign-ups** tab:
 
 | Status | What it means |
 |---|---|
-| **Preliminary** | Registered, not yet accepted. With manual acceptance, every registration starts here. |
+| **To approve** | Registered, not yet accepted. With manual acceptance, every sign-up starts here. The dancer sees it as preliminary. |
 | **Signed** | An optional step for your own bookkeeping, never set automatically. When the organization signs the entries, **Signed** means the organization has signed and the entry waits for payment. |
-| **Approved** | Accepted. **Only Approved registrations become participants.** |
+| **Approved** | Accepted. **Only approved sign-ups go onto the start list.** |
 | **Rejected** | Declined by you. |
 | **Cancelled** | Withdrawn by the dancer, their club, or you. |
 
-The list opens on **Preliminary** and **Approved** registrations together. A notice above it says how many are still preliminary; click **Show only these** to list just those, and set each one's status to **Approved** to accept it. Change the status filter to see cancelled or rejected registrations.
+1. Press the chip **To approve** to see only the sign-ups that wait for you. The **Overview** tab has the same number under **Needs you**.
+2. Click a sign-up to open it, and choose **Approved** in the **Status** list. Or tick several and press **Change status**.
+3. Press **Change and email** to tell the dancers, or **Change only**.
 
-![The Registrations tab with the notice counting preliminary registrations, the Show only these button and the Organization column](/assets/images/registration/registrations-preliminary-notice.png)
+![The Sign-ups tab with its chips, such as To approve, and a row per sign-up](/assets/images/registration/registration-sign-ups.png)
 
-## Step 5: Import participants
+## Step 5: Update the start list
+{: #step-5-import-participants }
 
-When the period closes, press **Update/import participants**. It turns every Approved
-registration into a participant, and lists anything that changed or should be removed. Run it
-again after late approvals or cancellations.
+When registration has closed, open the **Import & export** tab and press **Update the start list…**. It
+puts every approved sign-up on the start list, and shows what changed or should be taken out before
+you confirm. Run it again after late approvals or cancellations.
 
-Then assign start numbers and add participants to the first rounds. See
+Then assign start numbers and add the participants to the first rounds. See
 [From registrations to participants](/manager-guide/entries-and-participants/#from-registrations-to-participants).
 
 ## Common problems
 
 | Problem | Fix |
 |---|---|
-| Nobody can register | Check that the event is published **and** that a registration period is open today. You need both. |
-| A dancer cannot see or enter a class | Check the period's **allowed classes**. Then check the class's Federation Class: the dancer's age, license or dance role may not fit. The class list shows the dancer the reason. |
-| Entries stay on **Waiting for the organization** | The organization has not signed them. On the **Organizations** tab press **Send reminder to all**. Dancers without an organization are not held up. |
-| A club says it paid, but the entry is still **Signed** | With manual payment, press **Mark paid** on the club's row on the **Organizations** tab once the money has arrived. See [Mark an organization as paid](/manager-guide/entries-and-participants/#mark-an-organization-as-paid-manual-payment). |
-| A registration is stuck on Preliminary | With manual acceptance you approve it yourself. With manual payment, approve it once you have received the payment. |
+| Nobody can register | Check that the event is published **and** that a price group is open today. You need both. |
+| A dancer cannot see or enter a class | Check the price group's **allowed classes**. Then check the class's Federation Class: the dancer's age, license or dance role may not fit. The class list shows the dancer the reason. |
+| Entries stay on **Waiting for the organization** | The organization has not signed them. On the **Payments** tab, press **By organization**, then **Remind** with the number of organizations. Dancers without an organization are not held up. |
+| A club says it paid, but the entry is still **Signed** | With manual payment, press **Mark paid…** on the club's row under **Payments**, **By organization**, once the money has arrived. See [Mark an organization as paid](/manager-guide/entries-and-participants/#mark-an-organization-as-paid-manual-payment). |
+| A sign-up is stuck on **To approve** | With manual acceptance you approve it yourself. With manual payment, approve it once you have received the payment. |
 | An online payment was abandoned | The registration is removed automatically. The dancer starts again. |
-| An approved registration is not in the lineup | Run **Update/import participants** again. The **Imported** check shows which registrations are in. |
-| A dancer wants a refund after cancelling | Cancelling does not refund. You refund from Manager, which suggests an amount: see [Refund a cancelled sign-up](/manager-guide/entries-and-participants/#refund-a-cancelled-sign-up). If the dancer registered again and paid twice, see [Paid twice after cancelling](/manager-guide/entries-and-participants/#paid-twice-after-cancelling). |
+| An approved sign-up is not on the start list | Press **Update the start list…** on **Import & export** again. The chip **Not on the start list** on the **Sign-ups** tab shows which ones are missing. |
+| A dancer wants a refund after cancelling | Cancelling does not refund. You refund from the **Payments** tab, which suggests an amount: see [Refund a cancelled sign-up](/manager-guide/entries-and-participants/#refund-a-cancelled-sign-up). If the dancer registered again and paid twice, see [Paid twice after cancelling](/manager-guide/entries-and-participants/#paid-twice-after-cancelling). |
