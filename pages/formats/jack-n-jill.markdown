@@ -91,6 +91,10 @@ ready-made Jack & Jill when it has one.
 
    ![Plan rounds with a Jack & Jill as one row: leaders, followers, the semi-finals, how the final is judged and the final for 6 couples](/assets/images/jack-n-jill/scrutineer-plan-rounds.png)
 
+   If the rounds would send more leaders than followers to the couple final, or the other way
+   round, the row says so, and you can choose one number for both (see
+   [The same number of leaders and followers to the final](#the-same-number-of-leaders-and-followers-to-the-final)).
+
    No one needs to have signed up yet: type how many leaders and followers you expect, and plan
    again with the real numbers when sign-ups close. On the event's overview, the **Rounds** step
    offers **Plan rounds…** for this before anyone has signed up. You don't need test dancers for
@@ -106,6 +110,28 @@ ready-made Jack & Jill when it has one.
    rounds: prelims where judges cross the dancers they want to see again, with alternates, and
    a final judged by placement. Up to 16 leaders or followers dance one prelim before the
    final. You can change every round afterwards.
+
+#### The same number of leaders and followers to the final
+
+The rounds are planned for leaders and followers separately. With different numbers of each, the
+rules can send more of one role to the couple final than of the other. With 36 leaders and 45
+followers, for example, the row in **Plan rounds** can say "The rounds send 11 leaders and 15
+followers to the same final, so 4 followers have no partner."
+
+![A Jack & Jill in Plan rounds: 11 leaders and 15 followers would go to the same final, with 11 of each, 15 of each and a box for another number](/assets/images/jack-n-jill/scrutineer-same-number.png)
+
+Next to **Send the same number of both** you choose:
+
+1. Click one of the suggestions, for example **11 of each** or **15 of each**, or type another
+   number in the box.
+2. Check the row: the last round before the final now sends that many on for both roles, and
+   **Couples in the final** shows the same number.
+3. If you change your mind, click **Go back to 11 leaders and 15 followers**.
+
+If you open **Plan rounds** again before anyone is in the rounds, it keeps the number they were made with.
+
+Scrutineer (Beta) doesn't say which number is right. Check your federation's rules, or ask the
+chief judge. The rounds before that can still send on different numbers of leaders and followers.
 
 You can mix: a Jack & Jill can sit next to the federation's couple classes in the same event.
 
@@ -298,6 +324,15 @@ alternates move up. See
 [A dancer withdraws after going through](/manager-guide/live-operations/#a-dancer-withdraws-after-going-through).
 
 Before the couple final, you bring in the alternate in the partner draw instead.
+
+#### When alternates are tied
+
+The header can say **No tie at the cut** while alternates still share a place. It then also says
+which place, for example **Alternates tied: 4 for Alt 1**, in the box of the role it is about. The tie
+doesn't change who goes through, but it has to be settled before that role's results are confirmed:
+press **Confirm both**, and Scrutineer (Beta) asks you how to settle it.
+
+![The pair header with no tie at the cut, and four leaders tied for the first alternate place](/assets/images/manager-live/pair-header-alternates-tied.png)
 
 ### On the floor: the Lineup and Speaker apps
 

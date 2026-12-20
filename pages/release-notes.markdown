@@ -16,6 +16,8 @@ child_nav_order: reversed
 
  🛠️ **Improvements**
 * Scrutineer: After a withdrawal, the last one in the result can now be added to the next round too. Before, **Fill the place…** could offer them and then refuse (see [A dancer withdraws after going through](/manager-guide/live-operations/#a-dancer-withdraws-after-going-through))
+* Scrutineer: **Plan rounds** now says when a Jack & Jill would send different numbers of leaders and followers to the same couple final, and lets you choose one number for both (see [The same number of leaders and followers to the final](/jack-n-jill/#the-same-number-of-leaders-and-followers-to-the-final))
+* Scrutineer: When you run the leaders' and followers' rounds of a Jack & Jill together, the top of the page now says when alternates are tied, before you press **Confirm both** (see [When alternates are tied](/jack-n-jill/#when-alternates-are-tied))
 
 ## 2026-12-19
  ⭐ **New**
