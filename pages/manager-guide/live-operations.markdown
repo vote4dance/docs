@@ -277,6 +277,12 @@ the round is confirmed and opens **Settle the tie at the cut**. Each way says wh
 - **Let the chief judge decide** or **Settle with a paper redance**, when the round's panel or
   judging has them.
 
+On a computer, **Result preview** beside the choices shows what the one you picked leads to, with a
+line where the round is cut. It lists those who share the place and the last five above them. When
+more are through, the first line says how many, for example "1 more above, also through".
+
+![The result preview starts with "1 more above, also through" and has a line at exactly 7 to the final](/assets/images/manager-live/tie-result-preview.png)
+
 **Dance again first, then the number.** Choose the redance straight away; how many go through is
 settled after it. For example, a second chance should send 5 on to the final. 3 participants
 have a majority of the crosses and 7 share 4th place with one cross each. **3 to Final** says
