@@ -9,6 +9,13 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-20
+ ⭐ **New**
+* Scrutineer: When a Jack & Jill dancer who went through withdraws, the next round now offers the first alternate: press **Fill the place…** and the alternate dances in the heat that is short, while the other alternates move up. Before, you had to re-open the round before and decide the cut again (see [A dancer withdraws after going through](/manager-guide/live-operations/#a-dancer-withdraws-after-going-through))
+
+ 🛠️ **Improvements**
+* Scrutineer: After a withdrawal, the last one in the result can now be added to the next round too. Before, **Fill the place…** could offer them and then refuse (see [A dancer withdraws after going through](/manager-guide/live-operations/#a-dancer-withdraws-after-going-through))
+
 ## 2026-12-19
  ⭐ **New**
 * Public: **My account** has been rebuilt. Your details are on the page and you change them in place with **Edit** and **Save changes**, and the page now runs in the order coming up, teams, organizations, children, licenses and Premium (see [Your details](/dancer/account-creation/#your-details))
