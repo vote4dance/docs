@@ -68,7 +68,9 @@ belongs to the 2026/27 season and counts the age each dancer turns during 2027
 Running the batch needs the **Administrator** role.
 
 1. Set the **Effective date**. It dates the move and decides the season, and so
-   the year ages are counted in.
+   the year ages are counted in. Set it no later than the first competition the
+   competitors danced in the new age group: promotion points from that class
+   before the date are not counted.
 2. **Preview**. Every candidate is listed with its current class, the target
    class, the age against the limit, and its points.
 3. **Tick the competitors to move.** Nothing is ticked by default, and *Select
@@ -136,8 +138,10 @@ couples the batch moves.
 - **Membership.** The competitor joins the target class, and the membership in
   the old class is retired. The change is recorded in the competitor's history
   as an *age move*, with the effective date.
-- **Promotion points.** Carried into the new class unchanged, or as the
-  carryover you set for the batch or the row.
+- **Promotion points.** All of them follow to the new class and stay there when
+  points are counted again, unless you set a carryover for the batch or the row.
+  A competitor who already had points in the new class keeps those too. If your
+  federation only lets some of the points follow, set the number as a carryover.
 - **Rankings.** With **Ranking kept when moving up an age group** set, the
   competitor leaves the source ranking and the counted results follow into the
   target ranking at that percentage; a move down an age group uses **Ranking kept
