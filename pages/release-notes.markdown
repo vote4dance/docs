@@ -32,6 +32,7 @@ child_nav_order: reversed
 * Scrutineer: When a round being judged already has scores, the **Judges** page in **Live** now says why its judges can't be swapped and has a button, **Close without their marks…**, for when a judge has to leave before submitting. Before, the swap was offered and then refused (see [A judge leaves while a round is being judged](/manager-guide/judges-on-the-day/#a-judge-leaves-while-a-round-is-being-judged))
 * Scrutineer: **Judge absent** in **Live** now starts on the round being judged, also when it runs late, and no longer lists rounds that are already judged
 * Scrutineer: In **Settle the tie at the cut**, **Result preview** now says how many more are through above the ones it lists, for example "1 more above, also through". Before, it listed only the last five above the tie without saying so, and it could look as if someone was missing (see [A tie at the cut](/manager-guide/live-operations/#a-tie-at-the-cut))
+* Scrutineer: A sign-up that was paid by card and then rejected is now shown as **Rejected, not refunded** on the **Payments** tab, with **Refund…** and a suggested amount, as for a cancelled one (see [Refund a cancelled sign-up](/manager-guide/entries-and-participants/#refund-a-cancelled-sign-up))
 
 ## 2026-12-19
  ⭐ **New**
