@@ -34,6 +34,8 @@ child_nav_order: reversed
 * Scrutineer: **Judge absent** in **Live** now starts on the round being judged, also when it runs late, and no longer lists rounds that are already judged
 * Scrutineer: In **Settle the tie at the cut**, **Result preview** now says how many more are through above the ones it lists, for example "1 more above, also through". Before, it listed only the last five above the tie without saying so, and it could look as if someone was missing (see [A tie at the cut](/manager-guide/live-operations/#a-tie-at-the-cut))
 * Federation: Dragging a discipline's dances into a new order under **Structure** now saves. Before, the list went back to the old order (see [Discipline sections](/federation/divisions/#discipline-sections))
+* Public: When you register, results you danced before you had an account are now added to your profile, and your points and class count from the start. It happens when every dancer's name and birth year match the earlier results in the same federation. Before, you could end up with a second, empty team (see [When you register and have earlier results](/dancer/creating-and-getting-a-ranking/#when-you-register-and-have-earlier-results))
+* Scrutineer: Price groups can now be dragged into a new order at an event with several days, also when they belong to the separate days
 
 ## 2026-12-19
  ⭐ **New**
