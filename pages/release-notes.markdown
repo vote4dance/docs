@@ -9,6 +9,11 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-21
+ ⭐ **New**
+* Federation: Enter promotion points Vote4Dance cannot calculate: points from a competition that is not in Vote4Dance, and an opening balance with what a competitor had before. You see the new balance before you save, and confirm if the competitor is promoted (see [Enter points Vote4Dance cannot calculate](/federation/progression/#enter-points-vote4dance-cannot-calculate))
+* Federation: A competitor's page now lists what each balance of promotion points is made of, competition by competition (see [Enter points Vote4Dance cannot calculate](/federation/progression/#enter-points-vote4dance-cannot-calculate))
+
 ## 2026-12-20
  ⭐ **New**
 * Scrutineer: The **Registration** page has been rebuilt. It opens on an **Overview** that shows how registration is going and, under **Needs you**, what only you can decide, with a button to each list. The other tabs are **Sign-ups**, **Payments**, **Prices & dates** and **Import & export** (see [The Registration page](/manager-guide/registration-checkin/#the-registration-page))
