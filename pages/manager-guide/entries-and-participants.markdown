@@ -72,7 +72,7 @@ These chips are always there: **All**, **Approved**, **To approve** and **Cancel
 - **Paid**: the amount and the day, with **Receipt** and **Refund…** when it was paid by card.
 - **Start list**: whether it is on the start list, and its start number.
 - **Other entries**: the dancers' other classes. Press one to open it.
-- **Dancers**: each dancer's age, birth date, country and organization.
+- **Dancers**: each dancer's age, birth date, country, organization and [dance role](#see-a-dancers-dance-role), if they have one.
 - **Answers**: what they answered to your questions, if you asked any.
 - **History**: when it was made, paid, changed and emailed about. Press **Show more** (with the number) to see all of it.
 
@@ -438,6 +438,19 @@ A dancer who belongs to more than one club gets a list under **Represents** inst
 The change applies to this sign-up only; change the dancer's other sign-ups the same way if needed. To go back to the club Vote4Dance finds on its own (for example the one on the dancer's license), clear the list with the **×** and press **Ok**. A dancer who belongs to only one club, and every dancer in a team owned by a club, is shown as text.
 
 ![Represents in Edit registration, with a list to choose the club of a dancer who belongs to two clubs](/assets/images/registration/edit-registration-represents.png)
+
+### See a dancer's dance role
+
+Some classes only accept dancers who have said whether they dance as leader or follower. To see what a dancer has chosen:
+
+1. Click the sign-up on the **Sign-ups** tab and press **Edit…**.
+2. **Dance role** says **Leader**, **Follower** or **No role**. With more than one dancer, each has a line of their own.
+
+If you have replaced a dancer in this class, you see the new dancer, with the role of the one they replace.
+
+You can't change the role here. It belongs to the competitor and is the same in every class they have entered.
+
+![Edit registration for a couple: under Dance role, one dancer is Leader and the other Follower](/assets/images/registration/edit-registration-dance-role.png)
 
 ## Organizations sign their dancers' entries
 
