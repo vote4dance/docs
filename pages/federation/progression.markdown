@@ -11,6 +11,7 @@ help:
   federation.division.progression: ""
   federation.progression.points-by-round: pay-by-the-round-a-dancer-reached
   federation.progression.recalculate: recalculate-points
+  federation.progression.enter-points: enter-points-vote4dance-cannot-calculate
 ---
 
 # Promotion points
@@ -44,6 +45,7 @@ A competitor's first processed entry opens their balance:
 
 - On an **imported** first entry, the value is taken as their carried-in total — old result files that print running totals therefore seed transitioning competitors correctly with no extra work.
 - On a **judged** first entry, a pre-loaded value is preserved as their carried-in balance, and the entry itself ends up showing what they earned at that competition.
+- The federation can enter an opening balance on the competitor's page (see [Set an opening balance](#set-an-opening-balance)).
 - The federation can also set a carried-in balance when it moves a competitor to another class: choose a **Carryover type** while editing the class membership (see [Manual moves and corrections](#manual-moves-and-corrections)). It is added on top of everything the competitor earns and survives recalculation.
 
 **Correction rule for officials:** do not type a first-time competitor's earned points on the entry before the competition is closed. Before close, a value on a judged debut entry is read as their carried-in total, not as an earned override. Correct their points after closing, on the federation side: see [Correct a result's points](/federation/class-point-limits/#correct-a-results-points).
@@ -190,6 +192,55 @@ Good to know:
 
 Only federation administrators can recalculate.
 
+## Enter points Vote4Dance cannot calculate
+
+Some points come from places Vote4Dance does not know about: a competition that was run in another system, or everything a competitor earned before your federation started here. You enter them on the competitor's page, and Vote4Dance adds them to the balance and promotes on the total.
+
+Open the competitor from **Members → Competitors** or **Members → History**. Under **Classes and points**, each class that promotes by points lists what its balance is made of:
+
+- **Vote4Dance** — results that Vote4Dance has counted.
+- **Other competition** — points someone entered for a competition that is not in Vote4Dance.
+- **Opening balance** — what the competitor already had on a certain day.
+- **Brought along** — points that followed the competitor from another class, for example from a younger age group.
+
+![What a points balance is made of](/assets/images/promotion-points/balance-sources.png)
+
+Everyone who can open the federation sees the list. Only federation administrators can add, change or remove points.
+
+### Add points from another competition
+
+1. Press **Add points from another competition** under the right class.
+2. Fill in **Competition**, **Date**, **Points** and **Reason**. Write where the number comes from, such as the federation's list.
+3. Read what happens to the balance. If the points promote the competitor, tick **Yes, promote to …**: you can't save before that.
+4. Press **Save changes**.
+
+![The points promote the competitor, so the promotion has to be confirmed](/assets/images/promotion-points/enter-points-promotes.png)
+
+Add each competition by itself, so the list shows where every point comes from. The competition can't be before the date the class starts, because results from before that date don't count. Don't enter a competition that is in Vote4Dance: its points count by themselves.
+
+### Set an opening balance
+
+An opening balance is the number of points the competitor had on a certain day, according to your own list. Each class can have one.
+
+1. Press **Opening balance** under the right class.
+2. Fill in the last day the number covers under **Includes everything up to and including**, and then **Points** and **Reason**.
+3. If the class started before that day, choose when results start counting. The day after the opening balance is recommended, because then nothing counts twice. Vote4Dance lists the results that stop counting, or, if you keep the start date, those that count on top.
+4. Read what happens to the balance, and press **Save changes**.
+
+![Choose when results start counting](/assets/images/promotion-points/opening-balance.png)
+
+Points marked **Brought along** count as well, so leave them out of the opening balance.
+
+### Change or remove points you entered
+
+Use the pencil or the bin on the row, and write a reason. You see the new balance before you save. Vote4Dance logs every change, with who made it and when.
+
+**Removing points does not undo a promotion.** If the points moved the competitor up, change the class back with **Edit** (see [Manual moves and corrections](#manual-moves-and-corrections)). Points entered by hand stay with the class they were entered in and do not come back by themselves, so include them in the number you choose under **Carryover type**.
+
+**Removing an opening balance does not move the class start back.** If the start was moved when you saved the balance, Vote4Dance tells you which date the class still starts. Change it with **Edit** if earlier results should count again.
+
+When a competitor moves to an older age group, the points you entered move along as part of **Brought along**. They are still listed there, but can no longer be changed one by one.
+
 ## Manual moves and corrections
 
 Class moves are mostly automatic: you set the rules once, and Vote4Dance applies them each time an organizer closes a competition. You step in for exceptions, on `Federation → Members → Competitors`. Editing memberships needs the **Manager** role; **Sync federation progress** needs **Administrator**.
@@ -198,7 +249,7 @@ Class moves are mostly automatic: you set the rules once, and Vote4Dance applies
 |---|---|
 | Promote, demote or move a competitor | **Edit** the membership, change the class, choose a **Carryover type**, and write a **Reason**. |
 | Keep automation away from one membership | Tick **Lock automatic transitions**. |
-| Set a competitor's starting balance in a new class | While you **Edit** the membership and change the class, choose **Set points manually** under **Carryover type** and type the number. There is no button for changing the balance of a competitor that stays in its class: correct the points of its results instead ([Correct a result's points](/federation/class-point-limits/#correct-a-results-points)), or [write to Vote4Dance](/getting-help/#writing-to-vote4dance). |
+| Set a competitor's starting balance in a new class | While you **Edit** the membership and change the class, choose **Set points manually** under **Carryover type** and type the number. For a competitor that stays in its class, see [Enter points Vote4Dance cannot calculate](#enter-points-vote4dance-cannot-calculate). |
 | Promote several competitors from a ranking or over the threshold | **Promotion worklist** on `Structure → (division) → Progression`. See [Promotion on the best results of a season](#promotion-on-the-best-results-of-a-season). |
 | Recalculate everyone | **Sync federation progress**. |
 
@@ -207,7 +258,7 @@ Every change is written to **History** with its reason. Write reasons someone ca
 ## Where to see points
 
 - **Members → Competitors** ([Competitors tab](/federation/members/#competitors)) — the roster: filter by class for every member with status and current points, or type a competitor's name in the search field to find them across all classes.
-- **Competitor profile** — click any competitor in **Members → History** ([History tab](/federation/members/#history)) to open their page: classes with current points, membership details, and their full class history.
+- **Competitor profile** — click any competitor in **Members → History** ([History tab](/federation/members/#history)) to open their page: classes with current points and [what they are made of](#enter-points-vote4dance-cannot-calculate), membership details, and their full class history.
 - **Manager participants list** — a points column appears automatically in any class where entries carry points, and a green rise icon marks competitors whose result takes them past the threshold (with the target class in the tooltip).
 - **Public results** — a class's results show its points table under **Promotion points**, including what a semifinal pays, so dancers can see how it works. Where the table pays a direct final and a qualified final differently, the class shows the rows for its own final as soon as its rounds are set up. A class with no rounds yet shows the whole table, each row marked with the final it pays, such as **direct final** or **after qualifying rounds**.
 - **Speaker (prize ceremony)** — the placement reveal shows a "moving up" badge for competitors whose result earns the promotion, switching to past tense once the promotion is applied.

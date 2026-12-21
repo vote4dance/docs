@@ -10,6 +10,10 @@ child_nav_order: reversed
 
 # Release notes
 ## 2026-12-21
+ ⭐ **New**
+* Federation: Enter promotion points Vote4Dance cannot calculate: points from a competition that is not in Vote4Dance, and an opening balance with what a competitor had before. You see the new balance before you save, and confirm if the competitor is promoted (see [Enter points Vote4Dance cannot calculate](/federation/progression/#enter-points-vote4dance-cannot-calculate))
+* Federation: A competitor's page now lists what each balance of promotion points is made of, competition by competition (see [Enter points Vote4Dance cannot calculate](/federation/progression/#enter-points-vote4dance-cannot-calculate))
+
  🛠️ **Improvements**
 * Scrutineer: A Jack & Jill, leader or follower class that is linked to a class for couples now shows a warning, because dancers can't sign up alone there, with a button that fixes the link. **Make it a Jack & Jill** also asks which ready-made Jack & Jill to use when the class is linked to something else (see [Add a Jack & Jill](/jack-n-jill/#in-scrutineer-beta-add-a-jack--jill))
 
