@@ -46,6 +46,9 @@ Every sign-up is on the **Sign-ups** tab with a status. Only **Approved** sign-u
 2. Type in **Name, class or organization**, or choose in **All classes**, **All price groups** or **All organizations**.
 3. Press one of the chips above the list to see only those sign-ups. Each chip says how many it holds. One chip works at a time; press **All** to see everything again.
 4. Press a column heading, such as **Competitor** or **Signed up**, to sort. Without sorting, the newest sign-up is first.
+5. Below the list, choose how many sign-ups a page shows: **12**, **50**, **100**, **500** or **1000 / page**. Choose 1000 to see a whole class, or a whole event, on one page. Your browser remembers the choice. The numbers next to it go to another page.
+
+![Below the list: 1–12 of 706, newest first, the page numbers and 12 / page](/assets/images/registration/registration-sign-ups-pages.png)
 5. Click a sign-up to open it beside the list. On a narrow screen it opens over the list.
 
 These chips are always there: **All**, **Approved**, **To approve** and **Cancelled**. After **Only:** come the ones your event has any of:
@@ -101,7 +104,7 @@ A sign-up someone is paying for right now is not in the list until it is paid. I
 
 **To change several at once:**
 
-1. Tick the sign-ups. A bar with what you can do appears below the list. **Select all** (with the number) ticks every sign-up that the chip and filters show, also on the other pages.
+1. Tick the sign-ups. A bar with what you can do appears at the bottom of the screen, also on a long page. **Select all** (with the number) ticks every sign-up that the chip and filters show, also on the other pages.
 2. Press **Change status** and choose the status.
 3. Press **Change and email** or **Change only**.
 
