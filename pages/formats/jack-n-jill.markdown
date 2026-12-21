@@ -52,7 +52,7 @@ choose the final class under **Group under** and set its **Class role**. See
 
 **Choose Jack & Jill classes, never a couple class.** For the leader, the follower and the final,
 choose the classes your federation has made for Jack & Jill. In a class for couples, a dancer who
-signs up alone is refused.
+signs up alone can be refused.
 
 ### In Scrutineer (Beta): Add a Jack & Jill
 
@@ -142,7 +142,7 @@ To change how many go through those rounds, click **Change how many go through**
 You can mix: a Jack & Jill can sit next to the federation's couple classes in the same event.
 
 Don't use a couple class, such as a federation's adult couple class, for a Jack & Jill: its
-rounds and rules are made for fixed couples, and a dancer who signs up alone is refused.
+rounds and rules are made for fixed couples, and a dancer who signs up alone can be refused.
 Scrutineer helps you here:
 
 - If you search the federation's list for "jack", "jnj" or "mix & match" and nothing matches,
