@@ -338,7 +338,7 @@ The list opens on **Needs your action** when something waits for your club, and 
 | Approve several | On **Needs your action** or **In progress**, tick the applications, then press **Approve** | Manager, Administrator |
 | Decline an application | **Decline**, then confirm "Decline license application for *name*?" The license becomes cancelled. | Manager, Administrator |
 | Decline several | Tick the applications, press **Decline** and confirm | Manager, Administrator |
-| Pay | **Pay** on an unpaid row. It stays disabled until the license is approved, and when the federation has not connected Stripe. | Manager, Administrator |
+| Pay | **Pay now** on an unpaid row. It stays disabled until the license is approved, and when the federation has not connected Stripe. | Manager, Administrator |
 | Remove an application | The delete button on a pending or draft row, then confirm "Remove application for *name*?" | Manager, Administrator |
 
 Coaches do not see this screen. The steps, and what the federation checks before a license is active, are on [Licenses for your members](/school-club/getting-a-license/).

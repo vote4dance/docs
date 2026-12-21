@@ -84,13 +84,13 @@ If the item you expected is missing:
 
 ## 2. Pay when the organization is the payer
 
-A license the club has to pay for shows under **Needs your action** with **Payment due** in the **What's needed** column, and has a **Pay** button.
+A license the club has to pay for shows under **Needs your action** with **Payment due** in the **What's needed** column, and has a **Pay now** button. On a phone each license is shown as a block instead of a table row, with the buttons at the bottom.
 
 ### Organization payment steps
 
 1. Find the application.
 2. Check that it is the right member and the right license item.
-3. Press **Pay**.
+3. Press **Pay now**.
 4. Pay by card on the payment page.
 5. You come back to Vote4Dance.
 
@@ -100,7 +100,7 @@ After the payment:
 - The money goes to the federation. The club cannot choose where it goes.
 - The license becomes **Active** straight away, unless the federation approves licenses itself. Then it stays pending but paid until the federation has approved it.
 
-**Pay** stays switched off:
+**Pay now** stays switched off:
 
 - until the license is approved, where the federation asks for an approval first: "Payment will be available once this license has been approved."
 - while the federation has not set up online payments. Ask the federation how to pay instead.
@@ -108,7 +108,7 @@ After the payment:
 Good to know:
 
 - You pay one license at a time.
-- A license the member pays for has no **Pay** button for the club. The member pays on their own **My account** → **Licenses**. See [Dancer self-service](/federation-licenses/dancer-self-service/).
+- A license the member pays for has no **Pay now** button for the club. The member pays on their own **My account** → **Licenses**. See [Dancer self-service](/federation-licenses/dancer-self-service/).
 - If the license is paid but still not active, do not apply again. Ask the federation.
 - Do not pay an application that is wrong. Remove it and apply again.
 
@@ -129,7 +129,7 @@ Do not remove an application that is already paid. Ask the federation to correct
 | The license item you need is not in the list | See [What the page hides automatically](#what-the-page-hides-automatically). |
 | The member is not in **Member**, or shows "No birthdate" | They are not an approved member of the club yet, or they have no birth date on their account. They add it themselves under **Your details** on **My account**. |
 | The license is paid but still pending | The federation has not approved it yet. Do not apply again. |
-| **Pay** cannot be pressed | The license waits for an approval, or the federation has not set up online payments. |
+| **Pay now** cannot be pressed | The license waits for an approval, or the federation has not set up online payments. |
 
 ## Current limitation
 
