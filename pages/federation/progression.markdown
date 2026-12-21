@@ -235,7 +235,9 @@ Points marked **Brought along** count as well, so leave them out of the opening 
 
 Use the pencil or the bin on the row, and write a reason. You see the new balance before you save. Vote4Dance logs every change, with who made it and when.
 
-**Removing points does not undo a promotion.** If the points moved the competitor up, change the class back with **Edit** (see [Manual moves and corrections](#manual-moves-and-corrections)).
+**Removing points does not undo a promotion.** If the points moved the competitor up, change the class back with **Edit** (see [Manual moves and corrections](#manual-moves-and-corrections)). Points entered by hand stay with the class they were entered in and do not come back by themselves, so include them in the number you choose under **Carryover type**.
+
+**Removing an opening balance does not move the class start back.** If the start was moved when you saved the balance, Vote4Dance tells you which date the class still starts. Change it with **Edit** if earlier results should count again.
 
 When a competitor moves to an older age group, the points you entered move along as part of **Brought along**. They are still listed there, but can no longer be changed one by one.
 
