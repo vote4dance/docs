@@ -79,6 +79,8 @@ If the item you expected is missing:
 
 The **Payment** column shows two things: whether the license is **unpaid** or **paid**, and who pays, **self** or **organization**. When you pay and the license is unpaid, **Actions** has a **Pay now** button. On a phone each license is shown as a block instead of a table row, with the same details and the button at the bottom.
 
+![Your current licenses on a phone, with Pay now on the unpaid license](/assets/images/licenses/licenses-phone.png)
+
 ### Approval comes before payment
 
 Where the federation asks for an approval, **Pay now** is switched off until it is given. The order is:
