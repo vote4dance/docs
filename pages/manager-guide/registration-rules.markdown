@@ -7,7 +7,7 @@ parent: Registration and sales
 nav_order: 3.5
 help:
   manager.comp.registration.rules: the-rules-tab
-  manager.comp.registration.rules.drawer: who-can-enter
+  manager.comp.registration.rules.drawer: add-or-change-a-rule
 ---
 
 # Registration rules

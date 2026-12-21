@@ -50,6 +50,10 @@ If the classes already exist, open each leader and follower class with **Edit**,
 choose the final class under **Group under** and set its **Class role**. See
 [Step 1: Create classes](/manager-guide/competition-setup/#step-1-create-classes).
 
+**Choose Jack & Jill classes, never a couple class.** For the leader, the follower and the final,
+choose the classes your federation has made for Jack & Jill. In a class for couples, a dancer who
+signs up alone can be refused.
+
 ### In Scrutineer (Beta): Add a Jack & Jill
 
 {% include video.html key="manager-jnj-getting-started" %}
@@ -138,7 +142,8 @@ To change how many go through those rounds, click **Change how many go through**
 You can mix: a Jack & Jill can sit next to the federation's couple classes in the same event.
 
 Don't use a couple class, such as a federation's adult couple class, for a Jack & Jill: its
-rounds and rules are made for fixed couples. Scrutineer helps you here:
+rounds and rules are made for fixed couples, and a dancer who signs up alone can be refused.
+Scrutineer helps you here:
 
 - If you search the federation's list for "jack", "jnj" or "mix & match" and nothing matches,
   the list explains this and offers **Add a Jack & Jill instead**.
@@ -150,6 +155,26 @@ rounds and rules are made for fixed couples. Scrutineer helps you here:
   a Jack & Jill instead, or to make the class you have into one.
 
   ![The Add class dialog with Jack N Jill typed as the name, and the suggestion to add a Jack & Jill instead](/assets/images/jack-n-jill/scrutineer-name-nudge.png)
+
+- If a class where dancers sign up alone is linked to a class for couples, the class list and the
+  class dialog warn you, for example: **Linked to Bugg Vuxen, where dancers sign up together.
+  Dancers can't sign up alone.** The button next to the warning fixes it:
+
+  ![A Jack N Jill class in the class list with the warning that it is linked to Bugg Vuxen, and the button Make it a Jack & Jill](/assets/images/jack-n-jill/scrutineer-wrong-link.png)
+
+  - **Make it a Jack & Jill** shows for a whole Jack & Jill made as one class. The dialog asks for
+    the **Ready-made Jack & Jill it is based on**, when your federation has any. Choose the one
+    with the right age group and click **Save changes**.
+
+    ![Make Jack N Jill a Jack & Jill, asking for the ready-made Jack & Jill that replaces Bugg Vuxen](/assets/images/jack-n-jill/scrutineer-make-jnj.png)
+
+  - **Edit Jack & Jill** shows in the class list for a leader or follower class that already belongs
+    to a Jack & Jill. Choose the ready-made Jack & Jill there, and all three classes get the right link.
+  - **Link to…** shows for any other leader or follower class. Choose your federation's Jack & Jill
+    class for that role, or **Remove the link**. In the class dialog, click **Save changes** afterwards.
+
+  **Remove the link** only shows when it helps: a class with the same short code as one of the
+  federation's classes would be linked to that class again. Change the short code first.
 
 ## 2. Run Round guide
 
