@@ -96,7 +96,7 @@ approve licenses.
 
 ## Paying
 
-Licenses the club has to pay for show as **Payment due**. Press **Pay** on the row and pay by
+Licenses the club has to pay for show as **Payment due**. Press **Pay now** on the row and pay by
 card. The money goes to the **federation**.
 
 Two things to expect:
@@ -119,11 +119,11 @@ license:
 |---|---|
 | **Organization has approved this license** | Your approval, above. |
 | **Organization approved by the federation** | The club itself must be approved by the federation. |
-| **Payment received** | The license is paid. Until then the federation sees "Approval opens once payment lands", but it can still approve, and for a license paid online it has to: **Pay** only switches on after its approval. |
+| **Payment received** | The license is paid. Until then the federation sees "Approval opens once payment lands", but it can still approve, and for a license paid online it has to: **Pay now** only switches on after its approval. |
 | **Within the license window** | The period the license is valid for has started and has not ended. |
 
 A person at the federation approves the license. When all four pass, they see "All four checks
-pass · ready to approve". Their approval makes the license **Active** and switches on **Pay** for
+pass · ready to approve". Their approval makes the license **Active** and switches on **Pay now** for
 a license that is still unpaid. There is no fixed waiting time.
 
 Statuses you will see: **Draft**, **Pending**, **Active**, **Expired**, **Suspended**,
@@ -211,7 +211,7 @@ Check that the licenses you need are **Active**, not only applied for, before re
 3. **Apply for each member**, one at a time, on `Organization → Administration → Licenses`: pick
    the member, the item and the **new season year**. Members who apply themselves do it on their
    own `Account → Licenses`, and you approve them under **Needs your action**.
-4. **Pay** the ones the club pays for. **Pay** is enabled once the license is approved.
+4. Press **Pay now** on the ones the club pays for. **Pay now** is enabled once the license is approved.
 5. **Follow them to Active.** A license can wait for the club's approval, the federation's
    approval of the club, the payment, or the license window. See
    [Following the license to Active](#following-the-license-to-active).
@@ -224,6 +224,6 @@ so keep your own list of who is still waiting.
 | Problem | Fix |
 |---|---|
 | You applied for the wrong season | A pending application can be removed with the delete button on its row. Then apply again. |
-| Paid, but still Pending | Reload the page: **Pay** only switches on after the approvals, so a paid license turns **Active** by itself. If it stays pending, ask the federation. Do not apply again. |
+| Paid, but still Pending | Reload the page: **Pay now** only switches on after the approvals, so a paid license turns **Active** by itself. If it stays pending, ask the federation. Do not apply again. |
 | You cannot apply for a member | They have no birth date on their account, or are no longer a member of the club. |
 | You started too late | Apply first for the members with the nearest competitions, and tell the others when to expect theirs. |

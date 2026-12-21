@@ -77,15 +77,17 @@ If the item you expected is missing:
 
 **Your current licenses** lists your licenses with these columns: **Federation**, **Organization**, **License**, **Season**, **Status**, **Payment** and **Actions**.
 
-The **Payment** column shows two things: whether the license is **unpaid** or **paid**, and who pays, **self** or **organization**. When you pay and the license is unpaid, **Actions** has a **Pay** button.
+The **Payment** column shows two things: whether the license is **unpaid** or **paid**, and who pays, **self** or **organization**. When you pay and the license is unpaid, **Actions** has a **Pay now** button. On a phone each license is shown as a block instead of a table row, with the same details and the button at the bottom.
+
+![Your current licenses on a phone, with Pay now on the unpaid license](/assets/images/licenses/licenses-phone.png)
 
 ### Approval comes before payment
 
-Where the federation asks for an approval, **Pay** is switched off until it is given. The order is:
+Where the federation asks for an approval, **Pay now** is switched off until it is given. The order is:
 
 1. Your club approves the application, where the federation asks clubs to approve.
 2. The federation approves it, where the federation approves licenses itself. The **Status** turns **active**.
-3. **Pay** switches on, and you pay.
+3. **Pay now** switches on, and you pay.
 
 Where the federation asks for neither approval, you can pay straight after you apply.
 
@@ -93,7 +95,7 @@ Where the federation asks for neither approval, you can pay straight after you a
 
 1. Find the license in the list.
 2. Check the **License** and the **Season**.
-3. Press **Pay**.
+3. Press **Pay now**.
 4. Pay by card on the payment page.
 5. You come back to Vote4Dance.
 
@@ -101,14 +103,14 @@ After the payment:
 
 - **Payment** changes to **paid**.
 - The money goes to the federation.
-- A license that was still **pending** becomes **active** straight away. Where the federation approves licenses itself, it was already **active** when **Pay** switched on.
+- A license that was still **pending** becomes **active** straight away. Where the federation approves licenses itself, it was already **active** when **Pay now** switched on.
 
-**Pay** can be switched off:
+**Pay now** can be switched off:
 
 - "Payment will be available once this license has been approved." The license waits for an approval the federation asks for: see [Approval comes before payment](#approval-comes-before-payment). Come back and pay when it has been approved.
 - The federation has not set up online payments yet. Contact the federation.
 
-If **Payment** says **organization**, your club pays. There is no **Pay** button for you. The club pays from its own license page.
+If **Payment** says **organization**, your club pays. There is no **Pay now** button for you. The club pays from its own license page.
 
 If you paid but the license is still not active:
 
@@ -128,15 +130,15 @@ Some license items can be applied for by the dancer, but have to name a club.
 
 The club must be one the federation has approved and allowed to issue licenses. If it is not, the application is refused with "This organization isn't an approved issuer for this federation." Ask your club: see [Issuing is a separate permission](/school-club/joining-a-federation/#issuing-is-a-separate-permission).
 
-Where the federation asks clubs to approve licenses, your application then waits for a manager or administrator of the club. **Pay** stays switched off until they have approved it.
+Where the federation asks clubs to approve licenses, your application then waits for a manager or administrator of the club. **Pay now** stays switched off until they have approved it.
 
 ## Common problems
 
 | What you see | What to do |
 |---|---|
 | The license item you expected is missing | See [What the page hides automatically](#what-the-page-hides-automatically). |
-| There is no **Pay** button | The license is paid by your club, is already paid, or is cancelled. Look at the **Payment** column. |
-| **Pay** is there but cannot be pressed | See [Pay when you are the payer](#2-pay-when-you-are-the-payer). |
-| The license is **active**, but **Payment** says **unpaid** | The federation has approved it, and now you can pay. Press **Pay**. |
-| The payment went through but the license is still **pending** | Reload the page: **Pay** only switches on after the approvals, so a paid license turns **active** by itself. If it stays pending, contact the federation. Do not apply again. |
+| There is no **Pay now** button | The license is paid by your club, is already paid, or is cancelled. Look at the **Payment** column. |
+| **Pay now** is there but cannot be pressed | See [Pay when you are the payer](#2-pay-when-you-are-the-payer). |
+| The license is **active**, but **Payment** says **unpaid** | The federation has approved it, and now you can pay. Press **Pay now**. |
+| The payment went through but the license is still **pending** | Reload the page: **Pay now** only switches on after the approvals, so a paid license turns **active** by itself. If it stays pending, contact the federation. Do not apply again. |
 | Your club is not in the **Organization** list, or cannot be chosen | You are not a member of it yet, or your membership is not approved. See [Joining your club](/dancer/applying-for-a-school-club/). |

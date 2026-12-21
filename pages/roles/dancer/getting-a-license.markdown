@@ -99,7 +99,7 @@ Each field is described once more on [Dancer self-service](/federation-licenses/
 Under **Your current licenses**, the **Payment** column shows whether the license is paid and who
 pays: you (**self**) or your club (**organization**).
 
-- **You pay, and it is unpaid:** the row has a **Pay** button. You pay by card, and the money goes
+- **You pay, and it is unpaid:** the row has a **Pay now** button. You pay by card, and the money goes
   to the federation.
 - **Your club pays:** there is no button for you. The club pays from its own page.
 
@@ -109,12 +109,12 @@ it is given. The order is:
 1. Your club approves the application, where the federation asks clubs to approve.
 2. The federation approves it, where the federation approves licenses itself. That makes the
    license **Active**.
-3. **Pay** switches on, and you pay.
+3. **Pay now** switches on, and you pay.
 
 Where the federation asks for neither approval, you can pay straight after you apply, and the
 payment makes the license **Active**.
 
-Two things can keep **Pay** switched off:
+Two things can keep **Pay now** switched off:
 
 - The license waits for an approval the federation asks for, from your club or from the federation itself: "Payment will be available once this license has been approved." Come back and pay when it has been approved.
 - The federation cannot take payments online yet: "This federation hasn't set up online payments
@@ -134,12 +134,12 @@ license. Nearly every "why is my license still not active" is one of them:
 |---|---|
 | **The club has approved the license** | Where the federation asks clubs to approve, a manager or administrator at your club has to approve your application. |
 | **The federation has approved the club** | While your club itself waits for the federation's approval, no license naming it can be issued. |
-| **The payment is in** | The federation sees whether the license is paid. A license that you or your club pay online is still unpaid here, because **Pay** only switches on after the approval. This check does not stop the federation from approving. |
+| **The payment is in** | The federation sees whether the license is paid. A license that you or your club pay online is still unpaid here, because **Pay now** only switches on after the approval. This check does not stop the federation from approving. |
 | **The license window is open** | The period the license is valid for has started and has not ended. |
 
 A person at the federation then approves the license. There is no fixed waiting time. Their
 approval makes the license **Active**. If you are the payer and the **Payment** column still says
-unpaid, go back to [Step 3](#step-3-pay-if-you-are-the-payer) and press **Pay**.
+unpaid, go back to [Step 3](#step-3-pay-if-you-are-the-payer) and press **Pay now**.
 
 ### Step 5: Check the status
 
@@ -202,8 +202,8 @@ your club first. Member numbers are checked against each club's member list."
 
 ### "My license is still Pending"
 
-First look at **Pay** on the license. If you can press it, pay: where the federation does not
-approve licenses itself, the payment is what makes the license **Active**. If **Pay** is switched
+First look at **Pay now** on the license. If you can press it, pay: where the federation does not
+approve licenses itself, the payment is what makes the license **Active**. If **Pay now** is switched
 off, the license waits for an approval, and you pay after it.
 
 Then go through the checks in [Step 4](#step-4-wait-for-approval): has the club approved it, has
@@ -212,7 +212,7 @@ are in place, the license is waiting for the federation to approve it.
 
 ### "I paid but it is still not active"
 
-**Pay** only switches on when every approval has been given, so a license you have paid for turns
+**Pay now** only switches on when every approval has been given, so a license you have paid for turns
 **Active** by itself. Do not apply again. Reload the page, and if the license stays paid and
 pending, contact the federation.
 
@@ -282,7 +282,7 @@ How to do it:
    ([Dancer self-service](/federation-licenses/dancer-self-service/)) or through your club
    ([Licenses for your members](/school-club/getting-a-license/#a-new-season)).
 4. Check the **Season year** before you press **Apply for license**.
-5. Pay, if you are the payer, as soon as **Pay** switches on. Where the federation asks for an
+5. Pay, if you are the payer, as soon as **Pay now** switches on. Where the federation asks for an
    approval, that is after the approval.
 6. Check that the new license is **Active** and paid. Pending does not count at registration.
 

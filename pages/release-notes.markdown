@@ -17,6 +17,7 @@ child_nav_order: reversed
  🛠️ **Improvements**
 * Scrutineer: A Jack & Jill, leader or follower class that is linked to a class for couples now shows a warning, because dancers can't sign up alone there, with a button that fixes the link. **Make it a Jack & Jill** also asks which ready-made Jack & Jill to use when the class is linked to something else (see [Add a Jack & Jill](/jack-n-jill/#in-scrutineer-beta-add-a-jack--jill))
 * Scrutineer: **Edit registration** now shows each dancer's dance role: leader, follower or no role. The window's title says whose sign-up you are editing (see [See a dancer's dance role](/manager-guide/entries-and-participants/#see-a-dancers-dance-role))
+* Public: Pay for a license from your phone. On **My account** → **Licenses**, and on an organization's license page, each license is now shown as a block that fits the screen, with its status, payment and **Pay now**. Before, the button was off the edge of the screen (see [Pay when you are the payer](/federation-licenses/dancer-self-service/#2-pay-when-you-are-the-payer))
 
 ## 2026-12-20
  ⭐ **New**
