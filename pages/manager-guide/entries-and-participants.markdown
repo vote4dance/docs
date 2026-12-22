@@ -104,7 +104,7 @@ A sign-up someone is paying for right now is not in the list until it is paid. I
 
 **To change several at once:**
 
-1. Tick the sign-ups. A bar with what you can do appears at the bottom of the screen, also on a long page. **Select all** (with the number) ticks every sign-up that the chip and filters show, also on the other pages.
+1. Tick the sign-ups. The bar below the list shows what you can do with them, and stays at the bottom of the screen on a long page. **Select all** (with the number) in that bar ticks every sign-up that the chip and filters show, also on the other pages; you can press it without ticking anything first.
 2. Press **Change status** and choose the status.
 3. Press **Change and email** or **Change only**.
 
