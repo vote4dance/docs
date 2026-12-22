@@ -35,6 +35,7 @@ child_nav_order: reversed
 * Scrutineer: On the **Sign-ups** and **Payments** tabs you can now search for a dancer's first and last name together, in any order and without accents. Before, some dancers were found by one name but disappeared when you typed both (see [Find a sign-up](/manager-guide/entries-and-participants/#find-a-sign-up))
 * Scrutineer: The search at the top (**⌘K** / **Ctrl+K**) now also finds dancers who have a Vote4Dance account, by first name, last name or both, and opens the right dancer. Before, it missed them (see [Find a dancer](/manager-guide/live-operations/#find-a-dancer))
 * Scrutineer: On the **Sign-ups** tab, the bar below the list with **Select all**, **Change status**, **Move to class…** and **Email…** now shows before you tick anything. Before, it appeared only when a sign-up was ticked, so it was hard to find how to email everyone the list shows (see [Email participants](/manager-guide/emails/#email-participants))
+* Federation: **Remove from federation** on an organization's page now takes you back to the list of organizations. Before, the organization was removed but you ended up on a "page not found" page (see [Organizations](/federation/members/#organizations))
 
 ## 2026-12-21
  ⭐ **New**
