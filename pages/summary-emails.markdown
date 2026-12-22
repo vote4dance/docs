@@ -1,21 +1,23 @@
 ---
 layout: page
 title: Summary emails
-description: The registration email for people who run an event and the summary email for organizations, and how to choose how often you get them.
+description: The registration email for people who run an event, the summary emails for organizations and federations, and how to choose how often you get them.
 permalink: /summary-emails/
 parent: Start here
 nav_order: 6
 help:
   public.account.notification-preferences: choose-how-often
   public.email-digest: the-organizations-own-email-address
+  federation.admin.summary-email: the-federations-summary-email
 ---
 
 # Summary emails
 
-Instead of one email for every entry, Vote4Dance sends a **summary**: one email that collects what happened, or what is waiting, since the last one. A summary is only sent when there is something in it. There are two kinds:
+Instead of one email for every entry, Vote4Dance sends a **summary**: one email that collects what happened, or what is waiting, since the last one. A summary is only sent when there is something in it. There are three kinds:
 
 - The **Registration email**, for the people who run an event: new, paid and cancelled entries.
 - The **Summary email**, for the people who manage an organization (a club or a dance school): what is waiting for the organization to do.
+- The federation's **Summary email**, for the people who work for a federation: what is waiting for the federation to decide.
 
 You choose how often you get each one, see [Choose how often](#choose-how-often).
 
@@ -51,31 +53,51 @@ The email has one section for each kind of thing that is waiting, with a button 
 
 The summary shows what is waiting now, so what you handle drops off the next email by itself. With **Daily**, the email comes every morning as long as something is waiting. With **Immediately** or **Hourly**, it comes when something new has started waiting.
 
+## The federation's summary email
+
+Who gets it: the federation's **Managers**, **Administrators** and **Owners**, once a day unless they change it. Viewers never get it.
+
+![The federation's summary email with everything that can be waiting](/assets/images/summary-emails/federation-email.png)
+
+The email has one section for each kind of thing that is waiting, with a button to the page where you handle it:
+
+| Section | What it lists | Button |
+|---|---|---|
+| **Organizations to approve** | Organizations that have applied to join the federation. Their members can't get licenses through them until you approve | **Open organizations** |
+| **License applications** | License applications waiting for the federation's approval. If your federation lets the organization approve first, an application is listed when the organization has approved it | **Open licenses** |
+| **People asking to join** | People who have asked to join an organization that has no administrator, so the federation decides for it | **Open applications** |
+| **Transfers** | Competitors an organization has asked to move to another organization. Only Administrators and Owners see this section, because they decide transfers | **Open transfer** |
+
+Next to each name you see since when it has been waiting. The date is left out when Vote4Dance doesn't know it, which can happen for older applications.
+
+The summary shows what is waiting now, so what you or a colleague handles drops off the next email by itself. No email is sent when nothing is waiting. With **Daily**, the email comes every morning as long as something is waiting. With **Immediately** or **Hourly**, it comes only when what is waiting has changed.
+
 ## Choose how often
 
-Each person chooses for themselves, separately for each event and each organization:
+Each person chooses for themselves, separately for each event, organization and federation:
 
 | Choice | When the email comes |
 |---|---|
 | **Off** | Never |
 | **Immediately** | Soon after a change, at most one email every 15 minutes |
 | **Hourly** | At most one email an hour |
-| **Daily** | Once a day at 08:00, in the event's time zone or the organization's country |
+| **Daily** | Once a day at 08:00, in the event's time zone or the organization's country. For a federation, the country most of its organizations are in |
 
 To change it:
 
 1. Click **Change how often you get this email** at the bottom of the email. You can also open your account and choose **Notification Preferences**.
-2. Under **Email summaries**, find the row for the event or organization. The row you came from is highlighted, with "You came here from this email."
+2. Under **Email summaries**, find the row for the event, organization or federation. The row you came from is highlighted, with "You came here from this email."
 3. Pick **Off**, **Immediately**, **Hourly** or **Daily**. It saves at once.
 
 ![Email summaries in Notification Preferences](/assets/images/summary-emails/notification-preferences.png)
 
-There is one row for each event you help run and each organization you manage.
+There is one row for each event you help run, each organization you manage and each federation you work for.
 
 Others can change it for you too:
 
 - An event manager can change it for anyone on the event's **People & access**, see [The registration email](/manager-guide/users-and-stations/#the-registration-email).
 - An organization administrator can change it for the organization's managers on **Permissions**, see [Summary email](/school-club/club-admin/#summary-email).
+- A federation Owner can change it for anyone in the federation's staff, and an Administrator for the Managers, on **Roles & access**, see [Choose who gets the summary email](/federation/settings/#choose-who-gets-the-summary-email).
 
 ## The organization's own email address
 
@@ -89,5 +111,6 @@ As soon as the organization has a manager or an administrator, the summary goes 
 
 - [Users, apps and devices](/manager-guide/users-and-stations/)
 - [Club admin screens](/school-club/club-admin/)
+- [Federation settings](/federation/settings/#roles--access)
 - [Emails and the check-in QR code](/manager-guide/emails/)
 - [Judges](/manager-guide/judges/)
