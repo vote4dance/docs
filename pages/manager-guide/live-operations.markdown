@@ -867,6 +867,48 @@ Autopilot still stops and asks you when:
 Without a chief judge on the panel it works like **Ask me**. In a final, shared places are always
 yours to settle.
 
+### When autopilot waits for you
+
+Autopilot stops a round when a person has to act. You get an alert on every **Live** page, and the
+**Autopilot** tab lists the round at the top.
+
+**A judge hasn't handed in.** When the first judge has handed in a round, or every heat is marked
+**Done**, the others have three minutes. After that the alert names the judges who are missing.
+
+![Waiting for judges: the alert names the judge who hasn't handed in](/assets/images/autopilot/late-judge-alert.png)
+
+1. Press **Open** in the alert to go to the round.
+2. Ask the judge to hand in. When the last judge has handed in, autopilot closes judging by itself.
+3. If the judge can't hand in, press **Close judging…** to go on without them.
+
+![The round page says which judge autopilot is waiting for, with Close judging… beside it](/assets/images/autopilot/late-judge-round.png)
+
+Autopilot can't tell that a round is waiting if nobody has handed in and the heats aren't marked
+**Done**. Keep an eye on finals with a single judge.
+
+**Two or more share a place in a final.** Autopilot doesn't confirm the final by itself.
+
+1. Press **Settle the tie** in the alert.
+2. Choose **Keep the place shared**, or one of the other ways to settle it.
+3. Confirm. Autopilot carries on from there.
+
+![Settle the shared place, with Keep the place shared chosen](/assets/images/autopilot/final-shared-place.png)
+
+**A judge changes marks after judging has closed.** The marks are always saved, and an alert says
+who changed them and for which start numbers.
+
+- **Before the round is confirmed**, autopilot's countdown starts again, so you have time to check
+  the places.
+- **After the round is confirmed**, the result stays as it is. Check the marks before you re-open the
+  round, because the new marks count from then on.
+
+### Start leaders and followers together
+
+Autopilot starts up to two rounds ahead of the one being judged on a floor. Give the leaders' and
+the followers' round the same round number, and they open for the judges together: they then count
+as one. See [Round numbers](/manager-guide/schedule/#round-numbers) and choose **All selected rounds
+one number**.
+
 ## When things go wrong
 
 When judges are late handing in a round being judged, the status card has a **Stuck?** link. It
