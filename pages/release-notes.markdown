@@ -11,6 +11,7 @@ child_nav_order: reversed
 # Release notes
 ## 2026-12-22
  🛠️ **Improvements**
+* Scrutineer: The file from **Export** on the **Sign-ups** tab now names the ordinary class of each doubled sign-up, in an **Ordinary class** column beside the class. The column is there in events that have doubling (see [Sign-ups in an extra class](/manager-guide/entries-and-participants/#sign-ups-in-an-extra-class-doubling))
 * Scrutineer: On the **Sign-ups** and **Payments** tabs you can now search for a dancer's first and last name together, in any order and without accents. Before, some dancers were found by one name but disappeared when you typed both (see [Find a sign-up](/manager-guide/entries-and-participants/#find-a-sign-up))
 * Scrutineer: The search at the top (**⌘K** / **Ctrl+K**) now also finds dancers who have a Vote4Dance account, by first name, last name or both, and opens the right dancer. Before, it missed them (see [Find a dancer](/manager-guide/live-operations/#find-a-dancer))
 

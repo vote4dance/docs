@@ -217,7 +217,8 @@ A team can dance an extra class beside its ordinary one, such as a Grand Senior 
    ![The list filtered on Extra class: each sign-up has the Extra class tag under its class](/assets/images/registration/doubling-tag.png)
 
 2. Click a sign-up to open it. For a doubled class, **Ordinary class** under **Class** names the class it goes with.
-3. Keep the sign-up in the ordinary class for as long as the team dances the extra one. If you cancel or move it, the sign-up that is left may get a tag for breaking a rule.
+3. To get them as a list, press **Export** with the chip on. In the file, the **Ordinary class** column beside **Class** names the class each doubled sign-up goes with, so you see both classes on one line. It is empty for a sign-up that has the tag only because of its price group. The column is in the file when at least one sign-up in the event is doubled.
+4. Keep the sign-up in the ordinary class for as long as the team dances the extra one. If you cancel or move it, the sign-up that is left may get a tag for breaking a rule.
 
 Which classes can be doubled is set by the federation (see [Doubling: extra classes](/federation/divisions/#doubling-extra-classes)).
 
