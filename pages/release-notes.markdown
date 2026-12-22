@@ -10,7 +10,13 @@ child_nav_order: reversed
 
 # Release notes
 ## 2026-12-22
+ ⭐ **New**
+* Scrutineer: When a round on autopilot is waiting for a judge, you now get an alert with the judge's name after three minutes. Before, the round waited without telling anyone (see [When autopilot waits for you](/manager-guide/live-operations/#when-autopilot-waits-for-you))
+* Scrutineer: If a judge changes marks after judging has closed, a round on autopilot now tells you who changed them and for which start numbers, and the countdown starts again so you can check the places (see [When autopilot waits for you](/manager-guide/live-operations/#when-autopilot-waits-for-you))
+
  🛠️ **Improvements**
+* Scrutineer: Autopilot now stops and asks you when two or more share a place in a final. Before, it confirmed the final with the place shared (see [When autopilot waits for you](/manager-guide/live-operations/#when-autopilot-waits-for-you))
+* Scrutineer: Give the leaders' and the followers' round the same round number, and autopilot opens them for the judges together (see [Start leaders and followers together](/manager-guide/live-operations/#start-leaders-and-followers-together))
 * Speaker: A Jack & Jill stays on screen until both roles have danced. When the judges of one role are done, the other role keeps its heats and its **Done**. **Done** marks only the heats a role has, also when leaders and followers have a different number of heats (see [The Speaker app](/jack-n-jill/#the-speaker-app))
 * Speaker: **Results** now keeps a Jack & Jill round that is already published, so you can read out who goes through. Press **Done** when you have read it (see [Read out who goes through](/jack-n-jill/#read-out-who-goes-through))
 * Speaker: **Say now** goes on to the next class after the last heat of a round, and only speaks of results and prizes after a final (see [Live operations](/manager-guide/live-operations/#say-now-with-several-classes-on-the-floor))
