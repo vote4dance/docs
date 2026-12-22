@@ -873,7 +873,9 @@ Autopilot stops a round when a person has to act. You get an alert on every **Li
 **Autopilot** tab lists the round at the top.
 
 **A judge hasn't handed in.** When the first judge has handed in a round, or every heat is marked
-**Done**, the others have three minutes. After that the alert names the judges who are missing.
+**Done**, the others have three minutes, unless you
+[choose another time](#choose-when-you-are-told-about-a-late-judge). After that the alert names the
+judges who are missing.
 
 ![Waiting for judges: the alert names the judge who hasn't handed in](/assets/images/autopilot/late-judge-alert.png)
 
@@ -901,6 +903,27 @@ who changed them and for which start numbers.
   the places.
 - **After the round is confirmed**, the result stays as it is. Check the marks before you re-open the
   round, because the new marks count from then on.
+
+### Choose when you are told about a late judge
+
+Three minutes is short if your judges like to look through their marks before they hand in. You
+choose the time once for the whole event:
+
+1. Open **Autopilot** in the menu under your name at the top right.
+2. Under **Event defaults**, find **A judge hasn't handed in** and choose a time, for example
+   **Alert after 10 minutes**. With **No alert**, autopilot waits for the judge without telling
+   you.
+3. Click **Save changes**.
+
+![A judge hasn't handed in, set to Alert after 10 minutes](/assets/images/autopilot/late-judge-minutes.png)
+
+The time counts from when the first judge has handed in the round, or every heat is marked
+**Done**. Judging still closes by itself when the last judge has handed in.
+
+To choose another time for one round only, open the round's own **Autopilot** tab and press
+**Change for this round** next to **A judge hasn't handed in**.
+
+![The round's own choice, No alert, with a link back to the event's time](/assets/images/autopilot/late-judge-round-own.png)
 
 ### Start leaders and followers together
 
