@@ -104,7 +104,7 @@ A sign-up someone is paying for right now is not in the list until it is paid. I
 
 **To change several at once:**
 
-1. Tick the sign-ups. A bar with what you can do appears at the bottom of the screen, also on a long page. **Select all** (with the number) ticks every sign-up that the chip and filters show, also on the other pages.
+1. Tick the sign-ups. The bar below the list shows what you can do with them, and stays at the bottom of the screen on a long page. **Select all** (with the number) in that bar ticks every sign-up that the chip and filters show, also on the other pages; you can press it without ticking anything first.
 2. Press **Change status** and choose the status.
 3. Press **Change and email** or **Change only**.
 
@@ -676,7 +676,7 @@ At an event with sign-ups, the import from a file is folded away under **Import 
 | The chips **Not on the start list** or **Differs from the start list** are there | The sign-ups and the start list do not agree. | [Update the start list](#updateimport-participants). |
 | "Some participants are in a class that isn't in the competition. Tick the new classes in the import, or untick those participants." | You unticked **Added Class** and left **New on the start list** ticked. | Tick both groups, or untick both. |
 | The red box offers to take out entries you added by hand or from a file | They have no approved sign-up. | Leave the box unticked. Do not mix the two ways of adding entries in one competition. |
-| You can't find the box **Email dancers when I change a status** | It is shown while at least one sign-up is ticked. | Tick a sign-up. The box then applies to every status change on the page. |
+| You can't find the box **Email dancers when I change a status** | It is in the bar below the list of sign-ups, on the right. The bar is not shown while the list is empty. | Clear the search, or press another chip, so the list shows sign-ups. The box applies to every status change on the page. |
 | A dancer cannot change their sign-up: "This registration has been imported to the competition. Details can only be changed by a scrutineer." | The sign-up is on the start list. | Change it for them: open it and press **Edit…**, then [update the start list](#updateimport-participants). |
 | "This entry was paid online, so it cannot be marked unpaid. An online payment can only be refunded, from the payment's details." | You set **Payment** to **No** on a sign-up paid by card. | Open the sign-up and press **Refund…**. |
 | Sign-ups stay on **Waiting for the organization** | The organization has not signed them. | Remind it from **Payments**, **By organization**. See [Send reminders](#send-reminders). |
