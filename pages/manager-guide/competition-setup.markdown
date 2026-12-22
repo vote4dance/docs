@@ -15,6 +15,7 @@ help:
   manager.comp.classes.one-entry: only-one-entry
   manager.comp.classes.plan-rounds: plan-the-rounds-of-many-classes-at-once
   manager.comp.classes.plan-blocks: choose-what-goes-in-each-of-your-blocks
+  manager.comp.classes.plan-rounds.rest: give-dancers-a-rest-between-their-rounds
   manager.comp.classes.plan-cuts: change-how-many-go-through
   manager.comp.classes.more-rounds-needed: more-rounds-needed
   manager.comp.teams: step-3-add-participants
@@ -297,6 +298,33 @@ If your federation's setup doesn't say how many the second chance sends on, the 
 ### Run the Round guide again
 
 Creating a class's rounds again replaces the rounds it has, for example after registration closes: use **Plan rounds…** (see [Plan a class again](#plan-a-class-again)) or **Create rounds again…**. This works until entries are in one of the class's rounds; then the plan says "Rounds can't be created again: entries are already in this class's rounds. Add a single round instead." Change the rounds one at a time: see [Adding rounds by hand](/manager-guide/rounds-by-hand/).
+
+#### Give dancers a rest between their rounds
+
+A dancer who is in several classes can be called back to the floor a few minutes after their last round, for example from one class's semifinal straight into another class's final. In **Arrange the day**, you can ask for a shortest rest in minutes. Every class a dancer is entered in is counted, finals too, and the rounds are ordered so that as few dancers as possible get less rest than you asked for.
+
+1. In **Arrange the day**, click **More choices: class order, breaks and prize-giving**. When the day is already arranged, click **Change preferences** first.
+2. Under **Order of the classes**, set **A dancer's rest between rounds** to the rest you want, for example **At least 20 minutes**. It starts at **Not counted**.
+3. Click **Arrange the day**. The rounds are put in a new order, and **Your day** shows **Dancers rest 20 min**.
+
+![A dancer's rest between rounds set to At least 20 minutes, under Order of the classes](/assets/images/plan-rounds/dancer-rest-setting.png)
+
+Rounds change places inside their block only. No round moves to another block, so every block keeps its classes and its prize-giving. The rounds of a class stay in order, and a round you have moved yourself stays in the block you put it in.
+
+Nobody knows yet who goes through, so every dancer of a class is counted in each of its rounds. A dancer is counted across classes when the entries belong to the same person; an entry without a linked dancer is counted in its own class only.
+
+When the order can't give everyone the rest, **Check** says how many dancers get less, and between which rounds: first the total, then each pair of rounds with the number of dancers and the rest they get, the largest first.
+
+![Check says 4 dancers get less than 20 minutes of rest, and lists the rounds they are between](/assets/images/plan-rounds/dancer-rest-check.png)
+
+To give those dancers more rest:
+
+- Choose a longer **Longest block (a stretch of dancing) before a break** and click **Arrange the day** again. A longer block has more rounds to put between a dancer's two rounds.
+- Move a round to another block yourself: drag it, or use **Move to…**. **Check** follows each move.
+
+The warnings are notes. They never stop you from creating the rounds.
+
+While the rest is counted in minutes, **Between two rounds of the same class** is hidden: it counts rounds of other classes instead of minutes, and the minutes replace it.
 
 ### Rounds that show "Judging type not active"
 

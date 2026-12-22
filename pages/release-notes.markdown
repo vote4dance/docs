@@ -10,6 +10,10 @@ child_nav_order: reversed
 
 # Release notes
 ## 2026-12-22
+ ⭐ **New**
+* Scrutineer: In **Plan rounds…** → **Arrange the day**, you can now ask for a shortest rest in minutes between a dancer's rounds. Every class the dancer is entered in counts, finals too. The rounds change places inside their blocks, and **Check** says how many dancers still get less rest, and between which rounds (see [Give dancers a rest between their rounds](/manager-guide/competition-setup/#give-dancers-a-rest-between-their-rounds))
+* Scrutineer: In **Plan rounds…** → **Arrange the day**, a block on your schedule can now take classes by class level, and only some of their rounds: **All rounds**, **Rounds before the final** or **Finals only**. One block can combine several such choices, and your choices are kept if you reload the page (see [Choose what goes in each of your blocks](/manager-guide/competition-setup/#choose-what-goes-in-each-of-your-blocks))
+
  🛠️ **Improvements**
 * Speaker: A Jack & Jill stays on screen until both roles have danced. When the judges of one role are done, the other role keeps its heats and its **Done**. **Done** marks only the heats a role has, also when leaders and followers have a different number of heats (see [The Speaker app](/jack-n-jill/#the-speaker-app))
 * Speaker: **Results** now keeps a Jack & Jill round that is already published, so you can read out who goes through. Press **Done** when you have read it (see [Read out who goes through](/jack-n-jill/#read-out-who-goes-through))
@@ -22,7 +26,6 @@ child_nav_order: reversed
 
 ## 2026-12-21
  ⭐ **New**
-* Scrutineer: In **Plan rounds…** → **Arrange the day**, a block on your schedule can now take classes by class level, and only some of their rounds: **All rounds**, **Rounds before the final** or **Finals only**. One block can combine several such choices, and your choices are kept if you reload the page (see [Choose what goes in each of your blocks](/manager-guide/competition-setup/#choose-what-goes-in-each-of-your-blocks))
 * Federation: Enter promotion points Vote4Dance cannot calculate: points from a competition that is not in Vote4Dance, and an opening balance with what a competitor had before. You see the new balance before you save, and confirm if the competitor is promoted (see [Enter points Vote4Dance cannot calculate](/federation/progression/#enter-points-vote4dance-cannot-calculate))
 * Federation: A competitor's page now lists what each balance of promotion points is made of, competition by competition (see [Enter points Vote4Dance cannot calculate](/federation/progression/#enter-points-vote4dance-cannot-calculate))
 
