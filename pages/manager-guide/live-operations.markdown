@@ -588,8 +588,10 @@ app shows the parts and the same button too; it does not mark heats as danced.
 
 On top of the lineup, the Speaker app has a **Say now** card and the Lineup app a **Line up next**
 card: the class, the part, the heat and its start numbers, who is withdrawn, and what comes after.
-On the last heat of a round, the Speaker card says **Last heat of …: the judges hand in after it,
-then results and prizes can follow.**
+On the last heat of a final, the Speaker card says **Last heat of …: the judges hand in after it,
+then results and prizes can follow.** When you press **Done** on the last heat of a round, the card
+goes on to the next class with a heat to dance, also while the judges of the round before are still
+at work.
 
 ![The Speaker lineup of an under 11 block with Runde 1 on the floor](/assets/images/round-parts/speaker-runde-1.png)
 
