@@ -241,6 +241,8 @@ A judge who only changed tablet is on two tablets as well. Then press **Remove**
 - **Ten wrong PINs for one judge within 15 minutes**, on any of the tablets, lock that judge's PIN. On **Choose your name** the judge is greyed out with "PIN locked. Ask the organizer to reset it." A judge already marking on a tablet goes on. The top of the **Judges** page, in **Setup** and in **Live**, says who is locked out, with a **Reset PIN** button next to it. After the reset the judge picks their name and chooses a new PIN, also on a tablet they were already marking on, so do it between rounds. Without a reset, the lock ends after two days.
 - **Twenty wrong PINs within five minutes on the event's code**, across its tablets, pause picking a name on every tablet for a few minutes. A tablet that tries shows "Too many wrong PINs on the judge tablets. Picking a name is paused for a few minutes; try again then." Judges already on a tablet keep judging. The **Judges** page, in **Setup** and in **Live**, shows "Picking a name is paused on all tablets until" and the time. Right PINs never count, however many judges sign in at the same time. **Reset PIN** does not end the pause.
 
+Only a PIN that was checked and found wrong counts. When a tablet says "The server was too busy to check your PIN. Enter it again.", nothing was counted, and the judge enters the PIN again.
+
 ![The Judges page with the pause and two judges who are locked out, each with a Reset PIN button](/assets/images/judge-tablets/judges-locked.png)
 
 During the competition the same notices are at the top of **Live** → **Judges**:
