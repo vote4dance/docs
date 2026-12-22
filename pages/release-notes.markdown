@@ -19,6 +19,7 @@ child_nav_order: reversed
 * Scrutineer: You can now choose after how many minutes autopilot tells you that a judge hasn't handed in. Set it for the whole event under **Autopilot** → **Event defaults**, or for one round on the round's **Autopilot** tab (see [Choose when you are told about a late judge](/manager-guide/live-operations/#choose-when-you-are-told-about-a-late-judge))
 
  🛠️ **Improvements**
+* Scrutineer: A sign-up that was paid on two payment pages is now marked **Paid twice**, with the amount to refund, on the **Sign-ups** and **Payments** tabs. Before, both payments only said **Paid** (see [Paid twice after cancelling](/manager-guide/entries-and-participants/#paid-twice-after-cancelling))
 * Judging: A judge tablet now asks "Are you" and the name before the PIN, and a new PIN is typed twice, so nobody takes another judge's name by mistake (see [What the judge does](/manager-guide/users-and-stations/#what-the-judge-does))
 * Judging: The locked screen of a judge tablet shows whose tablet it is. **Reset this tablet** has moved behind **Competition over?**, so it is not pressed by mistake (see [After the competition](/manager-guide/users-and-stations/#after-the-competition))
 * Judging: Many judges can enter their PIN at the same moment without being stopped. Only wrong PINs count towards the pause on picking a name (see [Wrong PINs](/manager-guide/users-and-stations/#wrong-pins))

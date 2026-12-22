@@ -78,7 +78,7 @@ The line next to the title is there on every tab. It says whether registration i
 | **approved sign-ups are not on the start list yet** | [Put them on the start list](/manager-guide/entries-and-participants/#updateimport-participants) when registration has closed. |
 | **classes are in no price group** | Nobody can sign up for them. [Add them to a price group](/manager-guide/registration-periods/#choose-the-classes), unless you fill them another way. |
 | **cancelled sign-ups were paid** | [Decide whether to refund](/manager-guide/entries-and-participants/#refund-a-cancelled-sign-up). |
-| **sign-ups were paid twice** | [Refund the first payment](/manager-guide/entries-and-participants/#paid-twice-after-cancelling). |
+| **sign-ups were paid twice** | [Refund one of the payments](/manager-guide/entries-and-participants/#paid-twice-after-cancelling). |
 
 When there is nothing to do, it says "Nothing needs you right now."
 
