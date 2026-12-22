@@ -38,6 +38,23 @@ the **Menu**.
 A **participant** here is one entry on the **Participants** page: a solo dancer, a couple or
 a group. Some screens call the same thing a dancer, a couple, a starter or an entry.
 
+## Find a dancer
+
+Someone asks when they dance, or with which number. You can look them up from any page in
+Scrutineer:
+
+1. Press the search at the top, or **⌘K** (**Ctrl+K** on Windows).
+2. Type the dancer's first name, last name or both. Each dancer is listed once, with club, first
+   class and number of entries.
+3. Click the dancer. In **Live** you see their classes, partner, rounds and heats. In **Setup**
+   their entry opens.
+
+![The search with both dancers of a couple](/assets/images/live-operations/search-dancer.png)
+
+![The dancer's classes and partner in Live](/assets/images/live-operations/search-dancer-opened.png)
+
+In a formation the search finds the names shown on the start list, up to three.
+
 ## Before the first round
 
 Go through this list 30 to 60 minutes before the first round.
