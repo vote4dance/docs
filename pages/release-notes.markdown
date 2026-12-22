@@ -11,6 +11,7 @@ child_nav_order: reversed
 # Release notes
 ## 2026-12-22
  🛠️ **Improvements**
+* Public and App: In star classes where only coaches and team leaders see the results, such as Framtidens Stjärnor, the person who signed the organization's check-in now sees their own couples' stars for each judging point in every song. Before, they saw only the sum per song (see [Confirm your roster on the day](/school-club/registration-for-event/#confirming-who-dances-on-the-day))
 * Scrutineer: On the **Sign-ups** and **Payments** tabs you can now search for a dancer's first and last name together, in any order and without accents. Before, some dancers were found by one name but disappeared when you typed both (see [Find a sign-up](/manager-guide/entries-and-participants/#find-a-sign-up))
 * Scrutineer: The search at the top (**⌘K** / **Ctrl+K**) now also finds dancers who have a Vote4Dance account, by first name, last name or both, and opens the right dancer. Before, it missed them (see [Find a dancer](/manager-guide/live-operations/#find-a-dancer))
 
