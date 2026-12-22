@@ -211,9 +211,9 @@ While the app checks the PIN, **Checking PIN…** shows under the boxes. A table
 
 A judge has **one PIN for the whole event**. If they judge in several competitions of the same event, the same PIN works in all of them.
 
-If a judge forgets their PIN, choose **Reset PIN** in the **⋯** menu on their row and confirm. The PIN is cleared for every competition in the event, and the next time the judge opens the Judging app they set a new one. **Reset PIN** is greyed out until the judge has set a PIN.
+If a judge forgets their PIN, choose **Reset PIN** in the **⋯** menu on their row and confirm. The PIN is cleared for every competition in the event, and the judge sets a new one: on their own device the next time they open the Judging app, on a judge tablet after picking their name again. Every judge tablet signed in as the judge goes back to the list of names, so reset between rounds if you can. Marks already saved are kept. **Reset PIN** is greyed out until the judge has set a PIN.
 
-**Reset PIN** also unlocks a judge whose PIN was locked on the judge tablets after ten wrong PINs within 15 minutes. On the tablets, a locked judge shows greyed out with "PIN locked. Ask the organizer to reset it." See [Wrong PINs](/manager-guide/users-and-stations/#wrong-pins).
+**Reset PIN** also unlocks a judge whose PIN was locked on the judge tablets after ten wrong PINs within 15 minutes. On the tablets, a locked judge shows greyed out with "PIN locked. Ask the organizer to reset it.", and the top of the **Judges** page says who it is, with a **Reset PIN** button. See [Wrong PINs](/manager-guide/users-and-stations/#wrong-pins).
 
 ## Demo
 

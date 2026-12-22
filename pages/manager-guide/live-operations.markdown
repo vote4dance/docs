@@ -989,7 +989,7 @@ Scrutineer does not let you type in marks for a judge, for example from a paper 
 Marks are only given in the Judging app, by the judge. So when a tablet fails:
 
 1. Give the judge another phone or tablet. On a judge tablet you hand out, the judge taps
-   **Choose your name** and enters the same PIN; connect the new tablet first under
+   their name, presses **Yes, that's me** and enters the same PIN; connect the new tablet first under
    [Screens & devices](/manager-guide/screens-and-devices/#set-up-a-device). On a borrowed phone,
    the judge signs in. The marks the judge had saved before the tablet failed are still there. If
    the judge has forgotten the PIN, press **Reset PIN**.

@@ -210,23 +210,51 @@ The **Tablets** tab on **Judges** also shows the event's code as a QR code and a
 ![Choose your name on a judge tablet](/assets/images/judge-tablets/choose-your-name.png)
 
 1. On **Choose your name**, the judge taps their name. The list has every judge of the event who has an account, from all its competitions, also judges whose status is still **Invited**: a judge does not need a password to mark on a judge tablet. Every judge tablet shows the same list, so it does not matter which tablet a judge gets.
-2. A judge who has no PIN yet gets **Choose a PIN**. A judge who has one gets **Enter PIN**. The PIN has four digits and is the judge's one PIN for the event, the same as on a device of their own.
-3. The tablet says "You're now judging as" and the judge's name, and from there it is the Judging app as described under [What the judge sees](/manager-guide/judges/#what-the-judge-sees).
+2. The tablet asks "Are you" and the name. The judge checks it and presses **Yes, that's me**, or **No, go back** when they tapped the wrong one.
+
+   ![The tablet asks Are you Cleo Haddon? before the PIN](/assets/images/judge-tablets/are-you.png)
+
+3. A judge who has no PIN yet gets **Choose a PIN**, and then types the same PIN once more under **Enter the same PIN again**. A judge who has one gets **Enter PIN**. The PIN has four digits and is the judge's one PIN for the event, the same as on a device of their own.
+
+   ![The new PIN is typed a second time under Enter the same PIN again](/assets/images/judge-tablets/pin-again.png)
+
+4. The tablet says "You're now judging as" and the judge's name, and from there it is the Judging app as described under [What the judge sees](/manager-guide/judges/#what-the-judge-sees).
 
 Another judge takes the tablet over with **Switch judge** in the app's menu, their name and their PIN.
+
+### Someone picked the wrong name
+
+A judge who is asked for a PIN they never chose has had their name picked by someone else. Reset the PIN to put it right:
+
+1. Open **Judges** and press **Reset PIN** in the **⋯** menu on the judge's row. When the judge is on two tablets, the **Tablets** tab says so at the top, with the names of the tablets and its own **Reset PIN** button. Both tablets are marked in the list.
+
+   ![A judge who is on two tablets, with the Reset PIN button, and both tablets marked in the list](/assets/images/judge-tablets/judge-on-two-tablets.png)
+
+2. Press **Reset PIN** again to confirm. Every tablet signed in as that judge goes back to **Choose your name**. Marks already saved are kept.
+3. Each judge picks their own name. The judge whose PIN you reset chooses a new one.
+
+A judge who only changed tablet is on two tablets as well. Then press **Remove** on the one they left.
 
 ### Wrong PINs
 
 - **Five wrong PINs within five minutes on one tablet** remove that tablet: "Too many wrong PINs on this tablet. It has been removed." The other tablets go on. The tablet shows its setup code. Connect it again on **Screens & devices** → **Connect a device**, and the judge picks their name again; see [When a device stops working](/manager-guide/screens-and-devices/#when-a-device-stops-working).
-- **Ten wrong PINs for one judge within 15 minutes**, on any of the tablets, lock that judge's PIN. On **Choose your name** the judge is greyed out with "PIN locked. Ask the organizer to reset it." A judge already marking on a tablet goes on. Press **Reset PIN** on the judge's row on **Judges**; the judge then chooses a new PIN on the tablet. Without a reset, the lock ends after two days.
-- **Many wrong PINs on the event's code in a few minutes**, across its tablets, pause picking a name on every tablet for a few minutes. A tablet that tries shows "Too many wrong PINs on the judge tablets. Picking a name is paused for a few minutes; try again then." Judges already on a tablet keep judging. The **Tablets** tab shows "Picking a name is paused on all tablets until" and the time.
+- **Ten wrong PINs for one judge within 15 minutes**, on any of the tablets, lock that judge's PIN. On **Choose your name** the judge is greyed out with "PIN locked. Ask the organizer to reset it." A judge already marking on a tablet goes on. The top of the **Judges** page, in **Setup** and in **Live**, says who is locked out, with a **Reset PIN** button next to it. After the reset the judge picks their name and chooses a new PIN, also on a tablet they were already marking on, so do it between rounds. Without a reset, the lock ends after two days.
+- **Twenty wrong PINs within five minutes on the event's code**, across its tablets, pause picking a name on every tablet for a few minutes. A tablet that tries shows "Too many wrong PINs on the judge tablets. Picking a name is paused for a few minutes; try again then." Judges already on a tablet keep judging. The **Judges** page, in **Setup** and in **Live**, shows "Picking a name is paused on all tablets until" and the time. Right PINs never count, however many judges sign in at the same time. **Reset PIN** does not end the pause.
+
+Only a PIN that was checked and found wrong counts. When a tablet says "The server was too busy to check your PIN. Enter it again.", nothing was counted, and the judge enters the PIN again.
+
+![The Judges page with the pause and two judges who are locked out, each with a Reset PIN button](/assets/images/judge-tablets/judges-locked.png)
+
+During the competition the same notices are at the top of **Live** → **Judges**:
+
+![The Judges page in Live with the pause and two judges who are locked out, each with a Reset PIN button](/assets/images/judge-tablets/live-judges-locked.png)
 
 ### When a judge tablet restarts
 
 A judge tablet stays a judge tablet, and stays with the judge who took it, when the Judging app or the browser is closed and when the tablet is restarted. Nothing is scanned again, and the judge does not pick their name again.
 
 1. The judge opens the browser again. A page of the public site, such as vote4dance.com or the event page, takes the tablet back to the Judging app by itself.
-2. The app opens on **Judge screen locked**: "Enter your PIN to continue." The judge enters their PIN.
+2. The app opens on **Judge screen locked**, with the judge's name at the top: "Enter your PIN to continue." The judge enters their PIN.
 3. The judge is back in the round. The marks they had saved are still there.
 
 If the tablet still does not reach the Judging app, scan the event's code again from the **Tablets** tab. The tablet keeps its name and its judge, and opens on the same locked screen.
@@ -237,10 +265,10 @@ A judge tablet has to be set up from the start only when the browser's data was 
 
 When the competition is over, take each judge tablet out of the event so the next person who picks it up does not land on a judge's lock screen. Nobody's PIN is needed for this.
 
-![The lock screen on a judge tablet, with Reset this tablet at the bottom](/assets/images/judge-tablets/lock-screen-reset.png)
+![The lock screen on a judge tablet, with the judge's name at the top and Competition over? at the bottom](/assets/images/judge-tablets/lock-screen-reset.png)
 
-1. On the tablet's **Judge screen locked**, press **Reset this tablet** at the bottom.
-2. The tablet asks "Reset this tablet?". Press **Reset this tablet** again to confirm.
+1. On the tablet's **Judge screen locked**, press **Competition over?** at the bottom.
+2. The tablet asks "Reset this tablet?" and says which judge it is signed in for. Tick **The competition is over for this tablet** and press **Reset this tablet**.
 
    ![Reset this tablet? confirmation](/assets/images/judge-tablets/reset-tablet-confirm.png)
 
