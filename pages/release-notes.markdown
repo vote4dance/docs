@@ -18,6 +18,7 @@ child_nav_order: reversed
 * Federation: Managers, Administrators and Owners now get a **Summary email** each morning when something is waiting for the federation: organizations to approve, license applications, people asking to join an organization without administrator, and transfers. Choose how often in your account's **Notification Preferences** or on **Settings** → **Roles & access** (see [The federation's summary email](/summary-emails/#the-federations-summary-email))
 
  🛠️ **Improvements**
+* Scrutineer: A sign-up that was paid on two payment pages is now marked **Paid twice**, with the amount to refund, on the **Sign-ups** and **Payments** tabs. Before, both payments only said **Paid** (see [Paid twice after cancelling](/manager-guide/entries-and-participants/#paid-twice-after-cancelling))
 * Judging: A judge tablet now asks "Are you" and the name before the PIN, and a new PIN is typed twice, so nobody takes another judge's name by mistake (see [What the judge does](/manager-guide/users-and-stations/#what-the-judge-does))
 * Judging: The locked screen of a judge tablet shows whose tablet it is. **Reset this tablet** has moved behind **Competition over?**, so it is not pressed by mistake (see [After the competition](/manager-guide/users-and-stations/#after-the-competition))
 * Judging: Many judges can enter their PIN at the same moment without being stopped. Only wrong PINs count towards the pause on picking a name (see [Wrong PINs](/manager-guide/users-and-stations/#wrong-pins))

@@ -61,7 +61,7 @@ These chips are always there: **All**, **Approved**, **To approve** and **Cancel
 | **Cancelled, not refunded** | [Cancelled or rejected sign-ups](#refund-a-cancelled-sign-up) that were paid by card and have not been refunded in full |
 | **Waiting for the organization**, **Signed by the organization**, **Declined by the organization** | Where each sign-up stands when [organizations sign](#organizations-sign-their-dancers-entries) |
 | **Differs from the start list** | Sign-ups whose entry [says something else](#when-the-start-list-and-a-registration-differ) |
-| **Paid twice** | Sign-ups with a [first payment to refund](#paid-twice-after-cancelling) |
+| **Paid twice** | Sign-ups with a [payment to refund](#paid-twice-after-cancelling) because they were paid twice |
 | **Not paid** | Sign-ups with something to pay that are not marked paid |
 | **Not arrived** | On the day: sign-ups with a dancer who has not been marked arrived [at the door](/manager-guide/the-door/) |
 | **Deleted** | Deleted sign-ups that are kept because they were paid. They are not under **All**. |
@@ -390,6 +390,8 @@ Vote4Dance takes the failed refund off the sign-up's payment, so it no longer co
 
 A dancer who cancels a paid sign-up and registers for the same class again ends up with one sign-up, not two: the cancelled one is reused, so the dancer does not appear under **Cancelled**. If the dancer paid again, both payments belong to that sign-up, and the first one is money you should give back. The amount is worked out as for [any cancelled sign-up](#refund-a-cancelled-sign-up): what was paid in all, less what the classes the dancer still has cost.
 
+**Paid twice without cancelling.** Now and then a dancer pays the same sign-up on two payment pages, for example in two browser tabs, or pays online after you have marked the sign-up as paid. The sign-up is marked **Paid twice** here too. The payment that came in first counts as the sign-up's payment, and the second one is the one to give back; when you marked it paid yourself, it is the online payment. The payment dialog lists both and says which one to refund.
+
 **Find the sign-ups paid twice.** The **Overview** tab counts them under **Needs you**. On the **Sign-ups** tab, press the chip **Paid twice**; on the **Payments** tab, the chip has the same name and shows the payments. The chip isn't there when there are none.
 
 Open the sign-up: next to **Paid** is an orange tag such as **Paid twice · SEK 150 to refund**. Hover the tag to see when the sign-up was cancelled and how much of the first payment is to be refunded.
@@ -398,7 +400,7 @@ Open the sign-up: next to **Paid** is an orange tag such as **Paid twice · SEK 
 
 Once you have refunded it, the tag turns grey and reads, for example, **Paid twice · SEK 150 refunded**. A cancelled sign-up that kept its payment gets a grey tag such as **Cancelled · paid SEK 150**. The amount is what that class was sold for, which can be more than the suggested refund; a class sold for SEK 0 gets no tag. That money is not marked as owed: the cancellation e-mail told the dancer that cancelling does not refund. Refund it only if you decide to (see [Refund a cancelled sign-up](#refund-a-cancelled-sign-up)).
 
-**Refund the first payment:**
+**Refund the payment to give back:**
 
 1. On the **Sign-ups** tab, click the sign-up to open it.
 2. Press **Refund…** under **Paid**. The dialog is called **Payment · *the dancer's name* · *the class***.
