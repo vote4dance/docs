@@ -11,6 +11,9 @@ child_nav_order: reversed
 # Release notes
 ## 2026-12-22
  🛠️ **Improvements**
+* Speaker: A Jack & Jill stays on screen until both roles have danced. When the judges of one role are done, the other role keeps its heats and its **Done**. **Done** marks only the heats a role has, also when leaders and followers have a different number of heats (see [The Speaker app](/jack-n-jill/#the-speaker-app))
+* Speaker: **Results** now keeps a Jack & Jill round that is already published, so you can read out who goes through. Press **Done** when you have read it (see [Read out who goes through](/jack-n-jill/#read-out-who-goes-through))
+* Speaker: **Say now** goes on to the next class after the last heat of a round, and only speaks of results and prizes after a final (see [Live operations](/manager-guide/live-operations/#say-now-with-several-classes-on-the-floor))
 * Public and App: In star classes where only coaches and team leaders see the results, such as Framtidens Stjärnor, the person who signed the organization's check-in now sees their own couples' stars for each judging point in every song. Before, they saw only the sum per song (see [Confirm your roster on the day](/school-club/registration-for-event/#confirming-who-dances-on-the-day))
 * Scrutineer: The file from **Export** on the **Sign-ups** tab now names the ordinary class of each doubled sign-up, in an **Ordinary class** column beside the class. The column is there in events that have doubling (see [Sign-ups in an extra class](/manager-guide/entries-and-participants/#sign-ups-in-an-extra-class-doubling))
 * Scrutineer: On the **Sign-ups** and **Payments** tabs you can now search for a dancer's first and last name together, in any order and without accents. Before, some dancers were found by one name but disappeared when you typed both (see [Find a sign-up](/manager-guide/entries-and-participants/#find-a-sign-up))
