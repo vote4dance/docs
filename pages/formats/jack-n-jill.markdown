@@ -361,8 +361,11 @@ press **Confirm both**, and Scrutineer (Beta) asks you how to settle it.
 A leader round and the follower round with the same round number are danced together, so the
 **Lineup** app and the **Speaker** app show them as one list. Each heat shows the leaders on the
 left and the followers on the right, side by side, in the order they stand: the leader and the
-follower at **#1** dance together, then **#2**, and so on. The header names the leader class and
-the round, with the judging and how many go through.
+follower at **#1** dance together, then **#2**, and so on. The header names the Jack & Jill and the
+round being danced, with the judging and how many go through. The round danced first is on top.
+
+One role can have more heats than the other, for example one heat of leaders and three of
+followers. Heat 1 then shows both roles, and heats 2 and 3 show the followers alone.
 
 In both apps:
 
@@ -419,11 +422,27 @@ floor.
 
   ![The Rotate dialog for the leaders of heat 1, with 5 drawn between 1 and 6](/assets/images/jack-n-jill/speaker-rotate.png)
 
-- **Done** marks the heat as danced, for the leaders and the followers at once. The next heat is
-  now **Active heat**. Press it again to take it back.
+- **Done** marks the heat as danced, for the leaders and the followers at once. When only one role
+  has that heat, it is marked for that role alone. The heat says **Heat danced**, and the next heat
+  is now **Active heat**. Press **Done** again to take it back.
 
-When the judges have handed in for the leaders and the followers, the round leaves the list and
-the next round on the schedule shows.
+When the judges have handed in for one role, that role leaves the list. The other role stays, with
+its heats and **Done**, until its judges have handed in too. Then the next round on the schedule
+shows.
+
+#### Read out who goes through
+
+Open **Results** in the Speaker app. The leader round and the follower round are listed there, each
+with who goes through. When autopilot has already published a round, it stays on the list and says
+**Already published. Press Done when you have read out who goes through.**
+
+![Results in the Speaker app: the leaders who go through, already published, with Done below](/assets/images/jack-n-jill/speaker-results-published.png)
+
+1. Read out who goes through.
+2. Press **Done**. The round leaves the list on your tablet only. The results stay published. If the
+   round was not published yet, **Done** publishes it.
+
+A published round also leaves the list when the round its dancers go on to has been danced.
 
 ### Draw the couples
 

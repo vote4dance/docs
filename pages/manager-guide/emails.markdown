@@ -43,10 +43,7 @@ When you change the status of a sign-up on the **Sign-ups** tab of the **Registr
 - Press **Change only** to change the status without an email.
 - **Cancel** changes nothing.
 
-To change many statuses without being asked each time, switch the question off:
-
-1. Tick at least one sign-up. The bar below the list appears.
-2. Untick **Email dancers when I change a status**.
+To change many statuses without being asked each time, switch the question off: untick **Email dancers when I change a status** in the bar below the list.
 
 Until you tick it again or leave the page, a status change sends no email. The box starts ticked every time you open the page. You are still asked when the dancers' organization has not signed the sign-up yet.
 
@@ -58,7 +55,7 @@ When you approve the queue of a [class with places](/manager-guide/entries-and-p
 
 You can write to the dancers of the sign-ups you choose:
 
-1. On the **Sign-ups** tab, tick the sign-ups. To reach everyone in a class, choose it in **All classes**, tick one sign-up and press **Select all** (with the number).
+1. On the **Sign-ups** tab, tick the sign-ups. To reach everyone the list shows, narrow it first, for example with a class in **All classes** or the chip **To approve**, then press **Select all** (with the number) in the bar below the list.
 2. Press **Email…** in the bar below the list.
 3. Write the message and send it.
 

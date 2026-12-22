@@ -367,6 +367,12 @@ organizer.
 Marked the wrong entry? While the check-in window is open and the organizer has not applied the
 check-in, press **Unlock**, change it and sign again. After that, talk to the organizer.
 
+**Stars for your own couples.** In some classes, such as the Framtidens Stjärnor star classes, only
+coaches and team leaders see the results. When you have signed your organization's check-in, open the
+results on vote4dance.com or in the phone app and open one of your couples: you see the stars for each
+judging point, such as beat or rotations, in every song. Other visitors see no results for these
+classes.
+
 ## If something is wrong
 
 To reach the organizer, see [Reaching the organizer](/getting-help/#reaching-the-organizer).
