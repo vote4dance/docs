@@ -158,7 +158,7 @@ You need the Administrator or Owner role to see the staff list and add staff; Vi
 4. The user is added with the **Viewer** role
 5. Change the role using the dropdown next to their name
 
-The current user's role is shown as a tag next to their email address. The role dropdown shows a summary of what each level can do.
+Your own row says **(you)** after your name. The role dropdown shows a summary of what each level can do.
 
 The person must already have an account before you can add them. Everyone creates their own account at vote4dance.com, with their own email address. The form is the same for everybody: see [Account creation](/dancer/account-creation/).
 

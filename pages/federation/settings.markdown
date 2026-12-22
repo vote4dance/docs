@@ -34,6 +34,7 @@ The **Settings** button is only in the bar for Administrators, Owners and Vote4D
 | Create and revoke API keys and personal configuration keys (**API keys**) | Administrator, Owner |
 | Save the NORRIQ MemberSport hosts (**Integrations**) | Administrator, Owner |
 | Add staff and remove or change Viewers and Managers | Administrator, Owner |
+| Change how often Managers get the **Summary email** | Administrator, Owner |
 | Change or remove Administrators and Owners, or make someone Administrator or Owner | Owner |
 | Delete the federation | Vote4Dance system administrator only |
 | Read the **Guide** tab | Anyone with a role in the federation |
@@ -78,7 +79,7 @@ See [Federation licenses](/federation-licenses/federation-admin/) for how paymen
 
 ## Roles & access
 
-This tab lists every person with a role in the federation, with their name, email and role. The number next to the tab name is how many people are on the list. The **Guide to permissions** box beside the list summarises what each role can do. It is the same guide that opens when you click your role name in the federation bar, and it marks your own role **Your role**.
+This tab lists every person with a role in the federation, with their name, email, role and how often they get the **Summary email**. The number next to the tab name is how many people are on the list. The **Guide to permissions** box beside the list summarises what each role can do. It is the same guide that opens when you click your role name in the federation bar, and it marks your own role **Your role**.
 
 For what each role can do, see [Federation staff roles](/federation/staff-roles/).
 
@@ -97,6 +98,21 @@ Pick the new role in the dropdown on the person's row. It saves straight away. H
 - An **Owner** can change anyone except themselves, to any role, including **Owner**.
 
 Rows and roles you cannot change are greyed out.
+
+### Choose who gets the summary email
+
+Managers, Administrators and Owners get an email with what is waiting for the federation: organizations to approve, license applications, people asking to join an organization without administrator, and transfers. See [The federation's summary email](/summary-emails/#the-federations-summary-email).
+
+![Role and Summary email for each person on Roles & access](/assets/images/summary-emails/federation-roles.png)
+
+1. Find the person in the list.
+2. Under **Summary email**, pick **Off**, **Immediately**, **Hourly** or **Daily**. It saves straight away.
+
+Everyone starts on **Daily**. A Viewer's row says "Not for Viewers".
+
+- An **Administrator** can change their own and the Managers'.
+- An **Owner** can change everyone's.
+- A **Manager** changes their own under **Notification Preferences** in their account, see [Choose how often](/summary-emails/#choose-how-often).
 
 ### Remove a person
 
