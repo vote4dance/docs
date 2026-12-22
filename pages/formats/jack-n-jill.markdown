@@ -499,3 +499,22 @@ says **Judged individually** when the final is danced apart.
    it: see [Classes in a group](/manager-guide/live-operations/#classes-in-a-group).
 4. When every class of the competition is done, press **End competition** on the event overview.
    See [Close the competition](/manager-guide/post-event/#close-the-competition).
+
+### Present the leaders' and the followers' winner
+
+When the final is judged individually, **Results** in the Speaker app has one list for the leaders
+and one for the followers, each with its own first place. The class name above the list says which
+role it is.
+
+1. Confirm both finals before the prize ceremony starts, so the speaker has both lists.
+2. Tell the audience that leaders and followers were judged separately, so the two winners did not
+   necessarily dance together.
+3. Present one role place by place with **Show**, then press **Done**. Take the other role next.
+
+If the second final is confirmed while the speaker presents the first, its list comes last on the
+page. The list the speaker is reading from stays where it is.
+
+If someone publishes a final from Manager, it stays in **Results** and says **Already published.
+Press Done when you have presented the places.** **Done** takes it off that device only. A final
+that was published before the speaker opened the app is not in **Results**. Find it under
+**Schedule** instead.
