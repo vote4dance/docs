@@ -11,6 +11,11 @@ child_nav_order: reversed
 # Release notes
 ## 2026-12-22
  🛠️ **Improvements**
+* Judging: A judge tablet now asks "Are you" and the name before the PIN, and a new PIN is typed twice, so nobody takes another judge's name by mistake (see [What the judge does](/manager-guide/users-and-stations/#what-the-judge-does))
+* Judging: The locked screen of a judge tablet shows whose tablet it is. **Reset this tablet** has moved behind **Competition over?**, so it is not pressed by mistake (see [After the competition](/manager-guide/users-and-stations/#after-the-competition))
+* Judging: Many judges can enter their PIN at the same moment without being stopped. Only wrong PINs count towards the pause on picking a name (see [Wrong PINs](/manager-guide/users-and-stations/#wrong-pins))
+* Scrutineer: **Reset PIN** now also signs the judge out of every judge tablet, so a name picked by the wrong person is put right with one press. The **Tablets** tab warns when a judge is on two tablets (see [Someone picked the wrong name](/manager-guide/users-and-stations/#someone-picked-the-wrong-name))
+* Scrutineer: The **Judges** page, in **Setup** and in **Live**, now says when a judge is locked out by wrong PINs, with **Reset PIN** next to it, and when picking a name is paused (see [Wrong PINs](/manager-guide/users-and-stations/#wrong-pins))
 * Scrutineer: On the **Sign-ups** and **Payments** tabs you can now search for a dancer's first and last name together, in any order and without accents. Before, some dancers were found by one name but disappeared when you typed both (see [Find a sign-up](/manager-guide/entries-and-participants/#find-a-sign-up))
 * Scrutineer: The search at the top (**⌘K** / **Ctrl+K**) now also finds dancers who have a Vote4Dance account, by first name, last name or both, and opens the right dancer. Before, it missed them (see [Find a dancer](/manager-guide/live-operations/#find-a-dancer))
 
