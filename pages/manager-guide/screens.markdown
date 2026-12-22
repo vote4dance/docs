@@ -126,6 +126,8 @@ The speaker sends a round's result from the **Results** page of the Speaker app.
 listed there once it is **Confirmed**; a round danced as battles is listed as soon as its first
 battle has started. In a final, each place has a **Show** button, and that place appears on the
 screen when the speaker presses it. The speaker's **Done** button publishes the round.
+A final you publish from Manager while the speaker has the app open stays on their **Results** page
+until they press **Done**.
 
 The Speaker app's **Lineup** shows a programme item that is on or next, such as a pause, with
 its text, its time (**Back at ~13:46** while it is on) and the round **Up next** after it, so the
