@@ -10,7 +10,13 @@ child_nav_order: reversed
 
 # Release notes
 ## 2026-12-22
+ ⭐ **New**
+* Scrutineer: When a round on autopilot is waiting for a judge, you now get an alert with the judge's name after three minutes. Before, the round waited without telling anyone (see [When autopilot waits for you](/manager-guide/live-operations/#when-autopilot-waits-for-you))
+* Scrutineer: If a judge changes marks after judging has closed, a round on autopilot now tells you who changed them and for which start numbers, and the countdown starts again so you can check the places (see [When autopilot waits for you](/manager-guide/live-operations/#when-autopilot-waits-for-you))
+
  🛠️ **Improvements**
+* Scrutineer: Autopilot now stops and asks you when two or more share a place in a final. Before, it confirmed the final with the place shared (see [When autopilot waits for you](/manager-guide/live-operations/#when-autopilot-waits-for-you))
+* Scrutineer: Give the leaders' and the followers' round the same round number, and autopilot opens them for the judges together (see [Start leaders and followers together](/manager-guide/live-operations/#start-leaders-and-followers-together))
 * Scrutineer: On the **Sign-ups** and **Payments** tabs you can now search for a dancer's first and last name together, in any order and without accents. Before, some dancers were found by one name but disappeared when you typed both (see [Find a sign-up](/manager-guide/entries-and-participants/#find-a-sign-up))
 * Scrutineer: The search at the top (**⌘K** / **Ctrl+K**) now also finds dancers who have a Vote4Dance account, by first name, last name or both, and opens the right dancer. Before, it missed them (see [Find a dancer](/manager-guide/live-operations/#find-a-dancer))
 
