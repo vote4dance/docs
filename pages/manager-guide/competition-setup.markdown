@@ -15,6 +15,7 @@ help:
   manager.comp.classes.one-entry: only-one-entry
   manager.comp.classes.plan-rounds: plan-the-rounds-of-many-classes-at-once
   manager.comp.classes.plan-blocks: choose-what-goes-in-each-of-your-blocks
+  manager.comp.classes.plan-rounds.rest: give-dancers-a-rest-between-their-rounds
   manager.comp.classes.plan-cuts: change-how-many-go-through
   manager.comp.classes.more-rounds-needed: more-rounds-needed
   manager.comp.teams: step-3-add-participants
@@ -205,28 +206,59 @@ The number is remembered on the computer you created the rounds on. On another c
 
 #### Choose what goes in each of your blocks
 
-In **Arrange the day**, **Your blocks** lists the blocks already on your schedule. Each block takes the classes whose dance and category its name mentions, marked **Read from the name**. A block named "Hip Hop Solo Rising Talent" takes every Hip Hop solo class, so when another block is named "Hip Hop Solo Ultimate Talent", both take the same classes. They show **Shared with** and the other block's name, and the classes are split between them in order.
+In **Arrange the day**, **Your blocks** lists the blocks already on your schedule, and each block shows what it **Takes**. To start with, a block takes the classes whose dance and category its name mentions, marked **Read from the name**. A name never picks a class level or only some of the rounds: you choose those yourself. When the day is already arranged, click **Change preferences** to get back to **Your blocks**.
 
-![Two blocks that both take every Hip Hop solo class](/assets/images/plan-rounds/blocks-shared.png)
+To choose what a block takes:
 
-To choose the classes yourself:
+1. Click **Change** next to the block, or **Choose classes** when it takes nothing yet. **What goes in** the block opens.
+2. Tick the **Dances** this block takes, for example **Latin**.
+3. To take only some of their classes, tick **Class levels** or **Categories**. If you leave **Class levels** unticked, the block takes every level. The same goes for **Categories**.
+4. Under **Rounds**, choose **All rounds**, **Rounds before the final** or **Finals only**. A class with one round counts as a final.
+5. To add classes that your ticks don't cover, search for them under **Also these classes**.
+6. When the block should also take other classes with other choices, click **Add more classes with other choices** and repeat steps 2 to 5. For example, one block can take Latin E to C with all their rounds, and Standard B and A with the rounds before the final. **Change** and **Remove** work on one of these sets of choices at a time.
+7. Check the line at the bottom, for example **Takes 21 rounds of 18 classes**, with the rounds per dance and about how many minutes they take. Click **Done**.
 
-1. Click **Change** next to the block.
-2. Under **Also these classes**, pick the classes that go in this block. When a class you pick already belongs to a dance ticked under **Dances**, that dance and its categories are unticked, so the block takes only the classes you pick. A note under the field says so. Tick the dance again if the block should take every class of it as well.
+![What goes in Block 1: Latin C, D and E with all rounds, and Standard A and B with the rounds before the final](/assets/images/plan-rounds/block-pick-dialog.png)
 
-   ![A block that takes only the three classes picked by name](/assets/images/plan-rounds/block-picked-classes.png)
+The block is now marked **Chosen by you**. Here is a whole day in five blocks, where the Standard and Latin A and B classes dance their finals in blocks of their own:
 
-3. Click **Done**. The block is marked **Chosen by you** and lists the classes it takes.
+| Block | What it takes | Rounds |
+|---|---|---|
+| Block 1 | Latin C, D and E | **All rounds** |
+|  | and Standard A and B | **Rounds before the final** |
+| Block 2 | Standard A and B | **Finals only** |
+| Block 3 | Standard & Latin | **All rounds** |
+| Block 4 | Standard C, D and E | **All rounds** |
+|  | and Latin A and B | **Rounds before the final** |
+| Block 5 | Latin A and B | **Finals only** |
 
-   ![The Rising Talent block takes its three classes, and the Ultimate Talent block takes the rest](/assets/images/plan-rounds/blocks-picked.png)
+![The same five blocks in Your blocks, each with what it takes and how many rounds of how many classes](/assets/images/plan-rounds/blocks-five.png)
 
-A class you pick for a block goes only to that block. The other blocks keep the classes nobody picked.
+##### When two blocks take the same rounds
 
-If a block you chose still shares classes because a dance is ticked as well as the classes you picked, click **Take only the classes picked by name** under its warning. The dance is unticked, and the block keeps only the classes you picked.
+- A class picked by name under **Also these classes** goes to the block that picked it, not to a block that takes it by dance.
+- A block that narrows the same choice further gets the rounds. A block with **Latin** and **Finals only** gets the Latin finals before a block with just **Latin**.
+- When neither choice is narrower than the other, the rounds are shared between the blocks in order, about evenly by time, and each block says **Shared with** the other. **Latin** with **Solo**, and **Latin** with **Finals only**, share the Latin solo finals. So do two blocks that both narrow by class level, such as **Latin** C to E and **Latin** C.
 
-![A block with a dance and picked classes, and the link that keeps only the picked classes](/assets/images/plan-rounds/blocks-take-only-picked.png)
+![Block 3 and Block 4 both take the Standard C, D and E finals, and each says it is shared with the other](/assets/images/plan-rounds/blocks-shared.png)
 
-**Go back to reading the names** above the blocks undoes every choice, and each block takes what its name says again.
+Shared rounds never put a final before its class's earlier rounds when another of the blocks can take it in the right order. A block whose rounds all go elsewhere says so: **Its rounds go to** the other block, and why.
+
+To end the sharing, change the choices in one of the blocks. When a block takes a dance as well as classes you picked by name, **Take only the classes picked by name** under its warning unticks the dance. Also, when a block's ticks still come from its name and you pick a class they already cover, the dances, class levels and categories are unticked, so the block takes only the classes you pick. A note under the field says so.
+
+##### Rounds that none of your blocks take
+
+**Rounds in none of your blocks**, under the list, says what is left over before you arrange the day. **Arrange the day** adds new blocks for these rounds. Rounds before a final go in a block before the one that has the final, and finals go in a block after the earlier rounds. A block whose name matches no dance says **The name matches no dance.** and gets rounds the other blocks don't take, before a new block is added.
+
+![Under the five blocks, the rounds before the final of seven Latin A and B classes are in none of them](/assets/images/plan-rounds/blocks-rest.png)
+
+##### Start over, or keep a block empty
+
+- **Use what the name says**, in the dialog, drops your choices for that block.
+- **Go back to reading the names**, above the blocks, drops your choices for all of them.
+- **Keep this block empty** leaves the block without classes.
+
+Your choices in **Arrange the day** are kept if you reload the page in the same browser tab. Closing the plan or creating the rounds drops them.
 
 Your choices are used when you create the rounds from **Arrange the day**. **Create without arranging** does not use them: it puts all the rounds in one block. So when you have chosen what goes in a block, it asks **Create without your block choices?** first. Click **Cancel** and then **Arrange the day** to place the rounds in the blocks you chose.
 
@@ -266,6 +298,33 @@ If your federation's setup doesn't say how many the second chance sends on, the 
 ### Run the Round guide again
 
 Creating a class's rounds again replaces the rounds it has, for example after registration closes: use **Plan rounds…** (see [Plan a class again](#plan-a-class-again)) or **Create rounds again…**. This works until entries are in one of the class's rounds; then the plan says "Rounds can't be created again: entries are already in this class's rounds. Add a single round instead." Change the rounds one at a time: see [Adding rounds by hand](/manager-guide/rounds-by-hand/).
+
+#### Give dancers a rest between their rounds
+
+A dancer who is in several classes can be called back to the floor a few minutes after their last round, for example from one class's semifinal straight into another class's final. In **Arrange the day**, you can ask for a shortest rest in minutes. Every class a dancer is entered in is counted, finals too, and the rounds are ordered so that as few dancers as possible get less rest than you asked for.
+
+1. In **Arrange the day**, click **More choices: class order, breaks and prize-giving**. When the day is already arranged, click **Change preferences** first.
+2. Under **Order of the classes**, set **A dancer's rest between rounds** to the rest you want, for example **At least 20 minutes**. It starts at **Not counted**.
+3. Click **Arrange the day**. The rounds are put in a new order, and **Your day** shows **Dancers rest 20 min**.
+
+![A dancer's rest between rounds set to At least 20 minutes, under Order of the classes](/assets/images/plan-rounds/dancer-rest-setting.png)
+
+Rounds change places inside their block only. No round moves to another block, so every block keeps its classes and its prize-giving. The rounds of a class stay in order, and a round you have moved yourself stays in the block you put it in.
+
+Nobody knows yet who goes through, so every dancer of a class is counted in each of its rounds. A dancer is counted across classes when the entries belong to the same person; an entry without a linked dancer is counted in its own class only.
+
+When the order can't give everyone the rest, **Check** says how many dancers get less, and between which rounds: first the total, then each pair of rounds with the number of dancers and the rest they get, the largest first.
+
+![Check says 4 dancers get less than 20 minutes of rest, and lists the rounds they are between](/assets/images/plan-rounds/dancer-rest-check.png)
+
+To give those dancers more rest:
+
+- Choose a longer **Longest block (a stretch of dancing) before a break** and click **Arrange the day** again. A longer block has more rounds to put between a dancer's two rounds.
+- Move a round to another block yourself: drag it, or use **Move to…**. **Check** follows each move.
+
+The warnings are notes. They never stop you from creating the rounds.
+
+While the rest is counted in minutes, **Between two rounds of the same class** is hidden: it counts rounds of other classes instead of minutes, and the minutes replace it.
 
 ### Rounds that show "Judging type not active"
 

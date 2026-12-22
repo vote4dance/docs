@@ -11,6 +11,8 @@ child_nav_order: reversed
 # Release notes
 ## 2026-12-22
  ⭐ **New**
+* Scrutineer: In **Plan rounds…** → **Arrange the day**, you can now ask for a shortest rest in minutes between a dancer's rounds. Every class the dancer is entered in counts, finals too. The rounds change places inside their blocks, and **Check** says how many dancers still get less rest, and between which rounds (see [Give dancers a rest between their rounds](/manager-guide/competition-setup/#give-dancers-a-rest-between-their-rounds))
+* Scrutineer: In **Plan rounds…** → **Arrange the day**, a block on your schedule can now take classes by class level, and only some of their rounds: **All rounds**, **Rounds before the final** or **Finals only**. One block can combine several such choices, and your choices are kept if you reload the page (see [Choose what goes in each of your blocks](/manager-guide/competition-setup/#choose-what-goes-in-each-of-your-blocks))
 * Scrutineer: When a round on autopilot is waiting for a judge, you now get an alert with the judge's name after three minutes. Before, the round waited without telling anyone (see [When autopilot waits for you](/manager-guide/live-operations/#when-autopilot-waits-for-you))
 * Scrutineer: If a judge changes marks after judging has closed, a round on autopilot now tells you who changed them and for which start numbers, and the countdown starts again so you can check the places (see [When autopilot waits for you](/manager-guide/live-operations/#when-autopilot-waits-for-you))
 
