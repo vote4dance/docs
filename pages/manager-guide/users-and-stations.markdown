@@ -215,6 +215,9 @@ The **Tablets** tab on **Judges** also shows the event's code as a QR code and a
    ![The tablet asks Are you Cleo Haddon? before the PIN](/assets/images/judge-tablets/are-you.png)
 
 3. A judge who has no PIN yet gets **Choose a PIN**, and then types the same PIN once more under **Enter the same PIN again**. A judge who has one gets **Enter PIN**. The PIN has four digits and is the judge's one PIN for the event, the same as on a device of their own.
+
+   ![The new PIN is typed a second time under Enter the same PIN again](/assets/images/judge-tablets/pin-again.png)
+
 4. The tablet says "You're now judging as" and the judge's name, and from there it is the Judging app as described under [What the judge sees](/manager-guide/judges/#what-the-judge-sees).
 
 Another judge takes the tablet over with **Switch judge** in the app's menu, their name and their PIN.
@@ -239,6 +242,10 @@ A judge who only changed tablet is on two tablets as well. Then press **Remove**
 - **Twenty wrong PINs within five minutes on the event's code**, across its tablets, pause picking a name on every tablet for a few minutes. A tablet that tries shows "Too many wrong PINs on the judge tablets. Picking a name is paused for a few minutes; try again then." Judges already on a tablet keep judging. The **Judges** page, in **Setup** and in **Live**, shows "Picking a name is paused on all tablets until" and the time. Right PINs never count, however many judges sign in at the same time. **Reset PIN** does not end the pause.
 
 ![The Judges page with the pause and two judges who are locked out, each with a Reset PIN button](/assets/images/judge-tablets/judges-locked.png)
+
+During the competition the same notices are at the top of **Live** → **Judges**:
+
+![The Judges page in Live with the pause and two judges who are locked out, each with a Reset PIN button](/assets/images/judge-tablets/live-judges-locked.png)
 
 ### When a judge tablet restarts
 
