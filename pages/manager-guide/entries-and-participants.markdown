@@ -43,7 +43,7 @@ Every sign-up is on the **Sign-ups** tab with a status. Only **Approved** sign-u
 ### Find a sign-up
 
 1. Open the **Sign-ups** tab and keep the switch on **List**.
-2. Type in **Name, class or organization**, or choose in **All classes**, **All price groups** or **All organizations**.
+2. Type in **Name, class or organization**. You can type several words in any order, such as a last name and a class, and leave out accents: only sign-ups with all the words are shown. Or choose in **All classes**, **All price groups** or **All organizations**.
 3. Press one of the chips above the list to see only those sign-ups. Each chip says how many it holds. One chip works at a time; press **All** to see everything again.
 4. Press a column heading, such as **Competitor** or **Signed up**, to sort. Without sorting, the newest sign-up is first.
 5. Below the list, choose how many sign-ups a page shows: **12**, **50**, **100**, **500** or **1000 / page**. Choose 1000 to see a whole class, or a whole event, on one page. Your browser remembers the choice. The numbers next to it go to another page.
@@ -294,7 +294,7 @@ The cards at the top:
 
 "At least" in front of an amount means that one or more older payments have no recorded amount.
 
-1. Type in **Name or organization** to find a payment, or press a chip: **Cancelled, not refunded**, **Paid twice** or **Refunded**.
+1. Type in **Name or organization** to find a payment, with the words in any order, or press a chip: **Cancelled, not refunded**, **Paid twice** or **Refunded**.
 2. Press the name under **Paid by** to see what the payment was for, or **Receipt** to open the receipt. Payments with something to give back also have **Refund…** (see [Refund a cancelled sign-up](#refund-a-cancelled-sign-up)).
 
 **Not finished** below the list counts the sign-ups that someone started but never paid. Nothing was charged for them.
