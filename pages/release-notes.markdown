@@ -10,15 +10,28 @@ child_nav_order: reversed
 
 # Release notes
 ## 2026-12-22
+ ⭐ **New**
+* Scrutineer: When a round on autopilot is waiting for a judge, you now get an alert with the judge's name after three minutes. Before, the round waited without telling anyone (see [When autopilot waits for you](/manager-guide/live-operations/#when-autopilot-waits-for-you))
+* Scrutineer: If a judge changes marks after judging has closed, a round on autopilot now tells you who changed them and for which start numbers, and the countdown starts again so you can check the places (see [When autopilot waits for you](/manager-guide/live-operations/#when-autopilot-waits-for-you))
+
  🛠️ **Improvements**
 * Judging: A judge tablet now asks "Are you" and the name before the PIN, and a new PIN is typed twice, so nobody takes another judge's name by mistake (see [What the judge does](/manager-guide/users-and-stations/#what-the-judge-does))
 * Judging: The locked screen of a judge tablet shows whose tablet it is. **Reset this tablet** has moved behind **Competition over?**, so it is not pressed by mistake (see [After the competition](/manager-guide/users-and-stations/#after-the-competition))
 * Judging: Many judges can enter their PIN at the same moment without being stopped. Only wrong PINs count towards the pause on picking a name (see [Wrong PINs](/manager-guide/users-and-stations/#wrong-pins))
 * Scrutineer: **Reset PIN** now also signs the judge out of every judge tablet, so a name picked by the wrong person is put right with one press. The **Tablets** tab warns when a judge is on two tablets (see [Someone picked the wrong name](/manager-guide/users-and-stations/#someone-picked-the-wrong-name))
 * Scrutineer: The **Judges** page, in **Setup** and in **Live**, now says when a judge is locked out by wrong PINs, with **Reset PIN** next to it, and when picking a name is paused (see [Wrong PINs](/manager-guide/users-and-stations/#wrong-pins))
+* Scrutineer: Autopilot now stops and asks you when two or more share a place in a final. Before, it confirmed the final with the place shared (see [When autopilot waits for you](/manager-guide/live-operations/#when-autopilot-waits-for-you))
+* Scrutineer: Give the leaders' and the followers' round the same round number, and autopilot opens them for the judges together (see [Start leaders and followers together](/manager-guide/live-operations/#start-leaders-and-followers-together))
+* Speaker: A Jack & Jill stays on screen until both roles have danced. When the judges of one role are done, the other role keeps its heats and its **Done**. **Done** marks only the heats a role has, also when leaders and followers have a different number of heats (see [The Speaker app](/jack-n-jill/#the-speaker-app))
+* Speaker: **Results** now keeps a Jack & Jill round that is already published, so you can read out who goes through. Press **Done** when you have read it (see [Read out who goes through](/jack-n-jill/#read-out-who-goes-through))
+* Speaker: **Say now** goes on to the next class after the last heat of a round, and only speaks of results and prizes after a final (see [Live operations](/manager-guide/live-operations/#say-now-with-several-classes-on-the-floor))
+* Public and App: In star classes where only coaches and team leaders see the results, such as Framtidens Stjärnor, the person who signed the organization's check-in now sees their own couples' stars for each judging point in every song. Before, they saw only the sum per song (see [Confirm your roster on the day](/school-club/registration-for-event/#confirming-who-dances-on-the-day))
+* Scrutineer: The file from **Export** on the **Sign-ups** tab now names the ordinary class of each doubled sign-up, in an **Ordinary class** column beside the class. The column is there in events that have doubling (see [Sign-ups in an extra class](/manager-guide/entries-and-participants/#sign-ups-in-an-extra-class-doubling))
 * Scrutineer: On the **Sign-ups** and **Payments** tabs you can now search for a dancer's first and last name together, in any order and without accents. Before, some dancers were found by one name but disappeared when you typed both (see [Find a sign-up](/manager-guide/entries-and-participants/#find-a-sign-up))
 * Scrutineer: The search at the top (**⌘K** / **Ctrl+K**) now also finds dancers who have a Vote4Dance account, by first name, last name or both, and opens the right dancer. Before, it missed them (see [Find a dancer](/manager-guide/live-operations/#find-a-dancer))
+* Scrutineer: On the **Sign-ups** tab, the bar below the list with **Select all**, **Change status**, **Move to class…** and **Email…** now shows before you tick anything. Before, it appeared only when a sign-up was ticked, so it was hard to find how to email everyone the list shows (see [Email participants](/manager-guide/emails/#email-participants))
 
+## 2026-12-21
  ⭐ **New**
 * Federation: Enter promotion points Vote4Dance cannot calculate: points from a competition that is not in Vote4Dance, and an opening balance with what a competitor had before. You see the new balance before you save, and confirm if the competitor is promoted (see [Enter points Vote4Dance cannot calculate](/federation/progression/#enter-points-vote4dance-cannot-calculate))
 * Federation: A competitor's page now lists what each balance of promotion points is made of, competition by competition (see [Enter points Vote4Dance cannot calculate](/federation/progression/#enter-points-vote4dance-cannot-calculate))
