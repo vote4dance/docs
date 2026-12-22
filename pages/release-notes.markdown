@@ -12,9 +12,12 @@ child_nav_order: reversed
 ## 2026-12-22
  🛠️ **Improvements**
 * Public and App: In star classes where only coaches and team leaders see the results, such as Framtidens Stjärnor, the person who signed the organization's check-in now sees their own couples' stars for each judging point in every song. Before, they saw only the sum per song (see [Confirm your roster on the day](/school-club/registration-for-event/#confirming-who-dances-on-the-day))
+* Scrutineer: The file from **Export** on the **Sign-ups** tab now names the ordinary class of each doubled sign-up, in an **Ordinary class** column beside the class. The column is there in events that have doubling (see [Sign-ups in an extra class](/manager-guide/entries-and-participants/#sign-ups-in-an-extra-class-doubling))
 * Scrutineer: On the **Sign-ups** and **Payments** tabs you can now search for a dancer's first and last name together, in any order and without accents. Before, some dancers were found by one name but disappeared when you typed both (see [Find a sign-up](/manager-guide/entries-and-participants/#find-a-sign-up))
 * Scrutineer: The search at the top (**⌘K** / **Ctrl+K**) now also finds dancers who have a Vote4Dance account, by first name, last name or both, and opens the right dancer. Before, it missed them (see [Find a dancer](/manager-guide/live-operations/#find-a-dancer))
+* Scrutineer: On the **Sign-ups** tab, the bar below the list with **Select all**, **Change status**, **Move to class…** and **Email…** now shows before you tick anything. Before, it appeared only when a sign-up was ticked, so it was hard to find how to email everyone the list shows (see [Email participants](/manager-guide/emails/#email-participants))
 
+## 2026-12-21
  ⭐ **New**
 * Federation: Enter promotion points Vote4Dance cannot calculate: points from a competition that is not in Vote4Dance, and an opening balance with what a competitor had before. You see the new balance before you save, and confirm if the competitor is promoted (see [Enter points Vote4Dance cannot calculate](/federation/progression/#enter-points-vote4dance-cannot-calculate))
 * Federation: A competitor's page now lists what each balance of promotion points is made of, competition by competition (see [Enter points Vote4Dance cannot calculate](/federation/progression/#enter-points-vote4dance-cannot-calculate))
