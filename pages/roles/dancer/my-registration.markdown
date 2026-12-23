@@ -361,6 +361,9 @@ says until when (**MP3 only · until 3 Nov 18:00**). After that it is locked and
 contact. If the organizer has no contact listed, it says **Registration has closed: music changes
 only through the organizer.** Ask the organizer: they can upload on your behalf.
 
+Did you register with a [late entry link](/dancer/registration-for-event/#late-entry-and-discount-links)?
+Then you can upload your music until the date and time your key was valid.
+
 
 ### The reminder in your registration e-mail
 
