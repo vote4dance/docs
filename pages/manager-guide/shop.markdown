@@ -71,11 +71,21 @@ A bookmark or link to an event's shop in the old Organizer app still works: it o
 | **Group** | Products sharing a group are variants of one thing — T-shirt sizes, a meal with a vegetarian option, leader/follower passes. They fold into one row for the buyer and for you. |
 | **Zone / table**, **Size** | Labels for table seats and merch sizes. |
 | **Status** | **Draft**, **Active**, **Paused** or **Archived**. Only **Active** is on sale; **Paused** is "off sale for now" without archiving. |
-| **Image** | Shown on the tickets page. Variants in a group share the first picture among them. Save the product first, then add the picture. |
+| **Image** | Shown on the tickets page. The buyer sees the whole picture and opens it full size with a click or a tap, so a floor plan or a size chart can be read. Variants in a group share the first picture among them. Save the product first, then add the picture. |
 
 ![The Edit product form for a day ticket: Kind, Visibility, Name, Description, Price incl. VAT, VAT rate, Quantity, Max per order, Group, Valid on, Zone / table and Status](/assets/images/shop/product-editor.png)
 
 A product that has been sold is never deleted — it is archived, so the tickets already out there keep their name, price and VAT rate as they were sold.
+
+### Seats at numbered tables
+
+To let buyers choose their table, make one ticket per table:
+
+1. Name each ticket after its table, such as *Table 1*, and set **Quantity** to the number of seats at it.
+2. Give the tables the same **Group**. With many tables, a group per side of the floor keeps each list short.
+3. Add a floor plan as the **Image** of one table in each group.
+
+The buyer sees the group with its floor plan, opens the plan full size, picks a table and chooses how many seats.
 
 ### Checking the public page
 

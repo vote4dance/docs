@@ -433,6 +433,21 @@ On **Classes**, click the class and then a round's name to open it. The round ha
 
 Change what you need and click **Save changes**; **Discard** drops your changes. You can change a round while it is **Not started** or **In progress**. Once judging is closed, the settings say "Round can not be edited when closed".
 
+#### Give sub-rounds the same number of heats or round number
+
+A round can have sub-rounds, for example one for each dance. You don't have to open each of them to give them the same **Number of heats** or **Round number**:
+
+1. Open the main round, the one the sub-rounds sit under in **Class order**.
+2. Type the value in **Number of heats** or in **Round number**.
+3. Click **Apply to child rounds** under that field.
+4. Click **OK** under "Are you sure?".
+
+The rounds directly under the main round get the value at once. A round number is saved on the main round as well, so the round and its sub-rounds show one number in **Class order**, on the schedule and on the screens. A sub-round whose judging is closed keeps the round number it has, since its results may already be shown under it.
+
+![Round settings of a final with three dances: Apply to child rounds sits under Number of heats and under Round number, and Class order shows round number 14 on the final and on each dance](/assets/images/round-settings/apply-to-child-rounds.png)
+
+Save your other changes first. The settings go back to what is saved when the sub-rounds change, so anything else you had typed is dropped. The link is grey while the field is empty and when the round can no longer be changed.
+
 #### Marks per judge
 
 In a round judged with Yes and alternates, each judge gives an exact number of marks: a number of **Yes**, and one **Alt1**, **Alt2** and **Alt3** if the round uses them. A judge with more or fewer marks than this can't hand in. **Marks per judge**, just under **Judging type**, says how many in a sentence, for example "Each judge gives exactly 5 Yes, 1 Alt1 and 1 Alt2".

@@ -17,6 +17,10 @@ child_nav_order: reversed
 * Sales: Sell a product only to the people you choose. Turn on **With a key only** to take it off the public tickets page, and send a link that opens it. A key can also give 1 to 99 % off a product (see [Product keys](/manager-guide/shop/#product-keys))
 * Public: On an event's **Tickets** page, a link from the organizer can open a product that is not listed for everyone, or give you a discount (see [A link from the organizer](/spectator/buying-tickets/#a-link-from-the-organizer))
 
+ 🛠️ **Improvements**
+* Scrutineer: A round with sub-rounds, for example one for each dance, now has **Apply to child rounds** under **Round number** too, not only under **Number of heats**. The round and its sub-rounds get the number in one step (see [Give sub-rounds the same number of heats or round number](/manager-guide/competition-setup/#give-sub-rounds-the-same-number-of-heats-or-round-number))
+* Public: On an event's **Tickets** tab, a ticket's picture now shows whole instead of as a small cropped square, and a click or a tap opens it full size, so a floor plan of the tables can be read. When a ticket has more than three variants, such as one ticket per table, every choice now fits on a computer screen; before, the last ones were cut off and could not be chosen (see [Buying tickets](/spectator/buying-tickets/#find-the-event)).
+
 ## 2026-12-22
  ⭐ **New**
 * Scrutineer: In **Plan rounds…** → **Arrange the day**, you can now ask for a shortest rest in minutes between a dancer's rounds. Every class the dancer is entered in counts, finals too. The rounds change places inside their blocks, and **Check** says how many dancers still get less rest, and between which rounds (see [Give dancers a rest between their rounds](/manager-guide/competition-setup/#give-dancers-a-rest-between-their-rounds))
