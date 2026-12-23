@@ -450,13 +450,34 @@ The change applies to this sign-up only; change the dancer's other sign-ups the 
 Some classes only accept dancers who have said whether they dance as leader or follower. To see what a dancer has chosen:
 
 1. Click the sign-up on the **Sign-ups** tab and press **Edit…**.
-2. **Dance role** says **Leader**, **Follower** or **No role**. With more than one dancer, each has a line of their own.
+2. **Dance role** says **Leader**, **Follower** or **No role**. In a team of three or more, each dancer has a line of their own.
 
 If you have replaced a dancer in this class, you see the new dancer, with the role of the one they replace.
 
-You can't change the role here. It belongs to the competitor and is the same in every class they have entered.
+You can't change the role of a dancer who dances alone, or of the dancers in a team, here. It belongs to the competitor and is the same in every class they have entered. For a couple you can [choose who leads](#choose-who-leads-a-couple).
 
-![Edit registration for a couple: under Dance role, one dancer is Leader and the other Follower](/assets/images/registration/edit-registration-dance-role.png)
+![Edit registration for one dancer: Dance role says Follower](/assets/images/registration/edit-registration-dance-role.png)
+
+### Choose who leads a couple
+
+A couple is named with the leader first: in the list of sign-ups, on the start list, on the screens and in the results. When neither dancer has a dance role, or the wrong dancer leads, the two names come in the wrong order.
+
+Don't swap the names on the start list to put this right. The next time you update the start list from the sign-ups, the names go back to the order of the sign-up. Choose the leader instead:
+
+1. Click the couple's sign-up on the **Sign-ups** tab and press **Edit…**.
+2. Under **Leader**, choose the dancer who leads. The other dancer becomes the follower.
+3. Press **Ok**. The sign-up now names the leader first, and its **History** says who leads, who follows and who chose it.
+4. If the couple is already on the start list, [update the start list from the sign-ups](#updateimport-participants). The couple is listed as changed, with the two names changing places. When you have pressed **Update the start list**, the **Participants** page shows the new order without being reloaded.
+
+![Edit registration for a couple: under Leader, one of the two dancers is chosen](/assets/images/registration/edit-registration-couple-leader.png)
+
+Good to know:
+
+- **The roles belong to the couple**, not to this sign-up. They also apply in the couple's other classes and at the other events the couple enters.
+- **You can change a choice that is already made**, also one the dancers made themselves. Nothing is chosen for you: if only one of the two has a role, **Leader** opens with no dancer chosen.
+- **A dancer with no role is named last.** A couple where only one dancer has a role is named with that dancer first, and a couple with no roles in the order the dancers' accounts were made.
+- **Leader is a choice only for a couple whose two dancers both dance the class.** If you have replaced or taken out a dancer in this class, the roles are shown as text, as for a team.
+- **You need to be able to manage the competition** to choose the leader. A helper who only works at the registration desk gets a message instead, and nothing is saved.
 
 ## Organizations sign their dancers' entries
 

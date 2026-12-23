@@ -10,7 +10,13 @@ child_nav_order: reversed
 
 # Release notes
 ## 2026-12-23
+ ⭐ **New**
+* Scrutineer: In **Edit registration** you can now choose who leads a couple. The other dancer becomes the follower, and the couple is named with the leader first: in the sign-ups, and on the start list after the next **Update the start list…**. Use this instead of swapping the names on the start list (see [Choose who leads a couple](/manager-guide/entries-and-participants/#choose-who-leads-a-couple))
+
  🛠️ **Improvements**
+* Scrutineer: A couple where only one dancer has a dance role is now named with that dancer first. Before, the dancer with no role came first (see [Choose who leads a couple](/manager-guide/entries-and-participants/#choose-who-leads-a-couple))
+* Scrutineer: After **Update the start list…**, the **Participants** page shows changed names, organizations and start numbers at once. Before, a class that was open kept the old ones until the page was reloaded (see [Update the start list from the sign-ups](/manager-guide/entries-and-participants/#updateimport-participants))
+* Scrutineer: Saving **Edit registration** in a class that names the dancers no longer writes the couple's or team's own name on the sign-up when nobody typed one. Before, that name could replace the dancers' names in the list and on the start list (see [Choose who leads a couple](/manager-guide/entries-and-participants/#choose-who-leads-a-couple))
 * Scrutineer: A round with sub-rounds, for example one for each dance, now has **Apply to child rounds** under **Round number** too, not only under **Number of heats**. The round and its sub-rounds get the number in one step (see [Give sub-rounds the same number of heats or round number](/manager-guide/competition-setup/#give-sub-rounds-the-same-number-of-heats-or-round-number))
 * Public: On an event's **Tickets** tab, a ticket's picture now shows whole instead of as a small cropped square, and a click or a tap opens it full size, so a floor plan of the tables can be read. When a ticket has more than three variants, such as one ticket per table, every choice now fits on a computer screen; before, the last ones were cut off and could not be chosen (see [Buying tickets](/spectator/buying-tickets/#find-the-event)).
 
