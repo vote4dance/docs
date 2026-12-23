@@ -9,6 +9,10 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-23
+ 🛠️ **Improvements**
+* Public: A dancer's page on the website now shows more: the dancer's club, country and classes, how many competitions, finals and medals they have, their results one competition at a time with the place in each class and who they danced with, their class standing, and who they dance with. **Share** sends the link. On your own page, a note says who it is shown to (see [Open a dancer's page](/dancer/following-dancers/#open-a-dancers-page))
+
 ## 2026-12-22
  ⭐ **New**
 * Scrutineer: In **Plan rounds…** → **Arrange the day**, you can now ask for a shortest rest in minutes between a dancer's rounds. Every class the dancer is entered in counts, finals too. The rounds change places inside their blocks, and **Check** says how many dancers still get less rest, and between which rounds (see [Give dancers a rest between their rounds](/manager-guide/competition-setup/#give-dancers-a-rest-between-their-rounds))
