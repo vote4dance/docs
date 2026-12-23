@@ -17,6 +17,8 @@ Open the event from the start page or the organizer's link, and pick the **Ticke
 
 What is on sale is grouped as passes, day tickets, meals, tables and merch. Each line shows the price including VAT, how many are left when the organizer set a limit, and until when it is on sale. Sizes and variants — a T-shirt size, a vegetarian meal — sit together under one heading.
 
+Click or tap a picture to see it full size. When the organizer sells seats at tables, this is where you read the floor plan before you pick a table.
+
 ## Choose and pay
 
 Add what you want; the order sums up as you go.

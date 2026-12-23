@@ -9,6 +9,10 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-23
+ 🛠️ **Improvements**
+* Public: On an event's **Tickets** tab, a ticket's picture now shows whole instead of as a small cropped square, and a click or a tap opens it full size, so a floor plan of the tables can be read. When a ticket has more than three variants, such as one ticket per table, every choice now fits on a computer screen; before, the last ones were cut off and could not be chosen (see [Buying tickets](/spectator/buying-tickets/#find-the-event)).
+
 ## 2026-12-22
  ⭐ **New**
 * Scrutineer: In **Plan rounds…** → **Arrange the day**, you can now ask for a shortest rest in minutes between a dancer's rounds. Every class the dancer is entered in counts, finals too. The rounds change places inside their blocks, and **Check** says how many dancers still get less rest, and between which rounds (see [Give dancers a rest between their rounds](/manager-guide/competition-setup/#give-dancers-a-rest-between-their-rounds))
