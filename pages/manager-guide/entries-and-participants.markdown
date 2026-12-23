@@ -72,6 +72,7 @@ These chips are always there: **All**, **Approved**, **To approve** and **Cancel
 
 - **Class** and **Price group**.
 - **Status**, where you change it.
+- **Late entry**, a tag, when the sign-up was made with a [late entry key](/manager-guide/registration-periods/#late-entries-in-sign-ups) after registration closed.
 - **Paid**: the amount and the day, with **Receipt** and **Refund…** when it was paid by card.
 - **Start list**: whether it is on the start list, and its start number.
 - **Other entries**: the dancers' other classes. Press one to open it.

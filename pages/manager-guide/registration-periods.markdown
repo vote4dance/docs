@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Prices and dates
-description: "Set up the price groups of a competition: when dancers can sign up, what it costs, how it is paid, which classes are included and who can enter. Early and late prices too."
+description: "Set up the price groups of a competition: when dancers can sign up, what it costs, which classes are included and who can enter. Late entry and discount keys too."
 permalink: /manager-guide/registration-periods/
 parent: Registration and sales
 nav_order: 3
@@ -10,6 +10,7 @@ help:
   manager.comp.registration.periods.dates: change-when-registration-is-open
   manager.comp.registration.periods.early-late: early-bird-and-late-prices
   manager.comp.registration.extra-entries: a-lower-price-for-extra-entries
+  manager.comp.registration.keys: late-entry-keys
 ---
 
 # Prices and dates
@@ -71,6 +72,7 @@ Click the name of a price group in the table. Everything about it is on one page
 | **Payment** | How it is paid, whether organizations sign, and how sign-ups are approved. See [Payment and approval](#what-each-choice-means). |
 | **Asked at sign-up** | Questions the dancer answers. See [What dancers are asked](#what-dancers-are-asked). |
 | **Shown to dancers** | A text dancers read on the registration page, at the classes of this price group. Use it for what they must know first, such as that the fee isn't refunded. If dancers pay you outside Vote4Dance, say here how. |
+| **Keys**, or **Late entry keys** when it has closed | Links that let one dancer or organization register after closing, or give a discount. See [Late entry keys](#late-entry-keys) and [Discount keys](#discount-keys). |
 
 Beside it you see how many sign-ups the price group has, with **Show these sign-ups** to open them in the list. **Goes together with** names other price groups that have the same classes.
 
@@ -125,6 +127,8 @@ You can change the dates of all price groups in one go, or only some of them.
 
 Prices, rules and sign-ups are not changed. To close registration early, set a closing time that has passed. The button **Change closing date…** on the **Overview** tab opens the same window.
 
+**Only one dancer or organization is late?** Leave the dates as they are and send them a [late entry key](#late-entry-keys). A later closing date opens registration for everyone.
+
 ## Early-bird and late prices
 
 To charge one price early and another price later, duplicate the price group. The copy has the same classes, rules and price. You give it its own dates, and then its own price.
@@ -149,6 +153,104 @@ An early-bird price works the same way. The original becomes the early one: clos
 - **Duplicate the price group for extra classes too,** if you have one and it should also cost more later.
 - **Price steps are counted in each price group.** A dancer who enters one class at the early price and one at the late price pays the first step in both.
 - **Made a copy by mistake?** You can delete it as long as nobody has signed up in it. See [Delete a price group](#delete-a-price-group).
+
+## Late entry keys
+
+For the dancer who asks to be let in after registration has closed. A **late entry key** is a link that you send to one dancer, or to one organization. With it they register and pay the usual way. The price group keeps its dates, and registration stays closed for everyone else.
+
+The keys belong to a price group. You find them on its page, on a card below the price group's own settings. When the price group is closed the card is called **Late entry keys**. Before that it is called **Keys**, and there a key can also give a discount (see [Discount keys](#discount-keys)).
+
+![The Late entry keys card of a closed price group: each key with its note, entries used, valid until and what it was used for](/assets/images/event-keys/manager-late-entry-keys.png)
+
+### Create a late entry key
+
+1. Open **Registration** and the **Prices & dates** tab, and click the price group that has the dancer's class.
+2. On the **Late entry keys** card, press **Create late entry key**.
+
+   ![The Create late entry key window, with Number of entries, Valid until and Note](/assets/images/event-keys/manager-create-late-entry-key.png)
+3. Fill in **Number of entries**. One entry is one dancer, duo or group in one class. A dancer who wants to enter two classes needs a key for 2. Give an organization one key for all its late entries.
+4. Under **Valid until**, choose the last day and time the key works, at the latest when the event starts.
+5. Write a **Note** that says who the key is for, for example "Alex Berg, solo". Only you see it, and it tells the keys apart in the list.
+6. Read the box at the bottom. It says which classes have a limit on entries, and how full they are.
+7. Press **Create key**. The window now shows the key's **Link**.
+
+   ![The window Late entry key created, with the link and Copy link](/assets/images/event-keys/manager-key-link.png)
+8. Press **Copy link**, and send the link to the dancer or their coach yourself, for example by e-mail. Vote4Dance does not send it for you.
+9. Press **Done**.
+
+What the dancer sees is described in [Late entry and discount links](/dancer/registration-for-event/#late-entry-and-discount-links).
+
+**To let someone in while registration is still open,** make the key in advance. The button is then **Create key**: tick **Also lets them register after closing**. The late entry starts when registration closes.
+
+### Follow and revoke your keys
+
+The list on the card shows:
+
+| Column | What it says |
+|---|---|
+| **Note** | Your note. |
+| **Gives** | **Late entry**, the discount, or both. The column is there when a key can have a discount. |
+| **Entries used** | How many entries the key has been used for, for example **1 of 3**, and how many are left. **Used** means that none are left. |
+| **Valid until** | When the key stops working. |
+| **Used for** | Who was entered in which class, and when. **Not used yet** if nobody has used it. |
+
+- **To send the link again,** press **Copy link** on the key's row.
+- **To stop a key,** press **Revoke** on its row, and **Revoke** again to confirm. The link stops working. Entries already made with it stay.
+
+### Late entries in Sign-ups
+
+A sign-up made with a late entry key has the tag **Late entry** on the **Sign-ups** tab. Hold the pointer over the tag to read the key's note. Everything else works as for other sign-ups: remember to [put them on the start list](/manager-guide/entries-and-participants/#updateimport-participants).
+
+![Two sign-ups with the tag Late entry on the Sign-ups tab](/assets/images/event-keys/manager-sign-ups-late-entry.png)
+
+### What a late entry key does and doesn't do
+
+- **Anyone who has the link can use it.** The note says who it is for, but nobody is stopped from passing it on. Send it only to the person it is for.
+- **It opens every class in its price group,** at the price group's own prices and with its own rules. It doesn't open other price groups.
+- **It does not open a class that has started or has heats drawn.** The dancer is told to contact you. Add the entry yourself with [**Add sign-up**](/manager-guide/entries-and-participants/#approve-reject-or-cancel-an-entry).
+- **It does not open a full class.** If the class has reached its [limit on sign-ups](/manager-guide/registration-rules/#what-you-can-check), the dancer is told to contact you. You can still add the entry yourself.
+- **A cancelled entry does not give the use back.** Entering the same class again costs another entry on the key. Make a new key if the dancer needs one.
+- **While someone is paying, their entries on the key are held.** If they leave without paying, the key works again within about an hour.
+- **Music can be uploaded late too.** In a class where dancers bring their own music, the late entry can upload it until the key's **Valid until**.
+
+### Charge a late fee
+
+A key has no price of its own. To charge more for late entries, make a price group for them that is never open to everyone, and create the keys there:
+
+1. On the **Prices & dates** tab, tick the price group that late dancers want to enter, and press **Duplicate** below the table. The copy has the same classes and rules.
+2. Name the copy "Late entry".
+3. Under **Opens** and **Closes**, fill in dates that have **already passed**, for example one hour on a day before your ordinary registration opened. The copy is then closed from the start.
+4. Press **Duplicate**.
+5. Open the copy, press **Edit** beside **Price**, fill in the late price and press **Save**.
+6. Create the keys on the copy's **Late entry keys** card, not on the ordinary price group.
+
+If you change the dates of your price groups later, leave this one out. With a closing date in the future it opens to everyone.
+
+## Discount keys
+
+A key can also take a percentage off the price of an entry, for example for a volunteer or for an organization that you have an agreement with. You send it as a link, just like a late entry key. The discount works at once, also while registration is open.
+
+![The Keys card of an open price group: keys with a discount, with late entry, and with both](/assets/images/event-keys/manager-keys-open-period.png)
+
+1. On the **Prices & dates** tab, click the price group. It must not have closed yet: the discount is chosen when the key is made, and a closed price group only offers late entry.
+2. On the **Keys** card, press **Create key**.
+
+   ![The Create key window, with Also lets them register after closing, Number of entries, Discount, Valid until and Note](/assets/images/event-keys/manager-create-key-discount.png)
+3. Tick **Also lets them register after closing** if the key should work as a late entry key too. Leave it empty if the key should only give a discount.
+4. Fill in **Number of entries**. Each entry made with the key uses one of them.
+5. Under **Discount**, fill in a percentage from 1 to 100. It is taken off each entry's price.
+6. Choose **Valid until**, write a **Note** and press **Create key**.
+7. Press **Copy link**, send the link yourself, and press **Done**.
+
+The list, **Copy link** and **Revoke** work as for [late entry keys](#follow-and-revoke-your-keys).
+
+Good to know:
+
+- **100 % means that there is nothing to pay.** The dancer is registered at once, without a payment page.
+- **The discount is not given on entries that an organization pays for.** The dancer or coach is told so, and can register those entries without the key.
+- **The whole cart has to fit the key.** If someone adds more entries than the key has left, they are asked to remove some before they can pay.
+- **Vote4Dance's fee follows the discount.** The 5% is taken on what is actually paid.
+- **Entries made before are not changed.** The discount is only for entries made with the key.
 
 ## Choose the classes
 

@@ -7,6 +7,7 @@ parent: Dancer
 nav_order: 4
 help:
   public.event.registration: ""
+  public.event.registration.late-entry-key: late-entry-and-discount-links
 ---
 
 # Registering for an event
@@ -212,6 +213,66 @@ prices.
 3. The name of the price shows under the class in the cart. To change it, remove the class and add it
    again.
 
+## Late entry and discount links
+
+The organizer can send you, your parent or your coach a link with a **key**. A late entry key lets you
+register after registration has closed. A discount key makes your entry cheaper. A key can do both.
+Ask the organizer if you need one: only they can make it.
+
+### Use the link
+
+1. Open the link. It takes you to the event's **Registration** tab.
+2. If you are not signed in, sign in or create an account. The key is kept meanwhile, in the same
+   browser tab. If you end up in another tab, open the organizer's link again.
+3. Read the box at the top. It says how many entries your key has left, and until when it works.
+   One entry is one class for you, or one class for you and a partner.
+   - **Late entry**: the classes and prices are shown as before registration closed, with the same
+     rules.
+
+     ![The registration page with the box Late entry, and the classes to add](/assets/images/event-keys/registration-late-entry.png){: width="360" }
+   - **A discount**: the classes show the old price and yours.
+
+     ![The registration page with a discount from a key: the old and the new price of each class](/assets/images/event-keys/registration-discount.png){: width="360" }
+4. Press **Add** next to your class.
+5. Check **Your registration**. A discount has a line of its own above the **Total**.
+
+   ![Your registration with a class marked Late entry, the total and the pay button](/assets/images/event-keys/registration-late-entry-pay.png){: width="360" }
+
+   ![Your registration with the discount from the key above the total](/assets/images/event-keys/registration-discount-pay.png){: width="360" }
+6. Press **Pay** with the amount, and pay. If the key covers the whole price, the page says **Nothing
+   to pay.** Press **Register**, and you are registered at once.
+7. The page says **You are registered**, and whether your key is used or has entries left.
+
+   ![You are registered, with the class, the amount and what is left of the key](/assets/images/event-keys/registration-late-entry-done.png){: width="360" }
+
+Good to know:
+
+- **Each class you enter uses one of the key's entries.** If you withdraw later, you don't get it back.
+- **If you leave without paying,** the key works again within about an hour.
+- **Anyone who has the link can use it,** so don't pass it on.
+- **Does the class need your own music?** With a late entry you can upload it until the key stops
+  working. The page says until when.
+- **After a late entry you can't change class yourself,** because registration has closed. Ask the
+  organizer.
+
+### What the messages mean
+
+| What you see | What it means | What to do |
+|---|---|---|
+| "This late entry link doesn't work." | The link matches no key. Part of it may be missing. | Open the whole link again, or ask the organizer to send it again. |
+| "This key was valid until …" | The key has expired. | Ask the organizer for a new one. |
+| "The organizer has withdrawn this key." | The key no longer works. | Contact the organizer. |
+| "This key has been used for all its entries." | There are no entries left on it. | Ask the organizer for another key. |
+| "Your key has … left and you have added …" | You have more classes in the cart than the key has entries. | Remove some, or ask the organizer for another key. |
+| "Someone is paying with this key right now." | The key's last entries are held for a payment that is not finished. It can be your own, in another window. | Finish that payment, or wait. The key works again within about an hour. |
+| "This class has started. Contact the organizer to be added." | The class has started, or its heats are drawn. | Contact the organizer. |
+| "This class is full. Contact the organizer." | The class has no room, and a key doesn't change that. | Contact the organizer. |
+| "Registration is open until …, so you don't need a key." | The key is only for late entry, and registration has not closed yet. | Register as usual. |
+| "The discount does not apply to entries your organization pays for." | Your organization pays for the entry, so the key can't be used for it. | Remove those entries, or press **Register without the key** if the button is there. |
+| "Too many tries." | Several links that don't work were opened. | Wait as long as the page says, and try again. |
+
+To reach the organizer, see [Reaching the organizer](/getting-help/#reaching-the-organizer).
+
 ## Paying
 
 - **The cart shows what you pay before you pay it:** the fee for each dancer and the **Total**.
@@ -324,7 +385,7 @@ To reach the organizer, see [Reaching the organizer](/getting-help/#reaching-the
 | What you see | What it means | What to do |
 |---|---|---|
 | **Registration opens** and a date | Registration has not opened yet. The date is the day it opens. | Come back on that day. |
-| **Registration closed** and a date | Registration is over. The date is the day it closed. | Late entries are up to the organizer: ask the organizer. |
+| **Registration closed** and a date | Registration is over. The date is the day it closed. | Late entries are up to the organizer: ask the organizer. They can send you a link that lets you register anyway. See [Late entry and discount links](#late-entry-and-discount-links). |
 | **Choose your level to see your classes** | Many classes fit you, so the list waits for your level. | Press your level at the top. |
 | **When were you born?**, and classes that say **Needs birthdate** | Your account has no birth date. | Enter it on the page and press **Save**. |
 | **Birthdate missing for** a dancer, when you choose who dances | Your partner has no birth date on their account. | Press **Add birthdate** next to the name and enter it. |

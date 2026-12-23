@@ -9,6 +9,14 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-23
+ ⭐ **New**
+* Scrutineer: Let one dancer or one organization register after closing, without moving any dates. Create a **late entry key** on the price group's page and send its link: registration stays closed for everyone else, and the sign-up gets the tag **Late entry** (see [Late entry keys](/manager-guide/registration-periods/#late-entry-keys))
+* Scrutineer: Give someone a discount on their entries, from 1 to 100 %, with a key that you send as a link (see [Discount keys](/manager-guide/registration-periods/#discount-keys))
+* Registration: With a link from the organizer you can register after registration has closed, or get a discount. The page shows what your key gives, how many entries it has left and until when it works (see [Late entry and discount links](/dancer/registration-for-event/#late-entry-and-discount-links))
+* Sales: Sell a product only to the people you choose. Turn on **With a key only** to take it off the public tickets page, and send a link that opens it. A key can also give 1 to 99 % off a product (see [Product keys](/manager-guide/shop/#product-keys))
+* Public: On an event's **Tickets** page, a link from the organizer can open a product that is not listed for everyone, or give you a discount (see [A link from the organizer](/spectator/buying-tickets/#a-link-from-the-organizer))
+
 ## 2026-12-22
  ⭐ **New**
 * Scrutineer: In **Plan rounds…** → **Arrange the day**, you can now ask for a shortest rest in minutes between a dancer's rounds. Every class the dancer is entered in counts, finals too. The rounds change places inside their blocks, and **Check** says how many dancers still get less rest, and between which rounds (see [Give dancers a rest between their rounds](/manager-guide/competition-setup/#give-dancers-a-rest-between-their-rounds))
