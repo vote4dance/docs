@@ -135,6 +135,7 @@ What the buyer sees is described in [A link from the organizer](/spectator/buyin
 
 - **A key does not reserve anything.** If the product has a limited **Quantity**, the first to pay gets it. The window tells you how many are left when you create the key.
 - **Anyone who has the link can use it.** Send it only to the person it is for.
+- **The link works once the event is public.** Before that, the buyer sees **We couldn't find that event.** Publish the event before you send the link.
 - **A discount is at most 99 %.** The shop can't sell something for nothing.
 - **While someone is paying, their items on the key are held.** If they leave without paying, the key works again.
 - **Vote4Dance's fee follows the discount.** The 5 % is taken on what the buyer actually pays.
