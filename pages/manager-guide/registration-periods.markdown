@@ -201,7 +201,7 @@ The list on the card shows:
 
 A sign-up made with a late entry key has the tag **Late entry** on the **Sign-ups** tab. Hold the pointer over the tag to read the key's note. Everything else works as for other sign-ups: remember to [put them on the start list](/manager-guide/entries-and-participants/#updateimport-participants).
 
-![Two sign-ups with the tag Late entry on the Sign-ups tab](/assets/images/event-keys/manager-sign-ups-late-entry.png)
+![Sign-ups with the tag Late entry on the Sign-ups tab](/assets/images/event-keys/manager-sign-ups-late-entry.png)
 
 ### What a late entry key does and doesn't do
 
@@ -248,6 +248,8 @@ Good to know:
 
 - **100 % means that there is nothing to pay.** The dancer is registered at once, without a payment page.
 - **The discount is not given on entries that an organization pays for.** The dancer or coach is told so, and can register those entries without the key.
+- **An organization that pays later pays the full price.** If a dancer registers with the discount and their organization then pays for the entry, the discount is dropped.
+- **A discount can leave too little to pay by card.** A card payment has a smallest amount (3 kr, or €0.50). If the discount leaves less than that but more than nothing, the dancer is told **This leaves too little to pay by card. Contact the organizer.** Give 100 % instead, or a smaller discount.
 - **The whole cart has to fit the key.** If someone adds more entries than the key has left, they are asked to remove some before they can pay.
 - **Vote4Dance's fee follows the discount.** The 5% is taken on what is actually paid.
 - **Entries made before are not changed.** The discount is only for entries made with the key.

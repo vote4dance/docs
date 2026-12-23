@@ -229,7 +229,7 @@ Ask the organizer if you need one: only they can make it.
    - **Late entry**: the classes and prices are shown as before registration closed, with the same
      rules.
 
-     ![The registration page with the box Late entry, and the classes to add](/assets/images/event-keys/registration-late-entry.png){: width="360" }
+     ![The registration page with the box Late entry, and a class added with the key](/assets/images/event-keys/registration-late-entry.png){: width="360" }
    - **A discount**: the classes show the old price and yours.
 
      ![The registration page with a discount from a key: the old and the new price of each class](/assets/images/event-keys/registration-discount.png){: width="360" }
@@ -243,7 +243,7 @@ Ask the organizer if you need one: only they can make it.
    to pay.** Press **Register**, and you are registered at once.
 7. The page says **You are registered**, and whether your key is used or has entries left.
 
-   ![You are registered, with the class, the amount and what is left of the key](/assets/images/event-keys/registration-late-entry-done.png){: width="360" }
+   ![You are registered, with the class, the amount and a line that says the key is used](/assets/images/event-keys/registration-late-entry-done.png){: width="360" }
 
 Good to know:
 
@@ -269,6 +269,7 @@ Good to know:
 | "This class is full. Contact the organizer." | The class has no room, and a key doesn't change that. | Contact the organizer. |
 | "Registration is open until …, so you don't need a key." | The key is only for late entry, and registration has not closed yet. | Register as usual. |
 | "The discount does not apply to entries your organization pays for." | Your organization pays for the entry, so the key can't be used for it. | Remove those entries, or press **Register without the key** if the button is there. |
+| "This leaves too little to pay by card. Contact the organizer." | With the discount, the amount is smaller than a card payment can be. | Contact the organizer. |
 | "Too many tries." | Several links that don't work were opened. | Wait as long as the page says, and try again. |
 
 To reach the organizer, see [Reaching the organizer](/getting-help/#reaching-the-organizer).
