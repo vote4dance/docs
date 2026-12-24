@@ -46,7 +46,9 @@ are entered in their classes, and you can follow, pay and change every entry fro
    how many dancers you pay for and the **Total**. To take out an entry, press **×** next to it.
 8. Press **Pay** with the amount, and pay. If you don't pay on this page, the button says
    **Register** instead. If the club pays and you do not, see
-   [Sending the entries to the club to pay](#sending-the-entries-to-the-club-to-pay).
+   [Sending the entries to the club to pay](#sending-the-entries-to-the-club-to-pay). A class that the
+   organizer approves first is paid later: see
+   [When the organizer approves a class first](/dancer/registration-for-event/#when-the-organizer-approves-a-class-first).
 9. You land on your club's **Registration** list, with the event open. Check the status of each
    entry. **Only Approved entries dance.**
 

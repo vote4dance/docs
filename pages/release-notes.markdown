@@ -12,6 +12,9 @@ child_nav_order: reversed
 ## 2026-12-24
  🛠️ **Improvements**
 * Public: A dancer's page on the website now shows more: the dancer's club, country and classes, how many competitions, finals and medals they have, their results one competition at a time with the place in each class and who they danced with, their class standing, and who they dance with. **Share** sends the link. On your own page, a note says who it is shown to (see [Open a dancer's page](/dancer/following-dancers/#open-a-dancers-page))
+* Scrutineer: A sign-up in a price group that you approve yourself (**By you**) now always waits for you. Before, it was paid and approved without you when the dancer had it in the same cart as a class that is approved **Directly**. So you may now see sign-ups that are **To approve** and not paid where such a cart used to be paid whole: the dancer pays for them when you have approved them (see [Payment and approval](/manager-guide/registration-periods/#what-each-choice-means))
+* Registration: When the organizer approves some of your classes first, you now pay only for the others when you register. The cart shows both amounts, **Pay now** and **Pay after approval**. Before, everything in the cart was paid at once (see [When the organizer approves a class first](/dancer/registration-for-event/#when-the-organizer-approves-a-class-first))
+* Public: When you pay for a class after the organizer has approved you, **My registration** now says so at once. Before, it could go on asking you to pay for up to a minute (see [What you still have to do](/dancer/my-registration/#what-you-still-have-to-do))
 
 ## 2026-12-23
  ⭐ **New**
