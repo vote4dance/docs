@@ -16,6 +16,7 @@ child_nav_order: reversed
 * Registration: When the organizer approves some of your classes first, you now pay only for the others when you register. The cart shows both amounts, **Pay now** and **Pay after approval**. Before, everything in the cart was paid at once (see [When the organizer approves a class first](/dancer/registration-for-event/#when-the-organizer-approves-a-class-first))
 * Public: When you pay for a class after the organizer has approved you, **My registration** now says so at once. Before, it could go on asking you to pay for up to a minute (see [What you still have to do](/dancer/my-registration/#what-you-still-have-to-do))
 * Judging: In placement judging, in the **Ranked** view, a dancer you drag quickly now lands where you let go. Before, the row could land one place short, or stay where it was, when you lifted your finger fast (see [In the Ranked view](/manager-guide/judges/#in-the-ranked-view))
+* Judging: A mark made at the moment the app was saving earlier marks is now always saved too. Before, it could show on the judge's screen without reaching the scrutineer until the judge submitted (see [Judges](/manager-guide/judges/))
 
 ## 2026-12-23
  ⭐ **New**
