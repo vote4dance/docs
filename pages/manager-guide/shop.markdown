@@ -9,6 +9,7 @@ help:
   organizer.shop: ""
   organizer.shop.products: products
   organizer.shop.orders: orders
+  organizer.shop.keys: product-keys
   manager.event.cafe: the-café
   cafe.event: the-café
 ---
@@ -61,6 +62,7 @@ A bookmark or link to an event's shop in the old Organizer app still works: it o
 |---|---|
 | **Kind** | **Pass**, **Ticket**, **Meal**, **Merch** or **Cafe**. Passes and tickets are what admits someone at the door; meals and merch are handed over at the desk. |
 | **Visibility** | **On sale** puts the product on the public tickets page. **Internal** keeps it off the catalog entirely — staff order it for someone, which is what the café menu is. |
+| **With a key only** | A switch for a product that is **On sale**. It takes the product off the public tickets page and sells it only to people you send a link. See [Product keys](#product-keys). |
 | **Price incl. VAT** | Always the price the buyer pays. |
 | **VAT rate (%)** | Optional. A rate here puts a VAT line on Stripe's receipt; leave it empty if you are not VAT-registered. |
 | **Quantity** | The number you have. Empty means unlimited. Sold and held units are counted against it, so it doubles as capacity. |
@@ -69,11 +71,21 @@ A bookmark or link to an event's shop in the old Organizer app still works: it o
 | **Group** | Products sharing a group are variants of one thing — T-shirt sizes, a meal with a vegetarian option, leader/follower passes. They fold into one row for the buyer and for you. |
 | **Zone / table**, **Size** | Labels for table seats and merch sizes. |
 | **Status** | **Draft**, **Active**, **Paused** or **Archived**. Only **Active** is on sale; **Paused** is "off sale for now" without archiving. |
-| **Image** | Shown on the tickets page. Variants in a group share the first picture among them. Save the product first, then add the picture. |
+| **Image** | Shown on the tickets page. The buyer sees the whole picture and opens it full size with a click or a tap, so a floor plan or a size chart can be read. Variants in a group share the first picture among them. Save the product first, then add the picture. |
 
 ![The Edit product form for a day ticket: Kind, Visibility, Name, Description, Price incl. VAT, VAT rate, Quantity, Max per order, Group, Valid on, Zone / table and Status](/assets/images/shop/product-editor.png)
 
 A product that has been sold is never deleted — it is archived, so the tickets already out there keep their name, price and VAT rate as they were sold.
+
+### Seats at numbered tables
+
+To let buyers choose their table, make one ticket per table:
+
+1. Name each ticket after its table, such as *Table 1*, and set **Quantity** to the number of seats at it.
+2. Give the tables the same **Group**. With many tables, a group per side of the floor keeps each list short.
+3. Add a floor plan as the **Image** of one table in each group.
+
+The buyer sees the group with its floor plan, opens the plan full size, picks a table and chooses how many seats.
 
 ### Checking the public page
 
@@ -89,6 +101,56 @@ The **Tickets** tab only shows in the event's tabs while something is on sale. A
 Both have a **Back to the event** button. If the event has never had anything on sale, the link goes to the event's overview.
 
 ![The Tickets tab after the sales window: Sales have closed, when orders closed, who to contact, and Back to the event](/assets/images/shop/tickets-sales-closed.png)
+
+## Product keys
+
+A **key** is a link that you send to someone yourself. It does one or both of two things:
+
+- **It opens a product that nobody else can buy.** Use it for a table that is meant for a sponsor's guests, or tickets for the judges' families.
+- **It takes a percentage off a product,** also one that everyone can buy.
+
+![The keys of a product, unfolded under its row: note, what the key gives, how many are used, valid until and who used it](/assets/images/event-keys/shop-product-keys.png)
+
+### Sell a product with a key only
+
+1. In the shop, open the **Products** tab and press **Edit** on the product, or create a new one.
+2. Under **Visibility**, choose **On sale**. The switch **With a key only** appears.
+3. Turn on **With a key only** and press **Save changes**. For a new product, the button is **Create product**.
+
+The product is no longer on the public tickets page, and its row has the tag **With a key only**. Its **Status** still has to be **Active** to be sold. The check-in desk can still sell it, without a key.
+
+### Create a product key
+
+1. On the **Products** tab, press **Keys** on the row of the product. If it has variants, press **Keys** on the variant, for example one of the tables. The keys unfold under the row.
+2. Press **Create key**.
+
+   ![The Create key window for a product, with Number of items, Discount, Valid until and Note](/assets/images/event-keys/shop-create-key.png)
+3. Fill in **Number of items**. One item is one ticket or pass. Give someone one key for several.
+4. Under **Discount**, fill in a percentage from 1 to 99. For a product that is sold with a key only, you can leave it empty: the buyer then pays the full price.
+5. Under **Valid until**, choose the last day and time the key works, at the latest when sales of the product end.
+6. Write a **Note** that says who the key is for, for example "Robin Dahl, sponsor guests". Only you see it.
+7. Press **Create key**. The window **Key created** shows the **Link**.
+8. Press **Copy link**, send the link yourself, and press **Done**.
+
+What the buyer sees is described in [A link from the organizer](/spectator/buying-tickets/#a-link-from-the-organizer).
+
+### Follow and revoke product keys
+
+**Keys** on the product's row shows how many keys it has, for example **Keys (4)**. The list says what each key **Gives**, how many items are **Used**, until when it is valid, and **Used by** whom.
+
+- **To send the link again,** press **Copy link**.
+- **To stop a key,** press **Revoke** and confirm. The link stops working and can't be turned on again. What was already bought with it is kept.
+
+### Good to know about product keys
+
+- **A key does not reserve anything.** If the product has a limited **Quantity**, the first to pay gets it. The window tells you how many are left when you create the key.
+- **Anyone who has the link can use it.** Send it only to the person it is for.
+- **The link works once the event is public.** Before that, the buyer sees **We couldn't find that event.** Publish the event before you send the link.
+- **A discount is at most 99 %.** The shop can't sell something for nothing.
+- **While someone is paying, their items on the key are held.** If they leave without paying, the key works again.
+- **Vote4Dance's fee follows the discount.** The 5 % is taken on what the buyer actually pays.
+
+For a discount on an entry fee, or to let a dancer register after closing, see [Late entry keys](/manager-guide/registration-periods/#late-entry-keys) and [Discount keys](/manager-guide/registration-periods/#discount-keys).
 
 ## Orders
 
@@ -189,4 +251,4 @@ If an event sells in more than one currency, the totals are shown for each curre
 
 ## Not in this version
 
-Seat maps, ticket transfers between accounts, discount codes, waitlists and role-balanced passes are not built yet. Table seats are sold as tickets with a zone label.
+Seat maps, ticket transfers between accounts, discount codes that the buyer types in, waitlists and role-balanced passes are not built yet. To give someone a discount, send them a [product key](#product-keys). Table seats are sold as tickets with a zone label.

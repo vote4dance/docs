@@ -17,6 +17,8 @@ Open the event from the start page or the organizer's link, and pick the **Ticke
 
 What is on sale is grouped as passes, day tickets, meals, tables and merch. Each line shows the price including VAT, how many are left when the organizer set a limit, and until when it is on sale. Sizes and variants — a T-shirt size, a vegetarian meal — sit together under one heading.
 
+Click or tap a picture to see it full size. When the organizer sells seats at tables, this is where you read the floor plan before you pick a table.
+
 ## Choose and pay
 
 Add what you want; the order sums up as you go.
@@ -28,6 +30,37 @@ Add what you want; the order sums up as you go.
 ![Your order with three items, the total, the seller's name and the button Log in and pay](/assets/images/shop/order.png)
 
 Your order is held for 30 minutes while you pay. If you close the page mid-payment, the order waits on the Tickets page and updates itself as soon as the payment goes through.
+
+## A link from the organizer
+
+The organizer can send you a link with a **key**. It opens a product that is not listed for everyone, such as a seat at a certain table, or gives you a discount.
+
+1. Open the link. It takes you to the event's **Tickets** page.
+2. Sign in, or create a free account, if the page asks you to. The key is kept meanwhile, in the same browser tab. If you end up in another tab, open the organizer's link again.
+3. Read the box at the top. It says what your key does, how many items it has left and until when it works. The product is marked **With your key**.
+
+   ![The Tickets page with the box Your key opens and the product marked With your key](/assets/images/event-keys/tickets-key-product.png){: width="360" }
+
+   With a discount, you see the old price and yours.
+
+   ![The Tickets page with a discount from a key: the old and the new price](/assets/images/event-keys/tickets-key-discount.png){: width="360" }
+4. Add what you want. You can buy other things in the same order. The discount is only for the product the key is for.
+5. Check **Your order**. The discount has a line of its own above the **Total**.
+
+   ![Your order with a line for the discount from the key, and the total](/assets/images/event-keys/tickets-key-order.png){: width="360" }
+6. Pay as usual. If you leave without paying, your key works again.
+
+A key does not reserve anything for you. If only a few are left, the first to pay gets them.
+
+| What you see | What to do |
+|---|---|
+| "This link doesn't work. Ask the organizer to send it again." | Check that you opened the whole link. If you did, ask the organizer. |
+| "This key was valid until …" | The key has expired. Ask the organizer for a new one. |
+| "The organizer has withdrawn this key." | Ask the organizer. |
+| "This key has been used for all its items." | Ask the organizer for another key if you need more. |
+| "Your key has … left and you have added …" | Remove some, or ask the organizer for another key. |
+| "Someone is paying with this key right now." | Wait. If they don't finish, the key works again within about an hour. |
+| The product is sold out, or its sales have ended | Contact the organizer. If it is sold out, your key has not been used. |
 
 ## Your tickets
 

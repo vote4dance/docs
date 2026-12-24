@@ -35,7 +35,7 @@ A **sign-up** (or registration) is what a dancer or club submits. An **entry** o
 | Page | What is on it |
 |---|---|
 | **Registration and check-in** (this page) | The whole path, and the Registration page with its six tabs. |
-| [Prices and dates](/manager-guide/registration-periods/) | Price groups: when registration is open, prices, early-bird and late prices, payment, the classes, who can enter, places and team names. |
+| [Prices and dates](/manager-guide/registration-periods/) | Price groups: when registration is open, prices, early-bird and late prices, late entry and discount keys, payment, the classes, who can enter, places and team names. |
 | [Registration rules](/manager-guide/registration-rules/) | Who can sign up: age, size, country, level, sign-up limits, questions, and the sign-ups that break a rule. |
 | [Entries and participants](/manager-guide/entries-and-participants/) | Approving sign-ups, payments and refunds, which club a dancer represents, organizations that sign and pay for their dancers, and keeping the sign-ups and the start list in step. |
 | [Start numbers](/manager-guide/start-numbers/) | Numbering one class or the whole competition, the options, and printing. |

@@ -34,7 +34,7 @@ On the website, the page shows:
 - **The numbers**: how many competitions and finals the dancer has danced, and how many first, second and third places they have. An entry that was withdrawn or disqualified is not counted.
 - **Results**: one competition at a time, the newest first. Each class shows the place out of the number of entries, and who the dancer danced with. Click a class to open its result at that event, or the competition's name to open the event. **Show all … competitions** brings up the ones before the five newest.
 - **Class standing**: the class each of the dancer's couples or teams is in, their place in the ranking, and the points towards the next class.
-- **Dances with**: the dancer's partners and teams. Click a partner to open their page. The button at the end of the row opens the couple's [team page](/school-club/team-pages/).
+- **Dances with**: the dancer's partners and teams. Click a partner to open their page. The button at the end of the row opens the couple's [team page](/school-club/team-pages/). A partner whose own page you can't open is left out.
 
 A dancer's page only shows events that are public, and never an event the organizer keeps to itself.
 

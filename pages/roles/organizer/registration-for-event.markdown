@@ -110,6 +110,7 @@ Then assign start numbers and add the participants to the first rounds. See
 |---|---|
 | Nobody can register | Check that the event is published **and** that a price group is open today. You need both. |
 | A dancer cannot see or enter a class | Check the **Classes** of the price group. Then check the class's Federation Class: the dancer's age, license or dance role may not fit. The class list shows the dancer the reason. |
+| A dancer asks to register after closing | Leave the dates as they are and send a link that only lets that dancer in. See [Late entry keys](/manager-guide/registration-periods/#late-entry-keys). |
 | Entries stay on **Waiting for the organization** | The organization has not signed them. On the **Payments** tab, press **By organization**, then **Remind** with the number of organizations. Dancers without an organization are not held up. |
 | A club says it paid, but the entry is still **Signed** | With manual payment, press **Mark paid…** on the club's row under **Payments**, **By organization**, once the money has arrived. See [Mark an organization as paid](/manager-guide/entries-and-participants/#mark-an-organization-as-paid-manual-payment). |
 | A sign-up is stuck on **To approve** | The price group says that sign-ups are approved **By you**. If it is paid outside Vote4Dance, approve it once you have received the payment. |

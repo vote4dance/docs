@@ -9,9 +9,26 @@ child_nav_order: reversed
 ---
 
 # Release notes
-## 2026-12-23
+## 2026-12-24
  🛠️ **Improvements**
 * Public: A dancer's page on the website now shows more: the dancer's club, country and classes, how many competitions, finals and medals they have, their results one competition at a time with the place in each class and who they danced with, their class standing, and who they dance with. **Share** sends the link. On your own page, a note says who it is shown to (see [Open a dancer's page](/dancer/following-dancers/#open-a-dancers-page))
+
+## 2026-12-23
+ ⭐ **New**
+* Scrutineer: Let one dancer or one organization register after closing, without moving any dates. Create a **late entry key** on the price group's page and send its link: registration stays closed for everyone else, and the sign-up gets the tag **Late entry** (see [Late entry keys](/manager-guide/registration-periods/#late-entry-keys))
+* Scrutineer: Give someone a discount on their entries, from 1 to 100 %, with a key that you send as a link (see [Discount keys](/manager-guide/registration-periods/#discount-keys))
+* Registration: With a link from the organizer you can register after registration has closed, or get a discount. The page shows what your key gives, how many entries it has left and until when it works (see [Late entry and discount links](/dancer/registration-for-event/#late-entry-and-discount-links))
+* Sales: Sell a product only to the people you choose. Turn on **With a key only** to take it off the public tickets page, and send a link that opens it. A key can also give 1 to 99 % off a product (see [Product keys](/manager-guide/shop/#product-keys))
+* Public: On an event's **Tickets** page, a link from the organizer can open a product that is not listed for everyone, or give you a discount (see [A link from the organizer](/spectator/buying-tickets/#a-link-from-the-organizer))
+* Scrutineer: In **Edit registration** you can now choose who leads a couple. The other dancer becomes the follower, and the couple is named with the leader first: in the sign-ups, and on the start list after the next **Update the start list…**. Use this instead of swapping the names on the start list (see [Choose who leads a couple](/manager-guide/entries-and-participants/#choose-who-leads-a-couple))
+
+ 🛠️ **Improvements**
+* Scrutineer: A couple where only one dancer has a dance role is now named with that dancer first. Before, the dancer with no role came first (see [Choose who leads a couple](/manager-guide/entries-and-participants/#choose-who-leads-a-couple))
+* Scrutineer: After **Update the start list…**, the **Participants** page shows changed names, organizations and start numbers at once. Before, a class that was open kept the old ones until the page was reloaded (see [Update the start list from the sign-ups](/manager-guide/entries-and-participants/#updateimport-participants))
+* Scrutineer: Saving **Edit registration** in a class that names the dancers no longer writes the couple's or team's own name on the sign-up when nobody typed one. Before, that name could replace the dancers' names in the list and on the start list (see [Choose who leads a couple](/manager-guide/entries-and-participants/#choose-who-leads-a-couple))
+* Scrutineer: A round with sub-rounds, for example one for each dance, now has **Apply to child rounds** under **Round number** too, not only under **Number of heats**. The round and its sub-rounds get the number in one step (see [Give sub-rounds the same number of heats or round number](/manager-guide/competition-setup/#give-sub-rounds-the-same-number-of-heats-or-round-number))
+* Public: On an event's **Tickets** tab, a ticket's picture now shows whole instead of as a small cropped square, and a click or a tap opens it full size, so a floor plan of the tables can be read. When a ticket has more than three variants, such as one ticket per table, every choice now fits on a computer screen; before, the last ones were cut off and could not be chosen (see [Buying tickets](/spectator/buying-tickets/#find-the-event)).
+* Scrutineer: On **Participants**, a leader who dances with one partner in one class and another partner in another class keeps one start number, and is no longer marked **Same number as another entry**. Before, the page also said "Number … is used twice" and offered to give one of the entries a new number. Two different leaders with the same number are still marked (see [Numbering one class at a time](/manager-guide/start-numbers/#numbering-one-class-at-a-time))
 
 ## 2026-12-22
  ⭐ **New**
