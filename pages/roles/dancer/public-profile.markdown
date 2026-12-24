@@ -54,6 +54,8 @@ You and your family always see your profile, whatever you choose. Someone who ma
 
 **Only me** goes further. The public start lists, rounds, heats and results, and the registrations listed before the start list is out, leave your name out: your entry shows its start number, your club and your partner, if you have one. The judges and the organizer, and the event's own screens, still show your full name. Your name is otherwise shown in full, whatever your age.
 
+Your choice also decides who finds you in the team search and sees your name on a team's own screen in the app. Someone who may not see your profile sees the team without your name, and finds nothing when they search for it. Your teammates, your guardians and the leaders of the team's club always see the whole team. So do the people who work with entries: organizers, check-in staff and your federation.
+
 ![A public start list where one dancer's name is left out: the entry shows its start number and club](/assets/images/minors/startlist-hidden-name.png)
 
 ![A registration listed before the start list is out, for a couple where one dancer's profile is set to Only me: only the partner's name is shown](/assets/images/minors/registrations-hidden-name.png)
@@ -94,7 +96,7 @@ A young dancer's profile is kept to fewer people, whatever is chosen:
 
 The choices above that limit are not offered. On the day a dancer turns 13 or 16, the limit moves with them. From 16 the dancer approves their own followers; until they turn 18, a guardian can approve them too.
 
-Dancers aged 13 to 15 show with the first letter of their last name, such as **Ella N.**, on their profile, start lists and team pages. Their family and the people in their own club see the whole name.
+Dancers aged 13 to 15 show with the first letter of their last name, such as **Ella N.**, on their profile, start lists, team pages and in the team search. Their family and the people in their own club see the whole name.
 
 ### As a guardian
 
