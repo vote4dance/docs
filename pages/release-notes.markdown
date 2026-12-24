@@ -23,6 +23,7 @@ child_nav_order: reversed
 * Judging: In placement judging, in the **Ranked** view, a dancer you drag quickly now lands where you let go. Before, the row could land one place short, or stay where it was, when you lifted your finger fast (see [In the Ranked view](/manager-guide/judges/#in-the-ranked-view))
 * Judging: A mark made at the moment the app was saving earlier marks is now always saved too. Before, it could show on the judge's screen without being saved, and **Submit results** could then answer "Results mismatch, make an update and retry" (see [Judges](/manager-guide/judges/))
 * Public: The team search now follows each dancer's choice under **Who sees my profile**. A dancer whose profile you may not see is left out, and a dancer aged 13 to 15 shows with the first letter of the last name. Teammates, guardians, organizers, check-in staff and federations still see the full names (see [Choose who sees your profile](/dancer/public-profile/#choose-who-sees-your-profile))
+* Judging: In one-to-five rounds, the **−**, **+**, dress color and warning buttons now stay on the same row as the dancer's 1–5 buttons on tablets and most phones. Before, they often moved to a row of their own, so fewer dancers fit on the screen. The counts under each heat now stand right under the button they count (see [The judge's own notes](/manager-guide/judges/#the-judges-own-notes))
 
 ## 2026-12-23
  ⭐ **New**
