@@ -17,6 +17,7 @@ child_nav_order: reversed
 * Public: When you pay for a class after the organizer has approved you, **My registration** now says so at once. Before, it could go on asking you to pay for up to a minute (see [What you still have to do](/dancer/my-registration/#what-you-still-have-to-do))
 * Judging: In placement judging, in the **Ranked** view, a dancer you drag quickly now lands where you let go. Before, the row could land one place short, or stay where it was, when you lifted your finger fast (see [In the Ranked view](/manager-guide/judges/#in-the-ranked-view))
 * Judging: A mark made at the moment the app was saving earlier marks is now always saved too. Before, it could show on the judge's screen without reaching the scrutineer until the judge submitted (see [Judges](/manager-guide/judges/))
+* Public: The team search now follows each dancer's choice under **Who sees my profile**. A dancer whose profile you may not see is left out, and a dancer aged 13 to 15 shows with the first letter of the last name. Teammates, guardians, organizers, check-in staff and federations still see the full names (see [Choose who sees your profile](/dancer/public-profile/#choose-who-sees-your-profile))
 
 ## 2026-12-23
  ⭐ **New**
