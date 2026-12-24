@@ -296,7 +296,7 @@ A class in this price group can be entered when one of these is true:
 
 Two classes danced in the same format are two ordinary entries. A solo dancer in Latin C and Standard B pays the ordinary price for both.
 
-The ordinary and the extra entry can be in the same cart. An ordinary entry that someone has in an unpaid checkout doesn't count until it is paid.
+The ordinary and the extra entry can be in the same cart. If only the ordinary one is paid by card, the extra one is cancelled when the dancer doesn't pay (see [Payment and approval](#what-each-choice-means)). An ordinary entry that someone has in an unpaid checkout doesn't count until it is paid.
 
 - **You and the check-in desk can make exceptions.** You see the same warning, but can add the entry anyway.
 - **Entries made before you turned it on stay.** An extra entry without an ordinary one, also when the ordinary entry is withdrawn later, gets the tag **Breaks a rule** on the **Sign-ups** tab. Nothing is withdrawn and no price is changed. See [Sign-ups that break a rule](/manager-guide/entries-and-participants/#sign-ups-that-break-a-rule).
@@ -335,6 +335,14 @@ If you don't need to decide who gets into a class, choose **Directly** for its p
 **When only some of the classes are paid by card.** A cart can also hold classes from price groups paid **By card, online** and price groups paid **Outside Vote4Dance**. The dancer then pays by card only for the first ones. The others are signed up as soon as the dancer presses **Pay**, also when the dancer leaves the payment page without paying. With **Directly** they are **Approved** at once, just as when they are signed up on their own, and they stay unpaid until you have the money and [mark them as paid](/manager-guide/entries-and-participants/#when-the-money-is-paid-to-you-outside-vote4dance).
 
 The cart marks these classes **Not paid by card** and shows their amount as **Pay as the organizer describes**, followed by what you wrote under **Shown to dancers**. The confirmation e-mail has the same text, so write there how you want to be paid.
+
+**When an extra class needs the one paid by card.** An entry in a price group for [extra classes only](#a-lower-price-for-extra-entries), or in a [doubled class](/federation/divisions/#doubling-extra-classes), is only allowed beside the dancer's ordinary class. When the ordinary class is paid **By card, online** and the extra one is paid **Outside Vote4Dance**, approved **By you** or signed by an organization first, the extra one is signed up as soon as the dancer presses **Pay**, and depends on that payment:
+
+- **The dancer pays:** both sign-ups stay.
+- **The dancer doesn't pay:** the extra sign-up becomes **Cancelled**, also if you have approved it meanwhile. It happens at once when the dancer goes back from the payment page, and otherwise within about an hour. A sign-up you have marked as paid stays.
+- **The dancer has another ordinary class at the event that is enough:** the extra sign-up stays either way.
+
+Dancers see it before they pay: the cart marks the class **Depends on the card payment**. While the dancer is paying, the extra sign-up can have the tag **Breaks a rule**, because the ordinary class isn't there yet. You don't need to do anything about it.
 
 ### When organizations sign
 

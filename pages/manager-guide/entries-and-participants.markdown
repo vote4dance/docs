@@ -205,6 +205,7 @@ These rules are checked, the same ones as when someone registers:
 Good to know:
 
 - The tag only tells you. Sign-ups stay as they are until someone changes them.
+- An extra class can have the tag while the dancer is paying for the ordinary one by card. When the payment is made the tag goes away, and when it isn't the sign-up is cancelled (see [Payment and approval](/manager-guide/registration-periods/#what-each-choice-means)).
 - Licenses kept in another system are not looked up again; the license saved in Vote4Dance counts.
 - A competition is checked until its day has passed. Points won at the competition itself don't count against its own sign-ups.
 - Entries already on the start list are checked too, on [Problems](/manager-guide/validator/#participants-that-break-a-rule).
