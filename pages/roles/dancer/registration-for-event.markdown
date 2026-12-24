@@ -297,7 +297,8 @@ To reach the organizer, see [Reaching the organizer](/getting-help/#reaching-the
   nobody pays twice.
 - If you leave the payment page without paying, you are not registered for the classes you were paying
   for. Go back with the arrow on the payment page, and you are on the registration page again with your
-  cart.
+  cart. A class marked **Depends on the card payment** goes with them: see
+  [When a class depends on the card payment](#when-a-class-depends-on-the-card-payment).
 - **Nothing is refunded automatically.** See
   [Cancelling a registration](#cancelling-a-registration).
 - **The receipt comes by e-mail**, to the account that paid. See
@@ -330,7 +331,9 @@ Good to know:
 
 - **On a phone**, the bar at the bottom shows what you pay now, for example **SEK 250 now**.
 - **If you leave the payment page without paying**, the classes that wait for the organizer are
-  registered all the same. The others are still in your cart.
+  registered all the same, unless they are marked
+  [**Depends on the card payment**](#when-a-class-depends-on-the-card-payment). The others are still in
+  your cart.
 - **If the classes are free**, the ones that wait for the organizer wait all the same.
 
 ### When some classes are not paid by card
@@ -357,9 +360,30 @@ Good to know:
   at once, just as when you register for them on their own. If the organizer approves a class first, it
   is marked **Needs the organizer's approval** instead, and waits for the organizer.
 - **If you leave the payment page without paying**, the classes marked **Not paid by card** are registered
-  all the same. The others are still in your cart. If you change your mind about a class you are
-  registered for, see [Cancelling a registration](#cancelling-a-registration).
+  all the same, unless they are also marked
+  [**Depends on the card payment**](#when-a-class-depends-on-the-card-payment). The others are still in
+  your cart. If you change your mind about a class you are registered for, see
+  [Cancelling a registration](#cancelling-a-registration).
 - **On a phone**, the bar at the bottom shows what you pay now, for example **SEK 250 now**.
+
+### When a class depends on the card payment
+
+Some classes are only allowed together with another one: an
+[extra entry at a lower price](#a-lower-price-for-an-extra-entry), or a class you
+[double](#dancing-an-extra-class-doubling). When you pay for your ordinary class by card, and the extra
+one is not part of that payment, the cart marks the extra class **Depends on the card payment**.
+
+![Your registration with a couple class to pay by card, and a solo marked Not paid by card and Depends on the card payment. Above the button it says that 1 entry is only allowed together with what you pay by card, and is withdrawn if that isn't paid](/assets/images/registration/cart-depends-on-card-payment.png)
+
+- **If you pay**, you are registered for both classes.
+- **If you go back from the payment page without paying**, you are registered for neither. Both classes
+  are in your cart again. Press **Pay** when you are ready, and both are sent again.
+- **If you close the payment page instead**, you are still registered for the extra class until the
+  payment page stops working, after about an hour. Open the event's **Registration** tab and pay for your
+  ordinary class before that, and you keep both.
+- **If another class is enough for it**, one you are already registered for or one in the cart that is not
+  paid by card, the extra class doesn't depend on the payment. It isn't marked, and you are registered for
+  it whether you pay or not.
 
 ## What your status means
 
@@ -627,6 +651,8 @@ which classes can be combined, and at which events.
 - **If you remove your ordinary class from the cart,** the extra class is removed with it.
 - **You have to dance your ordinary class too.** To withdraw from it, or change to another class,
   withdraw from the extra class first.
+- **If only your ordinary class is paid by card**, you keep the extra one only if you make that payment. See
+  [When a class depends on the card payment](#when-a-class-depends-on-the-card-payment).
 - **If you are already registered** in your ordinary class, you can add the extra class later, as
   long as registration is open.
 - **No extra class is offered?** Then your federation doesn't allow it for your class at this event,
@@ -653,6 +679,8 @@ Good to know:
   ordinary price.
 
   ![The cart says that the price is for an extra entry only, with a button for the ordinary price](/assets/images/registration/extra-entry-cart.png)
+- **If only the ordinary class is paid by card**, you keep the extra one only if you make that payment. See
+  [When a class depends on the card payment](#when-a-class-depends-on-the-card-payment).
 - **Two solo classes**, such as one in Latin and one in Standard, are two ordinary entries.
 - **Myself and an organization have a cart each.** The ordinary and the extra entry must be in the
   same cart, or the ordinary one already registered.
