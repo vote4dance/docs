@@ -9,6 +9,10 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-24
+ 🛠️ **Improvements**
+* Public: A dancer's page on the website now shows more: the dancer's club, country and classes, how many competitions, finals and medals they have, their results one competition at a time with the place in each class and who they danced with, their class standing, and who they dance with. **Share** sends the link. On your own page, a note says who it is shown to (see [Open a dancer's page](/dancer/following-dancers/#open-a-dancers-page))
+
 ## 2026-12-23
  ⭐ **New**
 * Scrutineer: Let one dancer or one organization register after closing, without moving any dates. Create a **late entry key** on the price group's page and send its link: registration stays closed for everyone else, and the sign-up gets the tag **Late entry** (see [Late entry keys](/manager-guide/registration-periods/#late-entry-keys))
