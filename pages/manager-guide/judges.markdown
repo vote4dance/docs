@@ -333,6 +333,8 @@ The icons have no labels and no set meaning. Each judge decides what an icon sta
 
 On some rounds the judge can switch between **Start number** and **Ranked** above the dancers. **Ranked** orders the dancers by the mark the judge has given them. Dancers with the same mark are ordered by their count, where the round has **−** and **+**. On other rounds they are ordered by their note icons: each green icon counts one up and each red icon one down.
 
+In placement judging, **Ranked** lists the dancers from first place down, and the judge changes the placements by dragging a dancer up or down in the list.
+
 ### Who sees them
 
 - The colors, the pattern and the note icons are only shown to the judge who set them.
