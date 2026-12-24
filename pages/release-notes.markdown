@@ -15,6 +15,7 @@ child_nav_order: reversed
 * Scrutineer: A sign-up in a price group that you approve yourself (**By you**) now always waits for you. Before, it was paid and approved without you when the dancer had it in the same cart as a class that is approved **Directly**. So you may now see sign-ups that are **To approve** and not paid where such a cart used to be paid whole: the dancer pays for them when you have approved them (see [Payment and approval](/manager-guide/registration-periods/#what-each-choice-means))
 * Registration: When the organizer approves some of your classes first, you now pay only for the others when you register. The cart shows both amounts, **Pay now** and **Pay after approval**. Before, everything in the cart was paid at once (see [When the organizer approves a class first](/dancer/registration-for-event/#when-the-organizer-approves-a-class-first))
 * Public: When you pay for a class after the organizer has approved you, **My registration** now says so at once. Before, it could go on asking you to pay for up to a minute (see [What you still have to do](/dancer/my-registration/#what-you-still-have-to-do))
+* Public: The team search now follows each dancer's choice under **Who sees my profile**. A dancer whose profile you may not see is left out, and a dancer aged 13 to 15 shows with the first letter of the last name. Teammates, guardians, organizers, check-in staff and federations still see the full names (see [Choose who sees your profile](/dancer/public-profile/#choose-who-sees-your-profile))
 
 ## 2026-12-23
  ⭐ **New**
