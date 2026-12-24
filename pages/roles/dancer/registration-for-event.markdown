@@ -186,7 +186,7 @@ enter it for you.
 ## Entering several classes
 
 - **Add them all before you pay**, solo and couple classes together. One payment covers the whole
-  cart.
+  cart, except the classes [the organizer approves first](#when-the-organizer-approves-a-class-first).
 - **To remove a class** before you pay, press **×** next to it. If you dance an extra class that needs
   the one you remove, the extra class is removed too, and the cart says so.
 - **The cart is kept** in the same browser for a day after your last change, also if you close the
@@ -277,12 +277,13 @@ To reach the organizer, see [Reaching the organizer](/getting-help/#reaching-the
 ## Paying
 
 - **The cart shows what you pay before you pay it:** the fee for each dancer and the **Total**.
-- **Pay** with the amount pays for everything in the cart at once. If you withdraw, the
+- **Pay** with the amount pays for everything in the cart at once, except the classes
+  [the organizer approves first](#when-the-organizer-approves-a-class-first). If you withdraw, the
   payment isn't refunded automatically. If the cart can't show the exact price, the button says **Pay now**, and you see the amount
   on the payment page.
 - **Register** registers you without paying on this page:
   - If the organizer approves entries first, you pay from **My registration** once you are
-    approved.
+    approved. The cart shows the amount as **Pay after approval**.
   - If the organizer takes payment their own way, for example by bank transfer, the cart shows
     the **Total** and the organizer's instructions. They are on **My registration** too.
   - If the classes are free, there is nothing to pay.
@@ -292,8 +293,9 @@ To reach the organizer, see [Reaching the organizer](/getting-help/#reaching-the
   [When your organization signs your entry](#when-your-organization-signs-your-entry).
 - Where the event charges per dancer, a part that has already been paid is taken into account, so
   nobody pays twice.
-- If you leave the payment page without paying, you are not registered. Go back with the arrow on the
-  payment page, and you are on the registration page again with your cart.
+- If you leave the payment page without paying, you are not registered for the classes you were paying
+  for. Go back with the arrow on the payment page, and you are on the registration page again with your
+  cart.
 - **Nothing is refunded automatically.** See
   [Cancelling a registration](#cancelling-a-registration).
 - **The receipt comes by e-mail**, to the account that paid. See
@@ -301,6 +303,33 @@ To reach the organizer, see [Reaching the organizer](/getting-help/#reaching-the
 
 What you still have to pay, and the **Pay now** button after you have registered, are on
 [My registration](/dancer/my-registration/#what-you-still-have-to-do).
+
+### When the organizer approves a class first
+
+Some organizers decide by hand who gets into a class, for example to have as many leaders as
+followers. You register for such a class as usual, but you don't pay for it until the organizer has
+approved you.
+
+When your cart also has classes that are approved as soon as you pay, the ones that wait are marked
+**Needs the organizer's approval**, and the cart shows two amounts:
+
+- **Pay now** is what you pay today. The button has the same amount.
+- **Pay after approval** is for the classes that wait for the organizer.
+
+![Your registration with two classes: one to pay now, and one that needs the organizer's approval and is paid after that. The button has the first amount only](/assets/images/registration/cart-pay-after-approval.png)
+
+1. Press **Pay** with the amount, and pay.
+2. You land on **My registration**. The classes you paid for are **Approved**. The others are
+   registered too, as **Preliminary**.
+3. When the organizer has approved you, **My registration** shows what is left to pay. Press
+   **Pay now** and pay for the rest.
+
+Good to know:
+
+- **On a phone**, the bar at the bottom shows what you pay now, for example **SEK 250 now**.
+- **If you leave the payment page without paying**, the classes that wait for the organizer are
+  registered all the same. The others are still in your cart.
+- **If the classes are free**, the ones that wait for the organizer wait all the same.
 
 ## What your status means
 

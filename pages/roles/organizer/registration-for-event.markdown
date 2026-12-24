@@ -43,7 +43,7 @@ and set:
 | **Name** and **Open** | What it is called, and when it opens and closes. |
 | **How is it paid?** | **By card, online** with Stripe, **Outside Vote4Dance**, or **Free**. An organization that registers entries pays them with **Pay now** on its registration list, and gets a receipt and an invoice made out to the organization. |
 | **The organization signs the entries** | Optional. Dancers' entries wait until their club or organization has signed them, and the organization can pay them together. See [Organizations sign their dancers' entries](/manager-guide/entries-and-participants/#organizations-sign-their-dancers-entries). |
-| **How are sign-ups approved?** | **By you**: you approve each sign-up. **Directly**: sign-ups are approved without you (with card payment, once paid). |
+| **How are sign-ups approved?** | **By you**: you approve each sign-up (with card payment, the dancer pays after that). **Directly**: sign-ups are approved without you (with card payment, once paid). |
 | **What is the price for?**, **Currency** and **Price** | What dancers pay, with steps for more classes if you like. |
 
 Press **Add price group** again, and its own page opens. There you set the rest:

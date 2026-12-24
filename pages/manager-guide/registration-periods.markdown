@@ -326,6 +326,12 @@ Open the price group and press **Edit** beside **Payment**.
 
 **Card payment that you approve yourself.** With **By card, online** and **By you**, the dancer does not pay when signing up. The button is **Register**, the dancer reads "Registration completed - pay later", and the sign-up is **To approve** and unpaid. When you have set it to **Approved**, the dancer's own page for the event has a button to pay, **Pay for your classes** or **Pay** with the amount. Until then that page says "Waiting for the organizer to approve your registration", and a payment is refused with "Registration must be approved before payment".
 
+**When a dancer signs up for both kinds at once.** One cart can hold classes from several price groups. If some are approved **Directly** and others **By you**, the dancer pays only for the first ones. The others are signed up at the same time, but are **To approve** and unpaid, so a payment never approves a sign-up that you want to decide on. Dancers see it before they pay: the cart shows one amount as **Pay now** and the other as **Pay after approval**. They pay the rest when you have approved them.
+
+![Two sign-ups by the same dancer: the one approved directly is Approved and paid, the other is To approve and not paid](/assets/images/registration/sign-ups-one-to-approve.png)
+
+If you don't need to decide who gets into a class, choose **Directly** for its price group. Then it is paid at once, together with the rest of the cart.
+
 ### When organizations sign
 
 Turn on **The organization signs the entries** to have clubs, schools and other organizations sign for their dancers, and choose under **Who pays?** whether the organization pays for all of them together or each dancer pays. The steps are on [Organizations sign their dancers' entries](/manager-guide/entries-and-participants/#organizations-sign-their-dancers-entries).
@@ -335,6 +341,8 @@ Approval then follows the signing and the payment, whatever you chose under **Ho
 - **By card, online:** a sign-up is approved when it is paid.
 - **Outside Vote4Dance:** a signed sign-up waits until you have registered the payment.
 - **Free:** a sign-up is approved when the organization has signed it.
+
+A dancer without an organization has nobody who signs. Their sign-up follows what you chose under **How are sign-ups approved?**
 
 An organization that signs up its dancers itself pays with **Pay now** on its registration list.
 
