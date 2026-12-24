@@ -49,6 +49,8 @@ are entered in their classes, and you can follow, pay and change every entry fro
    [Sending the entries to the club to pay](#sending-the-entries-to-the-club-to-pay). A class that the
    organizer approves first is paid later: see
    [When the organizer approves a class first](/dancer/registration-for-event/#when-the-organizer-approves-a-class-first).
+   A class that is not paid by card is not in the payment either: see
+   [When some classes are not paid by card](/dancer/registration-for-event/#when-some-classes-are-not-paid-by-card).
 9. You land on your club's **Registration** list, with the event open. Check the status of each
    entry. **Only Approved entries dance.**
 
@@ -212,6 +214,11 @@ and payment.
 - **Get cost** shows the price. **Pay now** pays online, when the event takes online payment.
   If you withdraw, the payment isn't refunded automatically. With manual payment you see the amount and the
   organizer's payment details instead.
+- **When only some of the classes are paid by card**, you see two amounts. **Pay now** is for the entries
+  you pay by card. **Pay as the organizer describes** is for the others, with the organizer's
+  instructions. Those entries stay unpaid in the list until the organizer has marked them as paid.
+
+  ![An event's card on the club's list: Pay now with the amount for the entries paid by card, and under it Pay as the organizer describes with the amount for the others and the organizer's instructions](/assets/images/club-registration/pay-now-and-as-described.png)
 - When the club pays, the payment is billed to the club, and the club gets a receipt and an invoice.
   Find your paid invoices under **View invoice**.
 - The receipt or invoice the club gets after paying has one line per team or dancer. Each line

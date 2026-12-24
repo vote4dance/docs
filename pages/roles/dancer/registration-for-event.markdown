@@ -186,7 +186,8 @@ enter it for you.
 ## Entering several classes
 
 - **Add them all before you pay**, solo and couple classes together. One payment covers the whole
-  cart, except the classes [the organizer approves first](#when-the-organizer-approves-a-class-first).
+  cart, except the classes [the organizer approves first](#when-the-organizer-approves-a-class-first)
+  and the ones [you don't pay by card](#when-some-classes-are-not-paid-by-card).
 - **To remove a class** before you pay, press **×** next to it. If you dance an extra class that needs
   the one you remove, the extra class is removed too, and the cart says so.
 - **The cart is kept** in the same browser for a day after your last change, also if you close the
@@ -278,7 +279,8 @@ To reach the organizer, see [Reaching the organizer](/getting-help/#reaching-the
 
 - **The cart shows what you pay before you pay it:** the fee for each dancer and the **Total**.
 - **Pay** with the amount pays for everything in the cart at once, except the classes
-  [the organizer approves first](#when-the-organizer-approves-a-class-first). If you withdraw, the
+  [the organizer approves first](#when-the-organizer-approves-a-class-first) and the ones
+  [you don't pay by card](#when-some-classes-are-not-paid-by-card). If you withdraw, the
   payment isn't refunded automatically. If the cart can't show the exact price, the button says **Pay now**, and you see the amount
   on the payment page.
 - **Register** registers you without paying on this page:
@@ -330,6 +332,34 @@ Good to know:
 - **If you leave the payment page without paying**, the classes that wait for the organizer are
   registered all the same. The others are still in your cart.
 - **If the classes are free**, the ones that wait for the organizer wait all the same.
+
+### When some classes are not paid by card
+
+At some events you pay for some classes by card, and for others directly to the organizer, for example
+by bank transfer or at the desk. You can have both kinds in the same cart.
+
+The classes you don't pay for by card are marked **Not paid by card**, and the cart shows two amounts:
+
+- **Pay now** is what you pay by card today. The button has the same amount.
+- **Pay as the organizer describes** is for the others. The organizer's instructions are below it.
+
+![Your registration with two classes: one to pay by card now, and one marked Not paid by card, with an amount of its own and the organizer's instructions. The button has the first amount only](/assets/images/registration/cart-not-paid-by-card.png)
+
+1. Press **Pay** with the amount, and pay. The classes marked **Not paid by card** are registered as
+   soon as you press the button, and you get an e-mail that says how to pay for them.
+2. You land on **My registration**. It shows **Pay as the organizer describes**, with what is left to
+   pay and the organizer's instructions.
+3. Pay the way the organizer describes. The organizer marks the classes as paid when the money is there.
+
+Good to know:
+
+- **You have your place before you have paid.** The classes marked **Not paid by card** are **Approved**
+  at once, just as when you register for them on their own. If the organizer approves a class first, it
+  is marked **Needs the organizer's approval** instead, and waits for the organizer.
+- **If you leave the payment page without paying**, the classes marked **Not paid by card** are registered
+  all the same. The others are still in your cart. If you change your mind about a class you are
+  registered for, see [Cancelling a registration](#cancelling-a-registration).
+- **On a phone**, the bar at the bottom shows what you pay now, for example **SEK 250 now**.
 
 ## What your status means
 

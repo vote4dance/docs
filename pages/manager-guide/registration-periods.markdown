@@ -332,6 +332,10 @@ Open the price group and press **Edit** beside **Payment**.
 
 If you don't need to decide who gets into a class, choose **Directly** for its price group. Then it is paid at once, together with the rest of the cart.
 
+**When only some of the classes are paid by card.** A cart can also hold classes from price groups paid **By card, online** and price groups paid **Outside Vote4Dance**. The dancer then pays by card only for the first ones. The others are signed up as soon as the dancer presses **Pay**, also when the dancer leaves the payment page without paying. With **Directly** they are **Approved** at once, just as when they are signed up on their own, and they stay unpaid until you have the money and [mark them as paid](/manager-guide/entries-and-participants/#when-the-money-is-paid-to-you-outside-vote4dance).
+
+The cart marks these classes **Not paid by card** and shows their amount as **Pay as the organizer describes**, followed by what you wrote under **Shown to dancers**. The confirmation e-mail has the same text, so write there how you want to be paid.
+
 ### When organizations sign
 
 Turn on **The organization signs the entries** to have clubs, schools and other organizations sign for their dancers, and choose under **Who pays?** whether the organization pays for all of them together or each dancer pays. The steps are on [Organizations sign their dancers' entries](/manager-guide/entries-and-participants/#organizations-sign-their-dancers-entries).
@@ -344,7 +348,7 @@ Approval then follows the signing and the payment, whatever you chose under **Ho
 
 A dancer without an organization has nobody who signs. Their sign-up follows what you chose under **How are sign-ups approved?**
 
-An organization that signs up its dancers itself pays with **Pay now** on its registration list.
+An organization that signs up its dancers itself pays with **Pay now** on its registration list. That payment takes only what is paid by card. For classes paid **Outside Vote4Dance** the list shows the amount and what you wrote under **Shown to dancers**.
 
 ### Change something in all price groups
 
