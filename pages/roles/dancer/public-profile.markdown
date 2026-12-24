@@ -5,6 +5,8 @@ description: "Choose who sees your dancer profile, approve or remove followers, 
 permalink: /dancer/public-profile/
 parent: Dancer
 nav_order: 6.2
+help:
+  public.dancer.own-page: on-the-website
 ---
 
 # Your public profile and followers
@@ -19,7 +21,20 @@ You decide who sees it and who may follow you. These settings are in the Vote4Da
 2. Tap the card with your name at the top, **View your public profile**. Your profile opens, with **This is how other dancers see you** at the top.
 3. Tap **Share profile link** to send the link to someone, for example a relative who wants to follow you. On the website the same link opens your page.
 
-Your followers are under your name, on the line with a heart: how many follow you, or **Followers**, followed by **· Follow requests** when someone is waiting for your answer. Only you see that number. Tap the line to open your settings.
+### On the website
+
+1. Sign in on the website and open **Account**.
+2. Click **See your dancer page**.
+
+Your page opens as others see it. A note at the top, **This is your dancer page, as others see it**, says who it is shown to and whether search engines may list it. Only you see the note. To change who sees the page, use the app: see [Choose who sees your profile](#choose-who-sees-your-profile).
+
+![Your own dancer page on the website, with the note that says who sees it](/assets/images/following/web-dancer-page-own.png)
+
+What the page shows is described under [Open a dancer's page](/dancer/following-dancers/#open-a-dancers-page).
+
+### Your followers
+
+Your followers are under your name in the app, on the line with a heart: how many follow you, or **Followers**, followed by **· Follow requests** when someone is waiting for your answer. Only you see that number. Tap the line to open your settings.
 
 ## Choose who sees your profile
 
