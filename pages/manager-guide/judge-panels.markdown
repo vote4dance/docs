@@ -35,6 +35,14 @@ At the top of each column, under the panel's name, is how many judges the panel 
 
 ![The Panels tab: judges down the side, panels across the top](/assets/images/judges/panels-grid.png)
 
+### When you have many panels
+
+When the panels don't all fit in the window, Scrutineer makes the columns narrow and writes the panels' names at a slant, so you see many more of them without scrolling sideways. Under each name are the time of the panel's first round and its number of rounds, and at the foot of the column how many judges it has. A panel with a problem has its name in red or orange. If a long name is cut off, hover over it to read all of it.
+
+You click and drag a slanted name just like a straight one. With a wider window, or fewer panels, the names are written straight across again.
+
+![Panels that don't fit in the window: narrow columns with slanted names](/assets/images/judges/panels-grid-slanted.png)
+
 ### Seating a judge
 
 One click is enough:
