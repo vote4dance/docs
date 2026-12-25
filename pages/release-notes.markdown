@@ -10,6 +10,9 @@ child_nav_order: reversed
 
 # Release notes
 ## 2026-12-25
+ ⭐ **New**
+* Speaker: The **Lineup** now says when the judges on the floor change, so you know whom to thank and whom to welcome: in the **Say now** card on the last heat before a change, and as a **Judges change** strip above the coming rounds (see [When the judges change](/manager-guide/live-operations/#when-the-judges-change))
+
  🛠️ **Improvements**
 * Judging: In partial judging, each couple on the judge's sheet now has a clear frame of its own, in the light and the dark theme. Before, couples in the same heat were parted only by a thin line and were hard to tell apart (see [What the judge sees](/manager-guide/judges/#what-the-judge-sees))
 
