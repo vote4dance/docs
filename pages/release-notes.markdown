@@ -9,6 +9,10 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-25
+ 🛠️ **Improvements**
+* Speaker: When you pick only a hall screen on the start page, **All floors** stays picked, so **Lineup** and **Results** show every round. Before, if you had opened the app from Scrutineer or on a shared device, both could be empty until you pressed **All floors**. The dots on **Lineup** and **Results**, and the message **Results available**, now also show before you have picked anything (see [On the start page](/staff/speaker/#on-the-start-page))
+
 ## 2026-12-24
  🛠️ **Improvements**
 * Public: A dancer's page on the website now shows more: the dancer's club, country and classes, how many competitions, finals and medals they have, their results one competition at a time with the place in each class and who they danced with, their class standing, and who they dance with. **Share** sends the link. On your own page, a note says who it is shown to (see [Open a dancer's page](/dancer/following-dancers/#open-a-dancers-page))
