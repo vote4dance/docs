@@ -11,7 +11,7 @@ child_nav_order: reversed
 # Release notes
 ## 2026-12-25
  🛠️ **Improvements**
-* Speaker: When you pick only a hall screen on the start page, **All floors** stays picked, so **Lineup** and **Results** show every round. Before, if you had opened the app from Scrutineer or on a shared device, both could be empty until you pressed **All floors** (see [On the start page](/staff/speaker/#on-the-start-page))
+* Speaker: When you pick only a hall screen on the start page, **All floors** stays picked, so **Lineup** and **Results** show every round. Before, if you had opened the app from Scrutineer or on a shared device, both could be empty until you pressed **All floors**. The dots on **Lineup** and **Results**, and the message **Results available**, now also show before you have picked anything (see [On the start page](/staff/speaker/#on-the-start-page))
 
 ## 2026-12-24
  🛠️ **Improvements**
