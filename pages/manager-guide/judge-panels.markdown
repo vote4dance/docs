@@ -121,6 +121,10 @@ Each panel is listed under its competition, in the same order as on the **Judgin
 
 Choose **All judges** to go back to one list per competition. The speaker app remembers the choice on that device.
 
+The speaker app's **Lineup** also announces when the judges change between rounds: whom to thank
+and whom to welcome. It follows the panels you give the classes and rounds, see
+[When the judges change](/manager-guide/live-operations/#when-the-judges-change).
+
 ![The Judges card in the speaker app, grouped by panel](/assets/images/judges/speaker-judges-by-panel.png)
 
 ## Judge needs

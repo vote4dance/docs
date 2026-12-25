@@ -724,6 +724,44 @@ app's **Line up next** card show all of them:
 
 ![The Say now card for a Jack & Jill whose leaders and followers dance together](/assets/images/speaker/say-now-jack-and-jill.png)
 
+### When the judges change
+
+In the **Lineup** of the **Speaker** app you are told when the judges on the floor change from one
+round to the next, so you can thank the judges who leave and welcome the ones who come on.
+
+1. When the round on the floor is on its last heat before a change, the **Say now** card adds
+   **Judges change after this heat**. **Thank** lists the judges who leave the floor, **Welcome**
+   the judges who come on, and **Staying**, in smaller text, those who judge the next round too.
+2. After the heat, thank and welcome them as the card says. Do it before you press **Done** on
+   the heat, or before **Done** is pressed elsewhere, because the card then moves on.
+3. To see changes ahead, scroll down the list. A **Judges change** strip stands above each coming
+   class whose judges differ from the round before it on that floor, with **out** and the names of
+   those who leave, and **in** and the names of those who come on.
+
+![The Say now card telling the speaker whom to thank and whom to welcome after the heat](/assets/images/speaker/say-now-judges-change.png)
+
+![A Judges change strip above the next class in the lineup](/assets/images/speaker/lineup-judges-change-strip.png)
+
+When the lineup shows several floors, both headings name the floor: **Judges change on … after
+this heat** and **Judges change on …**.
+
+A Jack & Jill's final can be listed in the same card as its prelims, above the classes danced in
+between. The strip for it then stands where the final comes in the running order and names it:
+**Judges change before …**, with the name of the round.
+
+**Who is named.** The judges on the floor: judges, trainee judges and a **Chief judge (in)**.
+**Audience** seats and a **Chief judge (out)** are not named, and neither are observers. On a
+split floor the judges of both halves are counted together. A Jack & Jill whose leaders and
+followers dance together counts as one round with the judges of both.
+
+**When nothing shows.** Nothing is shown when the same people judge the next round, also when it
+has another panel with the same people on it, or when one of the rounds has no judges yet.
+
+**Set up the panels.** The names come from the judging panels: each round's own panel, or else
+the panel of its class. Give every class or round its panel in **Scrutineer** before the day, or
+there is nothing to announce: see [Judge panels](/manager-guide/judge-panels/#classes). The **Lineup**
+app and the Supervisor app do not announce judge changes.
+
 ### Where a redance dances
 
 When you settle a tie with **Dance again**, **Where it dances** lists the run sheet from the tied
