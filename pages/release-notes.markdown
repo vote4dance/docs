@@ -21,6 +21,7 @@ child_nav_order: reversed
 * Speaker: The show-on-screen button on the **Voting** tab under **Audience**, and the one beside the drawn couples when you open a round from **Schedule**, now show the heat in the hall. Before, the hall screen went empty (see [The Voting tab](/manager-guide/speaker-quiz/#the-voting-tab))
 * Speaker: After the browser's Back button, the start page marks the screen and floor you are back on, and after a reload the menu marks the page you are on. The message **Results available** no longer shows while you are on **Results** (see [On the start page](/staff/speaker/#on-the-start-page))
 * Scrutineer: The judge invitation email now lists a round that starts after midnight last in its evening, with **After midnight** and the day the time is on, such as "After midnight, Wednesday 30 December". Before, a final at 00:45 on Tuesday's schedule page was listed first on Tuesday, and the day was said to start at 00:45 (see [In the invitation email](/manager-guide/judge-schedules/#in-the-invitation-email))
+* Scrutineer: **Take all entries out…** no longer removes the judges' marks along with the participants. A round that judges have marked now keeps both, also after **Back to Not started**, and a message says what to do first (see [Adding rounds by hand](/manager-guide/rounds-by-hand/))
 
 ## 2026-12-24
  🛠️ **Improvements**
