@@ -410,6 +410,9 @@ withdrawal back from the same menu. So does a participant that has already been 
 is in a round whose judging is closed or confirmed. Such a participant is placed last. To leave it
 out of the heats, choose **Take out of this round** in the same menu.
 
+A participant can't be taken out of a round once a judge has given it marks, also when the judge has only
+filled in some of the scores. The marks stay, and a message says why.
+
 If you withdrew the wrong participant after its round was closed, take back the withdrawal and
 add the participant to the round again.
 
