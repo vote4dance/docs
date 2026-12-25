@@ -15,6 +15,9 @@ child_nav_order: reversed
 
  🛠️ **Improvements**
 * Judging: In partial judging, each couple on the judge's sheet now has a clear frame of its own, in the light and the dark theme. Before, couples in the same heat were parted only by a thin line and were hard to tell apart (see [What the judge sees](/manager-guide/judges/#what-the-judge-sees))
+* Speaker: When you send another floor to a hall screen, the screen changes to that floor's heat at once. Before, it could stay on the old heat until a round changed (see [Speaker and Supervisor](/manager-guide/floors/#speaker-and-supervisor))
+* Speaker: The show-on-screen button on the **Voting** tab under **Audience**, and the one beside the drawn couples when you open a round from **Schedule**, now show the heat in the hall. Before, the hall screen went empty (see [The Voting tab](/manager-guide/speaker-quiz/#the-voting-tab))
+* Speaker: After the browser's Back button, the start page marks the screen and floor you are back on, and after a reload the menu marks the page you are on. The message **Results available** no longer shows while you are on **Results** (see [On the start page](/staff/speaker/#on-the-start-page))
 
 ## 2026-12-24
  🛠️ **Improvements**
