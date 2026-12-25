@@ -9,6 +9,10 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-25
+ 🛠️ **Improvements**
+* Judging: In partial judging, each couple on the judge's sheet now has a clear frame of its own, in the light and the dark theme. Before, couples in the same heat were parted only by a thin line and were hard to tell apart (see [What the judge sees](/manager-guide/judges/#what-the-judge-sees))
+
 ## 2026-12-24
  🛠️ **Improvements**
 * Public: A dancer's page on the website now shows more: the dancer's club, country and classes, how many competitions, finals and medals they have, their results one competition at a time with the place in each class and who they danced with, their class standing, and who they dance with. **Share** sends the link. On your own page, a note says who it is shown to (see [Open a dancer's page](/dancer/following-dancers/#open-a-dancers-page))
