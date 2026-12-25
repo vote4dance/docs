@@ -22,6 +22,7 @@ child_nav_order: reversed
 * Speaker: After the browser's Back button, the start page marks the screen and floor you are back on, and after a reload the menu marks the page you are on. The message **Results available** no longer shows while you are on **Results** (see [On the start page](/staff/speaker/#on-the-start-page))
 * Scrutineer: The judge invitation email now lists a round that starts after midnight last in its evening, with **After midnight** and the day the time is on, such as "After midnight, Wednesday 30 December". Before, a final at 00:45 on Tuesday's schedule page was listed first on Tuesday, and the day was said to start at 00:45 (see [In the invitation email](/manager-guide/judge-schedules/#in-the-invitation-email))
 * Scrutineer: **Take all entries out…** no longer removes the judges' marks along with the participants. A round that judges have marked now keeps both, also after **Back to Not started**, and a message says what to do first (see [Adding rounds by hand](/manager-guide/rounds-by-hand/))
+* Judging: A round takes marks only while it is being judged. When judging is closed, the round goes away from the judge's tablet, and marks that had not been saved yet are not taken; the judge is told. Before, late marks could change the places of a closed round. To let a judge finish, re-open the round (see [A judge's marks come after judging has closed](/manager-guide/live-operations/#a-judges-marks-come-after-judging-has-closed))
 
 ## 2026-12-24
  🛠️ **Improvements**

@@ -934,13 +934,9 @@ Autopilot can't tell that a round is waiting if nobody has handed in and the hea
 
 ![Settle the shared place, with Keep the place shared chosen](/assets/images/autopilot/final-shared-place.png)
 
-**A judge changes marks after judging has closed.** The marks are always saved, and an alert says
-who changed them and for which start numbers.
-
-- **Before the round is confirmed**, autopilot's countdown starts again, so you have time to check
-  the places.
-- **After the round is confirmed**, the result stays as it is. Check the marks before you re-open the
-  round, because the new marks count from then on.
+**A judge wants to change marks after judging has closed.** A closed round takes no more marks. Re-open
+it first, see
+[A round was closed, confirmed or published too early](#a-round-was-closed-confirmed-or-published-too-early).
 
 ### Choose when you are told about a late judge
 
@@ -1016,6 +1012,26 @@ Other cases:
   the judge to submit, or submit the judge's sheet yourself as described above, so that it is clear
   which marks the result is built on. If you closed too early, see
   [A round was closed, confirmed or published too early](#a-round-was-closed-confirmed-or-published-too-early).
+
+### A judge's marks come after judging has closed
+
+A round takes marks only while it is being judged. When you close judging, it goes away from the
+judges' tablets. A judge who was still marking, or whose tablet was offline, sees "Judging of this
+round is closed. Your last changes were not saved. Talk to the scrutineer if something is missing."
+The marks that were saved before you closed are kept; the others are thrown away.
+
+![The judge's tablet says that judging of the round is closed](/assets/images/judges/round-closed-message.png)
+
+To let the judge finish:
+
+1. On the round's page, open **⋯** and choose **Re-open round**.
+2. Choose **Something else**, then **In progress — judges can mark and submit again**. If the judge
+   had already submitted, choose **One judge's marks** instead and press **Unlock marks**.
+3. Ask the judge to give the missing marks again and press **Submit results**.
+4. Close judging when the judge has submitted.
+
+This also goes for trainee judges: autopilot doesn't wait for them, so a trainee who is still marking
+when it closes the round can't finish the sheet.
 
 ### A judge's tablet loses the network
 
