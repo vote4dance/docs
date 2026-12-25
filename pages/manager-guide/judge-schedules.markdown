@@ -78,6 +78,12 @@ Every [invitation](/manager-guide/judges/#invitations) sent once the judge has c
 
 The email gives one time per class and day. The time of every round is in the Judging app and on the printed schedule.
 
+A round that starts after midnight belongs to the evening before, when it comes after that evening's rounds on the day's page of the schedule. The email lists it last that day, with **After midnight** and the day the time is on under the class name:
+
+![Your classes on a Tuesday evening, with a final at 00:45 listed last and marked After midnight, Wednesday 30 December](/assets/images/judges/judge-invitation-after-midnight.png)
+
+The line above the list still says when the evening's first class starts.
+
 The times are the schedule's estimate when you send the email, and the email doesn't change afterwards. Send **Notify** again after you change panels or the schedule, so the judge has the latest list.
 
 ## Related pages
