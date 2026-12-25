@@ -745,6 +745,10 @@ round to the next, so you can thank the judges who leave and welcome the ones wh
 When the lineup shows several floors, both headings name the floor: **Judges change on … after
 this heat** and **Judges change on …**.
 
+A Jack & Jill's final can be listed in the same card as its prelims, above the classes danced in
+between. The strip for it then stands where the final comes in the running order and names it:
+**Judges change before …**, with the name of the round.
+
 **Who is named.** The judges on the floor: judges, trainee judges and a **Chief judge (in)**.
 **Audience** seats and a **Chief judge (out)** are not named, and neither are observers. On a
 split floor the judges of both halves are counted together. A Jack & Jill whose leaders and
