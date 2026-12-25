@@ -70,19 +70,17 @@ At an event over several days, the list opens at today: each earlier day is fold
 
 Every [invitation](/manager-guide/judges/#invitations) sent once the judge has classes to judge lists **Your classes**, so the judge can see which days they are needed and plan their travel:
 
-- Each day has its own list. The line above it says how many classes the judge has that day and when they start, such as **from 18:50**.
-- A class has one line for each day the judge has it: **Starts** (the estimated start of the judge's first round in it that day), **Class** and **Rounds**, such as **Round 1, Round 2, Final**. A class with its final on another day is listed on both days.
-- **–** means the rounds have no time yet.
+- Each day has its own list. The line above it says how many rounds the judge has that day and when the first one starts, such as **from 18:10**.
+- Every round the judge sits on has a line of its own: **Starts** (the round's estimated start), **Class** and **Round**, such as **Round 1** or **Final**. A class with two rounds on the same day is listed twice, each time with that round's start, and a class with its final on another day is listed on both days.
+- **–** means the round has no time yet.
 
-![Your classes in the invitation email, with preliminary rounds on Sunday and finals on Monday](/assets/images/judges/judge-invitation-classes.png)
-
-The email gives one time per class and day. The time of every round is in the Judging app and on the printed schedule.
+![Your classes in the invitation email for two evenings, with every round on a line of its own with its start time](/assets/images/judges/judge-invitation-classes.png)
 
 A round that starts after midnight belongs to the evening before, when it comes after that evening's rounds on the day's page of the schedule. The email lists it last that day, with **After midnight** and the day the time is on under the class name:
 
 ![Your classes on a Tuesday evening, with a final at 00:45 listed last and marked After midnight, Wednesday 30 December](/assets/images/judges/judge-invitation-after-midnight.png)
 
-The line above the list still says when the evening's first class starts.
+The line above the list still says when the evening's first round starts.
 
 The times are the schedule's estimate when you send the email, and the email doesn't change afterwards. Send **Notify** again after you change panels or the schedule, so the judge has the latest list.
 
