@@ -11,6 +11,7 @@ child_nav_order: reversed
 # Release notes
 ## 2026-12-26
  🛠️ **Improvements**
+* Speaker: The reset button on the **Merge competitors** card no longer removes the couples of a Jack'n'Jill round that is closed or confirmed. The app now says that the round must be re-opened first. Before, a page that was out of date could remove the couples and their marks after the result was confirmed (see [Draw the couples](/jack-n-jill/#draw-the-couples))
 * Scrutineer: The number of rounds on a schedule block now counts a round once, also when its standard and latin are danced at different times. Before, such a round was counted twice, so the blocks could add up to more rounds than **Publish schedule** said (see [Schedule items](/manager-guide/schedule/#schedule-items))
 
 ## 2026-12-25
