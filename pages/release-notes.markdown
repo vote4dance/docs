@@ -12,6 +12,7 @@ child_nav_order: reversed
 ## 2026-12-26
  🛠️ **Improvements**
 * Scrutineer and Supervisor: On the **Judging panels** tab, a click on an empty cell now asks before the judge is added to the panel. Choose **Add**, or press Enter. Before, the judge was added at once, so a stray click could change a panel (see [Seating a judge](/manager-guide/judge-panels/#seating-a-judge))
+* Scrutineer: The number of rounds on a schedule block now counts a round once, also when its standard and latin are danced at different times. Before, such a round was counted twice, so the blocks could add up to more rounds than **Publish schedule** said (see [Schedule items](/manager-guide/schedule/#schedule-items))
 
 ## 2026-12-25
  ⭐ **New**
