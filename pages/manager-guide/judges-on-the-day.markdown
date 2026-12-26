@@ -68,11 +68,13 @@ The Supervisor app does not have this button. There, add the replacement to a ne
 
 ## A judge leaves while a round is being judged
 
-Once the first scores are in, the judges of that round can't be swapped. If a judge has to leave before submitting, close the round without their marks:
+Once the first scores are in, the judges of that round can't be swapped. If a judge has to leave before handing in, close the round. The judge's sheet is taken as it is, and the marks on it count:
 
 1. Open the **Judges** page in **Live**. Under the round in **Next rounds** it says that scores are in, in the place where **Swap who rests** was.
-2. Press **Close without their marks…**. The round opens and asks whether to close without the judge, with their name.
-3. Confirm. The round closes with the marks of the judges who have submitted, and you go on from there as usual.
+2. Press **Close and take the sheet…**. The round opens and asks whether to close and take the judge's sheet, with their name.
+3. Press **Close and take E's sheet**, with your judge's letter. The round closes, and you go on from there as usual. Anyone the judge has not marked gets no mark from that judge.
+
+If the judge's marks should not count, take the judge off the round instead: see [Replacing a judge who has already given marks](#replacing-a-judge-who-has-already-given-marks).
 
 ![The reason and the button under a round that already has scores](/assets/images/judges/scores-in-close-round.png)
 
