@@ -9,6 +9,10 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-26
+ 🛠️ **Improvements**
+* Scrutineer: When you re-open a confirmed round for **One judge's marks**, the participants it sent on are now taken back out of the next round, so when you confirm again the next round gets those who go through after the correction. If the next round already has marks, nobody is taken back, and the dialog says so before you go on. Before, the next round could keep the wrong participants without a warning (see [One judge's marks were wrong](/manager-guide/live-operations/#one-judges-marks-were-wrong))
+
 ## 2026-12-25
  ⭐ **New**
 * Speaker: The **Lineup** now says when the judges on the floor change, so you know whom to thank and whom to welcome: in the **Say now** card on the last heat before a change, and as a **Judges change** strip above the coming rounds (see [When the judges change](/manager-guide/live-operations/#when-the-judges-change))

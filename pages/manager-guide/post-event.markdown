@@ -294,13 +294,13 @@ federation's rankings. See [Rankings and rules](/federation/competitions/#rankin
 Scrutineer cannot change a mark. Only the judge can, in the Judging app. You open the judge's
 sheet again:
 
-1. If the round is confirmed, re-open it first to **Judging closed**, as under
-   [Before you close](#before-you-close). "A judge's marks cannot be unlocked once the round is
-   confirmed."
-2. On the round page, press **Re-open for judging…**. Under "What needs fixing?", choose
-   **One judge's marks**, pick the judge, and press **Unlock marks**. The judge's sheet opens
-   again on their device, and the round goes back to **In progress** until they submit;
-   everyone else's marks stay.
+1. On the round page, open **⋯** and choose **Re-open round**. Under "What needs fixing?", choose
+   **One judge's marks**, pick the judge, and press **Unlock marks**. This also works for a
+   confirmed round.
+2. The judge's sheet opens again on their device, and the round goes back to **In progress** until
+   they submit; everyone else's marks stay. Participants the round had sent on are taken back out
+   of the next round. If the next round already has marks, they stay there: see
+   [One judge's marks were wrong](/manager-guide/live-operations/#one-judges-marks-were-wrong).
 3. The judge changes the mark and submits.
 4. Close judging, confirm the round and publish the results as before.
 
