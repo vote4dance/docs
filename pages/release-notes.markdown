@@ -9,6 +9,10 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-26
+ 🛠️ **Improvements**
+* Scrutineer: The number of rounds on a schedule block now counts a round once, also when its standard and latin are danced at different times. Before, such a round was counted twice, so the blocks could add up to more rounds than **Publish schedule** said (see [Schedule items](/manager-guide/schedule/#schedule-items))
+
 ## 2026-12-25
  ⭐ **New**
 * Speaker: The **Lineup** now says when the judges on the floor change, so you know whom to thank and whom to welcome: in the **Say now** card on the last heat before a change, and as a **Judges change** strip above the coming rounds (see [When the judges change](/manager-guide/live-operations/#when-the-judges-change))
