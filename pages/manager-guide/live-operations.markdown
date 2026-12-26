@@ -1137,8 +1137,9 @@ first.
 **Re-open round** in the round's **⋯** menu takes a round back. It asks **What needs fixing?**:
 
 - **One judge's marks**: choose the judge and press **Unlock marks**. Only that judge's sheet
-  opens again; the round goes back to being judged until they submit. This is not possible once
-  the round is confirmed.
+  opens again; the round goes back to being judged until they submit. If the round has sent
+  participants on, they are taken back out of the next round. See
+  [One judge's marks were wrong](#one-judges-marks-were-wrong).
 - **Something else**: choose where the round goes back to:
   - **In progress — judges can mark and submit again**.
   - **Judging closed — keep the marks, decide the cut again**. On a confirmed round, **Take those
@@ -1150,6 +1151,35 @@ Then press **Re-open round**.
 To take only the results offline, use **Take results offline…** in the **⋯** menu. To take a round
 that is being judged back to the start, use **Back to Not started…** in the same menu: the judges'
 sheets are taken back, and the dialog says what happens to the marks already given.
+
+### One judge's marks were wrong
+
+You can let one judge correct their marks also after the round is confirmed. The other judges'
+marks stay.
+
+1. On the round's page, open **⋯** and choose **Re-open round**.
+2. Choose **One judge's marks** and the judge. The dialog lists the rounds that participants have
+   been sent on to.
+3. Press **Unlock marks**. The round goes back to **In progress**, published results are taken
+   offline, and the participants it sent on are taken back out of the next round.
+4. The judge changes the marks and presses **Submit results**.
+5. Close judging and confirm the round again. Those who go through after the correction are sent
+   on, and the next round's heats are created again.
+
+![The dialog says that those sent on are taken back out of the next round](/assets/images/live-marks/one-judges-marks-taken-back.png)
+
+**If the next round already has marks**, nobody is taken back out of it. The dialog names the
+round and says so before you go on. You then have two ways:
+
+- Press **Cancel**, open the next round and clear its marks first, with **Clear marks**. The
+  round has to be in progress for that. Its judges mark it again afterwards. Then start from
+  step 1.
+- Go on. The judge can correct the marks, but nobody is taken out of the next round, also when you
+  confirm again. Someone who no longer goes through is still in it, and someone who now goes
+  through can be missing. When you have confirmed, compare who goes through with who is in the
+  next round, and correct the next round by hand.
+
+![The dialog names the next round that already has marks](/assets/images/live-marks/one-judges-marks-next-round-marked.png)
 
 ### Schedule drift
 
