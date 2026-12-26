@@ -221,7 +221,7 @@ A round without marks goes back to **Not started** and nothing is lost. If the j
 ### A judge is missing or sat in the wrong seat
 
 - **Late:** wait. The judge can submit as long as the round is in progress, and a closed round can be opened again.
-- **Cannot submit:** the round can be closed without them if they have not marked anything. If they have saved marks, ask Claude to take the judge and those marks off the round first. Otherwise the marks would still count.
+- **Cannot submit:** the round can be closed and the judge's sheet taken as it is. The marks they saved count, and couples they have not marked get no mark from them. You are told how many before you say yes. If their marks should not count, ask Claude to take the judge off the round first.
 - **Wrong seat, or replaced after marking:** the first judge's marks have to be removed, or both judges count.
 
 ### A couple was withdrawn by mistake, or came late
