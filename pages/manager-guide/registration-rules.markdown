@@ -56,7 +56,7 @@ A price group with no rules lets in anyone who fits the class. The drawer asks b
 | **Age** | The age on the day of the event. Choose **Every dancer in the entry**, **At least one dancer** or **The oldest dancer**, then for example **is under** 16. |
 | **Birth year** | The year of birth counts, not the age on a certain day. Same choices of who. |
 | **Age span in the team** | Years between the oldest and the youngest dancer. Counted today, the day of the sign-up, not on the day of the event. |
-| **Number of sign-ups** | A real limit: at most this many sign-ups in each class, cancelled ones not counted. Someone who is in the middle of paying holds the place for up to a day. Staff can still add more after it is full. |
+| **Number of sign-ups** | A real limit: at most this many sign-ups in each class, cancelled ones not counted. Someone who is in the middle of paying holds the place for up to a day. Staff can still add more after it is full. To stop sign-ups in a class right away, [close the class](/manager-guide/entries-and-participants/#close-sign-up-for-one-class) instead. |
 | **Places in the class** | For the check-in desk. It shows the places and who on the waiting list fits, but doesn't close registration. See [Places for the check-in desk](/manager-guide/registration-periods/#places-for-the-check-in-desk). |
 | **Balance between leaders and followers** | For a Jack & Jill: how many more leaders than followers, or the other way round, check-in takes in. Doesn't close registration. |
 | **Competitor size** | How many dancers the competitor is: solo, couple, or another number. |

@@ -38,6 +38,8 @@ Some limits to know before you start:
 
 - Claude can add your federation's ready-made classes and Jack & Jill classes. Other classes you add yourself.
 - With **Set up the event** it can set start numbers, all at once or one at a time. An entry with marks keeps its number.
+- Claude gives start numbers in the order of the entries, unless you ask for a random order. In Scrutineer, **Shuffle the order within each class** is on from the start.
+- When some entries already have start numbers, ask Claude to number only those without one. Otherwise everyone can get a new number.
 - With **Set up the event** it can add a round, or a dance or battle under a round, while no round of the class has marks or is closed. It can delete one that has no entries.
 - It can set a round's number of heats until the round starts, and its heat length until judging closes. A new number of heats divides the dancers over the heats again. The heats of a battle round stay as they are.
 - With **Set up the event** it can delete an entry that is not in any round yet. The sign-up and its payment stay, so also cancel or reject the sign-up if the dancers are not coming.

@@ -10,7 +10,7 @@ child_nav_order: reversed
 
 # Release notes
 
-## 2026-12-26
+## 2026-12-27
  ⭐ **New**
 * Scrutineer: You can now let Claude help with your event. Under **API keys** you make a key for one event, choose what it may do, and Claude can set it up, open sign-ups and follow the competition day, or create a new event for you. With choices that are off until you tick them, it can also publish results, change judged rounds, make the event public, sell and sign dancers up. Money, single marks and people's access stay with you (see [Let Claude help with your event](/manager-guide/api-keys/))
 
@@ -18,7 +18,7 @@ child_nav_order: reversed
 * Scrutineer: A competition or event with judged rounds can no longer be deleted, and an event with one competition and no judged rounds is now deleted together with it (see [Can I delete an event?](/manager-guide/event-setup/#can-i-delete-an-event))
 * Scrutineer: A schedule page can no longer be given a date outside the event's dates (see [A day outside the event's dates](/manager-guide/schedule/#a-day-outside-the-events-dates))
 * Scrutineer: A new **How many go through** on a round with dances now also reaches its dances, and fixed numbers of marks follow a new number or judging type (see [Competition setup](/manager-guide/competition-setup/))
-* Scrutineer and Supervisor: The heats of a round can no longer be rearranged once judging is closed, more participants than the round has can no longer go through, and alternates are locked once a round is confirmed (see [Change how many go through](/manager-guide/live-operations/#change-how-many-go-through))
+* Scrutineer: In **Live**, you can no longer send on more participants than the round has, and the alternates are locked once a round is confirmed (see [Change how many go through](/manager-guide/live-operations/#change-how-many-go-through))
 * Scrutineer: A withdrawal that a club reported after signing is now applied as a whole or not at all, so an entry is never marked as applied while the participant is still in (see [Apply the check-in](/manager-guide/organization-check-in/#apply-the-check-in))
 * Scrutineer: Removing a judge now keeps marks that were saved while you were removing them, and moving the only participant of a heat to another heat no longer ends in an error (see [Live operations](/manager-guide/live-operations/))
 * Scrutineer: A new price group now refuses a price that can't be read and an end before its start, and you are told why a class can't be added twice or an access code can't be made (see [Prices and dates](/manager-guide/registration-periods/))
@@ -26,6 +26,17 @@ child_nav_order: reversed
 * Scrutineer: An access code can now last until 06:00 the morning after the event starts, and one for a price group as long as the group is open, also on a later day. The check of entries counts the event's last day until 06:00 too (see [Prices and dates](/manager-guide/registration-periods/))
 * Scrutineer: The checks no longer report the last battle of a final as wrong for sending one couple on, and a start number that is taken now says who has it (see [Live operations](/manager-guide/live-operations/))
 * Scrutineer: A panel that rounds use can no longer be deleted. Give the rounds another panel first (see [Competition setup](/manager-guide/competition-setup/))
+
+## 2026-12-26
+ ⭐ **New**
+* Scrutineer: You can now close sign-up for one class and leave the others open. Press **Close sign-up** under **Registration → Sign-ups → By class**, and **Open again** when you want more. The sign-ups already made stay, and you can still add entries yourself (see [Close sign-up for one class](/manager-guide/entries-and-participants/#close-sign-up-for-one-class))
+
+ 🛠️ **Improvements**
+* Check-in: The desk now sees the price of each unpaid class, and **To pay at the door** only counts approved registrations. Before, registrations that were still preliminary were in the amount too (see [Registrations paid at the door](/manager-guide/the-door/#registrations-paid-at-the-door))
+* Scrutineer: For a class with a limit on the number of sign-ups, **By class** now says the right number under **Closes at**. Before, it said one too many (see [See the sign-ups class by class](/manager-guide/entries-and-participants/#see-the-sign-ups-class-by-class))
+* Registration: A class the organizer has closed now stays in the list, locked, and says that it is closed for sign-up. Before, it was among the classes that don't fit you (see [If you cannot register](/dancer/registration-for-event/#if-you-cannot-register))
+* Scrutineer and Supervisor: On the **Judging panels** tab, a click on an empty cell now asks before the judge is added to the panel. Choose **Add**, or press Enter. Before, the judge was added at once, so a stray click could change a panel (see [Seating a judge](/manager-guide/judge-panels/#seating-a-judge))
+* Scrutineer: The number of rounds on a schedule block now counts a round once, also when its standard and latin are danced at different times. Before, such a round was counted twice, so the blocks could add up to more rounds than **Publish schedule** said (see [Schedule items](/manager-guide/schedule/#schedule-items))
 
 ## 2026-12-25
  ⭐ **New**
