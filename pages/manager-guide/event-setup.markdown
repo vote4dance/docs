@@ -257,6 +257,9 @@ Yes. On **Event details**, under **Danger zone**, press **Delete event…**. The
 
 - While the event is split into several competitions, the window says to delete all but one first, names them, and links to **Competitions**. The last one is deleted with the event.
 - If the event has one competition, the window says that it is deleted with the event.
-- An event or competition with judged rounds, which means a judge's mark is saved in one of them, cannot be deleted. The window says so and there is no delete button. **Reset results** on **Import & export** removes the marks, and then it can be deleted. Reset results only for test data.
+- An event or competition with judged rounds, which means a judge's mark is saved in one of them, cannot be deleted. The window says so and **Delete event** is greyed out. **Reset results**, under **Danger zone** on **Registration** → **Import & export**, removes the marks, and then it can be deleted. Reset results only for test data.
+
+  ![The delete window: Saturday has judged rounds, so the event cannot be deleted](/assets/images/delete-event/delete-event-judged.png)
+
 - An event with paid shop orders cannot be deleted: "The event has paid shop orders and cannot be deleted".
 - On a closed or archived event the page is read-only, so the button is greyed out.

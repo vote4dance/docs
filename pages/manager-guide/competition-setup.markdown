@@ -46,7 +46,7 @@ An event can hold several competitions, each with its own classes, rounds and pa
 
 You can delete a competition from that page: open it and use the delete button at the bottom of the window. Its classes and entries go with it. Two cases are refused:
 
-- **It has judged rounds**, which means a judge's mark is saved in one of them. **Reset results** on **Import & export** removes the marks; use it only for test data.
+- **It has judged rounds**, which means a judge's mark is saved in one of them. **Reset results**, under **Danger zone** on **Registration** → **Import & export**, removes the marks; use it only for test data.
 - **It is the event's last competition.** Delete the event instead, and the competition goes with it (see [Can I delete an event?](/manager-guide/event-setup/#can-i-delete-an-event)).
 
 ## Step 1: Create classes
