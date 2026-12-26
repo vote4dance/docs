@@ -194,7 +194,8 @@ Do these steps for every round. The buttons are in the status card.
 5. **Close judging** when every judge is in. The status card then offers **Close & confirm**, which
    closes and confirms in one go, or **Close & decide** (or **Close & settle the tie**) when
    something is left to settle. If you press **Close judging…** before every judge is in,
-   Scrutineer names the judges who have not handed in and asks first.
+   Scrutineer names the judges who have not handed in and asks first: see
+   [Close judging when a judge hasn't handed in](#close-judging-when-a-judge-hasnt-handed-in).
 6. **Check who goes through.** Not in a final. The status card says it, such as **If you confirm
    now, these 6 go through to Semifinal**, and the **Marks** card marks each participant
    **Through** or **Out**. To change the number, see
@@ -922,7 +923,9 @@ judges who are missing.
 
 1. Press **Open** in the alert to go to the round.
 2. Ask the judge to hand in. When the last judge has handed in, autopilot closes judging by itself.
-3. If the judge can't hand in, press **Close judging…** to go on without them.
+3. If the judge can't hand in, press **Close judging…**. The judge's sheet is taken as it is, and the
+   marks on it count: see
+   [Close judging when a judge hasn't handed in](#close-judging-when-a-judge-hasnt-handed-in).
 
 ![The round page says which judge autopilot is waiting for, with Close judging… beside it](/assets/images/autopilot/late-judge-round.png)
 
@@ -1010,11 +1013,34 @@ Other cases:
   complete. **Phone problem?** in the same menu lists the other ways out.
 - **A judge has to leave.** See
   [Replacing a judge who has already given marks](/manager-guide/judges-on-the-day/#replacing-a-judge-who-has-already-given-marks).
-- **You close judging although a judge has not submitted.** Scrutineer asks first and names the
-  judge. The result then counts only the marks that were handed in. Avoid going on from here: get
-  the judge to submit, or submit the judge's sheet yourself as described above, so that it is clear
-  which marks the result is built on. If you closed too early, see
-  [A round was closed, confirmed or published too early](#a-round-was-closed-confirmed-or-published-too-early).
+- **A judge can't hand in, and you want to go on.** See
+  [Close judging when a judge hasn't handed in](#close-judging-when-a-judge-hasnt-handed-in).
+
+### Close judging when a judge hasn't handed in
+
+You can close a round although a judge has not handed in. The judge's sheet is then taken as it is:
+
+- The marks the judge has saved are counted in the result.
+- Anyone the judge has not marked gets no mark from that judge.
+- The judge can't change the sheet afterwards.
+
+At least one other judge must have handed in.
+
+1. On the round's page, press **Close judging…**.
+2. The question names the judge and says how many judges have handed in, and how many marks the
+   judge's sheet has.
+3. Press **Close and take E's sheet**, with your judge's letter. **Keep waiting** leaves the round
+   open.
+4. The status card says that the sheet was taken. Check who goes through, and confirm as usual.
+
+If you closed too early, see
+[A round was closed, confirmed or published too early](#a-round-was-closed-confirmed-or-published-too-early).
+
+**The judge's marks should not count?** Closing does not leave them out. Take the judge off the
+round instead: in **Setup**, open **Judges** and the **Classes** tab, click **Override per round**
+for the class and choose a panel without the judge. Vote4Dance asks before it removes the judge's
+marks: see
+[Replacing a judge who has already given marks](/manager-guide/judges-on-the-day/#replacing-a-judge-who-has-already-given-marks).
 
 ### A judge's marks come after judging has closed
 

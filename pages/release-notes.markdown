@@ -11,6 +11,7 @@ child_nav_order: reversed
 # Release notes
 ## 2026-12-26
  🛠️ **Improvements**
+* Scrutineer: When you close judging before a judge has handed in, the button is now called **Close and take E's sheet**, with the judge's letter, and the question says what happens: the marks the judge has saved count in the result, and the sheet can't be changed afterwards. Before, the screen said that the marks were not counted, although they were. The line about the cut on a closed round now also counts those marks (see [Close judging when a judge hasn't handed in](/manager-guide/live-operations/#close-judging-when-a-judge-hasnt-handed-in))
 * Scrutineer: The number of rounds on a schedule block now counts a round once, also when its standard and latin are danced at different times. Before, such a round was counted twice, so the blocks could add up to more rounds than **Publish schedule** said (see [Schedule items](/manager-guide/schedule/#schedule-items))
 
 ## 2026-12-25
