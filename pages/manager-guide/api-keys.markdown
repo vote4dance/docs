@@ -140,11 +140,13 @@ A key with **Run the day** lets Claude follow the rounds and act on what autopil
 - When there is a tie at the cut, it asks you how to settle it, and can set up a redance.
 - With **Publish and confirm results** as well, it can confirm a round where places are shared or a person would be asked, such as a round set to **When I press Confirm**. Without it, you confirm those.
 - It can press **Done** on a break or ceremony when it is that item's turn on its floor. This publishes nothing.
-- Publishing a result or a ceremony takes **Publish and confirm results**. Without it, and if you haven't chosen how results are published, a round that Claude puts on autopilot waits for you to publish.
+- What needs doing is listed for the day it happens. The first round of a day shows up on that day, not the evening before.
+- Publishing a result or a ceremony takes **Publish and confirm results**.
+- **A round that Claude puts on autopilot is not published by itself**, unless you chose before how results are published. When you turn autopilot on yourself, preliminary rounds are published at once. To get the same from Claude, tick both **Publish and confirm results** and **Go public and sell**, and ask it to let autopilot publish preliminary rounds before it turns autopilot on. Otherwise Claude or you publish each round.
 
 **Entries**
 
-- It can handle late entries and withdrawals. To withdraw or take back a couple after judging, it also needs **Change judged rounds**.
+- It can handle late entries and withdrawals. To withdraw or take back a couple after judging, it also needs **Change judged rounds**. Claude is first told which judged rounds the couple is in, and has to name them before the change is made.
 - Disqualifying, and lifting a disqualification, takes **Go public and sell**. If the judges have marked the entry, it takes **Change judged rounds** too.
 
 **Autopilot**
