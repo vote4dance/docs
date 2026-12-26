@@ -27,8 +27,8 @@ You choose what each key may do. Every key can read the event.
 | **Set up the event** | Add and change competitions, floors, classes, judges, panels, staff, entries, start numbers, rounds, heats and the schedule. |
 | **Manage sign-ups and sales** | Set up sign-up periods, price groups and shop products, make access codes without a discount, and accept or reject sign-ups. |
 | **Run the day** | Start and close rounds, take dancers to the next round, turn autopilot on, and handle late entries and withdrawals. |
-| **Publish and confirm results** | Publish results, and confirm a round where places are shared or a person would be asked. Results are public at once. |
-| **Change judged rounds** | Reopen a round, clear its marks, change how many go through, and withdraw or take back a couple after judging. Marks that are cleared are gone. |
+| **Publish and confirm results** | Publish results or take them back, and confirm a round where places are shared or a person would be asked. Results are public at once. |
+| **Change judged rounds** | Correct rounds that are judged: reopen them, give a judge their marks back, clear marks, and change who goes through. What is cleared has to be judged again. |
 | **Go public and sell** | Make the event and its schedule public, disqualify, make discount codes, put products on sale and let autopilot do more by itself. |
 | **Sign dancers up** | Signs dancers up in their name. They owe what it costs, and get an email if the key sends one. The key also sees the dancers in your other events. |
 
@@ -160,7 +160,7 @@ A key with **Run the day** lets Claude follow the rounds and act on what autopil
 
 - **API keys** shows each key's **Owner**, what it **Can** do, when it was **Last used**, when it **Expires** and its **Status**. Every Scrutineer of the event sees all the keys.
 
-  ![The API keys page with two keys, one for setup and one for the competition day, with their text hidden](/assets/images/api-keys/api-keys.png)
+  ![The API keys page with three keys for different jobs, with their text hidden](/assets/images/api-keys/api-keys.png)
 
 - Vote4Dance keeps a record of the changes made with a key. There is no page that lists them all: ask Claude, for example "List everything you changed today."
 - The **Autopilot** tab in **Live** shows what autopilot has done.
