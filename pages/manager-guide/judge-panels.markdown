@@ -45,13 +45,16 @@ You click and drag a slanted name just like a straight one. With a wider window,
 
 ### Seating a judge
 
-One click is enough:
+Click the cell and confirm:
 
-1. Click the empty cell where the judge's row meets the panel's column. The judge is seated as **Judge** straight away. A judge whose **Seat** need is **Trainee** gets **Trainee judge** instead (see [Judge needs](#judge-needs)).
-2. To give them another seat, click the seat, or right-click the cell, and choose **Judge**, **Chief judge (out)**, **Chief judge (in)**, **Trainee judge** or **Audience**. See [Judge types](/manager-guide/judges/#judge-types).
-3. The seat is saved at once. A message at the top says, for example, "Seated Anna Berg on Panel A (Judge)", with **Undo** to take it back.
+1. Click the empty cell where the judge's row meets the panel's column. A question opens next to the cell, for example "Add Anna Berg to Panel A? Role: Judge". For a judge whose **Seat** need is **Trainee**, the role is **Trainee judge** instead (see [Judge needs](#judge-needs)).
+2. Choose **Add**, or press Enter. **Cancel**, or a click anywhere else, leaves the panel as it was.
+3. To give them another seat, click the seat, or right-click the cell, and choose **Judge**, **Chief judge (out)**, **Chief judge (in)**, **Trainee judge** or **Audience**. See [Judge types](/manager-guide/judges/#judge-types).
+4. The seat is saved at once when you choose **Add** or pick another seat. A message at the top says, for example, "Seated Anna Berg on Panel A (Judge)", with **Undo** to take it back.
 
-A striped cell still opens the list first, so you see why the judge can't sit there before you decide. If a list is open, clicking an empty cell only closes the list.
+![The question before a judge is added to a panel, with Cancel and Add](/assets/images/judges/add-judge-to-panel.png)
+
+A striped cell opens the list instead, so you see why the judge can't sit there before you decide. If a list or a question is open, clicking an empty cell only closes it. While you look at the seats from **Suggest**, a click adds the judge without asking, since nothing is saved until you choose **Apply suggestions**.
 
 To take a judge off a panel, click their seat and choose **Remove from panel**.
 

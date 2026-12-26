@@ -9,6 +9,10 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-26
+ 🛠️ **Improvements**
+* Scrutineer and Supervisor: On the **Judging panels** tab, a click on an empty cell now asks before the judge is added to the panel. Choose **Add**, or press Enter. Before, the judge was added at once, so a stray click could change a panel (see [Seating a judge](/manager-guide/judge-panels/#seating-a-judge))
+
 ## 2026-12-25
  ⭐ **New**
 * Speaker: The **Lineup** now says when the judges on the floor change, so you know whom to thank and whom to welcome: in the **Say now** card on the last heat before a change, and as a **Judges change** strip above the coming rounds (see [When the judges change](/manager-guide/live-operations/#when-the-judges-change))
