@@ -40,7 +40,8 @@ Some limits to know before you start:
 - With **Set up the event** it can set start numbers, all at once or one at a time. An entry with marks keeps its number.
 - With **Set up the event** it can add a round, or a dance or battle under a round, while no round of the class has marks or is closed. It can delete one that has no entries.
 - It can set a round's number of heats until the round starts, and its heat length until judging closes. A new number of heats divides the dancers over the heats again. The heats of a battle round stay as they are.
-- It can't remove entries, or delete anything that has entries, marks or sign-ups.
+- With **Set up the event** it can delete an entry that is not in any round yet. The sign-up and its payment stay, so also cancel or reject the sign-up if the dancers are not coming.
+- It can't delete a class or competition that has entries, marks or sign-ups.
 - It can only add staff from your other events, and judges a person has added to the event.
 - A price group that has opened or has sign-ups keeps its price, opening and payer. You change those.
 - Shop products are made as drafts. Putting them on sale takes **Go public and sell**. A product that you paused or archived stays that way.
