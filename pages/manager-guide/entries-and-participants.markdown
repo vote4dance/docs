@@ -155,7 +155,7 @@ The class now says **Closed**. To let dancers in again, press **Open again**. Th
 
 - **Dancers** still see the class on the registration page. It is locked and says "This class is closed for sign-up."
 - **The sign-ups already made stay**, and you can still approve those that wait. A dancer who is in the middle of paying can finish.
-- **You and your staff** can still add entries to the class.
+- **You and your staff** can still add entries to the class, also at the check-in desk. The class says that it is closed, and **Add** works anyway.
 - **A Jack & Jill or Mix & Match** closes for leaders and followers at the same time. A class in several price groups closes in all of them.
 - **Closed for leaders**, **Closed for followers** or **Closed in some price groups** means that a rule closes only that part. **Close sign-up** closes the rest.
 - **No Open again button?** Then a rule of the price group, or another rule of the class, closes it. Press **See the rules** and change it on the [Rules tab](/manager-guide/registration-rules/).
