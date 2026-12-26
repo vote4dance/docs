@@ -66,8 +66,7 @@ No key can do these, whatever you chose. You do them yourself.
 
 | What stays with you | Why |
 |---|---|
-| Giving, changing or clearing single marks, handing in for a judge, and putting cleared marks back | A mark is the judge's own. |
-| Closing judging, or confirming a round, while a judge has not handed in | Their marks would be missing from the result. |
+| Giving or changing a mark, handing in for a judge, and putting deleted marks back | A mark is the judge's own. |
 | Refunds, payouts, charges, marking as paid, Stripe, billing details, payment instructions, how a price is paid, and prices once on sale | It is money, often other people's, and may not be possible to take back. |
 | Messages and announcements in your own words. Claude can write a draft in your chat, and you send it. | It reaches people in your name. |
 | Giving anyone **Scrutineer** or **Sales** access, adding staff by email address, changing or removing a Scrutineer, changing your own access, and making keys | Whoever holds a key must not be able to let more people in. |
@@ -155,7 +154,109 @@ A key with **Run the day** lets Claude follow the rounds and act on what autopil
 - It can pause autopilot for the whole event. Every Scrutineer gets a notification. To resume, press **Resume** on the **Autopilot** tab in **Live**. Claude can do that only with **Go public and sell**, and should ask the person who paused first.
 - If Claude stops, or you close it, autopilot and the alerts to your staff go on as before.
 
-<!-- when-something-has-gone-wrong -->
+## When something has gone wrong
+
+Most mistakes on the day can be put right: the wrong couples went to the final, the wrong result came out, a round was started too early. Claude can do most of it for you with a key that has **Change judged rounds**, and some of it needs **Publish and confirm results** or **Go public and sell**. You can also do it yourself in Manager.
+
+### Start the same way every time
+
+1. **Stop the floor.** Ask the hall to wait, and ask the judges not to mark or submit.
+2. **Tell Claude what is wrong, in your own words**: "Couples 5 and 6 are in the final, it should be 3 and 4."
+3. **Let Claude look first.** It holds the rounds so that autopilot does not go on, and tells you what happened, when, and who did it.
+4. **Read what will be undone.** Correcting one round often reaches others: the next round, the second chance, a redance. Claude lists every round, the couples that leave it, and how many marks are deleted.
+5. **Say yes, or no.** Nothing changes before your yes. If somebody changed something meanwhile, you are asked again.
+6. **Check the result** together before the floor goes on. Then the rounds are let go again, and you publish.
+
+> **Deleted marks do not come back.** When a round is cleared, the judges mark it again. Ask before you clear: is it one judge's sheet, or the whole round?
+
+> **After marks are cleared, every judge reloads the page.** A tablet that still shows the old sheet can submit it again, and it then counts. Check with each judge that the sheet is **empty**, also on tablets that have been offline. Wait a few seconds, then start the round.
+
+### The wrong couples are in the final
+
+Say which couples should be there, or which judge's marks were wrong. Claude takes the couples back out of the final, you or the judge correct the semifinal, and the semifinal is confirmed again. If the final has been danced, its marks are deleted and it is danced again.
+
+If you do it in Manager:
+
+1. Open the semifinal and choose to re-open it. **What needs fixing?** opens.
+2. Choose **Something else**, and keep **Take those it sent on back out of the next round** switched on.
+3. If that can't be chosen, the final has marks. Clear those first.
+4. Correct, close and confirm the semifinal. Look at the final before you start it.
+
+> **Be careful with One judge's marks when couples have already been sent on.** It opens the judge's sheet, but takes nobody back. You can confirm the round again without any warning, and the final still has the old couples. Take the couples back first.
+
+The same goes for a longer chain: when the quarterfinal was wrong too, start with the last round and work backwards.
+
+### Only the number was wrong, or a couple drops out
+
+If one more or one fewer couple should go through, ask for exactly that. Only the couples at the line are moved. It also lets the next couple in when somebody withdraws after being sent on. If the next ones are tied, you decide.
+
+### A couple is in the round twice
+
+This happens when a couple was put in the final by hand and is then sent there as well. Ask Claude to take one of them out before the judges mark. Do not withdraw the couple: that removes both.
+
+### One judge's sheet is wrong
+
+Ask for that judge's sheet to be given back. The judge's marks are still there, they correct them and submit again. The other judges do nothing.
+
+### The redance no longer fits
+
+If marks are corrected after a redance, the old redance still decides between the couples, even if they are no longer tied. Ask for the redance to be removed together with the correction. A redance made by mistake can simply be cancelled while nobody has danced it.
+
+### A second chance was danced with the wrong couples
+
+Ask for the heats to be taken back, not just corrected. The couples then leave both the second chance and the next round, and the second chance is danced again.
+
+### The wrong result is public
+
+Ask for the results to be taken offline, at once and before you correct anything. A semifinal and a final are taken offline separately.
+
+- What people have already seen, saved or received as a notification does not disappear.
+- **When you publish again, everyone who follows a couple in the round gets a second notification.** Correct everything first, and publish once.
+- If your event shows placings live, a round that is open for the judges shows them even when its results are offline. Close the round, or clear its marks.
+
+### The round was started too early, or set up wrong
+
+A round without marks goes back to **Not started** and nothing is lost. If the judges have marked with the wrong judging type or the wrong number through, the marks have to be cleared, the round corrected, and the judges mark again.
+
+### A judge is missing or sat in the wrong seat
+
+- **Late:** wait. The judge can submit as long as the round is in progress, and a closed round can be opened again.
+- **Cannot submit:** the round can be closed without them if they have not marked anything. If they have saved marks, ask Claude to take the judge and those marks off the round first. Otherwise the marks would still count.
+- **Wrong seat, or replaced after marking:** the first judge's marks have to be removed, or both judges count.
+
+### A couple was withdrawn by mistake, or came late
+
+Ask for the couple to be taken back, and then check the round:
+
+- **The round was already confirmed:** its places were worked out without the couple. Re-open it and confirm it again, or the couple stays last.
+- **Judges had already submitted:** they have no mark for the couple. Give those judges their sheets back before you confirm.
+- **A late couple:** add it before the judges submit. Afterwards it lands last, without marks.
+
+### Drawn partners (Jack & Jill)
+
+If a leaders' or followers' round is corrected after the partners were drawn, the final keeps the old couples. Draw the partners again in Manager, and clear the final's marks first if there are any.
+
+> **Resetting the draw removes all couples and all their marks**, also in a final that is finished. Do not reset once a judge has marked, unless the final is to be danced again.
+
+### Couples sent to the wrong class
+
+If a qualifying round is corrected after its couples were sent to their classes, sending again adds the right ones but does not remove the wrong ones. Check both classes for couples that are in each, before either of them starts.
+
+### Autopilot did it
+
+Say what it did. The step is undone and the round is held, so it does not happen again. Let autopilot go on only when the round is right.
+
+### The event, the schedule or sales opened by mistake
+
+The event can be made private again, the schedule hidden, a product taken off sale and a price group closed, and all of it can be opened again. Dancers who have signed up or paid are still signed up and paid: you see how many there are before you decide.
+
+### What cannot be undone
+
+- Marks that were deleted. A copy is kept, and support can look at it, but the judges mark again.
+- Notifications, screenshots, and results people have already read.
+- Results sent on to WDSF or DSE.
+- A dancer who has already moved up a class.
+- Payments: refunds are made by you.
 
 ## Follow what was done
 
