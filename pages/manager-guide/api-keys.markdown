@@ -44,7 +44,7 @@ Some limits to know before you start:
 - It can't delete a class or competition that has entries, marks or sign-ups.
 - It can only add staff from your other events, and judges a person has added to the event.
 - A price group that has opened or has sign-ups keeps its price, opening and payer. You change those.
-- Shop products are made as drafts. Putting them on sale takes **Go public and sell**. A product that you paused or archived stays that way.
+- Shop products are made as drafts. Putting them on sale takes **Go public and sell**. With the same choice it can put a product you paused back on sale. One you archived stays archived.
 - Making discount codes takes **Manage sign-ups and sales** and **Go public and sell**.
 - Making the event public takes **Go public and sell**. The event needs a picture and, unless it is a practice event, billing details, which you add yourself.
 - With **Sign dancers up** it can sign up dance teams that are already in your events. The sign-up is approved but not paid. Claude can't make new accounts or dance teams. If a class is full or sign-up is not open, ask it to check with you before it goes ahead.
@@ -156,7 +156,7 @@ A key with **Run the day** lets Claude follow the rounds and act on what autopil
 
 ## When something has gone wrong
 
-Most mistakes on the day can be put right: the wrong couples went to the final, the wrong result came out, a round was started too early. Claude can do most of it for you with a key that has **Change judged rounds**, and some of it needs **Publish and confirm results** or **Go public and sell**. You can also do it yourself in Manager.
+Most mistakes on the day can be put right: the wrong couples went to the final, the wrong result came out, a round was started too early. Claude can do most of it for you with a key that has **Change judged rounds**, and some of it needs **Publish and confirm results** or **Go public and sell**. You can also do it yourself in Scrutineer.
 
 ### Start the same way every time
 
@@ -175,7 +175,7 @@ Most mistakes on the day can be put right: the wrong couples went to the final, 
 
 Say which couples should be there, or which judge's marks were wrong. Claude takes the couples back out of the final, you or the judge correct the semifinal, and the semifinal is confirmed again. If the final has been danced, its marks are deleted and it is danced again.
 
-If you do it in Manager:
+If you do it in Scrutineer:
 
 1. Open the semifinal and choose to re-open it. **What needs fixing?** opens.
 2. Choose **Something else**, and keep **Take those it sent on back out of the next round** switched on.
@@ -234,7 +234,7 @@ Ask for the couple to be taken back, and then check the round:
 
 ### Drawn partners (Jack & Jill)
 
-If a leaders' or followers' round is corrected after the partners were drawn, the final keeps the old couples. Draw the partners again in Manager, and clear the final's marks first if there are any.
+If a leaders' or followers' round is corrected after the partners were drawn, the final keeps the old couples. Draw the partners again in Scrutineer, and clear the final's marks first if there are any.
 
 > **Resetting the draw removes all couples and all their marks**, also in a final that is finished. Do not reset once a judge has marked, unless the final is to be danced again.
 
