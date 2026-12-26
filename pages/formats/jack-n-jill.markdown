@@ -471,6 +471,10 @@ Speaker app**.
 The reset button next to **Ok** starts over. It also deletes the heats of that round, so use it
 before the round is on the floor, not during it.
 
+Once the round is closed or confirmed, the couples can't be reset, and the app says so. Their marks
+and the result stay as they are. To draw again anyway, the round must be re-opened first: in
+Scrutineer, open the round and choose **Re-open round** in its **⋯** menu.
+
 ## 6. Judge the final and publish
 
 ### As couples or individually
