@@ -31,7 +31,8 @@ You choose what each key may do. Every key can read the event.
 Some limits to know before you start:
 
 - Claude can add your federation's ready-made classes and Jack & Jill classes. Other classes you add yourself.
-- It can't set a round's heat length, number of heats or dances. Do that yourself on the round.
+- It can set a round's number of heats until the round starts, and its heat length until judging closes. A new number of heats divides the dancers over the heats again. The heats of a battle round stay as they are.
+- It can't add or remove a round's dances. Do that yourself on the round.
 - It can't remove entries, or delete anything that has entries, marks or sign-ups.
 - It can only add staff from your other events, and judges a person has added to the event.
 - A price group that has opened or has sign-ups keeps its price, opening and payer. You change those.
