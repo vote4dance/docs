@@ -191,6 +191,7 @@ The overview lists every other page under **Everything else**, and the **Menu** 
 | **Competitions** | Split the event into several competitions, when each part has its own classes, judges and results. Listed once the event has more than one. | [Competition setup](/manager-guide/competition-setup/) |
 | **Floors** | Add floors when you run rounds in parallel. | [Floors](/manager-guide/floors/) |
 | **People & access** | Decide who works the competition and which app each of them gets. | [Users, apps and devices](/manager-guide/users-and-stations/) |
+| **API keys** | Let Claude or a script work in the event for you. | [Let Claude help with your event](/manager-guide/api-keys/) |
 | **Screens & devices** | Connect the TVs, judge tablets, tills and other shared devices, and decide what each screen shows. | [Screens and devices](/manager-guide/screens-and-devices/) |
 | **Schedule** | Build the day. Each round is placed on a **schedule item** and, if you use them, a [**floor**](/manager-guide/floors/). That is what gives the public schedule, the speaker and the screens their times. | [Schedule and conflicts](/manager-guide/schedule/) |
 | **Classes** | Create classes and their rounds. Classes belong to a competition, not to the event, and each one maps to a **Federation Class** that carries its age and level rules. Rounds live inside a class. | [Competition setup](/manager-guide/competition-setup/) |
@@ -254,6 +255,11 @@ The event has no image, or no billing information. The publish window shows whic
 
 Yes. On **Event details**, under **Danger zone**, press **Delete event…**. The window says "This permanently removes the event with its classes, entries, rounds and results." Type the event's name to confirm, and press **Delete event**.
 
-- While the event is split into competitions, the window says to delete its competitions first, names them, and links to **Competitions**. Delete those first.
+- While the event is split into several competitions, the window says to delete all but one first, names them, and links to **Competitions**. The last one is deleted with the event.
+- If the event has one competition, the window says that it is deleted with the event.
+- An event or competition with judged rounds, which means a judge's mark is saved in one of them, cannot be deleted. The window says so and **Delete event** is greyed out. **Reset results**, under **Danger zone** on **Registration** → **Import & export**, removes the marks, and then it can be deleted. Reset results only for test data.
+
+  ![The delete window: Saturday has judged rounds, so the event cannot be deleted](/assets/images/delete-event/delete-event-judged.png)
+
 - An event with paid shop orders cannot be deleted: "The event has paid shop orders and cannot be deleted".
 - On a closed or archived event the page is read-only, so the button is greyed out.

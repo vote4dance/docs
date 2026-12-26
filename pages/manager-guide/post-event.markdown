@@ -359,7 +359,8 @@ points earned at this competition, not the couple's total. For the one exception
   public view. It also makes the event editable again.
 - **Deleting the event.** **Delete event…** on **Event details** removes the event for good,
   with its classes, participants, rounds and results. It is greyed out on a closed event.
-  Scrutineer refuses while the event still has competitions, and when it has paid shop orders.
+  Scrutineer refuses while the event has more than one competition, when judges have marked any
+  of its rounds, and when it has paid shop orders. See [Can I delete an event?](/manager-guide/event-setup/#can-i-delete-an-event)
 - **Archiving.** Only Vote4Dance's administrators can archive an event. An archived event is
   read-only: the overview says "This event is archived and read-only."
 
