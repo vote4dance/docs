@@ -27,32 +27,58 @@ You choose what each key may do. Every key can read the event.
 | **Set up the event** | Add and change competitions, floors, classes, judges, panels, staff, entries, start numbers, rounds, heats and the schedule. |
 | **Manage sign-ups and sales** | Set up sign-up periods, price groups and shop products, make access codes without a discount, and accept or reject sign-ups. |
 | **Run the day** | Start and close rounds, take dancers to the next round, turn autopilot on, and handle late entries and withdrawals. |
+| **Publish and confirm results** | Publish results, and confirm a round where places are shared or a person would be asked. Results are public at once. |
+| **Change judged rounds** | Reopen a round, clear its marks, change how many go through, and withdraw or take back a couple after judging. Marks that are cleared are gone. |
+| **Go public and sell** | Make the event and its schedule public, disqualify, make discount codes, put products on sale and let autopilot do more by itself. |
+| **Sign dancers up** | Signs dancers up in their name. They get an email, and owe what the sign-up costs. |
+
+The last four are off until you tick them. Read [before you tick them](#choices-that-go-further).
 
 Some limits to know before you start:
 
 - Claude can add your federation's ready-made classes and Jack & Jill classes. Other classes you add yourself.
+- With **Set up the event** it can set start numbers, all at once or one at a time. An entry with marks keeps its number.
+- With **Set up the event** it can add a round, or a dance or battle under a round, while no round of the class has marks or is closed. It can delete one that has no entries.
 - It can set a round's number of heats until the round starts, and its heat length until judging closes. A new number of heats divides the dancers over the heats again. The heats of a battle round stay as they are.
-- It can't add or remove a round's dances. Do that yourself on the round.
 - It can't remove entries, or delete anything that has entries, marks or sign-ups.
 - It can only add staff from your other events, and judges a person has added to the event.
 - A price group that has opened or has sign-ups keeps its price, opening and payer. You change those.
-- Shop products are made as drafts. You put them on sale.
+- Shop products are made as drafts. Putting them on sale takes **Go public and sell**. A product that you paused or archived stays that way.
+- Making discount codes takes **Manage sign-ups and sales** and **Go public and sell**.
+- Making the event public takes **Go public and sell**. The event needs a picture and, unless it is a practice event, billing details, which you add yourself.
+- With **Sign dancers up** it can sign up dance teams that are already in your events. The sign-up is approved but not paid. Claude can't make new accounts or dance teams. If a class is full or sign-up is not open, ask it to check with you before it goes ahead.
 
-Some of what Claude does reaches other people, just as when you do it: dancers get the usual email when a sign-up is accepted or rejected (at most 200 such emails a day for each event), and judges and staff can get the usual invitation, without a note.
+Some of what Claude does reaches other people, just as when you do it: dancers get the usual email when a sign-up is accepted or rejected, or when Claude signs them up (at most 200 such emails a day for each event), and judges and staff can get the usual invitation, without a note.
+
+## Choices that go further
+
+**With these choices a key can publish names and results, sell what was prepared, sign people up and undo what judges have handed in.** Some of this you can't take back: what people have seen stays seen, and marks that are cleared are gone.
+
+- Tick **Publish and confirm results**, **Change judged rounds**, **Go public and sell** or **Sign dancers up** only when the job at hand needs it.
+- Make a separate key for that job, with an early **Last day it works**.
+- Ask Claude to show you what it is going to do, and check it, before it does it.
+- [Revoke the key](#revoke-a-key) as soon as the job is done.
 
 ## What always stays with you
 
-No key can do these, whatever you chose. You do them in Scrutineer.
+No key can do these, whatever you chose. You do them yourself.
 
-- **Publishing**: results, ceremonies, and sending results to WDSF or DSE.
-- **What the public sees**: making the event public, closing or archiving it, showing or hiding the schedule, and the choices under **Results online**.
-- **Confirming with something left open**: a tie you accept, a judge's sheet that is missing, a withdrawn participant, or dancers with a majority left out. Closing judging before every judge has handed in is also yours.
-- **Marks**: giving, changing or clearing marks, handing in for a judge, re-opening a round, resetting results.
-- **Money**: refunds, payouts, Stripe, currency, how a price is paid, payment instructions, billing details and discounts.
-- **Prices once on sale**, and **putting a product on sale**.
-- **Messages and announcements**: Claude can write a draft for you in your chat, and you send it.
-- **People's access**: giving anyone **Scrutineer** or **Sales** access, changing or removing a Scrutineer, and changing your own access.
-- **Deleting**: the event itself, and a competition with classes, entries, judges or sign-ups.
+| What stays with you | Why |
+|---|---|
+| Giving, changing or clearing single marks, handing in for a judge, and putting cleared marks back | A mark is the judge's own. |
+| Closing judging, or confirming a round, while a judge has not handed in | Their marks would be missing from the result. |
+| Refunds, payouts, charges, marking as paid, Stripe, billing details, payment instructions, how a price is paid, and prices once on sale | It is money, often other people's, and may not be possible to take back. |
+| Messages and announcements in your own words. Claude can write a draft in your chat, and you send it. | It reaches people in your name. |
+| Giving anyone **Scrutineer** or **Sales** access, adding staff by email address, changing or removing a Scrutineer, changing your own access, and making keys | Whoever holds a key must not be able to let more people in. |
+| Closing or archiving the event | It stops everyone's work. |
+| Deleting the event, or a competition with classes, entries, judges or sign-ups | It can't be undone. |
+| Resetting a whole class, competition or event, or the Jack & Jill draw | One mistake would undo too much. |
+| Changing the dancers on a sign-up, or cancelling it | It is the dancer's agreement with you. |
+| Making accounts and dance teams for dancers | It creates a login and sends a welcome email to someone who did not ask. |
+| Sending results to WDSF or DSE | They leave Vote4Dance. |
+| The choices under **Results online**, and uploading the event's picture | You make these in Scrutineer. |
+
+Tablets, PIN codes and who is in the hall are also yours, since Claude can't see the hall.
 
 ## Before you start
 
@@ -108,12 +134,27 @@ The key can create **one** event. You become its Scrutineer, and from then on th
 
 A key with **Run the day** lets Claude follow the rounds and act on what autopilot stops for. Claude can't see the hall, so tell it what happens there, and check what it asks you.
 
-- It can start, close and confirm rounds. A round set to **When I press Confirm** is yours to confirm. When there is a tie, it asks you how to settle it.
-- It does not publish results. If you haven't chosen how results are published, a round that Claude puts on autopilot waits for you to publish. A choice you made yourself stays.
-- It can make autopilot more careful, never less.
-- It can **Hold** one round, and let go of its own hold again. A hold that you or autopilot placed only a person can end.
-- It can pause autopilot for the whole event. Every Scrutineer gets a notification, and only a person can press **Resume**, on the **Autopilot** tab in **Live**.
+**Rounds and results**
+
+- It can start and close rounds, and confirm a round where nothing needs to be asked.
+- When there is a tie at the cut, it asks you how to settle it, and can set up a redance.
+- With **Publish and confirm results** as well, it can confirm a round where places are shared or a person would be asked, such as a round set to **When I press Confirm**. Without it, you confirm those.
+- It can press **Done** on a break or ceremony when it is that item's turn on its floor. This publishes nothing.
+- Publishing a result or a ceremony takes **Publish and confirm results**. Without it, and if you haven't chosen how results are published, a round that Claude puts on autopilot waits for you to publish.
+
+**Entries**
+
+- It can handle late entries and withdrawals. To withdraw or take back a couple after judging, it also needs **Change judged rounds**.
+- Disqualifying, and lifting a disqualification, takes **Go public and sell**. If the judges have marked the entry, it takes **Change judged rounds** too.
+
+**Autopilot**
+
+- It can make autopilot more careful. Making it less careful takes **Go public and sell**. To let autopilot publish, settle a tie or decide on a majority by itself, it needs **Publish and confirm results** too.
+- It can **Hold** one round, and let go of its own hold again. To end a hold that another person or autopilot placed, it needs **Go public and sell**.
+- It can pause autopilot for the whole event. Every Scrutineer gets a notification. To resume, press **Resume** on the **Autopilot** tab in **Live**. Claude can do that only with **Go public and sell**, and should ask the person who paused first.
 - If Claude stops, or you close it, autopilot and the alerts to your staff go on as before.
+
+<!-- when-something-has-gone-wrong -->
 
 ## Follow what was done
 
@@ -141,7 +182,7 @@ A key also stops working by itself:
 
 1. **Revoke it** under **API keys**. Any Scrutineer of the event can do this.
 2. If you didn't make the key yourself, or you think someone has been in your account, **change your password**. That revokes all your API keys.
-3. Check the event: **Last used** on the key, then classes, entries, judges, staff, the schedule and prices. A new key with only **Read the event** lets Claude list what was changed.
+3. Check the event: **Last used** on the key, then classes, entries, judges, staff, the schedule and prices. If the key had more choices, also check published results, what the public sees, products on sale, discount codes, sign-ups and judged rounds. A new key with only **Read the event** lets Claude list what was changed.
 4. Ask [Vote4Dance support](/getting-help/) for help if something looks wrong.
 
 ## Related pages

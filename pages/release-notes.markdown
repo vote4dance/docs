@@ -12,7 +12,7 @@ child_nav_order: reversed
 
 ## 2026-12-26
  ⭐ **New**
-* Scrutineer: You can now let Claude help with your event. Under **API keys** you make a key for one event, choose what it may do, and Claude can set it up, open sign-ups and follow the competition day, or create a new event for you. Publishing, money, marks and people's access stay with you (see [Let Claude help with your event](/manager-guide/api-keys/))
+* Scrutineer: You can now let Claude help with your event. Under **API keys** you make a key for one event, choose what it may do, and Claude can set it up, open sign-ups and follow the competition day, or create a new event for you. With choices that are off until you tick them, it can also publish results, change judged rounds, make the event public, sell and sign dancers up. Money, single marks and people's access stay with you (see [Let Claude help with your event](/manager-guide/api-keys/))
 
  🛠️ **Improvements**
 * Scrutineer: A competition or event with judged rounds can no longer be deleted, and an event with one competition and no judged rounds is now deleted together with it (see [Can I delete an event?](/manager-guide/event-setup/#can-i-delete-an-event))
