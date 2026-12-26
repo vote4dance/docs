@@ -30,7 +30,7 @@ You choose what each key may do. Every key can read the event.
 | **Publish and confirm results** | Publish results, and confirm a round where places are shared or a person would be asked. Results are public at once. |
 | **Change judged rounds** | Reopen a round, clear its marks, change how many go through, and withdraw or take back a couple after judging. Marks that are cleared are gone. |
 | **Go public and sell** | Make the event and its schedule public, disqualify, make discount codes, put products on sale and let autopilot do more by itself. |
-| **Sign dancers up** | Signs dancers up in their name. They get an email, and owe what the sign-up costs. |
+| **Sign dancers up** | Signs dancers up in their name. They owe what it costs, and get an email if the key sends one. The key also sees the dancers in your other events. |
 
 The last four are off until you tick them. Read [before you tick them](#choices-that-go-further).
 
