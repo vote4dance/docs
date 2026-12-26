@@ -191,7 +191,6 @@ The overview lists every other page under **Everything else**, and the **Menu** 
 | **Competitions** | Split the event into several competitions, when each part has its own classes, judges and results. Listed once the event has more than one. | [Competition setup](/manager-guide/competition-setup/) |
 | **Floors** | Add floors when you run rounds in parallel. | [Floors](/manager-guide/floors/) |
 | **People & access** | Decide who works the competition and which app each of them gets. | [Users, apps and devices](/manager-guide/users-and-stations/) |
-| **API keys** | Let Claude or a script work in the event for you. | [Let Claude help with your event](/manager-guide/api-keys/) |
 | **Screens & devices** | Connect the TVs, judge tablets, tills and other shared devices, and decide what each screen shows. | [Screens and devices](/manager-guide/screens-and-devices/) |
 | **Schedule** | Build the day. Each round is placed on a **schedule item** and, if you use them, a [**floor**](/manager-guide/floors/). That is what gives the public schedule, the speaker and the screens their times. | [Schedule and conflicts](/manager-guide/schedule/) |
 | **Classes** | Create classes and their rounds. Classes belong to a competition, not to the event, and each one maps to a **Federation Class** that carries its age and level rules. Rounds live inside a class. | [Competition setup](/manager-guide/competition-setup/) |
