@@ -23,7 +23,7 @@ child_nav_order: reversed
 * Scrutineer: Removing a judge now keeps marks that were saved while you were removing them, and moving the only participant of a heat to another heat no longer ends in an error (see [Live operations](/manager-guide/live-operations/))
 * Scrutineer: A new price group now refuses a price that can't be read and an end before its start, and you are told why a class can't be added twice or an access code can't be made (see [Prices and dates](/manager-guide/registration-periods/))
 * Scrutineer: Autopilot now draws a battle final with only two couples by itself, and **Place in battles** works for it too. Before, it stopped and waited for you (see [Live operations](/manager-guide/live-operations/#let-autopilot-run-a-round))
-* Scrutineer: On the event's last day, access codes and the check of entries now follow the event until 06:00 the next morning, and an access code for a price group can last as long as the group is open (see [Prices and dates](/manager-guide/registration-periods/))
+* Scrutineer: An access code can now last until 06:00 the morning after the event starts, and one for a price group as long as the group is open, also on a later day. The check of entries counts the event's last day until 06:00 too (see [Prices and dates](/manager-guide/registration-periods/))
 * Scrutineer: The checks no longer report the last battle of a final as wrong for sending one couple on, and a start number that is taken now says who has it (see [Live operations](/manager-guide/live-operations/))
 * Scrutineer: A panel that rounds use can no longer be deleted. Give the rounds another panel first (see [Competition setup](/manager-guide/competition-setup/))
 
