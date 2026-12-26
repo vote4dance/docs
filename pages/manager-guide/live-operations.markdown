@@ -183,7 +183,8 @@ Do these steps for every round. The buttons are in the status card.
    - If participants of the class are still waiting to be put into the round, the status card
      says so, such as **2 entries waiting**. Press **Add participants**.
    - To change the order, use **Rearrange**: **Draw heats again at random**, **Sort by**,
-     **Reverse the order** or **Arrange by dragging**.
+     **Reverse the order** or **Arrange by dragging**. Once judging of a round is closed, its
+     heats can't be rearranged.
    - To move one participant, click its start number and choose another heat. A participant
      without a start number shows its names instead; click them the same way.
    - Read the settings in the status card. Judges see them as soon as you start.
@@ -523,6 +524,8 @@ On a round's page in **Live**:
    This works until the first mark is in.
 4. Once judging is closed, **Through** opens **How many go through?** instead, where you pick the
    number from the result. **Choose how many go through…** in the status card opens it too.
+   You can't choose more than there are participants in the round. Once the round is confirmed,
+   its alternates are locked.
 
 On a confirmed round, **Change how many go through…** in the **⋯** menu says who comes out of the
 next round or joins it. To replace someone who has withdrawn, see

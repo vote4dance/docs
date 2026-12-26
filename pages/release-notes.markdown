@@ -9,6 +9,19 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-26
+ ⭐ **New**
+* Scrutineer: You can now let Claude help with your event. Under **API keys** you make a key for one event, choose what it may do, and Claude can set it up, open sign-ups and follow the competition day, or create a new event for you. Publishing, money, marks and people's access stay with you (see [Let Claude help with your event](/manager-guide/api-keys/))
+
+ 🛠️ **Improvements**
+* Scrutineer: A competition or event with judged rounds can no longer be deleted, and an event with one competition and no judged rounds is now deleted together with it (see [Can I delete an event?](/manager-guide/event-setup/#can-i-delete-an-event))
+* Scrutineer: A schedule block can no longer be given a date outside the event's dates (see [A day outside the event's dates](/manager-guide/schedule/#a-day-outside-the-events-dates))
+* Scrutineer: A new **How many go through** on a round with dances now also reaches its dances, and fixed numbers of marks follow a new number or judging type (see [Competition setup](/manager-guide/competition-setup/))
+* Scrutineer and Supervisor: The heats of a round can no longer be rearranged once judging is closed, more participants than the round has can no longer go through, and alternates are locked once a round is confirmed (see [Change how many go through](/manager-guide/live-operations/#change-how-many-go-through))
+* Scrutineer: A withdrawal that a club reported after signing is now applied as a whole or not at all, so an entry is never marked as applied while the participant is still in (see [Apply the check-in](/manager-guide/organization-check-in/#apply-the-check-in))
+* Scrutineer: Removing a judge now keeps marks that were saved while you were removing them, and moving the only participant of a heat to another heat no longer ends in an error (see [Live operations](/manager-guide/live-operations/))
+* Scrutineer: A new price group now refuses a price that can't be read and an end before its start, and you are told why a class can't be added twice or an access code can't be made (see [Prices and dates](/manager-guide/registration-periods/))
+
 ## 2026-12-25
  ⭐ **New**
 * Speaker: The **Lineup** now says when the judges on the floor change, so you know whom to thank and whom to welcome: in the **Say now** card on the last heat before a change, and as a **Judges change** strip above the coming rounds (see [When the judges change](/manager-guide/live-operations/#when-the-judges-change))

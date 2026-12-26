@@ -60,6 +60,8 @@ A page can only be deleted when it is empty, and the schedule must keep at least
 
 ### A day outside the event's dates
 
+A schedule block can't be given a date outside the event's dates: Scrutineer refuses it and names the event's first and last day. To use another day, change the event's dates first. A block that already has a date outside them stays as it is, and you can still save it.
+
 The event's own dates decide on which days the event is running. On vote4dance.com it is shown as running only from its first day to its last. A page dated outside those days, such as a Sunday page in an event set to Saturday only, is a day the event is not shown as running, even though rounds are planned for it.
 
 A warning at the top of **Schedule** names the days and the event's dates, for example "November 22, 2026 is in the schedule, but the event is set to November 21, 2026."

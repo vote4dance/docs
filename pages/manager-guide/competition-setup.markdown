@@ -44,6 +44,11 @@ Rounds have no page of their own in the menu: you find them inside their class, 
 
 An event can hold several competitions, each with its own classes, rounds and participants. Pick the competition in the top bar before you start; the keys **,** and **.** switch between them. The **Competitions** page in the menu lists them.
 
+You can delete a competition from that page: open it and use the delete button at the bottom of the window. Its classes and entries go with it. Two cases are refused:
+
+- **It has judged rounds**, which means a judge's mark is saved in one of them. **Reset results** on **Import & export** removes the marks; use it only for test data.
+- **It is the event's last competition.** Delete the event instead, and the competition goes with it (see [Can I delete an event?](/manager-guide/event-setup/#can-i-delete-an-event)).
+
 ## Step 1: Create classes
 
 A class is what participants enter, for example "Couple National A". Entries, rounds and judges all hang on a class. Create every class of the competition before you build rounds.
@@ -431,6 +436,8 @@ On **Classes**, click the class and then a round's name to open it. The round ha
 
 **How many go through** is how many participants go on to the next round. Leave it empty for the final.
 
+**Rounds with dances.** When you change **How many go through** on a round, its dances that had the old number get the new one too, as long as nobody has started or marked the round or any of its dances. A dance with a number of its own keeps it. Nothing changes on the dances when you change to or from an empty number, or when a judge would have to give more marks than there are participants.
+
 Change what you need and click **Save changes**; **Discard** drops your changes. You can change a round while it is **Not started** or **In progress**. Once judging is closed, the settings say "Round can not be edited when closed".
 
 #### Give sub-rounds the same number of heats or round number
@@ -455,6 +462,7 @@ In a round judged with Yes and alternates, each judge gives an exact number of m
 ![Marks per judge: each judge gives exactly 5 Yes, 1 Alt1 and 1 Alt2, with Alternates per judge set to 2](/assets/images/marks-per-judge/marks-per-judge.png)
 
 - **Yes** follows **How many go through**. Change that number, and the number of Yes changes with it.
+- Fixed numbers of marks also follow a new **Judging type**, unless you set the marks yourself in the same save. They stay as they are once the round is marked or closed.
 - **Alternates per judge** sets how many alternates each judge gives. Click **0**, **1**, **2** or **3**. With **2**, each judge gives one Alt1 and one Alt2, and no Alt3.
 - When the marks add up to more than the participants in the round, a warning says so. A judge then can't give them all, so lower **How many go through** or the alternates. You can still save.
 - **Let judges give any number** takes the counts away: judges hand in however many marks they give. **Set exact counts** brings them back, with Yes from **How many go through**.

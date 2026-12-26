@@ -113,6 +113,9 @@ During the event, the withdrawals waiting are also listed under **Live**, where 
 
 The button is greyed out when no organization has signed since you last applied. When more clubs sign later, press it again: it picks up the new ones.
 
+A withdrawal that a club reported after signing is applied as a whole: if something stops it, the
+entry is neither withdrawn nor marked as applied, and you can apply it again.
+
 ## Undo an applied check-in
 
 - **Undo applying** undoes everything you have applied. The entries it withdrew get back the state they had before, and every organization's signature is removed. Their answers are kept, so each club only has to **Sign** again, and then you apply again. An entry that was taken out of its first round is not put back: add it to the round again with **Add participants**.
