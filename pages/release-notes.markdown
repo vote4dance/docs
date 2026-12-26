@@ -14,6 +14,7 @@ child_nav_order: reversed
 * Scrutineer: You can now close sign-up for one class and leave the others open. Press **Close sign-up** under **Registration → Sign-ups → By class**, and **Open again** when you want more. The sign-ups already made stay, and you can still add entries yourself (see [Close sign-up for one class](/manager-guide/entries-and-participants/#close-sign-up-for-one-class))
 
  🛠️ **Improvements**
+* Check-in: The desk now sees the price of each unpaid class, and **To pay at the door** only counts approved registrations. Before, registrations that were still preliminary were in the amount too (see [Registrations paid at the door](/manager-guide/the-door/#registrations-paid-at-the-door))
 * Scrutineer: For a class with a limit on the number of sign-ups, **By class** now says the right number under **Closes at**. Before, it said one too many (see [See the sign-ups class by class](/manager-guide/entries-and-participants/#see-the-sign-ups-class-by-class))
 * Registration: A class the organizer has closed now stays in the list, locked, and says that it is closed for sign-up. Before, it was among the classes that don't fit you (see [If you cannot register](/dancer/registration-for-event/#if-you-cannot-register))
 * Scrutineer and Supervisor: On the **Judging panels** tab, a click on an empty cell now asks before the judge is added to the panel. Choose **Add**, or press Enter. Before, the judge was added at once, so a stray click could change a panel (see [Seating a judge](/manager-guide/judge-panels/#seating-a-judge))
