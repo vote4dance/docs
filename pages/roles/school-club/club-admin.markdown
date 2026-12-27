@@ -375,10 +375,6 @@ They come from dancers claiming results from earlier competitions. They are not 
 
 "Only pending license applications can be deleted." Once a license is active or cancelled, it stays.
 
-### "The competitor has too many dancers"
-
-"Independent competitors can have at most 2 members — groups are created by an organization". Keep **Owned by organization** ticked when you create a group.
-
 ## Not in this version
 
 - The **Guide to permissions** mentions moving a club-owned competitor to another club. There is no button for this on the club's screens. The federation does it, see [Club transfers](/federation/club-transfers/).

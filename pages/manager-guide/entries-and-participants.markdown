@@ -197,6 +197,10 @@ A sign-up keeps the dancers the team had when it signed up. If the team has sinc
 
 If the dancers are the same and only the team's name is new, the choice is called **Use the team as it is now**. With the tick, the sign-up gets the team's new name. If someone has written or cleared a name for this sign-up, that stays as it is, and you change it under **Participant name** in the same form.
 
+Some federations require a group of more than 2 dancers to belong to an organization. There you
+can't use a new lineup with new dancers unless the team belongs to one. A lineup that only takes
+dancers out is always allowed.
+
 **Changed since sign-up** is only there when there is something to choose. You don't see it when the team is unchanged, or when the team as it is now already has its own sign-up in the class.
 
 Good to know before you tick it:

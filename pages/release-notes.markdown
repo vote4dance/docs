@@ -12,6 +12,8 @@ child_nav_order: reversed
 
 ## 2026-12-27
  ⭐ **New**
+* Public: Dancers can now start a group of more than 2 dancers when they sign up, also without a club. Press **Add** next to the class and **+ New group** (see [Registering in a group or formation](/dancer/registration-for-event/#registering-in-a-group-or-formation))
+* Federation: New rule **Groups must belong to an organization**: turn it on if a group of more than 2 dancers must belong to a club before it can sign up. It is off otherwise (see [Groups must belong to an organization](/federation-rules/editor/#groups-must-belong-to-an-organization))
 * Vote4Dance app: You now get a notification when a round you danced is published. It names the class and says whether you're through and to which round, or your place. Turn it off with **My results** under **Profile → Settings → Notifications** (see [Hear it as soon as a round is published](/dancer/my-registration/#hear-it-as-soon-as-a-round-is-published))
 
  🛠️ **Improvements**
