@@ -592,62 +592,81 @@ The sign-up is withdrawn. The dancers get an email, and **My registration** show
 
 Sign-ups and the start list are two different lists. A sign-up is what the dancer or organization submitted. An entry on the start list, the **Participants** page, is what rounds, start numbers, heats and results are built on. Nothing moves between them until you update the start list.
 
-Approving a sign-up and putting it on the start list are two steps. Approving says the dancer may compete. There is no rush for the second step: approved sign-ups are kept on the **Sign-ups** tab, and **Plan rounds…** already counts them when it plans each class's rounds (see [Plan the rounds of many classes at once](/manager-guide/competition-setup/#plan-the-rounds-of-many-classes-at-once)). Put them on the start list once registration has closed, so they can get start numbers.
+Approving a sign-up and putting it on the start list are two steps. Approving says the dancer may compete. There is no rush for the second step: approved sign-ups are kept on the **Sign-ups** tab, and **Plan rounds…** already counts them when it plans each class's rounds (see [Plan the rounds of many classes at once](/manager-guide/competition-setup/#plan-the-rounds-of-many-classes-at-once)). Put them on the start list once registration has closed, or at an event of several days, one day at a time.
 
 ### Update the start list
 {: #updateimport-participants }
 
-This always takes **every approved sign-up in the competition**, whatever you have filtered or ticked in the list.
+You choose which classes to update, one day at a time if you like. **Only the classes you tick are updated.** In every other class nobody is added, changed or withdrawn, so you can bring in today's classes and leave tomorrow's sign-ups open for changes.
 
-1. Open the **Add sign-ups to the start list** window from any of these places:
+1. Open the window **Update the start list from the sign-ups** from any of these places:
+   - **Registration → Sign-ups**: press the chip **Not on the start list** or **Differs from the start list**, then **Update the start list…** in the bar below the list.
+   - **Registration → Import & export**: press **Update the start list…**. It is always there once there are sign-ups.
    - **Registration → Overview**: under **Needs you**, press **Add … to the start list…** (with the number). It is there when approved sign-ups are not on the start list yet.
-   - **Registration → Import & export**: press **Update the start list…** under **Update the start list from the sign-ups**. It is always there once there are sign-ups, also when the only thing to bring over is a change.
-   - **Registration → Sign-ups**: press the chip **Not on the start list** or **Differs from the start list**, then the button in the bar below the list.
    - The **Bring in sign-ups** step of the checklist on the event overview.
-2. The line at the top says how many approved sign-ups there are.
+2. Choose the day. The window opens on today's classes, or on the next day's when nothing is danced today. A class belongs to the day of its first round on the [schedule](/manager-guide/schedule/). **All classes** also shows the classes that have no round yet.
 
-   ![The window Add sign-ups to the start list, with the groups New on the start list and Changed on the start list and the button Update the start list](/assets/images/registration/import-registrations.png)
+   ![The window with today's four classes: the first round, how many approved sign-ups there are to add and how many are not decided yet, and the button Add 224 to the start list](/assets/images/registration/start-list-today.png)
 
-3. Read the groups. Click a group to see what is in it:
-   - **Added Class**: classes that will be created.
-   - **New on the start list**: new entries.
-   - **Changed on the start list**: entries whose sign-up changed. Click one to see each change with its old and new value, for example "Year of birth (Mia Lund): empty -> 2012".
-   - **Registration cancelled: withdraw from the start list**: entries already in a round whose sign-up was cancelled. They are withdrawn as **Registration cancelled**, so their rounds are worked out again as for any withdrawal.
-   - **Registered again: back on the start list**: entries withdrawn as **Registration cancelled** whose sign-up is active again. They are put back.
-   - **Warnings**: entries there is a remark about.
-4. Every group is ticked. Untick a group you do not want. If you untick **Added Class**, untick **New on the start list** as well; otherwise nothing is added, and the message is "Some participants are in a class that isn't in the competition. Tick the new classes in the import, or untick those participants."
-5. Entries that no longer have an approved sign-up are in a red box at the bottom, for example **Take out 2 entries that have no approved sign-up**. **Show the 2** lists them. Tick the box only when those entries should go.
-6. Press **Update the start list**. "The start list is updated" confirms it.
+3. Untick the classes you want to leave as they are. Leaders and followers of a Jack & Jill or Mix & Match are one class here. A class with nothing to bring in can't be ticked.
+4. Look at **Not decided yet**. These sign-ups are not added until you approve them. Press **Decide them first** to go to them on the **Sign-ups** tab, and open the window again when you are done.
+5. Press **Add … to the start list**. The button says how many are added.
 
-If no sign-up is approved, the message is "There are no approved sign-ups to add yet."
+Nothing is saved until you press the button in step 5. The update sends no email.
 
-What it does:
+#### When sign-ups have changed since last time
+{: #start-list-changes }
 
-- It creates one entry per approved sign-up, with the dancers' names, clubs, years of birth, federation ids and class, and no start number.
-- It updates entries whose sign-up changed (a new partner, a new club, a renamed team). Only the fields the sign-up knows about are touched: the check-in state survives, and so does the start number unless the sign-up has a start number of its own, and unchanged entries keep their order in the class.
-- Taking out never touches an entry that is already in a round, or that dances in a couple or team made by partnering: take it out of its rounds first if it really should go.
-- It sends no email.
+If a class you tick is on the start list already and its sign-ups have changed, the window shows what will happen, in groups:
 
-Run it as often as you like: normally once when registration closes, and again after late approvals or cancellations. The chips **Not on the start list** and **Differs from the start list** show what is left to bring over. Once a sign-up is on the start list, only event staff can change it.
+![The next day: 6 to add, 2 to change and 1 to withdraw, each with a tick, and a box saying that Sunday's classes are left alone](/assets/images/registration/start-list-changes.png)
 
-Run it on each **competition**, not on the parent event. Do not mix entries from a file and entries from sign-ups in one competition: entries that did not come from a sign-up are offered for taking out.
+- **… to add**: sign-ups you have approved since last time.
+- **… to change**: the sign-up has, for example, a new name or club.
+- **… to withdraw**: the sign-up was cancelled. If the entry is in a round already, it stays there as withdrawn and the round is worked out again, as for any withdrawal. If not, it is taken off the start list.
+- **… to put back**: the sign-up was cancelled, and is approved again.
+
+1. Press **Show them** to see who is in a group. For a change you see the old and the new value, for example "Year of birth (Mia Lund): empty -> 2012".
+2. Untick a group you do not want.
+3. To choose other classes, press **Change** after the names of the classes.
+4. Press **Update the start list**. The button says what it will do, for example "6 added, 2 changed, 1 withdrawn".
+
+**Classes that have danced are left alone.** They are not ticked, and a box says how many of their sign-ups have changed since. Press **See the … sign-ups** to see which. Their places and results stay as they are. If you do want to update such a class, choose its day and tick it.
+
+#### Give start numbers straight away
+{: #start-list-numbers }
+
+When entries have been added, the window says how many already have the start number from their sign-up and how many have none.
+
+![After adding: 122 have a number and 103 have none, the first free number is 201, and 37 numbers are kept for later days](/assets/images/registration/start-list-numbers.png)
+
+1. Check **First number**. It is filled in with a number from which there is a free number for everyone.
+2. Press **Give … start numbers**, or **Not now** to do it later on the **Participants** page (see [Start numbers](/manager-guide/start-numbers/)).
+
+Everyone who has a number keeps it, and a dancer gets the same number in all their classes. Numbers on approved sign-ups that are not on the start list yet are kept for those dancers, so nobody else gets them.
+
+#### Good to know
+
+- An entry gets the dancers' names, clubs, years of birth, federation ids and class from the sign-up.
+- For a change, only what the sign-up knows about is touched: who has checked in stays, and so does the start number unless the sign-up has one of its own.
+- Entries that you added by hand or from a file are not touched. To take one out, do it on the **Participants** page.
+- Run it as often as you like: once a day at an event of several days, and again after late approvals or cancellations. The chips **Not on the start list** and **Differs from the start list** show what is left. Once a sign-up is on the start list, only event staff can change it.
+- Run it on each **competition**, not on the parent event.
 
 ### Changes from dancers and clubs
 
 Dancers, parents and clubs never change the start list themselves. When they cancel a registration, move it to another class or change its dancers, the entry on the start list stays as it is until you update the start list. Nobody disappears from a heat without you knowing.
 
 1. On the **Sign-ups** tab, press the chip **Differs from the start list**. A cancelled registration still on the start list has the tag **Cancelled, still on the start list**; others have **Differs from the start list**. Open one to see what differs.
-2. Press **Update the start list…** in the bar below the list. A cancelled registration's entry is in the red box to take out when it is in no round yet, or under **Registration cancelled: withdraw from the start list** when it is in a round.
+2. Press **Update the start list…** in the bar below the list and tick the class. A cancelled registration is under **… to withdraw** (see [When sign-ups have changed since last time](#start-list-changes)).
 3. Press **Update the start list**.
 
 What you, other event staff and the check-in desk change still reaches the start list at once.
 
-![The window with changes since last time: a cancelled sign-up's entry in the red box to take out](/assets/images/registration/changes-wait-import.png)
-
 ### After the import
 
 1. Open **Participants** and check the start list per class. Add or correct entries by hand if needed. See [Step 3: Add participants](/manager-guide/competition-setup/#step-3-add-participants).
-2. Assign start numbers **before** the next step. See [Start numbers](/manager-guide/start-numbers/).
+2. Assign start numbers **before** the next step, if you didn't [give them straight away](#start-list-numbers). See [Start numbers](/manager-guide/start-numbers/).
 3. Put the entries in their first round with **Add participants** on the class's first round. See [Step 3: Add participants](/manager-guide/competition-setup/#step-3-add-participants).
 4. Plan the rounds on the [schedule](/manager-guide/schedule/). Entry counts, heat counts and estimated end times fill in once the entries are in rounds.
 5. On the day, let the clubs confirm who dances, then run the rounds. See [Organization check-in](/manager-guide/organization-check-in/) and [Live operations](/manager-guide/live-operations/).
@@ -725,8 +744,7 @@ At an event with sign-ups, the import from a file is folded away under **Import 
 |---|---|---|
 | The chip **To approve** has a number | Sign-ups are not accepted, so they don't go onto the start list. | Press the chip and approve them. |
 | The chips **Not on the start list** or **Differs from the start list** are there | The sign-ups and the start list do not agree. | [Update the start list](#updateimport-participants). |
-| "Some participants are in a class that isn't in the competition. Tick the new classes in the import, or untick those participants." | You unticked **Added Class** and left **New on the start list** ticked. | Tick both groups, or untick both. |
-| The red box offers to take out entries you added by hand or from a file | They have no approved sign-up. | Leave the box unticked. Do not mix the two ways of adding entries in one competition. |
+| A class is not in the **Update the start list** window | The window shows one day, and the class has its first round on another day or no round yet. | Choose the other day, or **All classes**. |
 | You can't find the box **Email dancers when I change a status** | It is in the bar below the list of sign-ups, on the right. The bar is not shown while the list is empty. | Clear the search, or press another chip, so the list shows sign-ups. The box applies to every status change on the page. |
 | A dancer cannot change their sign-up: "This registration has been imported to the competition. Details can only be changed by a scrutineer." | The sign-up is on the start list. | Change it for them: open it and press **Edit…**, then [update the start list](#updateimport-participants). |
 | "This entry was paid online, so it cannot be marked unpaid. An online payment can only be refunded, from the payment's details." | You set **Payment** to **No** on a sign-up paid by card. | Open the sign-up and press **Refund…**. |
