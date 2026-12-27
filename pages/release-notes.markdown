@@ -20,6 +20,7 @@ child_nav_order: reversed
 * Federation: New rule **Groups must belong to an organization**: turn it on if a group of more than 2 dancers must belong to a club before it can sign up. It is off otherwise (see [Groups must belong to an organization](/federation-rules/editor/#groups-must-belong-to-an-organization))
 * Vote4Dance app: You now get a notification when a round you danced is published. It names the class and says whether you're through and to which round, or your place. Turn it off with **My results** under **Profile → Settings → Notifications** (see [Hear it as soon as a round is published](/dancer/my-registration/#hear-it-as-soon-as-a-round-is-published))
 * Speaker and Lineup: In a Jack & Jill, a heat with more leaders than followers, or the other way round, now says how many are short and that someone has to dance again. It shows on the heat ahead of time and on the **Say now** card (see [When a heat has more of one role](/jack-n-jill/#when-a-heat-has-more-of-one-role))
+* Speaker, Lineup, Check-in and Supervisor: Make the text larger, up to 200 %, with **Text size** in the menu. The size is saved on the device, for each app (see [Make the text larger](/manager-guide/screens-and-devices/#make-the-text-larger))
 
  🛠️ **Improvements**
 * Scrutineer: A competition or event with judged rounds can no longer be deleted, and an event with one competition and no judged rounds is now deleted together with it (see [Can I delete an event?](/manager-guide/event-setup/#can-i-delete-an-event))
