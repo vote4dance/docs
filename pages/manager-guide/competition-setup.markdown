@@ -565,7 +565,7 @@ For step 3, someone has to mark as a judge. Marks are only given in the Judging 
 
 The **Import & export** tab of **Registration** fills the start list and downloads the results. What it shows first depends on where your entries come from.
 
-**When the event has sign-ups,** the tab starts with **Update the start list from the sign-ups**. Press **Update the start list…** to bring over every approved sign-up (see [Update the start list](/manager-guide/entries-and-participants/#updateimport-participants)). Importing a file is folded away below it, because you should not mix entries from a file and entries from sign-ups in the same competition. If you do need it, press **Import from a CSV file instead** and the upload opens.
+**When the event has sign-ups,** the tab starts with **Update the start list from the sign-ups**. Press **Update the start list…** to bring over the approved sign-ups of the classes you tick (see [Update the start list](/manager-guide/entries-and-participants/#updateimport-participants)). Importing a file is folded away below it, because you should not mix entries from a file and entries from sign-ups in the same competition. If you do need it, press **Import from a CSV file instead** and the upload opens.
 
 ![Import & export at an event with sign-ups: Update the start list from the sign-ups comes first, and the file import is folded away](/assets/images/registration/import-folded.png)
 

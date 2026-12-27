@@ -13,6 +13,10 @@ For organizers and their helpers who give the entries their start numbers. Here 
 
 Assign start numbers after you have [put the sign-ups on the start list](/manager-guide/entries-and-participants/#updateimport-participants) and **before** you put the entries in rounds. Once an entry of the class is in a round (for the whole competition: any entry), numbering is refused with "This can't be done while competitors are in rounds. Take them out of the rounds first."
 
+**Straight after you have put sign-ups on the start list,** the same window offers to give the new entries a number. That works also while other classes are in rounds, so it is the easy way to number one day at a time. See [Give start numbers straight away](/manager-guide/entries-and-participants/#start-list-numbers).
+
+**Numbers on sign-ups are kept.** If an approved sign-up has a start number but isn't on the start list yet, that number is never given to anyone else. The dancer gets it when you put them on the start list.
+
 1. Open **Participants** (from the **Menu**, under **Competition**). The **Assign start numbers** step of the overview checklist opens the same dialog.
 2. Press **Assign start numbers** at the top of the page to number the whole competition, or **Number this class** under a class's list to number that class only. **Number this class** is greyed out while entries in the class are ticked.
 3. Under **Who gets a new number**, choose **Only entries without a number** or **Everyone, from scratch** (see [Numbering one class at a time](#numbering-one-class-at-a-time)).
