@@ -171,6 +171,29 @@ On a competition day the page also shows:
 
 Results and times update on their own while the page is open.
 
+### Hear it as soon as a round is published
+
+With the Vote4Dance app you get a notification when the organizer publishes a round you danced. It
+names the class and tells you one of these:
+
+- **You're through**, and which round is next.
+- **You're an alternate** for the next round, and which number.
+- **You didn't go through** this time, and your place.
+- **Your place**, when it was the final.
+
+If the organizer has not sent anyone on yet, or keeps the places of the final for the prize
+ceremony, it only says that the results are out. Tap the notification to open them.
+
+It is free, and you don't have to follow yourself. You need to:
+
+1. Be signed in to the app with the account your entry is linked to. If the class is under **My
+   classes**, it is.
+2. Allow notifications from Vote4Dance on your phone.
+3. Leave **My results** on, under **Profile → Settings → Notifications** in the app, or **Account →
+   Notification preferences** on the website. It is on from the start.
+
+![My results at the top of the notification settings in the app](/assets/images/my-registration/my-results-notification-app.png)
+
 ## Changing class
 
 If you picked the wrong class, you do not have to withdraw and register again: until registration

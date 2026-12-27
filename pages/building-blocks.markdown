@@ -48,7 +48,9 @@ shared devices such as TVs and tablets, is on [Users, apps and devices](/manager
 Organizers send event updates as push notifications from Manager, see
 [Notifications](/manager-guide/notifications/). You choose which ones you receive in your own
 settings: **Settings → Notifications** in the app, or **Account → Notification preferences** on
-the website. Results for teams you have favorited and updates for competitions you follow can be
+the website. **My results** tells you when a round you danced is published (see
+[Hear it as soon as a round is published](/dancer/my-registration/#hear-it-as-soon-as-a-round-is-published)),
+and can be switched off. Results for teams you have favorited and updates for competitions you follow can be
 switched off separately. Both are on by default. **Dancers I follow: entries and results** (for the
 dancers and clubs you follow at every event) and **Requests to follow my child** (for parents) can be
 switched off too. E-mails, such as registration confirmations, are always sent.

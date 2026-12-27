@@ -9,10 +9,27 @@ child_nav_order: reversed
 ---
 
 # Release notes
+
 ## 2026-12-27
  ⭐ **New**
 * Public: Dancers can now start a group of more than 2 dancers when they sign up, also without a club. Press **Add** next to the class and **+ New group** (see [Registering in a group or formation](/dancer/registration-for-event/#registering-in-a-group-or-formation))
 * Federation: New rule **Groups must belong to an organization**: turn it on if a group of more than 2 dancers must belong to a club before it can sign up. It is off otherwise (see [Groups must belong to an organization](/federation-rules/editor/#groups-must-belong-to-an-organization))
+* Vote4Dance app: You now get a notification when a round you danced is published. It names the class and says whether you're through and to which round, or your place. Turn it off with **My results** under **Profile → Settings → Notifications** (see [Hear it as soon as a round is published](/dancer/my-registration/#hear-it-as-soon-as-a-round-is-published))
+
+ 🛠️ **Improvements**
+* Scrutineer: A competition or event with judged rounds can no longer be deleted, and an event with one competition and no judged rounds is now deleted together with it (see [Can I delete an event?](/manager-guide/event-setup/#can-i-delete-an-event))
+* Scrutineer: A schedule page can no longer be given a date outside the event's dates (see [A day outside the event's dates](/manager-guide/schedule/#a-day-outside-the-events-dates))
+* Scrutineer: A new **How many go through** on a round with dances now also reaches its dances, and fixed numbers of marks follow a new number or judging type (see [Competition setup](/manager-guide/competition-setup/))
+* Scrutineer: In **Live**, you can no longer send on more participants than the round has, and the alternates are locked once a round is confirmed (see [Change how many go through](/manager-guide/live-operations/#change-how-many-go-through))
+* Scrutineer: A withdrawal that a club reported after signing is now applied as a whole or not at all, so an entry is never marked as applied while the participant is still in (see [Apply the check-in](/manager-guide/organization-check-in/#apply-the-check-in))
+* Scrutineer: Removing a judge now keeps marks that were saved while you were removing them, and moving the only participant of a heat to another heat no longer ends in an error (see [Live operations](/manager-guide/live-operations/))
+* Scrutineer: A new price group now refuses a price that can't be read and an end before its start, and you are told why a class can't be added twice or an access code can't be made (see [Prices and dates](/manager-guide/registration-periods/))
+* Scrutineer: Autopilot now draws a battle final with only two couples by itself, and **Place in battles** works for it too. Before, it stopped and waited for you (see [Live operations](/manager-guide/live-operations/#let-autopilot-run-a-round))
+* Scrutineer: An access code can now last until 06:00 the morning after the event starts, and one for a price group as long as the group is open, also on a later day. The check of entries counts the event's last day until 06:00 too (see [Prices and dates](/manager-guide/registration-periods/))
+* Scrutineer: The checks no longer report the last battle of a final as wrong for sending one couple on, and a start number that is taken now says who has it (see [Live operations](/manager-guide/live-operations/))
+* Scrutineer: A panel that rounds use can no longer be deleted. Give the rounds another panel first (see [Competition setup](/manager-guide/competition-setup/))
+* Scrutineer: In a round judged with Yes and alternates, you can now set how many of each alternate a judge gives, for example 2 Alt1 and 1 Alt2. Fill in **Alt1**, **Alt2** and **Alt3** under **Alternates per judge** in the round's settings. Before, a judge could only give one of each (see [Marks per judge](/manager-guide/competition-setup/#marks-per-judge))
+* Scrutineer: In **Live**, the text next to **Alternates** now counts every alternate mark a judge gives. Before, with 2 Alt1 per judge and 2 alternates in the round, it said **More than the judges marked** although they matched (see [Live operations](/manager-guide/live-operations/))
 
 ## 2026-12-26
  ⭐ **New**
