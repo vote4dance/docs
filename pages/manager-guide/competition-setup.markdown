@@ -457,19 +457,19 @@ Save your other changes first. The settings go back to what is saved when the su
 
 #### Marks per judge
 
-In a round judged with Yes and alternates, each judge gives an exact number of marks: a number of **Yes**, and one **Alt1**, **Alt2** and **Alt3** if the round uses them. A judge with more or fewer marks than this can't hand in. **Marks per judge**, just under **Judging type**, says how many in a sentence, for example "Each judge gives exactly 5 Yes, 1 Alt1 and 1 Alt2".
+In a round judged with Yes and alternates, each judge gives an exact number of marks: a number of **Yes**, and a number of **Alt1**, **Alt2** and **Alt3** if the round uses them. A judge with more or fewer marks than this can't hand in. **Marks per judge**, just under **Judging type**, says how many in a sentence, for example "Each judge gives exactly 6 Yes, 2 Alt1, 1 Alt2 and 1 Alt3".
 
-![Marks per judge: each judge gives exactly 5 Yes, 1 Alt1 and 1 Alt2, with Alternates per judge set to 2](/assets/images/marks-per-judge/marks-per-judge.png)
+![Marks per judge: each judge gives exactly 6 Yes, 2 Alt1, 1 Alt2 and 1 Alt3, with a number field for each alternate](/assets/images/marks-per-judge/marks-per-judge.png)
 
 - **Yes** follows **How many go through**. Change that number, and the number of Yes changes with it.
 - Fixed numbers of marks also follow a new **Judging type**, unless you set the marks yourself in the same save. They stay as they are once the round is marked or closed.
-- **Alternates per judge** sets how many alternates each judge gives. Click **0**, **1**, **2** or **3**. With **2**, each judge gives one Alt1 and one Alt2, and no Alt3.
+- **Alternates per judge** sets how many of each alternate a judge gives. Fill in a number for **Alt1**, **Alt2** and **Alt3**; **0** means the alternate is not used. They stay the same when **How many go through** changes.
 - When the marks add up to more than the participants in the round, a warning says so. A judge then can't give them all, so lower **How many go through** or the alternates. You can still save.
 - **Let judges give any number** takes the counts away: judges hand in however many marks they give. **Set exact counts** brings them back, with Yes from **How many go through**.
 
 Click **Save changes** when you are done.
 
-When you change several rounds together, **Marks per judge** has **Keep as they are** and 0 to 3. A number gives every chosen round that many alternates, and each round keeps its own number of Yes.
+When you change several rounds together, **Marks per judge** has **Keep as they are** and 0 to 3. A number gives every chosen round that many alternates, one of each: with **2**, each judge gives one Alt1 and one Alt2, and no Alt3. This replaces other numbers you have set for the alternates in those rounds. Each round keeps its own number of Yes.
 
 Once a round is closed, the sentence says what the judges gave, for example "Each judge gave exactly 6 Yes, 1 Alt1 and 1 Alt2", and can't be changed.
 
