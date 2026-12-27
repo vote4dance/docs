@@ -14,6 +14,8 @@ child_nav_order: reversed
  ⭐ **New**
 * Scrutineer: Put sign-ups on the start list for one day at a time. **Update the start list…** opens on today's classes and updates only the ones you tick, so later days stay open for changes and classes that have danced are left alone (see [Update the start list](/manager-guide/entries-and-participants/#updateimport-participants))
 * Scrutineer: Give start numbers straight after putting sign-ups on the start list, also while other classes are dancing. Numbers on sign-ups for later days are kept for those dancers (see [Give start numbers straight away](/manager-guide/entries-and-participants/#start-list-numbers))
+* Public: Dancers can now start a group of more than 2 dancers when they sign up, also without a club. Press **Add** next to the class and **+ New group** (see [Registering in a group or formation](/dancer/registration-for-event/#registering-in-a-group-or-formation))
+* Federation: New rule **Groups must belong to an organization**: turn it on if a group of more than 2 dancers must belong to a club before it can sign up. It is off otherwise (see [Groups must belong to an organization](/federation-rules/editor/#groups-must-belong-to-an-organization))
 * Vote4Dance app: You now get a notification when a round you danced is published. It names the class and says whether you're through and to which round, or your place. Turn it off with **My results** under **Profile → Settings → Notifications** (see [Hear it as soon as a round is published](/dancer/my-registration/#hear-it-as-soon-as-a-round-is-published))
 
  🛠️ **Improvements**
@@ -30,6 +32,7 @@ child_nav_order: reversed
 * Scrutineer: A panel that rounds use can no longer be deleted. Give the rounds another panel first (see [Competition setup](/manager-guide/competition-setup/))
 * Scrutineer: In a round judged with Yes and alternates, you can now set how many of each alternate a judge gives, for example 2 Alt1 and 1 Alt2. Fill in **Alt1**, **Alt2** and **Alt3** under **Alternates per judge** in the round's settings. Before, a judge could only give one of each (see [Marks per judge](/manager-guide/competition-setup/#marks-per-judge))
 * Scrutineer: In **Live**, the text next to **Alternates** now counts every alternate mark a judge gives. Before, with 2 Alt1 per judge and 2 alternates in the round, it said **More than the judges marked** although they matched (see [Live operations](/manager-guide/live-operations/))
+* Public: When you choose who you dance a class with, a partner who has no Vote4Dance account yet is now shown by name. Before, you saw your own name there, so several partners looked the same (see [Registering with a partner](/dancer/registration-for-event/#registering-with-a-partner))
 
 ## 2026-12-26
  ⭐ **New**

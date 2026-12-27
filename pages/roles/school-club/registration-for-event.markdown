@@ -154,9 +154,10 @@ beforehand on the **Competitors** screen (`Organization → Administration → C
 - **A member's solo competitor is in your list.** Once it exists and the member's membership in
   your club is approved, it shows when you add a class for one dancer, like the couples of your
   members do for a couple class.
-- **Groups and formations** are created by the club. Keep **Owned by organization** ticked: a
-  group must be owned by the club. Only the club's coaches, managers and administrators can then
-  change or cancel it.
+- **Groups and formations** of your club are created here. Keep **Owned by organization**
+  ticked, so that the club owns the group. Only the club's coaches, managers and administrators can
+  then change or cancel it. Some federations require a group of more than two dancers to belong to
+  an organization before it can sign up.
 - To add a dancer, use **Search by name or email**: it finds your club's members.
 - A dancer who has no account yet can be added by typing their email address and creating an
   account for them.
@@ -396,8 +397,7 @@ To reach the organizer, see [Reaching the organizer](/getting-help/#reaching-the
 | "Edit the lineup in the cart before registering" | A lineup change can make the team fit the class. | Add the class, then press **Edit lineup** in the cart to skip or replace the dancers who do not fit. |
 | **No license yet**, **Not in a club yet** or **License doesn’t cover this season**, with dancers' names | Those dancers in the group lack what the class needs. | Where the class allows lineup changes, add it and press **Edit lineup** in the cart to skip or replace them. Otherwise they must be ready first: approve them under **Members**, or see [Getting a license](/school-club/getting-a-license/). |
 | A dancer's license is Pending | Pending does not count. | See [Getting a license](/school-club/getting-a-license/). |
-| "Independent competitors can have at most 2 members" | A team with more than two dancers must be owned by a club. | Create the group with **Owned by organization** ticked. |
-| "This team does not belong to a club, and only club teams can enter this class." | The team is independent, even if its dancers are club members. | At the top of the registration page, choose your club. Press **Add** on the class, create the team there with **Owned by organization** ticked (see [Setting up competitors](#setting-up-competitors)) and register that team. |
+| "This team does not belong to a club, which it needs to enter this class." | The team is independent, even if its dancers are club members. | At the top of the registration page, choose your club. Press **Add** on the class, create the team there with **Owned by organization** ticked (see [Setting up competitors](#setting-up-competitors)) and register that team. |
 | **A dancer in this team is already in …** | Your federation lets each dancer dance one class per category (solo, duo…): one age group and one level. One of the team's dancers is already in another class of that category, registered or in the cart. The same check applies when you add a dancer to a registered team or bring one in with **Edit lineup**. | Enter the dancer in one class of the category only. See [One class per category](/dancer/registration-for-event/#one-class-per-category). |
 | **This team is already in …** | Your federation lets each group or formation dance one class per category. The team is already in another class of that category; its dancers may still dance in your other teams, in any class. | To switch, remove or withdraw the other class first. |
 | An entry is in the wrong class | You do not have to cancel and register again. | Press **Change class** on the entry while the period is open, and pick the right class. If the class you want is not offered, it is registered separately: cancel the entry and register again. After registration closes, ask the organizer. See [Moving an entry to another class](#moving-an-entry-to-another-class). |

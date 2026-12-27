@@ -59,7 +59,7 @@ A price group with no rules lets in anyone who fits the class. The drawer asks b
 | **Number of sign-ups** | A real limit: at most this many sign-ups in each class, cancelled ones not counted. Someone who is in the middle of paying holds the place for up to a day. Staff can still add more after it is full. To stop sign-ups in a class right away, [close the class](/manager-guide/entries-and-participants/#close-sign-up-for-one-class) instead. |
 | **Places in the class** | For the check-in desk. It shows the places and who on the waiting list fits, but doesn't close registration. See [Places for the check-in desk](/manager-guide/registration-periods/#places-for-the-check-in-desk). |
 | **Balance between leaders and followers** | For a Jack & Jill: how many more leaders than followers, or the other way round, check-in takes in. Doesn't close registration. |
-| **Competitor size** | How many dancers the competitor is: solo, couple, or another number. |
+| **Competitor size** | How many dancers the competitor is: solo, couple, or another number. Dancers can [start a group](/dancer/registration-for-event/#registering-in-a-group-or-formation) themselves only in a class where this allows more than 2. |
 | **Country** | The country in the dancer's profile. A dancer without one has to fill it in. |
 | **Level** | The dancer's level with the federation. Not checked when the event has no federation. |
 | **Dance role** | Every dancer has a role, or the competitor has both a leader and a follower. |
