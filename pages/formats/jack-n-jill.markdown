@@ -432,6 +432,30 @@ When the judges have handed in for one role, that role leaves the list. The othe
 its heats and **Done**, until its judges have handed in too. Then the next round on the schedule
 shows.
 
+#### When a heat has more of one role
+
+With uneven numbers of leaders and followers, someone has to dance once more so that everyone in
+the heat has a partner. The Speaker app and the Lineup app say so with a yellow box on the heat, for
+example **1 Follower short in this heat**. The same box is on the **Say now** card in the Speaker
+app and the **Line up next** card in the Lineup app when that heat is next.
+
+![Heat 2 in the Speaker app with four leaders and three followers: 1 Follower short in this heat, someone who has already danced has to dance again](/assets/images/jack-n-jill/heat-short-of-follower.png)
+
+1. Look through the heats before the round starts. The box is there from the beginning, so you know
+   early which heat is short, and of which role.
+2. Ask for a dancer in that role. The apps do not choose who it is.
+   - From heat 2 on, the box says **Someone who has already danced has to dance again.**
+   - In heat 1 nobody has danced yet, so it says **Someone from another heat has to dance in this
+     one too.**
+3. When the heat has been danced, the speaker presses **Done** and the box goes away.
+
+Dancers who are withdrawn are not counted, so the box can also come up when someone withdraws
+during the round. If the round has only one heat, the box only says how many are short.
+
+If the box is on the heat but not on the **Say now** card, the leader round and the follower round do
+not have the same round number. See
+[Lead and Follow share a round number](#lead-and-follow-share-a-round-number).
+
 #### Read out who goes through
 
 Open **Results** in the Speaker app. The leader round and the follower round are listed there, each
