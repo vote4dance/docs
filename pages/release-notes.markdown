@@ -24,6 +24,7 @@ child_nav_order: reversed
 * Scrutineer: The checks no longer report the last battle of a final as wrong for sending one couple on, and a start number that is taken now says who has it (see [Live operations](/manager-guide/live-operations/))
 * Scrutineer: A panel that rounds use can no longer be deleted. Give the rounds another panel first (see [Competition setup](/manager-guide/competition-setup/))
 * Scrutineer: In a round judged with Yes and alternates, you can now set how many of each alternate a judge gives, for example 2 Alt1 and 1 Alt2. Fill in **Alt1**, **Alt2** and **Alt3** under **Alternates per judge** in the round's settings. Before, a judge could only give one of each (see [Marks per judge](/manager-guide/competition-setup/#marks-per-judge))
+* Scrutineer: In **Live**, the text next to **Alternates** now counts every alternate mark a judge gives. Before, with 2 Alt1 per judge and 2 alternates in the round, it said **More than the judges marked** although they matched (see [Live operations](/manager-guide/live-operations/))
 
 ## 2026-12-26
  ⭐ **New**
