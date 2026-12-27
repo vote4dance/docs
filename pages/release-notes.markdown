@@ -9,6 +9,11 @@ child_nav_order: reversed
 ---
 
 # Release notes
+## 2026-12-27
+ ⭐ **New**
+* Public: Dancers can now start a group of more than 2 dancers when they sign up, also without a club. Press **Add** next to the class and **+ New group** (see [Registering in a group or formation](/dancer/registration-for-event/#registering-in-a-group-or-formation))
+* Federation: New rule **Groups must belong to an organization**: turn it on if a group of more than 2 dancers must belong to a club before it can sign up. It is off otherwise (see [Groups must belong to an organization](/federation-rules/editor/#groups-must-belong-to-an-organization))
+
 ## 2026-12-26
  ⭐ **New**
 * Scrutineer: You can now close sign-up for one class and leave the others open. Press **Close sign-up** under **Registration → Sign-ups → By class**, and **Open again** when you want more. The sign-ups already made stay, and you can still add entries yourself (see [Close sign-up for one class](/manager-guide/entries-and-participants/#close-sign-up-for-one-class))

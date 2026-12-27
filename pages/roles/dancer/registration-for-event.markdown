@@ -156,13 +156,42 @@ On a phone, remove the class in the cart and add it again.
 
 ## Registering in a group or formation
 
-- **Your club registers the team.** A team with more than two dancers is created by a club, not
-  by a dancer on their own. On the registration page such a class says **Your organization's coach
-  enters this class**. Ask your club's coach. The club's guide is
-  [Registering your dancers for an event](/school-club/registration-for-event/).
-- Teams your club entered you in are listed on your **My registration**, with the names of
-  everyone on the team.
+You can start a group yourself, also without a club, in a class that takes more than two dancers.
+Some federations require such a group to belong to an organization before it can sign up. The class
+then says **Your organization's coach enters this class**: ask your club's coach, whose guide is
+[Registering your dancers for an event](/school-club/registration-for-event/).
+
+Every dancer needs a Vote4Dance account before you start.
+
+1. On the event's **Registration** tab, press **Add** next to the group class. If you already have a
+   group that fits, it is added straight away. Otherwise the page may ask **Which group dances
+   this?**
+2. Press **+ New group**.
+3. Under **Search for partner with email**, type a dancer's e-mail address and press **Search**.
+   Do this for each dancer.
+
+   ![The dancers of a new group, the e-mail search and Save changes](/assets/images/registration/group-dancers.png){: width="520" }
+4. Press **Save changes**. The class is added to **Your registration**.
+5. Press **Register**, or **Pay** with the amount if that is the button you see.
+
+Good to know:
+
+- Every dancer in the group can change it, sign it up or withdraw it, as in a couple.
+- Your teams are listed on **My registration**, with the names of everyone on the team.
 - A group or formation owned by a club can only be changed or withdrawn by the club.
+- A group class where the organizer has not set how many dancers it takes does not offer
+  **+ New group**. Ask the organizer.
+
+### Changing who is in your group
+
+1. Open **My account**. Under **Partners and teams**, press the pencil next to the team.
+2. Add or remove dancers. To give the group its own name, choose **Assign custom name**. The name is
+   shown in classes that ask for a name; other classes show the dancers' names.
+3. Press **Save changes**.
+
+A team that is already signed up keeps the dancers it had until the event's staff take the change.
+Ask the organizer to do that. Where your federation requires groups to belong to an organization,
+you can't add dancers to a signed-up team that has none. You can always take dancers out.
 
 ## Registering your child
 
@@ -489,8 +518,8 @@ To reach the organizer, see [Reaching the organizer](/getting-help/#reaching-the
 | **Closed** and "This team has … points this season" | Your team has too many points this season for that class level, so it moves up. | Enter the next level up instead. See [A class closed by your season points](#a-class-closed-by-your-season-points). |
 | A class you expected is missing | It is another level, or it is among the classes that don't fit you. | Press another level at the top, or open the line that counts the classes that don't fit. If it is not there either, the organizer does not offer it: ask the organizer. |
 | **No license yet**, **Not in a club yet** or **Waiting for …’s club to approve** under your partner's name | Your partner lacks something the class needs. | Your partner sorts it out on their own account. Press **Copy a link for …** and send it. See [When it is your partner](#when-it-is-your-partner). |
-| **Your organization's coach enters this class** | Only the club can register for the class, or it is for a group. | Ask your club's coach to register you. |
-| "This team does not belong to a club, and only club teams can enter this class." | The class only takes teams owned by a club. This team is independent, even if its dancers are club members. | A coach registers it for the club: they choose the club at the top of the page, create the team there and register that team. See [Setting up competitors](/school-club/registration-for-event/#setting-up-competitors). |
+| **Your organization's coach enters this class** | Only the club can register for the class, or it is for a group and your federation requires groups to belong to an organization. | Ask your club's coach to register you. |
+| "This team does not belong to a club, which it needs to enter this class." | The class only takes teams owned by a club, or your federation requires it for groups. This team is independent, even if its dancers are club members. | A coach registers it for the club: they choose the club at the top of the page, create the team there and register that team. See [Setting up competitors](/school-club/registration-for-event/#setting-up-competitors). |
 | "Edit the lineup in the cart before registering", or the cart refuses a group | The rules are checked on the lineup that dances, with skipped and replacement dancers applied. | Use **Edit lineup** in the cart to skip or replace the dancer who does not fit, for example one who is too old. Your club usually does this. |
 | You registered in the wrong class | You do not have to withdraw and register again. | Press **Change class** on **My registration**. See [Changing class](#changing-class). |
 | **Could not check this. Try again.** | The page lost its connection. | Press **Try again**. If it is your organizations that could not be loaded, you can go on with your own registration under **Myself**. |
@@ -584,7 +613,7 @@ next to the list on a computer and below it on a phone.
 | **…a class requires dance roles** | Set your dance role before you add the class. The class has a button for it, **Set dance role**. See [When a class asks for your dance role](#when-a-class-asks-for-your-dance-role). |
 | **…only certain people may register** | Some events let only a member of the team, or only the club, register a competitor. If you are not allowed, ask your club to register you. |
 | **…the event asks which club you represent** | If you are an approved member of one club, you represent it and nothing is asked. If you belong to more than one, the cart asks once, and your answer is used for all your classes in the cart. A dancer without an approved club cannot enter such a class. |
-| **…a group or formation class only accepts club teams** | Only a team owned by a club can enter. Ask your club to register the team. |
+| **…groups must belong to an organization**, or the class only accepts club teams | Only a team owned by a club can enter. Ask your club to register the team. |
 | **…custom team names are not allowed** | Custom names are off unless the federation allows them for the class or the registration form asks for a team name. Your own names are used. |
 | **…the event uses classes you move up through** | You can only enter the class you are in. Classes and age groups can change between seasons without you applying. See [Class transfer](/dancer/class-transfer/) and [Age transfer](/dancer/age-transfer/). |
 | **…your club checks in its dancers on the day** | If the organizer uses **Organization check-in**, your club marks each of its entries as **Participating** or **Cancelled**, and signs. An entry your club marks **Cancelled** is cancelled when the organizer applies the check-in, even if you are in the hall. An entry is not cancelled just because your club has not signed. Make sure your club knows you are coming. |
