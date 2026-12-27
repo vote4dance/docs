@@ -606,13 +606,33 @@ You choose which classes to update, one day at a time if you like. **Only the cl
    - The **Bring in sign-ups** step of the checklist on the event overview.
 2. Choose the day. The window opens on today's classes, or on the next day's when nothing is danced today. A class belongs to the day of its first round on the [schedule](/manager-guide/schedule/). **All classes** also shows the classes that have no round yet.
 
-   ![The window with today's four classes: the first round, how many approved sign-ups there are to add and how many are not decided yet, and the button Add 224 to the start list](/assets/images/registration/start-list-today.png)
+   ![The window with today's four classes: the first round, how many approved sign-ups there are to add and how many are not decided yet, the checkbox Only add sign-ups that have paid, and the button Add 226 to the start list](/assets/images/registration/start-list-today.png)
 
 3. Untick the classes you want to leave as they are. Leaders and followers of a Jack & Jill or Mix & Match are one class here. A class with nothing to bring in can't be ticked.
 4. Look at **Not decided yet**. These sign-ups are not added until you approve them. Press **Decide them first** to go to them on the **Sign-ups** tab, and open the window again when you are done.
-5. Press **Add … to the start list**. The button says how many are added.
+5. To leave out those who have not paid, tick **Only add sign-ups that have paid** (see [Add only those who have paid](#start-list-paid-only)).
+6. Press **Add … to the start list**. The button says how many are added.
 
-Nothing is saved until you press the button in step 5. The update sends no email.
+Nothing is saved until you press the button in step 6. The update sends no email.
+
+#### Add only those who have paid
+{: #start-list-paid-only }
+
+An approved sign-up goes onto the start list whether it is paid or not. If you want only paid dancers in the rounds, let the window leave the others out.
+
+1. In the window, look for **Only add sign-ups that have paid**. It is there when a class you have ticked has a sign-up to add that is not paid, and it says how many there are. Press **Show them** to see who.
+2. Tick it. Each class now says how many are left out, and the numbers of leaders and followers count only those who are added.
+
+   ![Only add sign-ups that have paid is ticked: each class says how many are not paid and left out, and the button says Add 121 to the start list](/assets/images/registration/start-list-paid-only.png)
+
+3. Press **Add … to the start list**.
+
+Those left out stay approved. When they have paid, update the start list again and they are added.
+
+- The box is unticked each time you open the window, so tick it every time. If you take payment at the door, leave it unticked.
+- Sign-ups in a price group that is free are always added.
+- It only decides who is added. A dancer who is on the start list already stays there, paid or not.
+- A sign-up that was cancelled and is approved again is under **… to put back**, also when it is not paid. Untick that group if you don't want it.
 
 #### When sign-ups have changed since last time
 {: #start-list-changes }
@@ -745,6 +765,7 @@ At an event with sign-ups, the import from a file is folded away under **Import 
 | The chip **To approve** has a number | Sign-ups are not accepted, so they don't go onto the start list. | Press the chip and approve them. |
 | The chips **Not on the start list** or **Differs from the start list** are there | The sign-ups and the start list do not agree. | [Update the start list](#updateimport-participants). |
 | A class is not in the **Update the start list** window | The window shows one day, and the class has its first round on another day or no round yet. | Choose the other day, or **All classes**. |
+| An approved sign-up is still not on the start list after an update | **Only add sign-ups that have paid** was ticked, and the sign-up is not paid. | Update again when it is paid, or without the tick. See [Add only those who have paid](#start-list-paid-only). |
 | You can't find the box **Email dancers when I change a status** | It is in the bar below the list of sign-ups, on the right. The bar is not shown while the list is empty. | Clear the search, or press another chip, so the list shows sign-ups. The box applies to every status change on the page. |
 | A dancer cannot change their sign-up: "This registration has been imported to the competition. Details can only be changed by a scrutineer." | The sign-up is on the start list. | Change it for them: open it and press **Edit…**, then [update the start list](#updateimport-participants). |
 | "This entry was paid online, so it cannot be marked unpaid. An online payment can only be refunded, from the payment's details." | You set **Payment** to **No** on a sign-up paid by card. | Open the sign-up and press **Refund…**. |
