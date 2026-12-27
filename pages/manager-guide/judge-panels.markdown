@@ -35,15 +35,26 @@ At the top of each column, under the panel's name, is how many judges the panel 
 
 ![The Panels tab: judges down the side, panels across the top](/assets/images/judges/panels-grid.png)
 
+### When you have many panels
+
+When the panels don't all fit in the window, Scrutineer makes the columns narrow and writes the panels' names at a slant, so you see many more of them without scrolling sideways. Under each name are the time of the panel's first round and its number of rounds, and at the foot of the column how many judges it has. A panel with a problem has its name in red or orange. If a long name is cut off, hover over it to read all of it.
+
+You click and drag a slanted name just like a straight one. With a wider window, or fewer panels, the names are written straight across again.
+
+![Panels that don't fit in the window: narrow columns with slanted names](/assets/images/judges/panels-grid-slanted.png)
+
 ### Seating a judge
 
-One click is enough:
+Click the cell and confirm:
 
-1. Click the empty cell where the judge's row meets the panel's column. The judge is seated as **Judge** straight away. A judge whose **Seat** need is **Trainee** gets **Trainee judge** instead (see [Judge needs](#judge-needs)).
-2. To give them another seat, click the seat, or right-click the cell, and choose **Judge**, **Chief judge (out)**, **Chief judge (in)**, **Trainee judge** or **Audience**. See [Judge types](/manager-guide/judges/#judge-types).
-3. The seat is saved at once. A message at the top says, for example, "Seated Anna Berg on Panel A (Judge)", with **Undo** to take it back.
+1. Click the empty cell where the judge's row meets the panel's column. A question opens next to the cell, for example "Add Anna Berg to Panel A? Role: Judge". For a judge whose **Seat** need is **Trainee**, the role is **Trainee judge** instead (see [Judge needs](#judge-needs)).
+2. Choose **Add**, or press Enter. **Cancel**, or a click anywhere else, leaves the panel as it was.
+3. To give them another seat, click the seat, or right-click the cell, and choose **Judge**, **Chief judge (out)**, **Chief judge (in)**, **Trainee judge** or **Audience**. See [Judge types](/manager-guide/judges/#judge-types).
+4. The seat is saved at once when you choose **Add** or pick another seat. A message at the top says, for example, "Seated Anna Berg on Panel A (Judge)", with **Undo** to take it back.
 
-A striped cell still opens the list first, so you see why the judge can't sit there before you decide. If a list is open, clicking an empty cell only closes the list.
+![The question before a judge is added to a panel, with Cancel and Add](/assets/images/judges/add-judge-to-panel.png)
+
+A striped cell opens the list instead, so you see why the judge can't sit there before you decide. If a list or a question is open, clicking an empty cell only closes it. While you look at the seats from **Suggest**, a click adds the judge without asking, since nothing is saved until you choose **Apply suggestions**.
 
 To take a judge off a panel, click their seat and choose **Remove from panel**.
 
@@ -120,6 +131,10 @@ The speaker can see the judges grouped by panel, which helps when presenting the
 Each panel is listed under its competition, in the same order as on the **Judging panels** tab, with the judges seated on it. A judge on several panels appears under each of them. Judges who are not on any panel are listed last, under **Not in a panel**. Audience seats are not shown.
 
 Choose **All judges** to go back to one list per competition. The speaker app remembers the choice on that device.
+
+The speaker app's **Lineup** also announces when the judges change between rounds: whom to thank
+and whom to welcome. It follows the panels you give the classes and rounds, see
+[When the judges change](/manager-guide/live-operations/#when-the-judges-change).
 
 ![The Judges card in the speaker app, grouped by panel](/assets/images/judges/speaker-judges-by-panel.png)
 

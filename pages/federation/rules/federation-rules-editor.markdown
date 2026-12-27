@@ -149,6 +149,28 @@ championship that awards no promotion points is set here: open **Competition Lev
 
 ---
 
+## Groups must belong to an organization
+
+This rule decides whether a group of more than 2 dancers needs a club before it can sign up. It is
+off unless you turn it on, and you set it for the whole federation.
+
+1. Open **Structure** → **Federation rules** and choose **Teams & ages**.
+2. At **Groups must belong to an organization**, choose **On**.
+3. Press **Save rules**.
+
+![The rule Groups must belong to an organization, set to On](/assets/images/federation-rules-editor/rule-group-organization.png){: width="640" }
+
+With the rule on, dancers can still create a group without a club, but:
+
+- The group can't sign up.
+- A third dancer can't be added to a couple without a club that is already signed up in your events.
+- Staff can't move a sign-up to a lineup with new dancers unless the team belongs to an organization.
+- A group can't be [released from its club](/federation/club-transfers/#release-to-independent).
+
+Taking dancers out is always allowed. With the rule off, a group signs up like a couple does.
+
+---
+
 ## Save or discard
 
 Your changes are not saved until you save them. As soon as you change something, a bar at the

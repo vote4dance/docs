@@ -47,6 +47,8 @@ The new round becomes the class's first round, where participants without a firs
 
 A round can't be added in front of a first round that has started. If the first round already has participants, set it back to **Not started** in **Live** and take them out with **Take all entries out…** on its **Heats & entries** tab first, so nobody ends up in both rounds.
 
+**Take all entries out…** is refused once judges have marked the round, also when it has been set back to **Not started**: going back keeps the marks. Start the round again, use **Clear marks** in its settings, set it back to **Not started**, and then take the entries out.
+
 ## Add a round between two rounds
 
 When a class needs an extra round in the middle, for example a quarterfinal between the preliminary and the semifinal, add it in its place instead of at the end:

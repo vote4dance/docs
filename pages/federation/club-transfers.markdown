@@ -61,7 +61,7 @@ updates it. See [Couples created by the result import](#couples-created-by-the-r
 | A couple or solo with **no active licenses** needs a club | [Assign organization](#assign-organization) on the organization's Transfers tab |
 | A club-owned group or formation moves to another club, and you decide it now | [Move](#move-a-team-now) in **Teams owned by the organization** |
 | The owning club has asked to move one of its teams | [Approve or reject](#approving-a-clubs-transfer-request) under **Pending transfers** |
-| A club-owned couple leaves its club and competes on its own | [Release to independent](#release-to-independent). This only works for teams of two or fewer. |
+| A club-owned couple leaves its club and competes on its own | [Release to independent](#release-to-independent). A group of more than two dancers can't be released where your federation requires groups to belong to an organization. |
 | A dancer only changed which club they train at | Nothing on your side. Membership is between the dancer and the clubs. If the license should follow, see the first row. |
 | A club is leaving your federation | See [When a club leaves the federation](#when-a-club-leaves-the-federation) |
 
@@ -195,7 +195,7 @@ Everything about one club is on that club's page:
 
 ## Moving a club-owned team
 
-Groups and formations belong to the club that created them. Couples and solos are usually
+Groups and formations that a club creates belong to that club. Couples and solos are usually
 independent: they have no owning club, and are capped at two members. An owned team:
 
 - is hidden from the public competitor list and search;
@@ -221,14 +221,14 @@ outside the system (see [Auditing](#auditing-a-transfer-afterwards)).
 
 ### Release to independent
 
-Use this when a club-owned couple or solo leaves its club and should compete without one.
+Use this when a club-owned couple, solo or group leaves its club and should compete without one.
 
 1. Same card, on the team's row, press **Release to independent**
 2. Confirm "The team leaves the organization and becomes an independent competitor. Continue?"
 
-The button is disabled for teams of more than two members: "Only competitors with at most 2
-members can be released from their organization". A group or formation always needs an owning
-club, so move it to another club instead.
+If your federation has [Groups must belong to an organization](/federation-rules/editor/#groups-must-belong-to-an-organization)
+on, the button is disabled for teams of more than two dancers. Move such a team to another club
+instead.
 
 ### Approving a club's transfer request
 

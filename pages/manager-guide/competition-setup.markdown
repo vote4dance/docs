@@ -44,6 +44,11 @@ Rounds have no page of their own in the menu: you find them inside their class, 
 
 An event can hold several competitions, each with its own classes, rounds and participants. Pick the competition in the top bar before you start; the keys **,** and **.** switch between them. The **Competitions** page in the menu lists them.
 
+You can delete a competition from that page: open it and use the delete button at the bottom of the window. Its classes and entries go with it. Two cases are refused:
+
+- **It has judged rounds**, which means a judge's mark is saved in one of them. **Reset results**, under **Danger zone** on **Registration** → **Import & export**, removes the marks; use it only for test data.
+- **It is the event's last competition.** Delete the event instead, and the competition goes with it (see [Can I delete an event?](/manager-guide/event-setup/#can-i-delete-an-event)).
+
 ## Step 1: Create classes
 
 A class is what participants enter, for example "Couple National A". Entries, rounds and judges all hang on a class. Create every class of the competition before you build rounds.
@@ -431,6 +436,8 @@ On **Classes**, click the class and then a round's name to open it. The round ha
 
 **How many go through** is how many participants go on to the next round. Leave it empty for the final.
 
+**Rounds with dances.** When you change **How many go through** on a round, its dances that had the old number get the new one too, as long as nobody has started or marked the round or any of its dances. A dance with a number of its own keeps it. Nothing changes on the dances when you change to or from an empty number, or when a judge would have to give more marks than there are participants.
+
 Change what you need and click **Save changes**; **Discard** drops your changes. You can change a round while it is **Not started** or **In progress**. Once judging is closed, the settings say "Round can not be edited when closed".
 
 #### Give sub-rounds the same number of heats or round number
@@ -450,18 +457,19 @@ Save your other changes first. The settings go back to what is saved when the su
 
 #### Marks per judge
 
-In a round judged with Yes and alternates, each judge gives an exact number of marks: a number of **Yes**, and one **Alt1**, **Alt2** and **Alt3** if the round uses them. A judge with more or fewer marks than this can't hand in. **Marks per judge**, just under **Judging type**, says how many in a sentence, for example "Each judge gives exactly 5 Yes, 1 Alt1 and 1 Alt2".
+In a round judged with Yes and alternates, each judge gives an exact number of marks: a number of **Yes**, and a number of **Alt1**, **Alt2** and **Alt3** if the round uses them. A judge with more or fewer marks than this can't hand in. **Marks per judge**, just under **Judging type**, says how many in a sentence, for example "Each judge gives exactly 6 Yes, 2 Alt1, 1 Alt2 and 1 Alt3".
 
-![Marks per judge: each judge gives exactly 5 Yes, 1 Alt1 and 1 Alt2, with Alternates per judge set to 2](/assets/images/marks-per-judge/marks-per-judge.png)
+![Marks per judge: each judge gives exactly 6 Yes, 2 Alt1, 1 Alt2 and 1 Alt3, with a number field for each alternate](/assets/images/marks-per-judge/marks-per-judge.png)
 
 - **Yes** follows **How many go through**. Change that number, and the number of Yes changes with it.
-- **Alternates per judge** sets how many alternates each judge gives. Click **0**, **1**, **2** or **3**. With **2**, each judge gives one Alt1 and one Alt2, and no Alt3.
+- Fixed numbers of marks also follow a new **Judging type**, unless you set the marks yourself in the same save. They stay as they are once the round is marked or closed.
+- **Alternates per judge** sets how many of each alternate a judge gives. Fill in a number for **Alt1**, **Alt2** and **Alt3**; **0** means the alternate is not used. They stay the same when **How many go through** changes.
 - When the marks add up to more than the participants in the round, a warning says so. A judge then can't give them all, so lower **How many go through** or the alternates. You can still save.
 - **Let judges give any number** takes the counts away: judges hand in however many marks they give. **Set exact counts** brings them back, with Yes from **How many go through**.
 
 Click **Save changes** when you are done.
 
-When you change several rounds together, **Marks per judge** has **Keep as they are** and 0 to 3. A number gives every chosen round that many alternates, and each round keeps its own number of Yes.
+When you change several rounds together, **Marks per judge** has **Keep as they are** and 0 to 3. A number gives every chosen round that many alternates, one of each: with **2**, each judge gives one Alt1 and one Alt2, and no Alt3. This replaces other numbers you have set for the alternates in those rounds. Each round keeps its own number of Yes.
 
 Once a round is closed, the sentence says what the judges gave, for example "Each judge gave exactly 6 Yes, 1 Alt1 and 1 Alt2", and can't be changed.
 
@@ -557,7 +565,7 @@ For step 3, someone has to mark as a judge. Marks are only given in the Judging 
 
 The **Import & export** tab of **Registration** fills the start list and downloads the results. What it shows first depends on where your entries come from.
 
-**When the event has sign-ups,** the tab starts with **Update the start list from the sign-ups**. Press **Update the start list…** to bring over every approved sign-up (see [Update the start list](/manager-guide/entries-and-participants/#updateimport-participants)). Importing a file is folded away below it, because you should not mix entries from a file and entries from sign-ups in the same competition. If you do need it, press **Import from a CSV file instead** and the upload opens.
+**When the event has sign-ups,** the tab starts with **Update the start list from the sign-ups**. Press **Update the start list…** to bring over the approved sign-ups of the classes you tick (see [Update the start list](/manager-guide/entries-and-participants/#updateimport-participants)). Importing a file is folded away below it, because you should not mix entries from a file and entries from sign-ups in the same competition. If you do need it, press **Import from a CSV file instead** and the upload opens.
 
 ![Import & export at an event with sign-ups: Update the start list from the sign-ups comes first, and the file import is folded away](/assets/images/registration/import-folded.png)
 

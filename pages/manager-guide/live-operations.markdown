@@ -183,7 +183,8 @@ Do these steps for every round. The buttons are in the status card.
    - If participants of the class are still waiting to be put into the round, the status card
      says so, such as **2 entries waiting**. Press **Add participants**.
    - To change the order, use **Rearrange**: **Draw heats again at random**, **Sort by**,
-     **Reverse the order** or **Arrange by dragging**.
+     **Reverse the order** or **Arrange by dragging**. Once judging of a round is closed, its
+     heats can't be rearranged.
    - To move one participant, click its start number and choose another heat. A participant
      without a start number shows its names instead; click them the same way.
    - Read the settings in the status card. Judges see them as soon as you start.
@@ -410,6 +411,9 @@ withdrawal back from the same menu. So does a participant that has already been 
 is in a round whose judging is closed or confirmed. Such a participant is placed last. To leave it
 out of the heats, choose **Take out of this round** in the same menu.
 
+A participant can't be taken out of a round once a judge has given it marks, also when the judge has only
+filled in some of the scores. The marks stay, and a message says why.
+
 If you withdrew the wrong participant after its round was closed, take back the withdrawal and
 add the participant to the round again.
 
@@ -520,6 +524,8 @@ On a round's page in **Live**:
    This works until the first mark is in.
 4. Once judging is closed, **Through** opens **How many go through?** instead, where you pick the
    number from the result. **Choose how many go through…** in the status card opens it too.
+   You can't choose more than there are participants in the round. Once the round is confirmed,
+   its alternates are locked.
 
 On a confirmed round, **Change how many go through…** in the **⋯** menu says who comes out of the
 next round or joins it. To replace someone who has withdrawn, see
@@ -724,6 +730,44 @@ app's **Line up next** card show all of them:
 
 ![The Say now card for a Jack & Jill whose leaders and followers dance together](/assets/images/speaker/say-now-jack-and-jill.png)
 
+### When the judges change
+
+In the **Lineup** of the **Speaker** app you are told when the judges on the floor change from one
+round to the next, so you can thank the judges who leave and welcome the ones who come on.
+
+1. When the round on the floor is on its last heat before a change, the **Say now** card adds
+   **Judges change after this heat**. **Thank** lists the judges who leave the floor, **Welcome**
+   the judges who come on, and **Staying**, in smaller text, those who judge the next round too.
+2. After the heat, thank and welcome them as the card says. Do it before you press **Done** on
+   the heat, or before **Done** is pressed elsewhere, because the card then moves on.
+3. To see changes ahead, scroll down the list. A **Judges change** strip stands above each coming
+   class whose judges differ from the round before it on that floor, with **out** and the names of
+   those who leave, and **in** and the names of those who come on.
+
+![The Say now card telling the speaker whom to thank and whom to welcome after the heat](/assets/images/speaker/say-now-judges-change.png)
+
+![A Judges change strip above the next class in the lineup](/assets/images/speaker/lineup-judges-change-strip.png)
+
+When the lineup shows several floors, both headings name the floor: **Judges change on … after
+this heat** and **Judges change on …**.
+
+A Jack & Jill's final can be listed in the same card as its prelims, above the classes danced in
+between. The strip for it then stands where the final comes in the running order and names it:
+**Judges change before …**, with the name of the round.
+
+**Who is named.** The judges on the floor: judges, trainee judges and a **Chief judge (in)**.
+**Audience** seats and a **Chief judge (out)** are not named, and neither are observers. On a
+split floor the judges of both halves are counted together. A Jack & Jill whose leaders and
+followers dance together counts as one round with the judges of both.
+
+**When nothing shows.** Nothing is shown when the same people judge the next round, also when it
+has another panel with the same people on it, or when one of the rounds has no judges yet.
+
+**Set up the panels.** The names come from the judging panels: each round's own panel, or else
+the panel of its class. Give every class or round its panel in **Scrutineer** before the day, or
+there is nothing to announce: see [Judge panels](/manager-guide/judge-panels/#classes). The **Lineup**
+app and the Supervisor app do not announce judge changes.
+
 ### Where a redance dances
 
 When you settle a tie with **Dance again**, **Where it dances** lists the run sheet from the tied
@@ -896,13 +940,9 @@ Autopilot can't tell that a round is waiting if nobody has handed in and the hea
 
 ![Settle the shared place, with Keep the place shared chosen](/assets/images/autopilot/final-shared-place.png)
 
-**A judge changes marks after judging has closed.** The marks are always saved, and an alert says
-who changed them and for which start numbers.
-
-- **Before the round is confirmed**, autopilot's countdown starts again, so you have time to check
-  the places.
-- **After the round is confirmed**, the result stays as it is. Check the marks before you re-open the
-  round, because the new marks count from then on.
+**A judge wants to change marks after judging has closed.** A closed round takes no more marks. Re-open
+it first, see
+[A round was closed, confirmed or published too early](#a-round-was-closed-confirmed-or-published-too-early).
 
 ### Choose when you are told about a late judge
 
@@ -978,6 +1018,26 @@ Other cases:
   the judge to submit, or submit the judge's sheet yourself as described above, so that it is clear
   which marks the result is built on. If you closed too early, see
   [A round was closed, confirmed or published too early](#a-round-was-closed-confirmed-or-published-too-early).
+
+### A judge's marks come after judging has closed
+
+A round takes marks only while it is being judged. When you close judging, it goes away from the
+judges' tablets. A judge who was still marking, or whose tablet was offline, sees "Judging of this
+round is closed. Your last changes were not saved. Talk to the scrutineer if something is missing."
+The marks that were saved before you closed are kept; the others are thrown away.
+
+![The judge's tablet says that judging of the round is closed](/assets/images/judges/round-closed-message.png)
+
+To let the judge finish:
+
+1. On the round's page, open **⋯** and choose **Re-open round**.
+2. Choose **Something else**, then **In progress — judges can mark and submit again**. If the judge
+   had already submitted, choose **One judge's marks** instead and press **Unlock marks**.
+3. Ask the judge to give the missing marks again and press **Submit results**.
+4. Close judging when the judge has submitted.
+
+This also goes for trainee judges: autopilot doesn't wait for them, so a trainee who is still marking
+when it closes the round can't finish the sheet.
 
 ### A judge's tablet loses the network
 

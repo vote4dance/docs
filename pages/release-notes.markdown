@@ -9,8 +9,59 @@ child_nav_order: reversed
 ---
 
 # Release notes
-## 2026-12-25
+
+## 2026-12-27
+ ⭐ **New**
+* Scrutineer: Put sign-ups on the start list for one day at a time. **Update the start list…** opens on today's classes and updates only the ones you tick, so later days stay open for changes and classes that have danced are left alone (see [Update the start list](/manager-guide/entries-and-participants/#updateimport-participants))
+* Scrutineer: Give start numbers straight after putting sign-ups on the start list, also while other classes are dancing. Numbers on sign-ups for later days are kept for those dancers (see [Give start numbers straight away](/manager-guide/entries-and-participants/#start-list-numbers))
+* Public: Dancers can now start a group of more than 2 dancers when they sign up, also without a club. Press **Add** next to the class and **+ New group** (see [Registering in a group or formation](/dancer/registration-for-event/#registering-in-a-group-or-formation))
+* Federation: New rule **Groups must belong to an organization**: turn it on if a group of more than 2 dancers must belong to a club before it can sign up. It is off otherwise (see [Groups must belong to an organization](/federation-rules/editor/#groups-must-belong-to-an-organization))
+* Vote4Dance app: You now get a notification when a round you danced is published. It names the class and says whether you're through and to which round, or your place. Turn it off with **My results** under **Profile → Settings → Notifications** (see [Hear it as soon as a round is published](/dancer/my-registration/#hear-it-as-soon-as-a-round-is-published))
+
  🛠️ **Improvements**
+* Scrutineer: A competition or event with judged rounds can no longer be deleted, and an event with one competition and no judged rounds is now deleted together with it (see [Can I delete an event?](/manager-guide/event-setup/#can-i-delete-an-event))
+* Scrutineer: A schedule page can no longer be given a date outside the event's dates (see [A day outside the event's dates](/manager-guide/schedule/#a-day-outside-the-events-dates))
+* Scrutineer: A new **How many go through** on a round with dances now also reaches its dances, and fixed numbers of marks follow a new number or judging type (see [Competition setup](/manager-guide/competition-setup/))
+* Scrutineer: In **Live**, you can no longer send on more participants than the round has, and the alternates are locked once a round is confirmed (see [Change how many go through](/manager-guide/live-operations/#change-how-many-go-through))
+* Scrutineer: A withdrawal that a club reported after signing is now applied as a whole or not at all, so an entry is never marked as applied while the participant is still in (see [Apply the check-in](/manager-guide/organization-check-in/#apply-the-check-in))
+* Scrutineer: Removing a judge now keeps marks that were saved while you were removing them, and moving the only participant of a heat to another heat no longer ends in an error (see [Live operations](/manager-guide/live-operations/))
+* Scrutineer: A new price group now refuses a price that can't be read and an end before its start, and you are told why a class can't be added twice or an access code can't be made (see [Prices and dates](/manager-guide/registration-periods/))
+* Scrutineer: Autopilot now draws a battle final with only two couples by itself, and **Place in battles** works for it too. Before, it stopped and waited for you (see [Live operations](/manager-guide/live-operations/#let-autopilot-run-a-round))
+* Scrutineer: An access code can now last until 06:00 the morning after the event starts, and one for a price group as long as the group is open, also on a later day. The check of entries counts the event's last day until 06:00 too (see [Prices and dates](/manager-guide/registration-periods/))
+* Scrutineer: The checks no longer report the last battle of a final as wrong for sending one couple on, and a start number that is taken now says who has it (see [Live operations](/manager-guide/live-operations/))
+* Scrutineer: A panel that rounds use can no longer be deleted. Give the rounds another panel first (see [Competition setup](/manager-guide/competition-setup/))
+* Scrutineer: In a round judged with Yes and alternates, you can now set how many of each alternate a judge gives, for example 2 Alt1 and 1 Alt2. Fill in **Alt1**, **Alt2** and **Alt3** under **Alternates per judge** in the round's settings. Before, a judge could only give one of each (see [Marks per judge](/manager-guide/competition-setup/#marks-per-judge))
+* Scrutineer: In **Live**, the text next to **Alternates** now counts every alternate mark a judge gives. Before, with 2 Alt1 per judge and 2 alternates in the round, it said **More than the judges marked** although they matched (see [Live operations](/manager-guide/live-operations/))
+* Public: When you choose who you dance a class with, a partner who has no Vote4Dance account yet is now shown by name. Before, you saw your own name there, so several partners looked the same (see [Registering with a partner](/dancer/registration-for-event/#registering-with-a-partner))
+
+## 2026-12-26
+ ⭐ **New**
+* Scrutineer: You can now close sign-up for one class and leave the others open. Press **Close sign-up** under **Registration → Sign-ups → By class**, and **Open again** when you want more. The sign-ups already made stay, and you can still add entries yourself (see [Close sign-up for one class](/manager-guide/entries-and-participants/#close-sign-up-for-one-class))
+
+ 🛠️ **Improvements**
+* Check-in: The desk now sees the price of each unpaid class, and **To pay at the door** only counts approved registrations. Before, registrations that were still preliminary were in the amount too (see [Registrations paid at the door](/manager-guide/the-door/#registrations-paid-at-the-door))
+* Scrutineer: For a class with a limit on the number of sign-ups, **By class** now says the right number under **Closes at**. Before, it said one too many (see [See the sign-ups class by class](/manager-guide/entries-and-participants/#see-the-sign-ups-class-by-class))
+* Registration: A class the organizer has closed now stays in the list, locked, and says that it is closed for sign-up. Before, it was among the classes that don't fit you (see [If you cannot register](/dancer/registration-for-event/#if-you-cannot-register))
+* Scrutineer and Supervisor: On the **Judging panels** tab, a click on an empty cell now asks before the judge is added to the panel. Choose **Add**, or press Enter. Before, the judge was added at once, so a stray click could change a panel (see [Seating a judge](/manager-guide/judge-panels/#seating-a-judge))
+* Scrutineer: The number of rounds on a schedule block now counts a round once, also when its standard and latin are danced at different times. Before, such a round was counted twice, so the blocks could add up to more rounds than **Publish schedule** said (see [Schedule items](/manager-guide/schedule/#schedule-items))
+
+## 2026-12-25
+ ⭐ **New**
+* Speaker: The **Lineup** now says when the judges on the floor change, so you know whom to thank and whom to welcome: in the **Say now** card on the last heat before a change, and as a **Judges change** strip above the coming rounds (see [When the judges change](/manager-guide/live-operations/#when-the-judges-change))
+
+ 🛠️ **Improvements**
+* Scrutineer: On the **Judging panels** tab, an event with many panels now fits far more of them in the window. When they don't all fit, the columns become narrow and the panels' names are written at a slant, still with the time and the number of rounds. Before, you had to scroll far sideways (see [When you have many panels](/manager-guide/judge-panels/#when-you-have-many-panels))
+* Judging: In partial judging, each couple on the judge's sheet now has a clear frame of its own, in the light and the dark theme. Before, couples in the same heat were parted only by a thin line and were hard to tell apart (see [What the judge sees](/manager-guide/judges/#what-the-judge-sees))
+* Supervisor: When you open a round from the list beside the page before you have picked a floor, **All floors** stays picked, so **Lineup**, **Results** and **Warnings** show every round. Before, they left out every round that has a floor, until you pressed **All floors** (see [Speaker and Supervisor](/manager-guide/floors/#speaker-and-supervisor))
+* Speaker: When you send another floor to a hall screen, the screen changes to that floor's heat at once. Before, it could stay on the old heat until a round changed (see [Speaker and Supervisor](/manager-guide/floors/#speaker-and-supervisor))
+* Speaker: The show-on-screen button on the **Voting** tab under **Audience**, and the one beside the drawn couples when you open a round from **Schedule**, now show the heat in the hall. Before, the hall screen went empty (see [The Voting tab](/manager-guide/speaker-quiz/#the-voting-tab))
+* Speaker: After the browser's Back button, the start page marks the screen and floor you are back on, and after a reload the menu marks the page you are on. The message **Results available** no longer shows while you are on **Results** (see [On the start page](/staff/speaker/#on-the-start-page))
+* Scrutineer: The judge invitation email now lists a round that starts after midnight last in its evening, with **After midnight** and the day the time is on, such as "After midnight, Wednesday 30 December". Before, a final at 00:45 on Tuesday's schedule page was listed first on Tuesday, and the day was said to start at 00:45 (see [In the invitation email](/manager-guide/judge-schedules/#in-the-invitation-email))
+* Scrutineer: In the invitation and **Notify** emails to a judge, every round now has a line of its own under **Your classes**, with its own start time, and the line above each day counts the rounds. Before, two rounds of a class on the same day shared one line with only the first round's time, such as "17:30 Round 1, Final", so the judge could not see when the final was (see [In the invitation email](/manager-guide/judge-schedules/#in-the-invitation-email))
+* Scrutineer: **Take all entries out…** no longer removes the judges' marks along with the participants. A round that judges have marked now keeps both, also after **Back to Not started**, and a message says what to do first (see [Adding rounds by hand](/manager-guide/rounds-by-hand/))
+* Judging: A round takes marks only while it is being judged. When judging is closed, the round goes away from the judge's tablet, and marks that had not been saved yet are not taken; the judge is told. Before, late marks could change the places of a closed round. To let a judge finish, re-open the round (see [A judge's marks come after judging has closed](/manager-guide/live-operations/#a-judges-marks-come-after-judging-has-closed))
+* Scrutineer: Autopilot no longer says that marks changed after judging closed when judges are only judging a chance round. It still tells you when one dance is re-opened on its own and a judge changes marks in it. For a confirmed round, the message now says that the places may have changed, so you can check them. Before, it said that the result stayed as it was (see [When autopilot waits for you](/manager-guide/live-operations/#when-autopilot-waits-for-you))
+* Scrutineer: **Take out of this round** and a change of class are now refused as soon as a judge has given the participant any scores, and the scores stay. Before, scores a judge had started to fill in, with no total yet, were deleted (see [A dancer withdraws](/manager-guide/live-operations/#a-dancer-withdraws-before-the-first-round))
 * Speaker: When you pick only a hall screen on the start page, **All floors** stays picked, so **Lineup** and **Results** show every round. Before, if you had opened the app from Scrutineer or on a shared device, both could be empty until you pressed **All floors**. The dots on **Lineup** and **Results**, and the message **Results available**, now also show before you have picked anything (see [On the start page](/staff/speaker/#on-the-start-page))
 
 ## 2026-12-24
