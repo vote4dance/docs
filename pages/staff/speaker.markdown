@@ -86,6 +86,7 @@ A new result comes last on the page, so the list you are reading from does not m
 | **No winner has been presented in this round**, when you press **Done** on a final | You have not shown the winner yet. Cancel and press **Show** on first place, unless you mean to publish without it. |
 | A dancer is missing from the heat | That is the [Lineup](/staff/lineup/) helper's job. They can move or cancel the dancer, and so can you under the **⋮** next to the dancer. |
 | **Tie — waiting for the secretariat** in a battle | Wait: the secretariat decides the tie. |
+| **1 Follower short in this heat**, or **1 Leader short in this heat** | A Jack & Jill heat has more of one role. Ask for someone in the role that is short to dance once more. See [When a heat has more of one role](/jack-n-jill/#when-a-heat-has-more-of-one-role). |
 | Rounds from another floor | Pick your floor under **Select floor to filter** on **Overview**. |
 | The network drops | Keep announcing from the printed schedule. Keep the page open: it catches up when the connection is back. |
 
