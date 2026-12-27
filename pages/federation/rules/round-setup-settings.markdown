@@ -86,7 +86,7 @@ Set under **Advanced** in the rule editor.
 | Setting | Values | Effect |
 |---|---|---|
 | **Round weight** | A number; 1 when no rule sets it | The round's **Weight** in Manager. When a round with an even number of sub-rounds is tied, the sub-round with the highest weight decides: weight 2 wins over weight 1. |
-| **Number of alternates** | A number | The round's **Number of alternates** in Manager, used by a round whose **Round priority setting** is **Alternates** ([Rounds that use priority](/manager-guide/live-operations/#rounds-that-use-priority)). The number counts from the first place and includes the competitors who go through: for 10 through and 3 alternates, type 13. A number that is not higher than the number going through gives no alternates. |
+| **Number of alternates** | A number | The round's **Number of alternates** in Manager, used by a round whose **Round priority setting** is **Alternates** ([Rounds that use priority](/manager-guide/live-operations/#rounds-that-use-priority)). The number counts from the first place and includes the competitors who go through: for 10 through and 3 alternates, type 13. A number that is not higher than the number going through gives no alternates. The round's settings in Manager show only the alternates, so 13 shows there as 3. |
 | **Acro** | An acrobatics level from the list | The round's **Acrobatics level** in Manager. Empty (**Disabled**) means the round has none. |
 
 The list under **Change** also has settings for brackets: **Bracket: placing round

@@ -428,7 +428,7 @@ On **Classes**, click the class and then a round's name to open it. The round ha
 
 | Part | Settings |
 |---|---|
-| **The round** | **Round name**, **Judging type**, **Marks per judge** (Yes and alternates only), **How many go through** (with **Round for those that qualify** and **Round for non-qualified participants**), **Number of heats**, **Schedule item**, **Round number** |
+| **The round** | **Round name**, **Judging type**, **Marks per judge** (Yes and alternates only), **How many go through** (with **Round for those that qualify** and **Round for non-qualified participants**), **Number of alternates** (rounds with **Alternates** as priority setting only), **Number of heats**, **Schedule item**, **Round number** |
 | **When and where** | **Heat length**, **Lock per heat**, **Floor**, **Round comment** |
 | **Results** | **Best placement**, **Hide results from position**, **What to hide**, **No placement for non-qualified**, **Judging panel** |
 | **How it's danced** | Parts of a round danced in passes. See [Dance a round in parts](/manager-guide/rounds-by-hand/#dance-a-round-in-parts). |
@@ -472,6 +472,23 @@ Click **Save changes** when you are done.
 When you change several rounds together, **Marks per judge** has **Keep as they are** and 0 to 3. A number gives every chosen round that many alternates, one of each: with **2**, each judge gives one Alt1 and one Alt2, and no Alt3. This replaces other numbers you have set for the alternates in those rounds. Each round keeps its own number of Yes.
 
 Once a round is closed, the sentence says what the judges gave, for example "Each judge gave exactly 6 Yes, 1 Alt1 and 1 Alt2", and can't be changed.
+
+#### Number of alternates
+
+A round can keep a few participants as alternates, ready to step in if someone who goes through can't dance. **Number of alternates** says how many. Set it before the round starts, and autopilot confirms the round with the right number by itself.
+
+1. Open the round and its **Settings** tab.
+2. Under **More settings**, check that **Round priority setting** is **Alternates**. The number only shows for such a round, and only when **How many go through** is filled in.
+3. Fill in **Number of alternates**, under **How many go through**. Count only the alternates: with 6 going through and 2 alternates, type 2. **0** means no alternates.
+4. Click **Save changes**.
+
+![How many go through set to 6, and under it Number of alternates set to 2](/assets/images/round-settings/number-of-alternates.png)
+
+- This is not the same as **Alternates per judge** under [Marks per judge](#marks-per-judge). That is how many alternate marks each judge gives; **Number of alternates** is how many participants end up as alternates.
+- The number stays the same when you change **How many go through**.
+- To set it for several rounds at once, tick them on **Classes** or in **Schedule** and click **Edit**. It works for rounds that have not started, and the field shows when all of them use **Alternates**. Leave it empty to let each round keep its own number.
+- Once the round has started you can also change it in **Live**, with **−** and **+** at **Alternates**, until the round is confirmed.
+- If two participants share an alternate place, autopilot stops and asks you, unless you let [the chief judge's scores settle ties](/manager-guide/live-operations/#let-the-chief-judges-scores-settle-ties).
 
 The round's status (start, close, confirm, publish) is not changed here: the round page says **Status changes happen in Live**, with **Run in Live →**. See [Live operations](/manager-guide/live-operations/).
 

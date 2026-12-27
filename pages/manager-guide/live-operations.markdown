@@ -373,7 +373,8 @@ hand follows the event's choice. A final has no such choice, since nobody is lef
 A round can give its participants a priority instead of only sending them on. This is the
 **Round priority setting** in the round's settings in **Setup**. Once every judge is in, the
 status card of such a round offers **Close & set priorities**, and once judging is closed,
-**Set priorities**. Set them, then confirm the round as usual.
+**Set priorities**. Set them, then confirm the round as usual. How many alternates the round keeps is
+set in its settings: see [Number of alternates](/manager-guide/competition-setup/#number-of-alternates).
 
 A round split into groups by place has **Confirm groups** instead. Once it is confirmed, the card
 offers to send the groups on to their classes.
