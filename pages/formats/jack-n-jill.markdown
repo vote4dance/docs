@@ -206,6 +206,8 @@ finalists are drawn from:
 
 - On the round's **Priority** tab, **Round priority setting** is **Alternates**. The round then
   marks each dancer as through or as an alternate. Without it nobody can be drawn into couples.
+- On the round's **Settings** tab, **Number of alternates** is how many alternates you want. See
+  [Number of alternates](/manager-guide/competition-setup/#number-of-alternates).
 - Its **Judging type** is one that gives yes marks and alternates. In the picture it is "Points
   Yes+Alternates". The judging types come from your federation, so yours can have another name.
 
