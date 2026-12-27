@@ -63,6 +63,19 @@ A couple is recognised as the same in two classes by the leader of its dance tea
 - **Only entries without a number** gives numbers only to the entries that have none. Everyone else keeps their number, whatever **Keep a dancer's number across classes** is set to.
 - **Everyone, from scratch** gives every entry in the class, or in the competition, a number again in one step. With **Keep a dancer's number across classes** on, a couple still gets the number it has in another class. Use it to correct a class that was numbered before its couples had numbers in their other classes. The dialog warns that printed start numbers and heat lists will then be wrong.
 
+## When a number is used twice
+
+A dancer can have the same number in several classes, also when they dance alone in one class and with a partner in another. That is fine whether they lead or follow, and you get no warning.
+
+When two entries in different classes have the same number and no dancer in common, **Participants** says **Number … is used twice**, and lists the entries with their classes.
+
+![Participants with a number that two different dancers have](/assets/images/start-numbers/number-used-twice.png)
+
+1. Look at the entries in the message. To see every entry it is about, press **Same number** above the list.
+2. Press the button in the message, for example **Give Dag Fjord 152**, to give the entry the button names the next free number. To change another entry instead, open it and type a new **Start number**.
+
+You get the same warning when you type the number on an entry, when you change a number under **Live**, and under **Verify**. A group of more than two dancers still counts as someone else, also when one of its dancers has the number in another class.
+
 ## Troubleshooting
 
 | What you see | What it means | What to do |
