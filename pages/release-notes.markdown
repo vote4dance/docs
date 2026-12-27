@@ -33,6 +33,7 @@ child_nav_order: reversed
 * Scrutineer: In a round judged with Yes and alternates, you can now set how many of each alternate a judge gives, for example 2 Alt1 and 1 Alt2. Fill in **Alt1**, **Alt2** and **Alt3** under **Alternates per judge** in the round's settings. Before, a judge could only give one of each (see [Marks per judge](/manager-guide/competition-setup/#marks-per-judge))
 * Scrutineer: In **Live**, the text next to **Alternates** now counts every alternate mark a judge gives. Before, with 2 Alt1 per judge and 2 alternates in the round, it said **More than the judges marked** although they matched (see [Live operations](/manager-guide/live-operations/))
 * Public: When you choose who you dance a class with, a partner who has no Vote4Dance account yet is now shown by name. Before, you saw your own name there, so several partners looked the same (see [Registering with a partner](/dancer/registration-for-event/#registering-with-a-partner))
+* Scrutineer: A dancer who has the same start number alone in one class and with a partner in another is no longer marked **Same number as another entry**, whether they lead or follow. Before, **Participants** said "Number … is used twice" and offered to give the dancer another number. Two different dancers with the same number are still marked (see [When a number is used twice](/manager-guide/start-numbers/#when-a-number-is-used-twice))
 
 ## 2026-12-26
  ⭐ **New**
