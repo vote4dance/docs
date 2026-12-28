@@ -10,6 +10,10 @@ child_nav_order: reversed
 
 # Release notes
 
+## 2026-12-28
+ 🛠️ **Improvements**
+* Scrutineer and Manager: A class can now dance without start numbers. **Problems** lists a missing number only when others in the same class have one, and in Scrutineer the overview checklist and the check before a round starts follow the same rule. Before, every participant without a number was reported (see [Classes without start numbers](/manager-guide/start-numbers/#classes-without-start-numbers))
+
 ## 2026-12-27
  ⭐ **New**
 * Scrutineer: Put sign-ups on the start list for one day at a time. **Update the start list…** opens on today's classes and updates only the ones you tick, so later days stay open for changes and classes that have danced are left alone (see [Update the start list](/manager-guide/entries-and-participants/#updateimport-participants))
