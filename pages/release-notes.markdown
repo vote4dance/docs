@@ -10,6 +10,10 @@ child_nav_order: reversed
 
 # Release notes
 
+## 2026-12-28
+ 🛠️ **Improvements**
+* Scrutineer: Correct a name, club or start number without leaving the round in **Live**. Click the start number in **Marks**, or choose **Edit entry…** in the participant's menu. Before, you had to go to **Participants** and on to **Setup** (see [Edit a participant from the round](/manager-guide/live-operations/#edit-a-participant-from-the-round))
+
 ## 2026-12-27
  ⭐ **New**
 * Scrutineer: Put sign-ups on the start list for one day at a time. **Update the start list…** opens on today's classes and updates only the ones you tick, so later days stay open for changes and classes that have danced are left alone (see [Update the start list](/manager-guide/entries-and-participants/#updateimport-participants))
