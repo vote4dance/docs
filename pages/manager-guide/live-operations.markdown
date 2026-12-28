@@ -276,10 +276,13 @@ leaving the round:
    - In **Marks**, click its start number. This also works once the round is closed or confirmed.
    - In **Heats**, click its start number and choose **Edit entry…**. The **⋯** at the end of its
      row in **Marks** has the same choice. Both are there until judging is closed.
-2. Change what is wrong. It is the same form as on **Participants** in **Setup**.
+2. Change what is wrong. It is the form from **Participants** in **Setup**, but the class can't be
+   changed here and the entry can't be deleted, because it is in the round. To change the class, use
+   **Change class** in the participant's menu.
 3. Press **Save changes**. The form closes and you are still on the round.
 
-Marks that come in while you type do not change what you have written.
+Marks that come in while you type do not change what you have written. Only what you changed is
+saved, so a withdrawal or a check-in made by someone else at the same time stays.
 
 ![The menu of a participant in Marks, with Edit entry… at the top](/assets/images/live-round/edit-entry-menu.png)
 
