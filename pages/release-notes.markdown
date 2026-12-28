@@ -12,6 +12,7 @@ child_nav_order: reversed
 
 ## 2026-12-28
  🛠️ **Improvements**
+* Scrutineer: **Registration** now fits a phone. Sign-ups, classes, payments and price groups show everything about a row without scrolling sideways, the tab you are on is no longer cut off, and you sort the sign-ups with **Sort** above the list. Before, status, amounts and buttons were outside the screen (see [Find a sign-up](/manager-guide/entries-and-participants/#find-a-sign-up))
 * Scrutineer and Manager: A class can now dance without start numbers. **Problems** lists a missing number only when others in the same class have one, and in Scrutineer the overview checklist and the check before a round starts follow the same rule. Before, every participant without a number was reported (see [Classes without start numbers](/manager-guide/start-numbers/#classes-without-start-numbers))
 
 ## 2026-12-27
