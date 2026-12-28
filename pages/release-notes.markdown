@@ -27,6 +27,7 @@ child_nav_order: reversed
 * Scrutineer: In **Live**, the names of participants without a start number no longer cover the judges' marks in the **Marks** table. The column is now wide enough for the names, and a long name continues on a second line (see [Classes without start numbers](/manager-guide/start-numbers/#classes-without-start-numbers))
 * Scrutineer: **Registration** now fits a phone. Sign-ups, classes, payments and price groups show everything about a row without scrolling sideways, the tab you are on is no longer cut off, and you sort the sign-ups with **Sort** above the list. Before, status, amounts and buttons were outside the screen (see [Find a sign-up](/manager-guide/entries-and-participants/#find-a-sign-up))
 * Speaker and Lineup: The final of a Jack & Jill now has its own card, with its own round number and time. Before, it was shown inside the card of the prelims, under their number and time (see [The Lineup and Speaker apps](/jack-n-jill/#on-the-floor-the-lineup-and-speaker-apps))
+* Scrutineer: Sign-ups shown **By class** can be sorted in **Class order**, the order of the classes on the **Classes** page, and the sort you choose is now remembered. Before, this choice was called **Schedule order**, and the page went back to **Most sign-ups** every time you opened it (see [See the sign-ups class by class](/manager-guide/entries-and-participants/#see-the-sign-ups-class-by-class))
 
 ## 2026-12-27
  ⭐ **New**
