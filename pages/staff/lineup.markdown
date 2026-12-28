@@ -28,6 +28,7 @@ For the person at the floor entrance, with the Lineup app. Read it before your s
 - Without one: sign in to Vote4Dance, open the event page and tap **Lineup** under **Functions**.
 - Check that you are on the right event: its name is at the top of the screen.
 - If the organizer has set up a device for the floor entrance, it is already connected and needs no password.
+- Is the text too small? Press **Text size** in the menu and choose a larger one (see [Make the text larger](/manager-guide/screens-and-devices/#make-the-text-larger)).
 - Bring the device charged, with its charger.
 - Ask your organizer who to call at the secretariat if something goes wrong, and write the name and number on this page.
 - **Docs** in the menu opens this page again.
