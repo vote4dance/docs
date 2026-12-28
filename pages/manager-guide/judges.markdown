@@ -297,6 +297,10 @@ A panel with scores keeps its judges so that marks are not given by a panel that
 3. They see the rounds that are open for judging and that their panel judges. With nothing to judge, the screen says "Great job! Waiting for a round..." and shows their next round and their schedule; see [In the Judging app](/manager-guide/judge-schedules/#in-the-judging-app).
 4. The toolbar has **Theme Light/Dark**, **Lock** (asks for the PIN again) and **Hide screen** (blanks the screen between heats).
 
+Marks are saved by themselves while the judge works. A mark made just before the judge opens another page, locks the screen or hands the tablet to another judge is saved too, for the judge who made it.
+
+If the scrutineer moves a participant to another heat, the sheet changes by itself and the marks come along. In a round that is handed in heat by heat, a heat the judge has already handed in can open again, because someone new is in it; see [Move a participant while the judges are marking](/manager-guide/live-operations/#move-a-participant-while-the-judges-are-marking).
+
 The judge's app also has the schedule and the café. At DSF competitions its menu has **Results** too: a class's results show there once every round of the class is confirmed, so judges don't see results from a class they are still judging. A [point summary](/point-summary/) that has not been run yet doesn't hold the results back.
 
 ## The judge's own notes
@@ -349,6 +353,7 @@ In placement judging, **Ranked** lists the dancers from first place down, and th
 | "Already a judge in this competition" | You tried to add someone who is on the judge list already. | Nothing; find them in the list. |
 | "This judge has no email address on file." | The judge's account has no email. | Invitations cannot be sent; give the judge the link yourself. |
 | "This judge sits on a panel that already has scores, so they can't be removed from the competition." | You confirmed removing a judge whose panel has scores, on a page that had not shown the scores yet. | The judge stays on the list. Reload the page, and see [When a judge can't be removed](#when-a-judge-cant-be-removed). |
+| "A dancer you marked is no longer in this round. That mark was not saved." | The judge marked a participant who was taken out of the round at the same time. | Nothing; the other marks are kept and the judge can hand in. If the participant should be in the round, tell the scrutineer. |
 
 ## Not in this version
 

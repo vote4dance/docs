@@ -10,6 +10,12 @@ child_nav_order: reversed
 
 # Release notes
 
+## 2026-12-28
+ 🛠️ **Improvements**
+* Judging: When a participant is moved to another heat while the judges are marking, every judge's sheet now follows by itself, and the marks come along. Before, a judge who had the round open could be unable to hand in (see [Move a participant while the judges are marking](/manager-guide/live-operations/#move-a-participant-while-the-judges-are-marking))
+* Judging: In a round with **Lock per heat**, a heat the judge has handed in now opens again when someone is moved into it from a heat they have not handed in. The marks stay, and the judge hands in that heat and the ones after it again. Before, the new participant could not be marked (see [Move a participant while the judges are marking](/manager-guide/live-operations/#move-a-participant-while-the-judges-are-marking))
+* Judging: A mark made just before the judge opens another page, locks the screen or hands the tablet to another judge is now saved at once, and no longer comes back if the round's marks are cleared afterwards (see [What the judge sees](/manager-guide/judges/#what-the-judge-sees))
+
 ## 2026-12-27
  ⭐ **New**
 * Scrutineer: Put sign-ups on the start list for one day at a time. **Update the start list…** opens on today's classes and updates only the ones you tick, so later days stay open for changes and classes that have danced are left alone (see [Update the start list](/manager-guide/entries-and-participants/#updateimport-participants))
