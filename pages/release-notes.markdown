@@ -11,6 +11,9 @@ child_nav_order: reversed
 # Release notes
 
 ## 2026-12-28
+ ⭐ **New**
+* Judging: Judges can sign out when they are done. Press **Hand back tablet** on the page shown after a round, and the tablet shows the judges' names for the next judge. Before, the judge stayed signed in on the tablet (see [Hand back the tablet](/manager-guide/users-and-stations/#hand-back-the-tablet))
+
  🛠️ **Improvements**
 * Scrutineer and Manager: A class can now dance without start numbers. **Problems** lists a missing number only when others in the same class have one, and in Scrutineer the overview checklist and the check before a round starts follow the same rule. Before, every participant without a number was reported (see [Classes without start numbers](/manager-guide/start-numbers/#classes-without-start-numbers))
 
