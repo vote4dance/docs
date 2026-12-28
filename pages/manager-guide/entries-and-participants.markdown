@@ -45,7 +45,10 @@ Every sign-up is on the **Sign-ups** tab with a status. Only **Approved** sign-u
 1. Open the **Sign-ups** tab and keep the switch on **List**.
 2. Type in **Name, class or organization**. You can type several words in any order, such as a last name and a class, and leave out accents: only sign-ups with all the words are shown. Or choose in **All classes**, **All price groups** or **All organizations**.
 3. Press one of the chips above the list to see only those sign-ups. Each chip says how many it holds. One chip works at a time; press **All** to see everything again.
-4. Press a column heading, such as **Competitor** or **Signed up**, to sort. Without sorting, the newest sign-up is first.
+4. Press a column heading, such as **Competitor** or **Signed up**, to sort. On a phone there are no headings: choose under **Sort**, above the list, instead. Without sorting, the newest sign-up is first.
+
+   ![The Sign-ups tab on a phone: the search and filters, the chips, Sort, and each sign-up with its class, price group, status and what was paid](/assets/images/registration/registration-sign-ups-phone.png)
+
 5. Below the list, choose how many sign-ups a page shows: **12**, **50**, **100**, **500** or **1000 / page**. Choose 1000 to see a whole class, or a whole event, on one page. Your browser remembers the choice. The numbers next to it go to another page.
 
 ![Below the list: 1–12 of 706, newest first, the page numbers and 12 / page](/assets/images/registration/registration-sign-ups-pages.png)

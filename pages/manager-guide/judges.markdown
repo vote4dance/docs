@@ -203,7 +203,7 @@ Every invitation also contains the [demo link](#demo). The email comes from the 
 
 There is no shared judge PIN. Each judge sets their own four-digit PIN on their own device the first time they open the Judging app. The app asks for it again when they come back, and locks itself after 10 minutes without use or with the screen hidden.
 
-Closing the app or restarting the device does not sign the judge out. The Judging app opens on **Judge screen locked** again, and the PIN is all the judge needs. A tablet you handed out goes back to the Judging app by itself; see [When a judge tablet restarts](/manager-guide/users-and-stations/#when-a-judge-tablet-restarts).
+Closing the app or restarting the device does not sign the judge out. To sign out, the judge presses **Hand back tablet** between rounds; see [Hand back the tablet](/manager-guide/users-and-stations/#hand-back-the-tablet). The Judging app opens on **Judge screen locked** again, and the PIN is all the judge needs. A tablet you handed out goes back to the Judging app by itself; see [When a judge tablet restarts](/manager-guide/users-and-stations/#when-a-judge-tablet-restarts).
 
 While the app checks the PIN, **Checking PIN…** shows under the boxes. A tablet that has been asleep sometimes wakes up without a working connection. The app then says "The server did not answer. Check the network and enter your PIN again." within a few seconds. The judge waits a moment for the tablet to reconnect and enters the PIN again; it was not wrong. A wrong PIN says "Incorrect PIN. Please try again." instead.
 
@@ -297,7 +297,24 @@ A panel with scores keeps its judges so that marks are not given by a panel that
 3. They see the rounds that are open for judging and that their panel judges. With nothing to judge, the screen says "Great job! Waiting for a round..." and shows their next round and their schedule; see [In the Judging app](/manager-guide/judge-schedules/#in-the-judging-app).
 4. The toolbar has **Theme Light/Dark**, **Lock** (asks for the PIN again) and **Hide screen** (blanks the screen between heats).
 
+Marks are saved by themselves while the judge works. A mark made just before the judge opens another page, locks the screen or hands the tablet to another judge is saved too, for the judge who made it.
+
+If the scrutineer moves a participant to another heat, the sheet changes by itself and the marks come along. In a round that is handed in heat by heat, a heat the judge has already handed in can open again, because someone new is in it; see [Move a participant while the judges are marking](/manager-guide/live-operations/#move-a-participant-while-the-judges-are-marking).
+
 The judge's app also has the schedule and the café. At DSF competitions its menu has **Results** too: a class's results show there once every round of the class is confirmed, so judges don't see results from a class they are still judging. A [point summary](/point-summary/) that has not been run yet doesn't hold the results back.
+
+### Dancers' names
+
+The judge's sheet shows start numbers. In rounds judged with points, with buttons or with a slider, and in placement rounds, the judge can show the names too:
+
+1. Turn on **Name** above the dancers. The names show under every start number in the round, in all heats and in both **Start number** and **Ranked**.
+2. Turn it off to see only the numbers again.
+
+![A slider sheet with Name turned on: the show name with a tag, then the dancers' names](/assets/images/judges/judge-app-names.png)
+
+- Each judge chooses for themselves, one round at a time. In rounds judged with points, **Name** is off when a round opens.
+- An entry with a show name has it next to a tag, also while **Name** is off.
+- A long name is cut short on a small screen.
 
 ## The judge's own notes
 
@@ -349,6 +366,7 @@ In placement judging, **Ranked** lists the dancers from first place down, and th
 | "Already a judge in this competition" | You tried to add someone who is on the judge list already. | Nothing; find them in the list. |
 | "This judge has no email address on file." | The judge's account has no email. | Invitations cannot be sent; give the judge the link yourself. |
 | "This judge sits on a panel that already has scores, so they can't be removed from the competition." | You confirmed removing a judge whose panel has scores, on a page that had not shown the scores yet. | The judge stays on the list. Reload the page, and see [When a judge can't be removed](#when-a-judge-cant-be-removed). |
+| "A dancer you marked is no longer in this round. That mark was not saved." | The judge marked a participant who was taken out of the round at the same time. | Nothing; the other marks are kept and the judge can hand in. If the participant should be in the round, tell the scrutineer. |
 
 ## Not in this version
 
