@@ -150,6 +150,23 @@ Open **Screens & devices** and press a device's row. Its own page shows what it 
 
 **Judge tablets keep their PINs under Judges → Tablets.** The page lists each tablet there, who is on it, whether it is online, and lets you **Reset PIN** or **Remove**. Setting a tablet up is done as described above. See [Judge tablets](/manager-guide/users-and-stations/#judge-tablets).
 
+## Make the text larger
+
+If the text is hard to read, for example on the speaker's tablet, make everything in the app larger. You can do this in **Speaker**, **Lineup**, **Check-in** and **Supervisor**.
+
+1. Open the app on the device.
+2. Press **Text size** in the menu at the top. If you don't see it, press **⋯** first.
+3. Choose **125 %**, **150 %**, **175 %** or **200 %**. The text changes at once.
+
+To go back, choose **Normal**.
+
+![Check-in with the text size set to 200 %](/assets/images/screens-and-devices/text-size-200.png)
+
+- The size is saved on that device, for that app. Other devices keep theirs, and so do the other apps on the same device.
+- In **Speaker** and **Lineup**, dancers' names and the numbers beside them grow more than the rest.
+- In **Supervisor**, the list of rounds on the right is hidden while the text is larger. The same rounds are under **Schedule**.
+- In **Check-in**, the camera picture keeps its size when you scan.
+
 ## When a device stops working
 
 **It expires.** A device works until the night after the event, following the event's dates. The device says when ("works until Sunday night") and so does its page. After that it shows its setup code again.

@@ -30,6 +30,7 @@ For the person at the check-in desk. Read it before your shift and keep it at th
 - Open the event and check that you are on the right one: its name is at the top of the screen.
 - You can look around before the day. Marking people as arrived starts working once the event is open.
 - If the organizer has set up a desk device, it is already connected and needs no password.
+- Is the text too small? Press **Text size** in the menu and choose a larger one (see [Make the text larger](/manager-guide/screens-and-devices/#make-the-text-larger)).
 - Bring the device charged, with its charger.
 - Ask your organizer who to call at the secretariat if something goes wrong, and write the name and number on this page.
 - Ask whether your desk takes payment, hands out start numbers or adds classes. If it does, read the section further down.

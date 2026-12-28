@@ -16,6 +16,7 @@ help:
   manager.event.validator.panel-seats-missing: panels-short-of-seats
   manager.event.validator.rule-breaches: participants-that-break-a-rule
   manager.event.validator.role-pair-timed-apart: lead-and-follow-timed-apart
+  manager.event.validator.role-heats-differ: lead-and-follow-heats-that-dont-match
 ---
 
 # Problems (setup checks)
@@ -80,6 +81,7 @@ A few more checks are warnings about chief judges and Jack & Jill classes:
 | Final panel should be odd | A final has an even number of judges whose marks count (trainees, observers, audience and chief judges out don't count), so even splits are possible. | **Edit panel →** and add or remove a judge. |
 | Dancer in both roles of the same contest | The same account entered as leader and as follower of one Jack & Jill. Entries without an account are skipped. | Withdraw one of the two entries. |
 | Lead and Follow timed apart | A Jack & Jill's Lead round and its Follow round are in different schedule items, or don't have one round number, so the schedule times them one after the other. See [Lead and Follow timed apart](#lead-and-follow-timed-apart). | Click **Put together**, or **Put all together**. |
+| Lead and Follow heats that don't match | A Jack & Jill's Lead round and its Follow round have different numbers of heats, different heat lengths, or dancers spread so that partners are missing before the last heats. See [Lead and Follow heats that don't match](#lead-and-follow-heats-that-dont-match). | Click **Match**, or **Match all**, once check-in is done. |
 | Rounds on autopilot can run on their own | Shown only where autopilot is available. It lists the rounds autopilot would stop at on the day, and why: a kind of round it doesn't run, no judges on the panel, a final with a number to go through, or nobody set to go through to the next round. | Fix the round with **Judges** or **Open round**, or switch autopilot off for it with **Autopilot off**. |
 
 Two notes can show under a competition as well. **Looks like a role class, but has no role** lists classes whose name says leader or follower but that have no **Class role**; **Set role: Leader** or **Set role: Follower** fixes it. **Individual finals: Runden vs. expected entries** shows, for leader and follower finals that dance together, how many Runden are planned and who sits out.
@@ -180,6 +182,32 @@ the Lead round and the Follow round are and their round numbers, or "no round nu
 
 Rounds that are closed or confirmed are left as they are. See
 [Lead and Follow share a round number](/jack-n-jill/#lead-and-follow-share-a-round-number).
+
+## Lead and Follow heats that don't match
+
+The Lead and Follow rounds of a Jack & Jill are danced together, heat 1 with heat 1. When one role
+has fewer dancers, the missing partners should all be in the last heats, so that dancers from the
+first heats have time to rest and can dance again. **Problems** warns about each pair where that is
+not so: **Lead and Follow heats that don't match**, with a line per pair that shows how many dancers
+each heat has, for example "6 / 6 / 5 per heat" for the leaders and "5 / 5 / 4 per heat" for the
+followers.
+
+![The Problems item Lead and Follow heats that don't match, with two pairs, Match on each and Match all](/assets/images/jack-n-jill/problems-heats-mismatch.png)
+
+Wait until check-in is done, so the heats are matched for the dancers who are there. Then:
+
+1. Click **Match** on a line, or **Match all** for every pair at once.
+2. Confirm. The role with more dancers keeps its heats. The other role gets as many heats, of the
+   same length, and is spread over them by start number. In the example the followers become
+   6 / 6 / 2, and three followers from the first heats dance again in heat 3.
+
+An order you arranged by hand for the role with fewer dancers is replaced. If you want to keep it,
+leave the warning: it does not stop you from starting the round.
+
+Only rounds that have not started and have dancers in both roles are listed. The line goes away when
+the heats match, and comes back if they stop matching, for example when a dancer withdraws. You can
+also match the heats on the round page, and you are asked when you start the round: see
+[The prelims](/jack-n-jill/#the-prelims).
 
 ## More rounds needed
 

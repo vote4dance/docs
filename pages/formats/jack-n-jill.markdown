@@ -312,8 +312,9 @@ The pair header shows:
 - **Which judge still has to hand in which role**, such as "Judge B has handed in the leaders, not
   the followers yet".
 - **A warning when the heats do not match.** The leaders' and the followers' heat 1 are danced
-  together, so the two rounds need as many heats, and heats of the same length. The warning
-  says what differs, and **Match the followers to the leaders** (or the other way round) fixes
+  together, so the two rounds need as many heats, and heats of the same length. When one role has
+  fewer dancers, the missing partners should be in the last heats, so dancers from the first heats
+  can dance again. The warning says what differs, and **Match the followers to the leaders** (or the other way round) fixes
   it after you confirm. The role with more dancers keeps its heats; the other role gets as many
   heats, spread over by start number, so an order you arranged by hand is replaced. The heat length
   is copied too.
@@ -324,6 +325,18 @@ The pair header shows:
   Judging and the number going through are checked for both roles too.
 
 ![The pair header when the heats do not match](/assets/images/manager-live/pair-header-heats-mismatch.png)
+
+If you start a round while the heats do not match, Scrutineer (Beta) asks first:
+
+- **Match and start** matches the heats and starts judging.
+- **Start anyway** starts judging with the heats as they are.
+- **Cancel** goes back without changing anything.
+
+![The question The heats do not match. Start anyway? with Cancel, Start anyway and Match and start](/assets/images/jack-n-jill/start-heats-mismatch.png)
+
+Autopilot does not ask and does not match the heats, so match them before you let it start the
+round. **Problems** lists every pair that does not match, and can match them all at once: see
+[Lead and Follow heats that don't match](/manager-guide/validator/#lead-and-follow-heats-that-dont-match).
 
 The buttons in the header act on both rounds at once:
 
