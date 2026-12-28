@@ -68,22 +68,32 @@ The Supervisor app does not have this button. There, add the replacement to a ne
 
 ## A judge leaves while a round is being judged
 
-Once the first scores are in, the judges of that round can't be swapped. If a judge has to leave before submitting, close the round without their marks:
+If a judge has to leave before the round is closed, you can give the seat to another judge, also when scores are in. The scores of the judges who stay are kept:
 
-1. Open the **Judges** page in **Live**. Under the round in **Next rounds** it says that scores are in, in the place where **Swap who rests** was.
-2. Press **Close without their marks…**. The round opens and asks whether to close without the judge, with their name.
-3. Confirm. The round closes with the marks of the judges who have submitted, and you go on from there as usual.
+1. Open the **Judges** page in **Live** and find the round in **Next rounds**. If the new judge is not at the event yet, press **Add judges** first.
+2. Press **Swap who rests** on the round's row.
+3. Under **Judge who rests instead**, choose the judge who leaves. Under **Resting judge who takes the seat**, choose the new one.
+4. Press **Swap**.
+5. If the judge who leaves has scores in the round, **Remove the leaving judge's marks?** opens, with how many they are. Choose **Remove marks and change** to go on. The marks can't be restored.
+
+The new judge gets the round on their tablet and marks all of it. The swap also works in a round you have set back to open.
+
+If nobody can take over, close the round without the judge's marks instead:
+
+1. Under the round in **Next rounds**, press **Close without their marks…**. The round opens and asks whether to close without the judge, with their name.
+2. Confirm. The round closes with the marks of the judges who have submitted, and you go on from there as usual.
 
 ![The reason and the button under a round that already has scores](/assets/images/judges/scores-in-close-round.png)
 
 Then choose **Judge absent** in the judge's **⋮** menu to give their coming rounds to someone else.
 
-The line under the round can also say:
+The line under the round can also say why its judges can't be swapped:
 
+- **Scores are in, so the judges can't change.** Another round with scores on the same panel is already closed or confirmed. Close the round without the judge's marks.
 - **Part of this round has scores.** Some dances or battles are judged and some are not. Choose **Judge absent** to give the rest of the round to another judge.
 - **This panel has scores from another round.** The round itself has no scores yet. Choose **Judge absent** to take the judge off it: the round then gets a panel of its own.
 
-If the first scores arrive while you are swapping, the swap is not made. A message says **Nothing was changed**, names the round and has the same button. **Replace for the rest of the day** and **Remove from this competition** name the rounds the judge has to stay on in the same way.
+If a swap can't be made, a message says **Nothing was changed**, names the round and has the same button. **Replace for the rest of the day** and **Remove from this competition** name the rounds the judge has to stay on in the same way.
 
 ## Replacing a judge who has already given marks
 
