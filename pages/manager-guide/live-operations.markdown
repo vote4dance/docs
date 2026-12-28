@@ -186,7 +186,9 @@ Do these steps for every round. The buttons are in the status card.
      **Reverse the order** or **Arrange by dragging**. Once judging of a round is closed, its
      heats can't be rearranged.
    - To move one participant, click its start number and choose another heat. A participant
-     without a start number shows its names instead; click them the same way.
+     without a start number shows its names instead; click them the same way. You can do this
+     while the judges are marking too: see
+     [Move a participant while the judges are marking](#move-a-participant-while-the-judges-are-marking).
    - Read the settings in the status card. Judges see them as soon as you start.
 3. **Press Start judging.** The judges get the round on their tablets.
 4. **Watch the judges hand in.** The **Judges** card shows each judge with **Handed in** and the
@@ -214,6 +216,27 @@ After step 7, the card also offers to start the class's next round: see
 [run sheet](#the-run-sheet) open the round at the right step. A round goes back with **Re-open
 round** in its **⋯** menu, and published results are taken offline with **Take results
 offline…** in the same menu.
+
+### Move a participant while the judges are marking
+
+You can move a participant to another heat after **Start judging**, as long as neither heat is
+marked as done. The judges don't have to reload anything.
+
+1. In the **Heats** card on the round page, click the participant's start number.
+2. Choose the other heat.
+3. If the judges hand in heat by heat, tell them about the move, so they know to look for the
+   participant in the other heat.
+
+The participant moves to the new heat on every judge's screen, and marks already given to the
+participant come along.
+
+**In a round with Lock per heat**, a judge may already have handed in the heat you move someone
+to. If the participant comes from a heat that judge has not handed in yet, the heat opens again
+for the judge, and so do the heats after it. Their marks are still there. The judge marks the
+participant who is new in the heat, presses **Submit results**, and then hands in the heats after
+it again, one at a time. A judge who had not handed in the heat has nothing extra to do.
+
+The same goes when you change the heats with **Rearrange**.
 
 ### Check where the round sends its participants
 
@@ -1095,7 +1118,7 @@ move it to another heat, take it out of the round or withdraw it.
 | A participant is missing | Press **Add participants** in the status card. It is shown while participants of the class who start in this round are not in it yet. If it is not shown, check the participant's class and first round on **Participants**. |
 | A participant withdrew | Click its start number and choose **Withdraw from the class…**. See [A dancer withdraws before the first round](#a-dancer-withdraws-before-the-first-round). |
 | A participant should not be in the round | Click its start number and choose **Remove from this round…**. It stays in the class. To remove several, use **Remove from this round…** in the round's **⋯** menu and tick them. |
-| A participant is in the wrong heat | Click its start number and choose another heat, or use **Arrange by dragging** under **Rearrange**. |
+| A participant is in the wrong heat | Click its start number and choose another heat, or use **Arrange by dragging** under **Rearrange**. If judging has started, see [Move a participant while the judges are marking](#move-a-participant-while-the-judges-are-marking). |
 | A participant is in the wrong class | Click its start number and choose **Change class**. This works for a participant that has not come from an earlier round and has no round to go on to yet. |
 | The whole round is wrong | Use **Remove from this round…** in the **⋯** menu with **Select all**, then **Add participants** for those who start in this round. Those who came from the round before are sent again from that round, as described below. |
 
