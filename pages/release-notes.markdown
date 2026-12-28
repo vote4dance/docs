@@ -27,6 +27,7 @@ child_nav_order: reversed
 * Scrutineer: In **Live**, the names of participants without a start number no longer cover the judges' marks in the **Marks** table. The column is now wide enough for the names, and a long name continues on a second line (see [Classes without start numbers](/manager-guide/start-numbers/#classes-without-start-numbers))
 * Scrutineer: **Registration** now fits a phone. Sign-ups, classes, payments and price groups show everything about a row without scrolling sideways, the tab you are on is no longer cut off, and you sort the sign-ups with **Sort** above the list. Before, status, amounts and buttons were outside the screen (see [Find a sign-up](/manager-guide/entries-and-participants/#find-a-sign-up))
 * Speaker and Lineup: The final of a Jack & Jill now has its own card, with its own round number and time. Before, it was shown inside the card of the prelims, under their number and time (see [The Lineup and Speaker apps](/jack-n-jill/#on-the-floor-the-lineup-and-speaker-apps))
+* App: When an Android phone already has a passkey for your account, saving one no longer ends with "That didn't work". Right after you sign in you see **Passkey saved**, and under **How you sign in** the app says that the device already has a passkey for the account. Comes with the next version of the app (see [If something goes wrong](/signing-in/#if-something-goes-wrong))
 
 ## 2026-12-27
  ⭐ **New**
