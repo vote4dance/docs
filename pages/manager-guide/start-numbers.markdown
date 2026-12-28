@@ -41,6 +41,16 @@ Assign start numbers after you have [put the sign-ups on the start list](/manage
 
 **Remove all numbers…** at the bottom of the dialog clears the start numbers of the class, or of the whole competition. A withdrawn entry gets no start number; if it had one, numbering takes it away.
 
+## Classes without start numbers
+
+A class can dance without start numbers, for example a battle or a class with only a few dancers. The dancers are then shown by name. What matters is that everyone in the class is alike: either all have a number, or no one has.
+
+- **No one in the event has a number:** the step **Assign start numbers** in the overview checklist is marked **Optional**. You can leave it.
+- **Some classes have numbers and others don't:** that is fine, and the step is done. It says "In each class, either everyone has a start number or no one has." Check that you didn't forget to number a class, because it is not reported.
+- **Some in a class have a number and others don't:** the step says how many are missing one, [Problems](/manager-guide/validator/) lists them, and the round warns before it starts. Give the rest a number with **Only entries without a number**, or press **Remove all numbers…** for the class.
+
+![The step Assign start numbers, marked as optional](/assets/images/start-numbers/optional-step.png)
+
 ## Printing one number again
 
 When a dancer has lost a number or it is damaged, print that one number again:
