@@ -8,6 +8,7 @@ nav_order: 2
 help:
   public.event.schedule: ""
   public.event.results.battles: battle-results-as-a-tree
+  public.event.results.share-round: share-a-round
 ---
 
 # Following the schedule
@@ -127,6 +128,35 @@ Each round shows the time it is planned to start, so you know when to be in the 
 *Finished blocks are grey and keep their green dot.*
 
 Planned times move when the competition runs ahead or behind. When the organizer has chosen not to show times, you see the block number instead.
+
+## Share a round
+
+Share who went through to the next round, or the places of a final, as a link or a picture. Anyone can
+do it, without signing in, once the round's results are published.
+
+1. Open the event's **Results** tab and choose the class.
+2. Click the share icon to the right of the round's name.
+
+   ![The share icon to the right of the round's name](/assets/images/share-round/web-button.png)
+
+3. Choose **Story** for an Instagram or Facebook story, or **Post** for the feed and for messages.
+4. When the round has alternates, turn **Show alternates** off to leave them out.
+5. Click **Copy link** to send a link, or **Download picture** to save the picture. On a phone, **Share**
+   sends the picture straight to another app.
+
+![Share round on the website](/assets/images/share-round/web-share.png)
+
+The link opens the results at that round. When you paste it in a chat or a post, it shows a picture of
+the round with the first six names:
+
+![What a link to a round looks like in a chat](/assets/images/share-round/link-preview.png){: width="600" }
+
+A round with many names takes several pictures. Use the arrows under the picture to see them all.
+
+The pictures and the link show no more than the results page does. A round where nobody goes on to
+another round, such as a qualifying round that only places dancers in a class, has no picture.
+
+In the app: see [Share a round](/get-the-app/#share-a-round).
 
 ## Battle results as a tree
 

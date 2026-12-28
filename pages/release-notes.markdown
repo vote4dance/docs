@@ -13,9 +13,14 @@ child_nav_order: reversed
 ## 2026-12-28
  ⭐ **New**
 * Judging: Judges can sign out when they are done. Press **Hand back tablet** on the page shown after a round, and the tablet shows the judges' names for the next judge. Before, the judge stayed signed in on the tablet (see [Hand back the tablet](/manager-guide/users-and-stations/#hand-back-the-tablet))
+* Public and Vote4Dance app: Share a round as a picture for Instagram, Facebook or a message: who went through, with or without the alternates, or the places of a final. Press the share icon to the right of the round's name in the results. No account is needed (see [Share a round](/spectator/following-the-schedule/#share-a-round))
+* Public: A link to a round opens the results at that round, and shows a picture with the first names when you paste it in a chat or a post (see [Share a round](/spectator/following-the-schedule/#share-a-round))
+* Vote4Dance app: See the picture of your result before you share it, and choose **Story** or **Post** so it fits where you put it. Before, the app went straight to sharing (see [Share your result from the app](/dancer/my-registration/#share-your-result-from-the-app))
+* Vote4Dance app: Send an event to a friend with **Share event** on the event's **Overview**, and open the guides with **Help** in **Settings** (see [Share an event](/get-the-app/#share-an-event))
 
  🛠️ **Improvements**
 * Scrutineer and Manager: A class can now dance without start numbers. **Problems** lists a missing number only when others in the same class have one, and in Scrutineer the overview checklist and the check before a round starts follow the same rule. Before, every participant without a number was reported (see [Classes without start numbers](/manager-guide/start-numbers/#classes-without-start-numbers))
+* Public and Vote4Dance app: The picture of your result now takes its look from the event's own picture or logo, keeps clear of the buttons Instagram and Facebook put on a story, and writes out a long event name over several lines. On the website you can now choose **Story** too (see [Sharing your result and your diploma](/dancer/my-registration/#sharing-your-result-and-your-diploma))
 
 ## 2026-12-27
  ⭐ **New**
