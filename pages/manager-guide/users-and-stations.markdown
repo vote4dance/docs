@@ -220,7 +220,25 @@ The **Tablets** tab on **Judges** also shows the event's code as a QR code and a
 
 4. The tablet says "You're now judging as" and the judge's name, and from there it is the Judging app as described under [What the judge sees](/manager-guide/judges/#what-the-judge-sees).
 
-Another judge takes the tablet over with **Switch judge** in the app's menu, their name and their PIN.
+Another judge takes the tablet over when the first one hands it back, or with **Switch judge** in the app's menu, their name and their PIN.
+
+### Hand back the tablet
+
+A judge who is done, or who gives the tablet to another judge, signs out first. Then nobody can mark in their name.
+
+1. When the judge has submitted the round and no other round is open, press **Hand back tablet** on the page with their schedule.
+
+   ![Hand back tablet on the judge's page after a round](/assets/images/judge-tablets/hand-back-overview.png)
+
+2. The tablet asks "Hand back this tablet?" Press **Sign out**, or **Stay signed in** to keep judging on it. Results already submitted are kept.
+
+   ![Hand back this tablet? with Sign out and Stay signed in](/assets/images/judge-tablets/hand-back-confirm.png)
+
+3. The tablet shows **Choose your name**. The next judge picks their name and enters their own PIN. The first judge can sign in again the same way, on any judge tablet.
+
+If the tablet says "You are still signed in: the server did not answer. Check the network and try again.", the judge has not been signed out. Press **Sign out** again when the network is back.
+
+A judge who signed in with their own account sees the same button. It signs them out of their account on that device, and they sign in with the account again to judge.
 
 ### Someone picked the wrong name
 
@@ -276,7 +294,7 @@ When the competition is over, take each judge tablet out of the event so the nex
 
 The tablet still shows on the **Tablets** tab until you **Remove** it there. If you scan the event's code on it again, it comes back under the same name, on the lock screen of the judge who last used it; another judge takes it over with **Switch judge**.
 
-Don't use **Reset this tablet** during the competition: the judge would have to scan the code and enter their PIN again. To hand the tablet to another judge, use **Switch judge** instead.
+Don't use **Reset this tablet** during the competition: the judge would have to scan the code and enter their PIN again. To hand the tablet to another judge, use [**Hand back tablet**](#hand-back-the-tablet) or **Switch judge** instead.
 
 ### Keeping track of the tablets
 

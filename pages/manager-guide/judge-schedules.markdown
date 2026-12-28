@@ -62,6 +62,8 @@ While there is nothing to judge, the Judging app shows the judge's schedule inst
 
 ![My schedule in the Judging app while waiting for a round](/assets/images/judges/judge-app-my-schedule.png)
 
+**Hand back tablet** signs the judge out, so another judge can use the tablet; see [Hand back the tablet](/manager-guide/users-and-stations/#hand-back-the-tablet).
+
 The list updates by itself when you change the schedule or the panels, or when a round closes. The times are estimates and move with the schedule.
 
 At an event over several days, the list opens at today: each earlier day is folded into one line, such as "Wednesday 28 October · 22 rounds, all done", and today's finished rounds are folded too, so the next round is in view. Press **Show** to see them again. Later days follow below, and **Coming days** lists how many classes the judge has on each of them. When the judge sits in several competitions, each class shows its competition.
