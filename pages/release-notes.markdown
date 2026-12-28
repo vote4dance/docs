@@ -13,6 +13,7 @@ child_nav_order: reversed
 ## 2026-12-28
  🛠️ **Improvements**
 * Scrutineer and Manager: A class can now dance without start numbers. **Problems** lists a missing number only when others in the same class have one, and in Scrutineer the overview checklist and the check before a round starts follow the same rule. Before, every participant without a number was reported (see [Classes without start numbers](/manager-guide/start-numbers/#classes-without-start-numbers))
+* Scrutineer: In **Live**, the names of participants without a start number no longer cover the judges' marks in the **Marks** table. The column is now wide enough for the names, and a long name continues on a second line (see [Classes without start numbers](/manager-guide/start-numbers/#classes-without-start-numbers))
 
 ## 2026-12-27
  ⭐ **New**
