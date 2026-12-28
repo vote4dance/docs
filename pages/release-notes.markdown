@@ -13,6 +13,7 @@ child_nav_order: reversed
 ## 2026-12-28
  🛠️ **Improvements**
 * Scrutineer and Manager: A class can now dance without start numbers. **Problems** lists a missing number only when others in the same class have one, and in Scrutineer the overview checklist and the check before a round starts follow the same rule. Before, every participant without a number was reported (see [Classes without start numbers](/manager-guide/start-numbers/#classes-without-start-numbers))
+* Scrutineer: When you scan a device's code with your phone, the phone now shows the same code, so you can see that you are connecting the right one when several tablets are alike. Before, it only showed the model (see [Set up a device](/manager-guide/screens-and-devices/#set-up-a-device))
 
 ## 2026-12-27
  ⭐ **New**

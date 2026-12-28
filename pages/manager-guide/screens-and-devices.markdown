@@ -52,7 +52,7 @@ Setup always starts on the device, and you approve it from the organizer's side.
    - **Scan it with your phone.** Point your phone's own camera at the QR code and open the link. Sign in to Vote4Dance on the phone if it asks.
    - **Type the code in Scrutineer.** On any computer, open Scrutineer and go to **Screens & devices**, press **Connect a device**, choose **Another device** and type the code the device shows under **Code shown on the device**.
 
-3. Choose the event and **What should this device be?** The sheet tells you what the device is, such as "iPad", so you can check it is the one in front of you. Under the choices it says what the device will be called, for example "It will be called Judge tablet 1 · iPad".
+3. Choose the event and **What should this device be?** At the top the phone shows the code of the device you scanned, with the kind of device under it, such as "iPad". Check that the device shows the same code. The device changes its code every few minutes; if it has a new one, scan that instead. Under the choices it says what the device will be called, for example "It will be called Judge tablet 1 · iPad".
 
    ![The phone sheet Connect a device with the event and the roles to choose from](/assets/images/screens-and-devices/phone-choose.png)
 
