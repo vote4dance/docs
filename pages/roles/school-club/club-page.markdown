@@ -86,7 +86,7 @@ A new result can take a little while to show.
 
 - **In Vote4Dance:** your club is in the list under **Clubs & schools** once a federation has approved it. People can search by name, short letters, town and federation, and pick a country or a dance. It is also in the list under **Organizations** on your federation's page, when the federation shows its clubs.
 - **In Google and other search engines:** the same clubs can be found there, under the club's name, town and dances.
-- **When you share the link:** the address of your page shows a picture with the club's name in chats and social media. For a new club this can take ten minutes.
+- **When you share the link:** the address of your page shows a picture with the club's name in chats and social media. For a new club this can take ten minutes. The number of wins shown with the link can be up to six hours behind, or missing the first time the link is shared.
 
 A club in **Retired**, or one no federation has approved, is not listed. Its page still opens for anyone who has the link.
 

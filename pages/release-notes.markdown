@@ -13,6 +13,7 @@ child_nav_order: reversed
 ## 2026-12-28
  🛠️ **Improvements**
 * Scrutineer and Manager: A class can now dance without start numbers. **Problems** lists a missing number only when others in the same class have one, and in Scrutineer the overview checklist and the check before a round starts follow the same rule. Before, every participant without a number was reported (see [Classes without start numbers](/manager-guide/start-numbers/#classes-without-start-numbers))
+* Public: Your club's page can be found in Google and other search engines again, and a link to it shows the club's name in chats and social media. Before, most club pages were left out of searches and their links often said only "Vote4Dance". Search engines can take some days or weeks to pick the pages up (see [Being found](/school-club/club-page/#being-found))
 
 ## 2026-12-27
  ⭐ **New**
