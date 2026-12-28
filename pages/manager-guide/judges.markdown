@@ -299,6 +299,19 @@ A panel with scores keeps its judges so that marks are not given by a panel that
 
 The judge's app also has the schedule and the café. At DSF competitions its menu has **Results** too: a class's results show there once every round of the class is confirmed, so judges don't see results from a class they are still judging. A [point summary](/point-summary/) that has not been run yet doesn't hold the results back.
 
+### Dancers' names
+
+The judge's sheet shows start numbers. In rounds judged with points, with buttons or with a slider, and in placement rounds, the judge can show the names too:
+
+1. Turn on **Name** above the dancers. The names show under every start number in the round, in all heats and in both **Start number** and **Ranked**.
+2. Turn it off to see only the numbers again.
+
+![A slider sheet with Name turned on: the show name with a tag, then the dancers' names](/assets/images/judges/judge-app-names.png)
+
+- Each judge chooses for themselves, one round at a time. In rounds judged with points, **Name** is off when a round opens.
+- An entry with a show name has it next to a tag, also while **Name** is off.
+- A long name is cut short on a small screen.
+
 ## The judge's own notes
 
 Next to each start number the Judging app has a row of small buttons. They help the judge keep track of the dancers while the round is danced. None of them counts in the result; only the mark does.
