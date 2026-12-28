@@ -130,7 +130,7 @@ Good to know:
 Switch from **List** to **By class** to see which classes are big, which are small and where someone waits.
 
 1. On the **Sign-ups** tab, press **By class**.
-2. Choose the order: **Most sign-ups**, **Name** or **Schedule order**. Press the chip **Fewer than 3 sign-ups** to find the classes you may have to merge or cancel.
+2. Choose the order: **Most sign-ups**, **Name** or **Class order**. **Class order** is the order of the classes on the **Classes** page, where you can drag a class to another place; that changes the order everywhere, also in results and for the speaker. Your choice is remembered in this browser. Press the chip **Fewer than 3 sign-ups** to find the classes you may have to merge or cancel.
 3. Read the row of the class:
    - **Approved sign-ups**: how many are in. A couple or a team counts as one; a Jack & Jill shows leaders and followers.
    - **Places**: how many of the places are taken, how many are still to approve, or **No limit**. "Never open for sign-up" means that the class is in no price group, so nobody can sign up for it.
