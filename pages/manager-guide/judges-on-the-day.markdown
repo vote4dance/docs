@@ -83,7 +83,7 @@ If nobody can take over, close the round without the judge's marks instead:
 1. Under the round in **Next rounds**, press **Close without their marks…**. The round opens and asks whether to close without the judge, with their name.
 2. Confirm. The round closes with the marks of the judges who have submitted, and you go on from there as usual.
 
-![The reason and the button under a round that already has scores](/assets/images/judges/scores-in-close-round.png)
+![Swap who rests on a round that already has scores, and Close without their marks under it](/assets/images/judges/scores-in-close-round.png)
 
 Then choose **Judge absent** in the judge's **⋮** menu to give their coming rounds to someone else.
 
