@@ -250,20 +250,44 @@ its rounds:
 ![Share result and Download diploma under a finished class](/assets/images/my-registration/share-diploma-buttons.png)
 
 - **Share result** makes a picture of your result for Instagram, Facebook or a message: your names,
-  the event, your placing and the class. In the app it opens the share sheet with the picture; on the
-  website it shows the picture with **Save image** and **Copy link**. The picture is public, just like
-  the result itself, so a parent or your club can share it from the results pages too.
+  the event, your placing and the class. The picture is public, just like the result itself, so a
+  parent or your club can share it from the results pages too.
 - **Download diploma** gives you your diploma as a PDF to keep or print, in the organizer's own
   design when the organizer has uploaded one. Only the dancers in the entry can download it, and only
   once the organizer has switched diplomas on for the event. Until then the button is not shown.
-
-![The picture Share result makes](/assets/images/my-registration/share-result.png){: width="360" }
 
 ![A diploma in the organizer's design](/assets/images/my-registration/diploma.png){: width="360" }
 
 Both show your placing only when the organizer shows placings for that round; otherwise they say the
 round you reached, such as **Semi-final**. If a result is corrected, download the diploma again: it is
 made fresh each time.
+
+### Share your result from the app
+
+1. Press **Share result** under the round.
+2. Choose **Story** for an Instagram or Facebook story, or **Post** for the feed and for messages.
+   You see the picture before you send it.
+3. Press **Share** and choose where it goes. To keep the picture on your phone, choose to save the
+   image instead.
+
+![The picture as a story and as a post](/assets/images/my-registration/share-story-post.png)
+
+The picture takes its look from the event's own picture or logo. A story is tall, and Instagram and
+Facebook put their own buttons at the top and bottom, so your result stands clear of both.
+
+The question mark at the top opens this guide.
+
+### Share your result from the website
+
+1. Press **Share result** under the round.
+2. Choose **Story** or **Post**.
+3. Press **Save image** to keep the picture, or **Copy link** to send a link to it. On a phone,
+   **Share…** sends the picture straight to another app.
+
+To share the whole round instead, see
+[Share a round](/spectator/following-the-schedule/#share-a-round).
+
+![The picture Share result makes](/assets/images/my-registration/share-result.png){: width="360" }
 
 ## Withdrawing from a class
 
