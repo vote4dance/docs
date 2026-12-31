@@ -53,7 +53,10 @@ Scrutineer:
 
 ![The dancer's classes and partner in Live](/assets/images/live-operations/search-dancer-opened.png)
 
-A group or formation is found by its team name and by any of its dancers on the start list.
+A group or formation is found by its team name and by any of its dancers on the start list. In
+**Live** you see the dancer's teammates in each class. To put another dancer in the place of one of
+them, open the **⋮** menu of the class and choose **Replace dancer…**: pick the dancer to replace
+and type the new dancer's name. Only that class changes.
 
 ## Before the first round
 

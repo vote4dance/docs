@@ -64,11 +64,13 @@ round. The list updates by itself as the judges send new warnings.
 
 1. Open **Warnings** in the Supervisor menu. The number next to it is how many warnings you have
    not seen yet on the floor you have chosen.
-2. Each row shows the start number, the dancer or couple and their club, the warning and its
+2. Each row shows the start number, the dancer, couple or team and their club, the warning and its
    reason, and which judges gave it. When several judges give the same warning, it shows once with
    all their names. Under the name you see the entry's **Original class** and each dancer's year of
    birth with the age they turn this year, for example "born 2012 (14)", so you can check an age
-   warning without looking the dancer up.
+   warning without looking the dancer up. A group or formation with more than three dancers shows
+   how many they are and the span of their years instead, for example
+   "7 dancers, born 2008–2011 (15–18)".
 3. Choose how to read the list:
    - **New** shows only the warnings you have not seen yet; **All** shows every warning.
    - **Round** groups the warnings by round, newest first, under the day and the block of the
