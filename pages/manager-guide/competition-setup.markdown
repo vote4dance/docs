@@ -518,7 +518,7 @@ Give a group or formation its team name and write down everyone who dances in it
 2. Pick the **Class** and check **Start number**.
 3. If the team is registered in Vote4Dance, find it in the search under **Dancers** and choose it. Its team name and dancers are filled in. If the team has signed up for the class, you get the dancers who dance that class. Check them, type a **Team name** if it is empty, and go to step 7.
 4. If it is not, tick **The entry has its own team name** and type the name in **Team name**.
-5. Type the first dancer's name, and the club and year of birth if you have them. Click **Add dancer** for each of the others. An entry can have up to 500 dancers. The first three each have a box of their own; from the fourth, all of them become numbered rows.
+5. Type the first dancer's name, and the club and year of birth if you have them. Click **Add dancer** for each of the others. An entry can have up to 500 dancers. The first three each have a box of their own; from the fourth, all of them become numbered rows. At the fourth dancer, **The entry has its own team name** is ticked for you if you haven't ticked it, and you have to fill in **Team name**.
 
    ![The entry has its own team name is ticked, with the team name Northern Lights and a numbered row for each of its seven dancers](/assets/images/entry-teams/team-name-and-dancers.png)
 
@@ -534,7 +534,7 @@ To change the team later, click **Edit** on its row. Correct the name or the dan
 
 Good to know:
 
-- **Give every entry of more than three dancers a team name.** Without one, the entry is called after its dancers, and only the first three names are shown.
+- **An entry with more than three dancers needs a team name.** You can't untick **The entry has its own team name** while it has more than three. An entry without a team name is called after its dancers, and there is only room for three names.
 - **You can save a team name without dancers** and add them later. Until then the team counts as one dancer.
 - **The dancers you type for a team are for you and your helpers.** Public pages show the team name, not those names.
 - **Copy to another class** at the bottom of the entry takes the team name and all the dancers along.
@@ -643,7 +643,7 @@ Further down are the downloads, and **Danger zone — reset results, delete all 
 | `Startnr` | `Startnr` | The start number. Empty means no number yet. Two participants of a class with the same number are marked **Duplicate start number**. |
 | `Plac` | `Plac` | The place. `S` means the participant has withdrawn. So does `C` in a file with English names. |
 | `Points` | `UP` | The promotion points earned at this competition. |
-| `Team name` | `Lagnamn` | The team name of a group or formation. Leave it empty for an entry that is called after its dancers. |
+| `Team name` | `Lagnamn` | The team name of a group or formation. Leave it empty for an entry that is called after its dancers. An entry with more than three dancers needs one. |
 | `Name 1`, `Name 2`, `Name 3` | `Namn 1`, `Namn 2`, `Namn 3` | The first three dancers. For more, see [Teams with more than three dancers](#teams-with-more-than-three-dancers). |
 | `Club` | `Klubb` | The club's short code. |
 | `Original class` | `Klass` | The class's short code. Used as the class when **Starting class** is empty. |
@@ -673,6 +673,7 @@ A file can hold every dancer of a group or formation. Add columns for dancer 4, 
 Only the name column is needed. The others are there if you want them.
 
 - Put the team's name in `Team name` and its dancers in the name columns, starting with `Name 1`.
+- A team with more than three dancers needs a name. If one is missing, nothing is imported, and the page lists the rows under "An entry with more than three dancers needs a team name." Write the names in the file and choose it again.
 - A file without these columns works as before.
 - The file from **Download .csv file** has `Team name` when a participant in the competition has a team name or more than three dancers, and as many dancer columns as the largest team needs.
 
