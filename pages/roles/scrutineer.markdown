@@ -103,7 +103,8 @@ them up instead of searching the start lists.
    ![The Dancers page after searching for a name, with start number, age and original class](/assets/images/scrutineer/dancers-search.png)
 3. Each entry that matches shows its start number, the dancers and their club, the class they
    dance in, their **Original class** and each dancer's year of birth with the age they turn this
-   year. A withdrawn entry is marked **Withdrawn**.
+   year. A group or formation is shown by its team name, with every dancer listed, and you find it
+   by any of them. A withdrawn entry is marked **Withdrawn**.
 4. Press an entry to see that dancer's classes and rounds day by day, with the time, the floor and
    their heats. **Back to the search** takes you back.
 

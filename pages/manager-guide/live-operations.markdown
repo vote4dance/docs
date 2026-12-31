@@ -53,7 +53,7 @@ Scrutineer:
 
 ![The dancer's classes and partner in Live](/assets/images/live-operations/search-dancer-opened.png)
 
-In a formation the search finds the names shown on the start list, up to three.
+A group or formation is found by its team name and by any of its dancers on the start list.
 
 ## Before the first round
 
