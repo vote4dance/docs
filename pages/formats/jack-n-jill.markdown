@@ -472,16 +472,16 @@ not have the same round number. See
 #### Read out who goes through
 
 Open **Results** in the Speaker app. The leader round and the follower round are listed there, each
-with who goes through. When autopilot has already published a round, it stays on the list and says
-**Already published. Press Done when you have read out who goes through.**
+with who goes through.
 
-![Results in the Speaker app: the leaders who go through, already published, with Done below](/assets/images/jack-n-jill/speaker-results-published.png)
+![Results in the Speaker app: the leaders who go through, with Done below](/assets/images/jack-n-jill/speaker-results-prelim.png)
 
 1. Read out who goes through.
-2. Press **Done**. The round leaves the list on your tablet only. The results stay published. If the
-   round was not published yet, **Done** publishes it.
+2. Press **Done**. The round is published and leaves the list on every device with the Speaker app.
 
-A published round also leaves the list when the round its dancers go on to has been danced.
+**Results** only lists rounds that are not published yet. When autopilot runs the round, it
+publishes as soon as the round is confirmed, so the round is not listed. Open the round under
+**Schedule** instead: who goes through is under **Results** on its page.
 
 ### Draw the couples
 
@@ -553,7 +553,6 @@ role it is.
 If the second final is confirmed while the speaker presents the first, its list comes last on the
 page. The list the speaker is reading from stays where it is.
 
-If someone publishes a final from Manager, it stays in **Results** and says **Already published.
-Press Done when you have presented the places.** **Done** takes it off that device only. A final
-that was published before the speaker opened the app is not in **Results**. Find it under
-**Schedule** instead.
+Let the speaker publish the finals with **Done**. If someone publishes a final from Manager, it
+leaves **Results** at once on every device, also while the speaker is presenting it. The speaker
+then finds it under **Schedule**.

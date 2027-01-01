@@ -10,6 +10,12 @@ child_nav_order: reversed
 
 # Release notes
 
+## 2027-01-01
+
+🛠️ **Improvements**
+
+* Speaker: When you press **Done** on a result, it now leaves **Results** on every device with the Speaker app. Before, a final or a Jack & Jill round could stay on the other devices until **Done** was pressed there too. A result that is published from Manager or by autopilot also leaves the list at once, and you find it under **Schedule** (see [The speaker's results](/staff/speaker/#results))
+
 ## 2026-12-29
  ⭐ **New**
 * Public and Vote4Dance app: Share a round as a picture for Instagram, Facebook or a message: who went through, with or without the alternates, or the places of a final. Press the share icon to the right of the round's name in the results. No account is needed (see [Share a round](/spectator/following-the-schedule/#share-a-round))
