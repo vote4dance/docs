@@ -19,7 +19,7 @@ child_nav_order: reversed
 * Scrutineer: A file you import or download can hold a team name and more than three dancers per entry (see [Teams with more than three dancers](/manager-guide/competition-setup/#teams-with-more-than-three-dancers))
 * Scrutineer and Supervisor: Dancer lists, dressing rooms, the rest between rounds and the search for a dancer now include every dancer of a group or formation, also when the team was added by hand or from a file (see [What Dancers and Organizations count](/manager-guide/statistics/#what-dancers-and-organizations-count))
 * Scrutineer: In **Live**, replace any one dancer of a group or formation with **Replace dancer…**. The window lists every dancer of the team, and only that class changes (see [Find a dancer](/manager-guide/live-operations/#find-a-dancer))
-* Supervisor: A warning on a group or formation with more than three dancers shows how many they are and the span of their years of birth, for example "7 dancers, born 2008–2011 (15–18)" (see [Warnings from the judges](/roles/scrutineer/#warnings-from-the-judges))
+* Supervisor: A warning on a group or formation with more than three dancers shows how many they are and the span of their years of birth, for example "7 dancers, born 2008–2011 (15–18)" (see [Warnings from the judges](/scrutineer/#warnings-from-the-judges))
 
 ## 2026-12-29
  ⭐ **New**
