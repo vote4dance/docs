@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Judges on the day
-description: What to do during the competition when a judge is ill, delayed or can't judge a class, and how to separate tied positions.
+description: Replace a judge during the competition, with or without marks, hand over the rounds of a judge who is ill or delayed, and separate tied positions.
 permalink: /manager-guide/judges-on-the-day/
 parent: Classes, rounds and judges
 nav_order: 6
@@ -9,17 +9,93 @@ help:
   manager.comp.judges.absent: a-judge-who-cant-come
   manager.comp.judges.cantJudgeClass: a-judge-who-cant-judge-one-class
   manager.comp.judges.scoresIn: a-judge-leaves-while-a-round-is-being-judged
+  manager.comp.judges.replace: replace-a-judge
 ---
 
 # Judges on the day
 
-For the organizer or scrutineer at the desk while the competition runs. This page covers a judge who is ill, delayed or has to leave, a judge who can't judge one class, replacing a judge who has already given marks, and separating competitors who share a position.
+For the organizer or scrutineer at the desk while the competition runs. This page covers replacing one judge in a round, a judge who is ill, delayed or has to leave, a judge who can't judge one class, and separating competitors who share a position.
 
-Replacing a judge is done on **Judges** in **Setup**, on the **Judges** page in **Live**, or on the **Judges** tab of the Supervisor app; ties are separated on the round. A judge who has forgotten their PIN gets a new one with [Reset PIN](/manager-guide/judges/#pin).
+| What has happened | What to do |
+|---|---|
+| Someone else judges a round, or judged it on the wrong name | [Replace a judge](#replace-a-judge) |
+| A judge is away for the rest of the day, or for a while | [Judge absent](#a-judge-who-cant-come) |
+| A judge can't judge one class | [Swap the judge out of that class](#a-judge-who-cant-judge-one-class) |
+| A judge has left and nobody can take over | [Close without their marks](#a-judge-leaves-while-a-round-is-being-judged) |
 
-The **Judges** page in **Live** is made for the day: who is signed in, each judge's next round, rest and waiting time, and **Next rounds** with who judges and who rests. Open it by typing "judges" in the search at the top and choosing **Live judges**. The **⋮** menu on a judge's row has **Judge absent**, **Replace for the rest of the day**, **Reset PIN** and **Remove from this competition**, and **Swap who rests** in **Next rounds** lets a resting judge take a seat.
+Ties are separated on the round. A judge who has forgotten their PIN gets a new one with [Reset PIN](/manager-guide/judges/#pin).
+
+The **Judges** page in **Live** is made for the day: who is signed in, each judge's next round, rest and waiting time, and **Next rounds** with who judges and who rests. Open it by typing "judges" in the search at the top and choosing **Live judges**. The **⋮** menu on a judge's row has **Judge absent**, **Reset PIN** and **Remove from this competition**, and **Replace judge…** in **Next rounds** gives a seat in that round to someone else.
 
 ![The Judges page in Live with the Next rounds list and each judge's sign-in and next round](/assets/images/judges/live-judges.png)
+
+## Replace a judge
+
+**Replace judge…** gives one judge's seat in a round to someone else. It works before the round, while it is being judged and after it is confirmed, and whether or not the judge has given marks. The other judges keep their seats and their marks.
+
+1. Open the round in **Live** and click the judge's circle, or their letter above the marks. Press **Replace judge…**. You can also start from **Judges** in the **Round settings**, or from the round's row in **Next rounds** on the **Judges** page in **Live**; you then choose the **Judge to replace** first.
+
+   ![A judge opened from the round, with the Replace judge button](/assets/images/judges/replace-judge-drawer.png)
+
+2. Under **Replaced by**, keep the judge marked **Suggested** or choose someone else. Judges who are free come first. Under **Can take the seat, but check first** are judges you can choose but should think about, with the reason: for example **Also on Panel 4 at the same time**. A judge who is already on the round, or dances in the class, can't be chosen. If the person is not in the list, press **Add a judge who is not at this event yet…**.
+
+   ![The list of judges who can take over, with the reason to check first](/assets/images/judges/replace-judge-who.png)
+
+3. If the judge has given marks, choose what happens to them:
+   - **Remove them.** The new judge gets an empty sheet and marks the round, so choose someone who has seen all the heats. Removed marks can't be restored.
+   - **Move them.** For when the new judge is the one who gave the marks. See [Someone judged on another judge's name](#someone-judged-on-another-judges-name).
+4. Under **Which rounds**, choose **This round only** or **This round and the later rounds** of the class.
+5. Read the note at the bottom and press the button. It says what it does, for example **Remove marks and replace**.
+
+![Replacing a judge who has given marks](/assets/images/judges/replace-judge-with-marks.png)
+
+If other rounds use the same panel, they keep the judge. Your round gets a copy of the panel, named after it with **(substitute)** at the end.
+
+The round then says who replaced whom, and when. The new judge gets the round on their tablet by itself, with a line saying who they take over from.
+
+![The round after the change, with the line about who replaced whom](/assets/images/judges/replace-judge-after.png)
+
+The judge who was replaced gets a message too, and doesn't need to do anything. If their tablet was offline while they marked, it says **Your marks were not saved** when it is back.
+
+![The message on the tablet of the judge who was replaced](/assets/images/judges/replace-judge-tablet.png)
+
+### In a round of several dances
+
+When some dances are already judged, you choose **From which dance** the new judge takes over. The table shows who judges each dance:
+
+- **From Rumba on** (with the name of your dance): the marks in the dances before count, and the new judge marks the rest.
+- **The whole round**: all the judge's marks are removed, and the new judge marks the danced dances too.
+
+![Choosing from which dance the new judge takes over](/assets/images/judges/replace-judge-dances.png)
+
+A final where the judges give places can't be split between two judges, so there the whole round changes judge.
+
+### When the round is already confirmed
+
+Removing the marks opens the round again, for the new judge only. **What happens** lists the steps before you press **Re-open and replace**:
+
+1. The results are taken offline, and the other judges' sheets stay submitted.
+2. Those already sent to the next round are taken back out. If someone already has marks in the next round, they stay there instead.
+3. The new judge marks the round and submits.
+4. You close, confirm and publish again.
+
+Dancers and followers who got a notification about the result don't get a new one. Tick **Send the result notification again when I publish** if you want them to, for example because the result has changed.
+
+![Replacing a judge in a confirmed round](/assets/images/judges/replace-judge-confirmed.png)
+
+### Someone judged on another judge's name
+
+If Greta judged on Ada's tablet, or under Ada's name, the marks are right but the name is wrong:
+
+1. Press **Replace judge…** for the judge whose name is on the marks.
+2. Under **Replaced by**, choose the person who did judge.
+3. Choose **… gave these marks. Move them**. The marks are shown under both names, so you can check them.
+4. Write a **Reason**. It is saved in the event's activity with your name and the time.
+5. Press **Move marks and replace**.
+
+Every mark and place stays the same, and a round that is confirmed or online stays so. Only the judge's letter and name change, also in the public results, and nobody is notified.
+
+![Moving the marks to the judge who gave them](/assets/images/judges/replace-judge-move-marks.png)
 
 ## A judge who can't come
 
@@ -45,6 +121,13 @@ A panel that already has scores keeps the judge; the dialog lists those panels. 
 
 Rounds with scores in and rounds already closed are left as they are, and the panels you have set up are not changed: the rounds get a panel of their own, as with [a judge who can't judge one class](#a-judge-who-cant-judge-one-class).
 
+**Rest of today**, in **Live**, for a judge who has gone home:
+
+1. The dialog lists the judge's panels for the rest of the day and who takes each seat under **Goes to**.
+2. Press **Replace**. The seats change straight away.
+
+A panel that already has scores from any round keeps the judge. If the list is empty or too short, use **This round on** instead: it gives the coming rounds a panel of their own.
+
 ## A judge who can't judge one class
 
 {% include video.html key="manager-swap-judge" %}
@@ -68,34 +151,21 @@ The Supervisor app does not have this button. There, add the replacement to a ne
 
 ## A judge leaves while a round is being judged
 
-If a judge has to leave before the round is closed, you can give the seat to another judge, also when scores are in. The scores of the judges who stay are kept:
-
-1. Open the **Judges** page in **Live** and find the round in **Next rounds**. If the new judge is not at the event yet, press **Add judges** first.
-2. Press **Swap who rests** on the round's row.
-3. Under **Judge who rests instead**, choose the judge who leaves. Under **Resting judge who takes the seat**, choose the new one.
-4. Press **Swap**.
-5. If the judge who leaves has scores in the round, **Remove the leaving judge's marks?** opens, with how many they are. Choose **Remove marks and change** to go on. The marks can't be restored.
-
-The new judge gets the round on their tablet and marks all of it. The swap also works in a round you have set back to open.
+If someone else can take over, use [Replace a judge](#replace-a-judge). The marks of the judges who stay are kept.
 
 If nobody can take over, close the round without the judge's marks instead:
 
-1. Under the round in **Next rounds**, press **Close without their marks…**. The round opens and asks whether to close without the judge, with their name.
-2. Confirm. The round closes with the marks of the judges who have submitted, and you go on from there as usual.
+1. Open the judge on the round and press **Replace judge…**.
+2. Press **Close without their marks…** at the bottom of the dialog. It is there until the judge has submitted.
+3. Confirm. The round closes with the marks of the judges who have submitted, and you go on from there as usual.
 
-![Swap who rests on a round that already has scores, and Close without their marks under it](/assets/images/judges/scores-in-close-round.png)
+Then choose **Judge absent** in the judge's **⋮** menu on the **Judges** page in **Live** to give their coming rounds to someone else.
 
-Then choose **Judge absent** in the judge's **⋮** menu to give their coming rounds to someone else.
-
-The line under the round can also say why its judges can't be swapped:
-
-- **Scores are in, so the judges can't change.** Another round with scores on the same panel is already closed or confirmed. Close the round without the judge's marks.
-- **Part of this round has scores.** Some dances or battles are judged and some are not. Choose **Judge absent** to give the rest of the round to another judge.
-- **This panel has scores from another round.** The round itself has no scores yet. Choose **Judge absent** to take the judge off it: the round then gets a panel of its own.
-
-If a swap can't be made, a message says **Nothing was changed**, names the round and has the same button. **Replace for the rest of the day** and **Remove from this competition** name the rounds the judge has to stay on in the same way.
+**Judge absent** and **Remove from this competition** name the rounds the judge has to stay on because there are scores. Use **Replace judge…** on those rounds.
 
 ## Replacing a judge who has already given marks
+
+To give one judge's seat to someone else, use [Replace a judge](#replace-a-judge). This section is for giving a round a whole other panel.
 
 Once a round of the class has started, the class's own **Judging panel** is greyed out, and a panel with scores keeps its seats. What you can still change is the panel of each round, in the **Rounds** column of the **Classes** tab; see [Round override](/manager-guide/judge-panels/#round-override). When the change means that a judge who has already given marks leaves the round, Vote4Dance asks first:
 
@@ -150,7 +220,7 @@ Which chief judge type to use depends on the rules:
 
 | Message | Cause | What to do |
 |---|---|---|
-| "Cannot change panel with results" | The change would take a judge who has given marks out of a round. | Change the round's panel on the **Classes** tab, where you are asked about the marks first; see [Replacing a judge who has already given marks](#replacing-a-judge-who-has-already-given-marks). |
+| "Cannot change panel with results" | The change would take a judge who has given marks out of a round. | Change the round's panel on the **Classes** tab, where you are asked about the marks first; see [Replacing a judge who has already given marks](#replacing-a-judge-who-has-already-given-marks). To change one judge only, use [Replace a judge](#replace-a-judge). |
 | "A panel already has scores, so its seats can't change." | The panel has marks. | Give the remaining rounds their own panel on the **Classes** tab. |
 | "Assign a judging panel to this class or round before starting judging." | The class has no panel and the round no override. | Choose a panel on the [Classes](/manager-guide/judge-panels/#classes) tab. |
 

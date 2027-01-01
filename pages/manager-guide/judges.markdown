@@ -213,6 +213,10 @@ A judge has **one PIN for the whole event**. If they judge in several competitio
 
 If a judge forgets their PIN, choose **Reset PIN** in the **⋯** menu on their row and confirm. The PIN is cleared for every competition in the event, and the judge sets a new one: on their own device the next time they open the Judging app, on a judge tablet after picking their name again. Every judge tablet signed in as the judge goes back to the list of names, so reset between rounds if you can. Marks already saved are kept. **Reset PIN** is greyed out until the judge has set a PIN.
 
+Reset the PIN only for the same judge. If someone else is going to judge instead, [replace the judge](/manager-guide/judges-on-the-day/#replace-a-judge); otherwise their marks are saved in the first judge's name. In **Live**, the dialog has a **Replace judge…** link for this.
+
+![Reset PIN in Live, with the link to replace the judge instead](/assets/images/judges/reset-pin-replace.png)
+
 **Reset PIN** also unlocks a judge whose PIN was locked on the judge tablets after ten wrong PINs within 15 minutes. On the tablets, a locked judge shows greyed out with "PIN locked. Ask the organizer to reset it.", and the top of the **Judges** page says who it is, with a **Reset PIN** button. See [Wrong PINs](/manager-guide/users-and-stations/#wrong-pins).
 
 ## Demo
