@@ -64,7 +64,7 @@ When a round's marks are in, **Results available** pops up and **Results** in th
 1. Open **Results**. The rounds are listed **Sorted by schedule**, or **Sorted by class order**.
 2. Press **Show on** and the screen's name to put the round's result on the hall screen.
 3. In a final, press **Show** on each place, in the order you read them out. That place appears on the screen.
-4. Press **Done** when you have read it all. The round is published and leaves the list.
+4. Press **Done** when you have read it all. The round is published and leaves the list on every device with the Speaker app.
 
 <div class="staff-card-web" markdown="1">
 
@@ -83,7 +83,7 @@ A new result comes last on the page, so the list you are reading from does not m
 | A screen button is greyed out | The screen already shows that. |
 | **Judges are done** on the heat | Every judge has handed in for it. Press **Done** if it has been danced. |
 | **Judging in progress** | The judges are still marking. Wait, or call the secretariat if it takes long. |
-| **Already published** on a final | The results are online. Present it, then press **Done**. |
+| A result is not in **Results** | It is already published. Open the round under **Schedule**: its result is at the bottom of the page. |
 | **No winner has been presented in this round**, when you press **Done** on a final | You have not shown the winner yet. Cancel and press **Show** on first place, unless you mean to publish without it. |
 | A dancer is missing from the heat | That is the [Lineup](/staff/lineup/) helper's job. They can move or cancel the dancer, and so can you under the **⋮** next to the dancer. |
 | **Tie — waiting for the secretariat** in a battle | Wait: the secretariat decides the tie. |
