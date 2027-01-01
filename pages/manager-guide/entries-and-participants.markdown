@@ -190,6 +190,8 @@ In the list of dancers:
 - **Replaced by**, with a name, is a dancer who was replaced. The new dancer is tagged **Replaces** with the name of the dancer they took over from.
 - **Added** is a dancer who came in on top of the team.
 
+Everyone who dances the class comes along when you [update the start list](#updateimport-participants), however many they are. Skipped dancers are left out.
+
 ### When a team has changed after signing up
 
 A sign-up keeps the dancers the team had when it signed up. If the team has since replaced a dancer or changed its name, you can let the sign-up use the team as it is now:
@@ -671,6 +673,7 @@ Everyone who has a number keeps it, and a dancer gets the same number in all the
 #### Good to know
 
 - An entry gets the dancers' names, clubs, years of birth, federation ids and class from the sign-up.
+- A group or formation gets its team name and every dancer who dances the class.
 - For a change, only what the sign-up knows about is touched: who has checked in stays, and so does the start number unless the sign-up has one of its own.
 - Entries that you added by hand or from a file are not touched. To take one out, do it on the **Participants** page.
 - Run it as often as you like: once a day at an event of several days, and again after late approvals or cancellations. The chips **Not on the start list** and **Differs from the start list** show what is left. Once a sign-up is on the start list, only event staff can change it.
@@ -689,6 +692,8 @@ What you, other event staff and the check-in desk change still reaches the start
 ### After the import
 
 1. Open **Participants** and check the start list per class. Add or correct entries by hand if needed. See [Step 3: Add participants](/manager-guide/competition-setup/#step-3-add-participants).
+   - A team with its own name shows how many dance in it, for example **7 dancers**. Point at the number, or click it, to see who they are.
+   - To correct a team's name or dancers, click **Edit** on its row. See [Add a group or formation by hand](/manager-guide/competition-setup/#add-a-group-or-formation-by-hand). If the sign-up is wrong too, correct it there: the next time you update the start list, the entry gets the sign-up's dancers again.
 2. Assign start numbers **before** the next step, if you didn't [give them straight away](#start-list-numbers). See [Start numbers](/manager-guide/start-numbers/).
 3. Put the entries in their first round with **Add participants** on the class's first round. See [Step 3: Add participants](/manager-guide/competition-setup/#step-3-add-participants).
 4. Plan the rounds on the [schedule](/manager-guide/schedule/). Entry counts, heat counts and estimated end times fill in once the entries are in rounds.

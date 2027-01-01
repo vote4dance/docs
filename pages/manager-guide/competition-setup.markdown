@@ -20,6 +20,7 @@ help:
   manager.comp.classes.more-rounds-needed: more-rounds-needed
   manager.comp.teams: step-3-add-participants
   manager.comp.teams.participants-verify: verify-entries
+  manager.comp.teams.team-name: add-a-group-or-formation-by-hand
   manager.comp.data: data-transfer
 ---
 
@@ -502,12 +503,42 @@ Entries get there in one of these ways:
 
 - **From approved sign-ups.** This is the normal way. When approved sign-ups are not in **Participants** yet, the pages say how many, with **Bring in**. There is no rush: the rounds are planned for them already, so bring them in once registration has closed, before you assign start numbers. See [Entries and participants](/manager-guide/entries-and-participants/).
 - **From a file**, for a competition without online registration: the arrow next to **Add entry** has **Import a file**. See [Data transfer](#data-transfer).
-- **By hand**, for a participant who did not register. Click **Add entry**, pick the **Class**, type the names and save. In a class's list, **Add entry to this class** does the same for that class.
+- **By hand**, for a participant who did not register. Click **Add entry**, pick the **Class**, type the names and save. In a class's list, **Add entry to this class** does the same for that class. A group or formation can have its own team name and all its dancers: see [Add a group or formation by hand](#add-a-group-or-formation-by-hand).
 - **Test dancers**, in a practice event only. The arrow next to **Add entry** has **Generate test dancers**: pick the classes, how many **Entries per class** and **Dancers per entry**, and click **Create *N* entries**. See [Test run and venue rehearsal](/manager-guide/test-run/).
 
 Each participant's club shows by its full name, with its short code in brackets when the name doesn't already contain it, for example Dansstudio Shake Vzw (SHAKE). A participant with no full club name on file shows the short code instead.
 
 Do not delete participants in bulk once judging has started.
+
+### Add a group or formation by hand
+
+Give a group or formation its team name and write down everyone who dances in it. The audience and the judges see the team name. You and your helpers can look up the team by any of its dancers, and the [dancer lists](/manager-guide/statistics/#dancer-lists) and [dressing rooms](/manager-guide/statistics/#dressing-rooms) count everyone.
+
+1. On **Participants**, click **Add entry**, or **Add entry to this class** in the class's list.
+2. Pick the **Class** and check **Start number**.
+3. If the team is registered in Vote4Dance, find it in the search under **Dancers** and choose it. Its team name and dancers are filled in. If the team has signed up for the class, you get the dancers who dance that class. Check them, type a **Team name** if it is empty, and go to step 7.
+4. If it is not, tick **The entry has its own team name** and type the name in **Team name**.
+5. Type the first dancer's name, and the club and year of birth if you have them. Click **Add dancer** for each of the others. An entry can have up to 500 dancers. The first three each have a box of their own; from the fourth, all of them become numbered rows. At the fourth dancer, **The entry has its own team name** is ticked for you if you haven't ticked it, and you have to fill in **Team name**.
+
+   ![The entry has its own team name is ticked, with the team name Northern Lights and a numbered row for each of its seven dancers](/assets/images/entry-teams/team-name-and-dancers.png)
+
+6. For a dancer's **License** and **Person ID**, click **⋯** (**More**) on the dancer's row. In a box, **License** is already there, and **More** shows **Person ID**.
+7. Check **Club shown in results**. It is filled from the dancers' clubs.
+8. Click **Save**, or **Save and add another** to go on with the next team.
+
+In the class's list, the team is shown by its name with the number of dancers under it, for example **7 dancers**. Point at the number, or click it, to see who they are. The search above the list finds the team by its name and by any of its dancers.
+
+![The class's list with the team Northern Lights: 7 dancers is pointed at, and a box lists the seven names](/assets/images/entry-teams/participants-list-team.png)
+
+To change the team later, click **Edit** on its row. Correct the name or the dancers, use the arrows (**Move up** and **Move down**) to change their order and the bin (**Remove**) to take a dancer out, and click **Save changes**.
+
+Good to know:
+
+- **An entry with more than three dancers needs a team name.** You can't untick **The entry has its own team name** while it has more than three. An entry without a team name is called after its dancers, and there is only room for three names.
+- **You can save a team name without dancers** and add them later. Until then the team counts as one dancer.
+- **The dancers you type for a team are for you and your helpers.** Public pages show the team name, not those names.
+- **Copy to another class** at the bottom of the entry takes the team name and all the dancers along.
+- **A couple** doesn't need a team name. With two dancers, each has a **Role**, **Leader** or **Follower**, and the leader is named first.
 
 ### Assign start numbers
 
@@ -612,7 +643,8 @@ Further down are the downloads, and **Danger zone — reset results, delete all 
 | `Startnr` | `Startnr` | The start number. Empty means no number yet. Two participants of a class with the same number are marked **Duplicate start number**. |
 | `Plac` | `Plac` | The place. `S` means the participant has withdrawn. So does `C` in a file with English names. |
 | `Points` | `UP` | The promotion points earned at this competition. |
-| `Name 1`, `Name 2`, `Name 3` | `Namn 1`, `Namn 2`, `Namn 3` | The dancers, at most three. |
+| `Team name` | `Lagnamn` | The team name of a group or formation. Leave it empty for an entry that is called after its dancers. An entry with more than three dancers needs one. |
+| `Name 1`, `Name 2`, `Name 3` | `Namn 1`, `Namn 2`, `Namn 3` | The first three dancers. For more, see [Teams with more than three dancers](#teams-with-more-than-three-dancers). |
 | `Club` | `Klubb` | The club's short code. |
 | `Original class` | `Klass` | The class's short code. Used as the class when **Starting class** is empty. |
 | `Starting class` | `Startar i` | The short code of the class the participant starts in. A class with exactly this short code is used. If there is none, the class is created. |
@@ -625,6 +657,25 @@ Further down are the downloads, and **Danger zone — reset results, delete all 
 | `Show name` | `Shownamn` | The name of the show. |
 | `Country`, `City`, `Choreographer` | `Land`, `Stad`, `Koreograf` | **City** and **Choreographer** are cut at 128 characters. |
 | `Complete clubs` | `Fullständiga klubbnamn` | The club's full name. |
+
+#### Teams with more than three dancers
+
+A file can hold every dancer of a group or formation. Add columns for dancer 4, 5 and so on, with the number last, without skipping a number:
+
+| English name | Swedish name | What it holds |
+|---|---|---|
+| `Name 4` | `Namn 4` | The dancer's name. |
+| `Club 4` | `Klubb 4` | The dancer's club. |
+| `Year 4` | `Född 4` | The dancer's birth year. |
+| `Lic 4` | the same | The dancer's license number. |
+| `Person-ID 4` | the same | The dancer's person ID. |
+
+Only the name column is needed. The others are there if you want them.
+
+- Put the team's name in `Team name` and its dancers in the name columns, starting with `Name 1`.
+- A team with more than three dancers needs a name. If one is missing, nothing is imported, and the page lists the rows under "An entry with more than three dancers needs a team name." Write the names in the file and choose it again.
+- A file without these columns works as before.
+- The file from **Download .csv file** has `Team name` when a participant in the competition has a team name or more than three dancers, and as many dancer columns as the largest team needs.
 
 The import is refused when a participant it should add or change has no class in the competition, for example because you unticked the new classes in the preview. It then answers "Some participants are in a class that isn't in the competition. Tick the new classes in the import, or untick those participants."
 

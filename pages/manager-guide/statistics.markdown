@@ -75,7 +75,7 @@ Organizers use these numbers for insurance, fire safety, the venue or city, cate
 
 - **Dancers** is the number of **different people who dance** in the event. Someone entered in four classes is one dancer.
 - **Everyone in a group or formation counts.** A formation of 24 brings 24 dancers. The count follows the line-up the club sent for each class: a dancer the club left out of a class does not count for it, and a replacement or an added dancer does. A couple put together on the start list, such as a Jack & Jill final couple, counts its two dancers.
-- **Participants imported from a file** only have the names on the start list, at most three per entry, so a group imported from a file counts at most three dancers.
+- **Participants typed by hand or imported from a file** count every dancer written on the entry. A group with only a team name counts as one dancer, so [add its dancers](/manager-guide/competition-setup/#add-a-group-or-formation-by-hand).
 - **Coaches, team staff, judges, volunteers and spectators are not included.** Add them yourself if your insurance or venue needs the full number of people in the building.
 - **Organizations** is the number of **different clubs** these dancers dance for. **By organization** on the **Payments** tab of **Registration** can have another number of rows: it counts a club by the name the dancers typed, so a club spelled in two ways has two rows, and it has a row for dancers without one.
 
@@ -83,7 +83,7 @@ The same explanation is shown above the numbers on the **Dressing rooms** tab, u
 
 ![The Dressing rooms tab explaining what Dancers and Organizations count](/assets/images/statistics/dressing-rooms-what-counts.png)
 
-If a yellow box says **Dancer numbers may be off**, Vote4Dance could not read the registrations for you. The entries are then counted with everyone on their team, including dancers the club left out of a class, and an entry whose team is not known only counts the names on the start list. Ask the organizer for **Check-in** access to see the exact numbers; they give it under **People & access**.
+If a yellow box says **Dancer numbers may be off**, Vote4Dance could not read the registrations for you. The entries are then counted with everyone on their team, including dancers the club left out of a class, and an entry whose team is not known counts the dancers written on the start list. Ask the organizer for **Check-in** access to see the exact numbers; they give it under **People & access**.
 
 ### How it counts
 

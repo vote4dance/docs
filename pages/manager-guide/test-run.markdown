@@ -68,8 +68,8 @@ judges or participants: you add those yourself, which is part of what you are re
 4. Under **Classes**, choose the classes to fill. The window shows the made-up entries it is
    about to add, with a club and a country: 12 entries of two dancers per class to start with
    ("12 entries give a semi-final and a final"). You can change **Entries per class** to
-   between 1 and 100, and **Dancers per entry** to one, two or three. **New names** draws
-   other names.
+   between 1 and 100, and **Dancers per entry** to between 1 and 30. Entries of more than
+   three dancers get a made-up team name. **New names** draws other names.
 5. Press **Create 12 entries** (the number follows your choice). The entries are added to
    those classes.
 
