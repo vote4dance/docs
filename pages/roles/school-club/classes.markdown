@@ -13,6 +13,7 @@ help:
   public.organization.classes.teachers: add-teachers
   public.organization.classes.list: the-class-list
   public.organization.classes.payments: payments
+  public.organization.classes.payments.paid-back: pay-money-back
   public.organization.classes.check-in: check-in
   public.account.teaching: for-teachers
 ---
