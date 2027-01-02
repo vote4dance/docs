@@ -81,7 +81,11 @@ It happens by itself when all of this is true:
 - Every dancer's birth year is the same as on their account.
 - Only one earlier solo, duo or team fits.
 
+The member number those results have for you in the federation is saved on your account too, if your account has none. You see it under **My account** → **Licenses**.
+
 If anything is uncertain, for example a name that is spelled differently, nothing is added. Then use **Claim past results** on **Profile** in the app, or ask your federation.
+
+If the results name you but not the partner you register with now, they stay where they are. The cart may then ask whether the dancer in them is you, so that your member number is saved: see [Is this you in earlier results?](/dancer/registration-for-event/#is-this-you-in-earlier-results).
 
 ## When your club added your results
 
