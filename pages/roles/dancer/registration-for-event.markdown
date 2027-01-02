@@ -8,6 +8,7 @@ nav_order: 4
 help:
   public.event.registration: ""
   public.event.registration.late-entry-key: late-entry-and-discount-links
+  public.event.registration.member-number: is-this-you-in-earlier-results
 ---
 
 # Registering for an event
@@ -59,6 +60,43 @@ the total. Press **Review and pay** to open it. There you remove a class with **
 | **Which price applies?** | The organizer sells the class at more than one price. | Pick the one that is yours. See [A class with more than one price](#a-class-with-more-than-one-price). |
 | **Enter details** | The organizer wants to know something, such as the name of your show. | Fill it in and press **Add class**. A question that isn't required can be left empty. Your name and organization are asked for once. Other questions are asked for each class, with your last answer filled in where it can be used. To change an answer, press **Edit details** in the cart. |
 | **Which organization does … represent?** | The event asks for it, and the dancer is a member of more than one organization. | Choose it in the cart. It is used for all of that dancer's classes in the cart. |
+| **Is this you in earlier results?** | The federation's earlier results name a dancer like you, or like your partner, under a member number, and the account has none. | Press **Yes, that's me** if the result is yours, otherwise **No, someone else**. You can also leave it. See [Is this you in earlier results?](#is-this-you-in-earlier-results). |
+
+### Is this you in earlier results?
+
+Have you competed in this federation before, with another partner or before you had an account?
+Then its results may name you under a member number that your account doesn't have yet. When you
+add a class, the cart asks **Is this you in earlier results?** About your partner it asks with
+their name, for example **Is this Elias Berg in earlier results?**
+
+Under the question you see the latest such result: the competition and its year, the club, and
+the member number.
+
+![The cart with the two questions, each with the competition, the club and the member number, and the buttons Yes and No, someone else](/assets/images/registration/member-number-question.png){: width="434" }
+
+1. Read the line under the question. Did you dance that competition, for that club?
+2. If you did, press **Yes, that's me**, or **Yes, that's …** with your partner's first name. The
+   member number is saved on that dancer's account, and you see **Member number … saved for …**.
+3. If you didn't, or you are not sure, press **No, someone else**. Nothing is saved, and the
+   question is not asked again on this device.
+
+The number tells the federation that the dancer in the old results and you are the same person,
+so your new results and points go to you. It is the number the guide calls your
+[federation ID](/dancer/getting-a-license/#your-federation-id). Your account shows it under
+**My account** → **Licenses**.
+
+Good to know:
+
+- **You can register without answering.** The question does not stop the registration or change
+  the fee.
+- **It is only asked when the answer is likely yes.** The results are from the same federation as
+  the event, the name and the birth year are the dancer's, they name one member number only, and no
+  account has that number.
+- **Said yes to a number that isn't yours?** The dancer it was saved for opens **My account** →
+  **Licenses** and deletes the license with that number under **Your current licenses**. Or ask
+  the federation.
+- **Your results as a couple** are added by themselves when both of you are found together. See
+  [When you register and have earlier results](/dancer/creating-and-getting-a-ranking/#when-you-register-and-have-earlier-results).
 
 ### Classes that don't fit you
 
