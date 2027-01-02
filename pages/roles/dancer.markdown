@@ -34,6 +34,7 @@ Coming to watch, not to dance? See [Spectator](/spectator/).
 ## Club and license
 
 - [Joining your club](/dancer/applying-for-a-school-club/): find your club and become a member.
+- [Classes at your club](/dancer/club-classes/): sign up for weekly classes, workshops and camps, and see your next lesson.
 - [Getting a license](/dancer/getting-a-license/): which license you need, who applies for it, and applying again for a new season.
 - [Dancer self-service](/federation-licenses/dancer-self-service/): applying and paying for a license yourself.
 

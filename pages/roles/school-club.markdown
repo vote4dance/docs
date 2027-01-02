@@ -17,8 +17,9 @@ Some of these pages only apply when your club is part of a federation.
 
 - [Creating your club](/school-club/account-creation/): create the club from your own account and give other people a role, or claim the page your club already has.
 - [Your club's public page](/school-club/club-page/): add a logo and a photo, and see what visitors find there.
-- [Club admin screens](/school-club/club-admin/): each screen in turn (Permissions, Members, Competitors, Registration, Federation and Licenses) and which club role can do what.
+- [Club admin screens](/school-club/club-admin/): each screen in turn (Permissions, Members, Competitors, Registration, Classes, Federation and Licenses) and which club role can do what.
 - [How members join](/school-club/applying-for-a-school-club/): how dancers and staff find the club, and how you approve them.
+- [Weekly classes](/school-club/classes/): run the club's own classes, with a timetable, sign-up, places, payments and check-in.
 
 ## Federation and licenses
 

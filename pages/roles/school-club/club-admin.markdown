@@ -20,7 +20,7 @@ help:
 
 The club's admin screens, one by one: what each one lists, what you can do there, and which club role you need to do it.
 
-Open your club from your account, then open **Administration** in the club's sidebar. It holds **Permissions**, **Members**, **Competitors**, **Registration**, **Federation** and **Licenses**. **Administration** is only there for a club's coaches, managers and administrators. A plain member sees only **Home**.
+Open your club from your account, then open **Administration** in the club's sidebar. It holds **Permissions**, **Members**, **Competitors**, **Registration**, **Classes**, **Federation** and **Licenses**. **Administration** is only there for a club's coaches, managers and administrators. A plain member sees only **Home**.
 
 ## Roles
 
@@ -43,6 +43,7 @@ Which screens each role sees in the sidebar:
 | [Members](#members) | No | Yes | Yes | Yes |
 | [Competitors](#competitors) | No | Yes | Yes | Yes |
 | [Registration](#registration) | No | Yes | Yes | Yes |
+| [Classes](/school-club/classes/) | No | Yes, the classes they teach | Yes | Yes |
 | [Federation](#federation) | No | No | Yes | Yes |
 | [Licenses](#licenses) | No | No | Yes | Yes |
 

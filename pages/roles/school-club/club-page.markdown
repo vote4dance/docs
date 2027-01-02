@@ -58,6 +58,7 @@ Without a cover photo the page shows the short letters in large type instead, an
 |---|---|
 | Name, town, country, **Website** and the text about the club | What you fill in under **Edit organization** |
 | **Member of** *federation* | The federation that has approved the club |
+| **Classes** | The terms the club has put on the page, with a timetable and sign-up (see [Weekly classes](/school-club/classes/)) |
 | **Season** with wins, podiums, entries and competitions | The club's entries from 1 July to 30 June. Until the club has results this season, the page shows last season. |
 | **Groups on the floor** | The club's groups and formations, with their best place this season or last when it is a podium place. Click a group to open its [team page](/school-club/team-pages/). |
 | **Results** | The season's competitions with entries, podiums and wins. Click one to open the event. |
