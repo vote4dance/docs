@@ -63,6 +63,8 @@ If the card is declined or the payment timed out, tap **Try another card**: the 
 
 If this phone has not turned Tap to Pay on yet, tapping **Tap to Pay on iPhone** shows Apple's terms first, and then continues with the payment.
 
+**A ticket with a place in a class.** A ticket whose buyer chooses classes, or leader or follower, is not sold from the phone. The app says "The classes for this ticket have to be chosen, so it cannot be sold by Tap to Pay or at the desk. The buyer can buy it online." A ticket that gives one dancer a fixed place is sold one at a time: "This ticket gives one dancer a place, so only one can be sold at a time." When the class is full or closed, the phone says "Nothing was sold: a class on this ticket is full, closed or has changed. Try again, or check the classes in the shop."; only the check-in desk on the web can sell past a track's limits. See [Tracks at the desk](/manager-guide/the-door/#tracks-at-the-desk).
+
 ## Taking a card from the web till
 
 The check-in desk's till — **Sell** on the event page of the Check-in app, on a laptop or tablet — can hand a card payment to a staff member's phone:

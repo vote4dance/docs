@@ -275,6 +275,12 @@ Vote4Dance reads the dancer's level from the federation's own register, such as 
 registry, with the federation ID on the dancer's account. A dancer the rule keeps out is told
 "Denied, your *role* level is *level*", with their own role and level filled in.
 
+When the class has fewer places than dancers who want them, or leaders and followers should stay
+even, let Vote4Dance give the places in turn: choose **As places allow** for the price group, and
+set the places per role and the largest difference between the roles. See
+[As places allow](/manager-guide/registration-periods/#as-places-allow) and
+[Leaders and followers](/manager-guide/leaders-and-followers/).
+
 See [Who can enter](/manager-guide/registration-periods/#registration-rules-and-requested-information).
 For a WSDC competition, **Verify** on the participants compares each leader's and follower's
 level with the class they entered: see [Verify entries](/manager-guide/competition-setup/#verify-entries).

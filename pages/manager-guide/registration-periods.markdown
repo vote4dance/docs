@@ -11,6 +11,7 @@ help:
   manager.comp.registration.periods.early-late: early-bird-and-late-prices
   manager.comp.registration.extra-entries: a-lower-price-for-extra-entries
   manager.comp.registration.keys: late-entry-keys
+  manager.comp.registration.as-places-allow: as-places-allow
 ---
 
 # Prices and dates
@@ -321,6 +322,7 @@ Open the price group and press **Edit** beside **Payment**.
 |---|---|
 | **Directly** | With card payment, a sign-up is approved when it is paid. Otherwise it is approved as soon as it is made. |
 | **By you** | A sign-up starts as **To approve**, and you approve it. The dancer sees it as preliminary. |
+| **As places allow** | Dancers sign up without paying, and each gets a place in turn, as soon as there is one. They pay once they have the place. See [As places allow](#as-places-allow). |
 
 **Card payment needs Stripe.** If the event has no Stripe account connected, the window says so and you cannot save **By card, online**. Connect the account on the **Stripe account** card on the **Prices & dates** tab, then change the payment. A practice event takes no payments, so it has no Stripe card.
 
@@ -343,6 +345,44 @@ The cart marks these classes **Not paid by card** and shows their amount as **Pa
 - **The dancer has another ordinary class at the event that is enough:** the extra sign-up stays either way.
 
 Dancers see it before they pay: the cart marks the class **Depends on the card payment**. While the dancer is paying, the extra sign-up can have the tag **Breaks a rule**, because the ordinary class isn't there yet. You don't need to do anything about it.
+
+### As places allow
+
+Choose **As places allow** when a class has fewer places than dancers who want them, or when leaders and followers should stay even, and you do not want to approve the sign-ups one by one. Vote4Dance then gives the places itself, in the order the dancers signed up:
+
+- Dancers sign up without paying. The sign-up is **Waiting for a place**, and the dancer sees where they stand in line.
+- As soon as there is a place for the first in line, the sign-up becomes **Approved** and the dancer gets the approval e-mail. With **By card, online**, the dancer pays from then on, on their own page for the event.
+- A place is given within the places of the class, and with leaders and followers kept within the largest difference you set. How that is counted, with an example, is on [Leaders and followers](/manager-guide/leaders-and-followers/#how-places-are-given).
+
+The choice is there when **The organization signs the entries** is off.
+
+**To turn it on:**
+
+1. Open the price group and press **Edit** beside **Payment**.
+2. Under **How are sign-ups approved?**, choose **As places allow**.
+3. If classes of the price group have no places and no largest difference yet, the window asks **How many places are there?** and names them. Fill in **Places per role, in each class**, **Largest difference between leaders and followers**, or both. With **or percent**, one role may be ahead of the other by the number, or by this percent of the other role, whichever is more.
+4. Read what happens to the sign-ups that already wait (below), and press **Save**.
+
+![The Payment window with As places allow chosen, and the box How many places are there? with places per role, the largest difference and the percent filled in](/assets/images/registration/as-places-allow-choice.png){: width="520" }
+
+The numbers are saved as the price group's rules **Places in the class** and **Balance between leaders and followers**, and **Balance between leaders and followers, in percent** when you fill in a percent. Change them later under [Who can enter](#registration-rules-and-requested-information). A class with a rule of its own keeps it. Without any of these numbers, everyone who signs up gets a place at once; the price group's page then warns that the classes "have no places and no largest difference set".
+
+**When sign-ups already wait.** If dancers have signed up before you turn it on, the window shows what saving does, class by class: how many **Wait now**, how many **Get a place** and how many **Go on waiting**. The button then reads **Save and give 39 places**, with the number.
+
+![The check before saving: 39 sign-ups get a place when you save, and a table with the leaders and followers who wait now, get a place and go on waiting in each class](/assets/images/registration/as-places-allow-check.png){: width="520" }
+
+Each of those who get a place gets the approval e-mail, and can pay from then on. A place that is given is not taken back if you change the numbers later. A class that has started, or has its heats drawn, gets no places this way: the table says "Has started, or has its heats drawn: no places are given here."
+
+**When places are given.** Right after anything that can change who fits: a dancer signs up, cancels or changes class, you reject or cancel a sign-up, or you change the places or the largest difference. A dancer who signs up while there is a place has it within moments. Every ten minutes, every event is checked once more. It goes on day and night, until the class starts or its heats are drawn.
+
+**What it never does:**
+
+- It never takes a place away. If you lower the places, the class is over its number until enough dancers have left.
+- It does not touch a sign-up that you have set to another status yourself.
+- It does not approve an [extra class that depends on a card payment](#what-each-choice-means) until that payment is done.
+- It does not stop you: you can approve a sign-up yourself at any time, also past the limits. See [Approving by hand over the limit](/manager-guide/entries-and-participants/#approving-by-hand-over-the-limit).
+
+Follow the line on the **Sign-ups** tab, under **By class**: see [When the places are given automatically](/manager-guide/entries-and-participants/#when-the-places-are-given-automatically). The event's **Leaders and followers** page shows every Jack & Jill at once: see [The Leaders and followers page](/manager-guide/leaders-and-followers/#the-leaders-and-followers-page). What the dancer sees is on [When places are given in turn](/dancer/registration-for-event/#when-places-are-given-in-turn).
 
 ### When organizations sign
 
@@ -374,9 +414,9 @@ A rule limits who can sign up, for example by age or by the number of dancers. P
 ### Places for the check-in desk
 {: #places-for-the-check-in-desk }
 
-**Places** and **Largest difference between roles** are for the check-in desk. Nobody is refused because of them, and registration stays open when the places are taken. They tell the desk how many dancers a class has room for, so it can see who on the waiting list fits (see [Places and the waiting list](/manager-guide/the-door/#places-and-the-waiting-list)). Set them in the drawer, as described under [what you can check](/manager-guide/registration-rules/#what-you-can-check). For a Jack & Jill, set **Places** on the leader class and on the follower class, and the balance on the price group.
+**Places** and **Largest difference between roles** say how many dancers a class has room for. Nobody is refused because of them, and registration stays open when the places are taken. They tell the desk who on the waiting list fits (see [Places and the waiting list](/manager-guide/the-door/#places-and-the-waiting-list)), and in a price group approved [**As places allow**](#as-places-allow) they are the places that Vote4Dance gives out in turn. Set them in the drawer, as described under [what you can check](/manager-guide/registration-rules/#what-you-can-check). For a Jack & Jill, set **Places** on the leader class and on the follower class, and the balance on the price group.
 
-Places on a class replace the places on its price group. A waiting list only forms when entries are not approved at once: choose **By you** under **How are sign-ups approved?** for a price group whose classes have places. The **Sign-ups** tab then shows each class's queue under **By class**, and approves the ones that fit in one go (see [Approve up to the class limit](/manager-guide/entries-and-participants/#approve-up-to-the-class-limit)).
+Places on a class replace the places on its price group. A waiting list only forms when entries are not approved at once: choose **By you** or **As places allow** under **How are sign-ups approved?** for a price group whose classes have places. With **By you**, the **Sign-ups** tab shows each class's queue under **By class**, and approves the ones that fit in one go (see [Approve up to the class limit](/manager-guide/entries-and-participants/#approve-up-to-the-class-limit)). With **As places allow**, the places are given without you.
 
 ## What dancers are asked
 

@@ -20,6 +20,8 @@ The shop sells everything at your event that is not an entry fee: spectator tick
 
 Entry fees are not part of the shop — they stay on [Registration](/manager-guide/registration-checkin/).
 
+A pass can also give its buyer places in the weekend's classes, parties and dinners, with a waiting line and leaders and followers kept even. That is on [Tracks and places](/manager-guide/tracks/).
+
 Scanning at the door, arrivals and the Vote4Dance ID are on [At the door](/manager-guide/the-door/).
 
 ## Before you sell
@@ -40,9 +42,11 @@ The shop is part of the **Sales** app, the same app that runs the café. Only pe
    - In the old Scrutineer, go to **Audience** and press **Shop**.
    - On your event page, tap the **Sales** tile under **Functions**, then press **Shop** in the Sales app's menu.
 2. The shop opens in the Sales app. Its menu reads **Sell**, **Kitchen**, **Hand over**, **Products** and **Shop**; **Shop** is the page you are on.
-3. Pick the tab you need: **Products** or **Orders**.
+3. Pick the tab you need: **Products**, **Tracks**, **Orders** or **Settings**.
 
-![The Sales app's menu with Sell, Kitchen, Hand over, Products and Shop, above the Shop page and its Products and Orders tabs](/assets/images/shop/sales-menu.png)
+![The Sales app's menu with Sell, Kitchen, Hand over, Products and Shop, above the Shop page and its tabs Products, Tracks, Orders and Settings](/assets/images/shop/sales-menu.png)
+
+**Products** and **Orders** are described on this page. **Tracks** holds the classes, parties and dinners with a number of places, and **Settings** how dancers may wait for a place in them: see [Tracks and places](/manager-guide/tracks/).
 
 Above the product list sit two cards that belong to the day itself: **Dancer admission** and **The door**.
 
@@ -71,6 +75,7 @@ A bookmark or link to an event's shop in the old Organizer app still works: it o
 | **Group** | Products sharing a group are variants of one thing — T-shirt sizes, a meal with a vegetarian option, leader/follower passes. They fold into one row for the buyer and for you. |
 | **Zone / table**, **Size** | Labels for table seats and merch sizes. |
 | **Status** | **Draft**, **Active**, **Paused** or **Archived**. Only **Active** is on sale; **Paused** is "off sale for now" without archiving. |
+| **Places in tracks** | Which classes, parties or dinners the product gives a place in, and whether it is sold for one role. The part is in the form once the event has a track. See [Let a product give places](/manager-guide/tracks/#let-a-product-give-places). |
 | **Image** | Shown on the tickets page. The buyer sees the whole picture and opens it full size with a click or a tap, so a floor plan or a size chart can be read. Variants in a group share the first picture among them. Save the product first, then add the picture. |
 
 ![The Edit product form for a day ticket: Kind, Visibility, Name, Description, Price incl. VAT, VAT rate, Quantity, Max per order, Group, Valid on, Zone / table and Status](/assets/images/shop/product-editor.png)
@@ -168,7 +173,7 @@ Every order, online and desk, with the buyer, the items, the total and how many 
 Two actions per order:
 
 - **Resend tickets** e-mails the QR codes again, to the address on the order.
-- **Void units** cancels individual tickets so they cannot be used. It does **not** move money — refund in Stripe first, then void.
+- **Void units** cancels individual tickets so they cannot be used. It does **not** move money — refund in Stripe first, then void. A ticket that had a place in a [track](/manager-guide/tracks/) gives it up, and the place goes to the next in line.
 
 Refunds are always made in Stripe, on your own account. Vote4Dance mirrors the refunded amount back onto the order so the shop does not keep reading as fully paid.
 
@@ -251,4 +256,6 @@ If an event sells in more than one currency, the totals are shown for each curre
 
 ## Not in this version
 
-Seat maps, ticket transfers between accounts, discount codes that the buyer types in, waitlists and role-balanced passes are not built yet. To give someone a discount, send them a [product key](#product-keys). Table seats are sold as tickets with a zone label.
+Seat maps, ticket transfers between accounts and discount codes that the buyer types in are not built yet. To give someone a discount, send them a [product key](#product-keys). Table seats are sold as tickets with a zone label.
+
+A waiting line, and leaders and followers kept even, are there for products that give places in a track: see [Tracks and places](/manager-guide/tracks/). A sold-out product without tracks has no waiting line.

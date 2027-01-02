@@ -365,6 +365,40 @@ Good to know:
   your cart.
 - **If the classes are free**, the ones that wait for the organizer wait all the same.
 
+### When places are given in turn
+
+Some classes have fewer places than dancers who want them, or keep leaders and followers even, as a
+Jack & Jill often does. The organizer can then let the places be given in the order people signed
+up. You register for such a class as usual, without paying for it, and pay once you have a place.
+
+In the cart, the class is marked **Gets a place as soon as there is one**, and its amount is shown
+as **Pay once you have a place**. What you pay today is under **Pay now**, and the button has that
+amount only.
+
+![Your registration with two classes: a Jack & Jill marked Gets a place as soon as there is one, with its amount under Pay once you have a place, and a solo class to pay now](/assets/images/registration/waiting-for-a-place-cart.png){: width="360" }
+
+1. Finish the registration as usual, and pay for the other classes if there are any.
+2. You land on **My registration**. A notice says "1 entry is registered and waits for a place.
+   We'll email you when it has one.", and the class is **Waiting for a place**.
+3. Read where you stand, under the class: "Every place is taken. You are number 3 in line.", or
+   "The other role has to catch up before more are let in. You are number 5 in line for your role."
+4. When there is a place for you, you get an e-mail and the class is **Approved**. If the class
+   has a fee, **My registration** then shows what is left to pay: press **Pay now**.
+
+![My registration with a Jack & Jill that is Waiting for a place, number 5 in line for the role, and a solo class that is Approved and Paid](/assets/images/my-registration/waiting-for-a-place.png){: width="360" }
+
+Good to know:
+
+- **There is nothing to do while you wait**, and nothing to pay. The e-mail you get when you
+  register lists the class as **Waiting for a place** too.
+- **Places are given in the order people signed up.** In a class danced in roles, leaders and
+  followers each have their own order. If you are a follower and the class lacks leaders, a leader
+  who signed up after you gets a place first, and you get yours when the leaders have caught up.
+- **A place you have got is yours.** Nobody takes it back because others sign up later.
+- **To give up your turn**, press **Withdraw** on the class. If you change to another class whose
+  places are given in turn, you stand last in that line.
+- **The organizer can also let you in by hand**, for example at the check-in desk on the day.
+
 ### When some classes are not paid by card
 
 At some events you pay for some classes by card, and for others directly to the organizer, for example
@@ -421,6 +455,7 @@ The status decides whether you are in. **Only Approved counts.**
 | Status | What it means | What you do |
 |---|---|---|
 | **Preliminary** | Registered, but **not yet a participant**. Normal when the organizer approves by hand. | Wait, or pay if the event asks for payment. If it stays here close to the event, [ask the organizer](/getting-help/#reaching-the-organizer). |
+| **Waiting for a place** | Registered, and in line for a class whose places are given in turn. See [When places are given in turn](#when-places-are-given-in-turn). | Nothing. You are emailed when you have a place, and you pay then if the class has a fee. |
 | **Signed** | An optional step the organizer uses for their own bookkeeping. If your organization signs entries, it means your organization signed yours and the entry now waits for payment. | Nothing, unless **You pay once the entry is signed** is shown: then pay when it asks you to. |
 | **Waiting for the organization** | Your club or organization has to sign your entry first. See [When your organization signs your entry](#when-your-organization-signs-your-entry). | Nothing. Your entry is not paid for yet. |
 | **Declined by the organization** | Your organization did not sign the entry, so it is withdrawn. | Contact your organization. |
