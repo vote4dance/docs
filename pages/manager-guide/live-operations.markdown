@@ -1059,7 +1059,7 @@ Other cases:
   has given so far count, as if they had submitted. Scrutineer does not check that they are
   complete. **Phone problem?** in the same menu lists the other ways out.
 - **A judge has to leave.** See
-  [Replacing a judge who has already given marks](/manager-guide/judges-on-the-day/#replacing-a-judge-who-has-already-given-marks).
+  [Replace a judge](/manager-guide/judges-on-the-day/#replace-a-judge).
 - **You close judging although a judge has not submitted.** Scrutineer asks first and names the
   judge. The result then counts only the marks that were handed in. Avoid going on from here: get
   the judge to submit, or submit the judge's sheet yourself as described above, so that it is clear
@@ -1126,7 +1126,7 @@ Marks are only given in the Judging app, by the judge. So when a tablet fails:
    app on the new device and presses **Submit results**.
 3. If the judge cannot go on at all, submit the judge's sheet with the marks given so far, as
    described under [Judges not finishing](#judges-not-finishing), or replace the judge: see
-   [Replacing a judge who has already given marks](/manager-guide/judges-on-the-day/#replacing-a-judge-who-has-already-given-marks).
+   [Replace a judge](/manager-guide/judges-on-the-day/#replace-a-judge).
 
 **Phone problem?** in the judge's menu in the **Judges** card of the round page lists the same
 ways out.

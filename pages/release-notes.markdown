@@ -12,6 +12,11 @@ child_nav_order: reversed
 
 ## 2027-01-01
 
+⭐ **New**
+
+* Scrutineer: Replace one judge from the round with **Replace judge…**, before it, while it is being judged or after it is confirmed. The judge's marks can be removed, or moved to the person who gave them when someone judged on the wrong name. It can also apply to the later rounds of the class, and in a round of several dances from one dance on. It takes the place of **Swap who rests** and **Replace for the rest of the day** (see [Replace a judge](/manager-guide/judges-on-the-day/#replace-a-judge))
+* Judging: When a judge is replaced, their tablet says who judges instead, and the new judge sees who they take over from (see [Replace a judge](/manager-guide/judges-on-the-day/#replace-a-judge))
+
 🛠️ **Improvements**
 
 * Speaker: When you press **Done** on a result, it now leaves **Results** on every device with the Speaker app. Before, a final or a Jack & Jill round could stay on the other devices until **Done** was pressed there too. A result that is published from Manager or by autopilot also leaves the list at once, and you find it under **Schedule** (see [The speaker's results](/staff/speaker/#results))
