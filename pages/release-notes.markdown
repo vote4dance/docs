@@ -10,7 +10,7 @@ child_nav_order: reversed
 
 # Release notes
 
-## 2027-01-01
+## 2027-01-02
 
 ⭐ **New**
 
