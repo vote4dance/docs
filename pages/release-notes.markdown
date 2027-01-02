@@ -16,6 +16,10 @@ child_nav_order: reversed
 
 * Scrutineer: Replace one judge from the round with **Replace judge…**, before it, while it is being judged or after it is confirmed. The judge's marks can be removed, or moved to the person who gave them when someone judged on the wrong name. It can also apply to the later rounds of the class, and in a round of several dances from one dance on. It takes the place of **Swap who rests** and **Replace for the rest of the day** (see [Replace a judge](/manager-guide/judges-on-the-day/#replace-a-judge))
 * Judging: When a judge is replaced, their tablet says who judges instead, and the new judge sees who they take over from (see [Replace a judge](/manager-guide/judges-on-the-day/#replace-a-judge))
+* Public: Clubs can run their weekly classes, workshops and camps in Vote4Dance: a timetable on the club's page, sign-up with places for leaders and followers, a line when a class is full, and a list of who has paid the club. Classes are switched on club by club; write to us if your club wants it (see [Weekly classes](/school-club/classes/))
+* Public: Plan every lesson with its own day, time and room. Fill in the whole term week by week, then remove a week off or move a single lesson, and tell the dancers by e-mail when something changes (see [Plan the lessons](/school-club/classes/#plan-the-lessons))
+* Public: Teachers check dancers in on their phone at each lesson, from **My teaching** in their account (see [Check-in](/school-club/classes/#check-in))
+* Public: Sign up for a class at your club, alone or with a partner, and see your next lesson, your place in line and what is left to pay under **My classes** in your account (see [Classes at your club](/dancer/club-classes/))
 
 🛠️ **Improvements**
 
