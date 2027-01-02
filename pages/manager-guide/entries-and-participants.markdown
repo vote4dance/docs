@@ -90,9 +90,10 @@ At the bottom are **Open competitor** (the entry on the start list), **Edit…**
 | Status | Meaning | How a sign-up gets there |
 |---|---|---|
 | **To approve** | Registered, not yet accepted. Not on the start list. The dancer sees it as preliminary. | Automatic when the dancer or organization signs up in a price group where sign-ups are approved **By you**. |
+| **Waiting for a place** | Registered in a price group approved **As places allow**, and not in yet. Not on the start list. The dancer sees where they stand in line. | Automatic when the dancer signs up there. It becomes **Approved** by itself when there is a place. See [When the places are given automatically](#when-the-places-are-given-automatically). |
 | **Waiting for the organization** | The dancer's organization has not signed it yet. | Automatic where [organizations sign](#organizations-sign-their-dancers-entries). |
 | **Signed** | Where organizations sign: the organization has signed and the sign-up waits for payment. Elsewhere it is an optional step for your own bookkeeping; no email is sent for it. | When the organization signs, or by you. |
-| **Approved** | Accepted. Only approved sign-ups go onto the start list. | Automatic when the card payment is completed, when you mark an organization's signed sign-ups as paid, when the price group approves sign-ups **Directly** and nothing is paid by card, or when you or the check-in desk make the sign-up, paid or not. Otherwise by you. |
+| **Approved** | Accepted. Only approved sign-ups go onto the start list. | Automatic when the card payment is completed, when you mark an organization's signed sign-ups as paid, when the price group approves sign-ups **Directly** and nothing is paid by card, when there is a place in a price group approved **As places allow**, or when you or the check-in desk make the sign-up, paid or not. Otherwise by you. |
 | **Rejected** | Declined by the organizer. | By you. |
 | **Cancelled** | Withdrawn by the dancer or organization, or set by the organizer. The row is kept. | The dancer or organization cancels from their account, or by you. |
 | **Deleted** | Removed. Unpaid rows disappear; paid rows are kept under the **Deleted** chip. | By you. |
@@ -306,6 +307,25 @@ When you approve one sign-up yourself and it would not fit, a window "Approve �
 - it would make the difference between leaders and followers larger than allowed.
 
 Press **Approve anyway** if you want to do it regardless, for example for a dancer you have promised a place. When you have ticked several sign-ups, a window "Approve the 3 selected sign-ups?" lists which fit and which do not. Choose **Approve all 3**, or **Approve only the 2 that fit**.
+
+#### When the places are given automatically
+
+In a price group approved **As places allow**, there is nothing to press: Vote4Dance approves the sign-ups in turn, as soon as there is a place (see [As places allow](/manager-guide/registration-periods/#as-places-allow)). Open the class under **By class** to follow the line. The class has the tag **Approval: as places allow**.
+
+![A Jack & Jill whose places are given automatically: 8 of 30 leaders and 10 of 30 followers have a place, five followers wait, and each row says why](/assets/images/registration/as-places-allow-class.png)
+
+- **The bars** show, for leaders and for followers, how many are **Approved** and how many are **Waiting for a place**. The line under them says what the next one needs: "The next leader gets one at once.", "The next in line gets one when one more leader has signed up." or "The next in line gets one when a place comes free."
+- **The box** says "Places are given out automatically." and by which limits, for example "The next in line gets one when there is room and leaders and followers stay within 2 of each other, or 10% when that is more."
+- **Waiting for a place, in the order they came** is the line. **Why they wait** says what stops each one, for example **Followers would outnumber leaders by more than 2** or **No places left for leaders**.
+- **Where this is set** names the rules that give the places, and links to them.
+
+To let one dancer in yourself, press **Approve…** on their row. It works past the limits too, and the window tells you how far past first (see [Approving by hand over the limit](#approving-by-hand-over-the-limit)). Everyone else keeps their turn.
+
+A sign-up that got its place this way says "Approved automatically: there was a place" under **History** when you open it, with the time. The dancer gets the approval e-mail, as when you approve by hand.
+
+When the class has started, or has its heats drawn, the box says "No more places are given out automatically: the class has started, or has its heats drawn." Whoever still waits is yours to decide: approve them here, or take them in at the check-in desk.
+
+Where sign-ups are counted, on the **Sign-ups** tab, in the menu and on the event's overview, **Waiting for a place** is counted apart from **To approve**: the first takes care of itself, the second waits for you.
 
 ## Payments
 

@@ -31,6 +31,8 @@ Add what you want; the order sums up as you go.
 
 Your order is held for 30 minutes while you pay. If you close the page mid-payment, the order waits on the Tickets page and updates itself as soon as the payment goes through.
 
+**A pass with classes.** When a pass comes with classes, a party or a dinner, **Add** opens a window where you choose your classes and see whether there is a place for you. See [Classes with your pass](/dancer/classes-with-your-pass/).
+
 ## A link from the organizer
 
 The organizer can send you a link with a **key**. It opens a product that is not listed for everyone, such as a seat at a certain table, or gives you a discount.

@@ -36,6 +36,10 @@ You need to be signed in. Any of these takes you there:
 
   ![The event page shows that you are registered](/assets/images/my-registration/strip.png)
 
+  When you have a pass with classes, or wait for a place in one, the strip is there too. It says
+  "Your places and your turn in line", or "A place is kept for you" when one is. See
+  [Classes with your pass](/dancer/classes-with-your-pass/#see-where-you-stand).
+
 - **From the email.** The email you get after registering has a **My registration** button.
 - **From your account.** Open your name at the top right → **My account**. Under **Registration**,
   press the event. See [All your events](#all-your-events).
@@ -54,6 +58,7 @@ The card at the top tells you what is left, and counts it (**1 thing left**). It
 | **Pay as the organizer describes** | The organizer takes payment their own way, for example by bank transfer or at the desk. Their instructions are shown below. | Follow the instructions. |
 | **Payment in progress** | You have paid by card and the payment is being confirmed. | Wait a minute: the class turns **Paid** on its own. |
 | **Waiting for the organizer to approve your registration** | The organizer approves registrations by hand. | Nothing yet. If the event takes card payment, you can pay once you are approved. |
+| **Waiting for a place** | You are in line for a class whose places are given in turn. | Nothing. You are emailed when you have a place, and there is nothing to pay until then. |
 | **Your organization pays** | Your club or organization signs your entry and pays the organizer. | Nothing. |
 | **Waiting for** your club **to pay** | Your coach registered you and sent the entry to the club to pay. | Nothing. See [When your coach sent the entry to the club to pay](#when-your-coach-sent-the-entry-to-the-club-to-pay). |
 | **Contact your organization** | Your organization did not sign your entry, so it is withdrawn. | Talk to your organization. |
@@ -119,9 +124,15 @@ Sometimes your coach registers you and sends the entry to the club to pay. You a
   (**Number 123**).
 - **Its status** (**Approved**, **Preliminary**, **Waiting for the organization** and so on, see
   [What your status means](/dancer/registration-for-event/#what-your-status-means)) and whether it
-  is **Paid** or **Not paid**. **Waiting for a place** next to the status means the class has a
-  limited number of places and you have nothing left to pay: the organizer takes entries in when
-  there is room, usually at the check-in desk on the day.
+  is **Paid** or **Not paid**.
+- **Where you stand**, when the status is **Waiting for a place**: the places of the class are
+  given in turn, and the line under the status says "Every place is taken. You are number 3 in
+  line.", "The other role has to catch up before more are let in. You are number 5 in line for
+  your role." or "Your place is on its way." See
+  [When places are given in turn](/dancer/registration-for-event/#when-places-are-given-in-turn).
+  The words **Waiting for a place** beside another status, such as **Preliminary**, mean that the
+  class has a limited number of places and the organizer takes entries in when there is room,
+  usually at the check-in desk on the day.
 - **Its rounds**, once the organizer has set them up and published the schedule: the time, the
   round, and your heat and floor. Before that it says **Your dance time is announced after registration closes**.
 - **How it went**, round by round, as soon as the results are published: **Through**,
@@ -133,6 +144,10 @@ Rounds after one you did not go through from are not listed: they are not yours 
 If the event you are at started from a start list the organizer imported, instead of
 registrations in Vote4Dance, your entries are found by the Federation ID on your license, so they
 are listed here too.
+
+The classes, parties and dinners you have with a pass are listed under **My classes** as well,
+with your turn when you wait for one and the buttons to change class or role. See
+[Classes with your pass](/dancer/classes-with-your-pass/).
 
 ### When the organizer changes your entry
 
@@ -428,8 +443,9 @@ The music is not kept for ever. Vote4Dance deletes the uploaded files automatica
 
 Your account lists every event you have registered for, under **Registration**:
 
-- **Coming up**: events that have not ended yet. A tag says when something needs you:
-  **To pay**, **Awaiting approval** or **Payment in progress**.
+- **Coming up**: events that have not ended yet. A tag says when something needs you, or what
+  you wait for: **To pay**, **Awaiting approval**, **Waiting for a place** or
+  **Payment in progress**.
 - **Past**: earlier events, by year. With many events, use **Find an event** to search by name.
 
 Press an event to open its **My registration**. Paying and withdrawing happen there.
@@ -441,6 +457,10 @@ Press an event to open its **My registration**. Paying and withdrawing happen th
 In the app, open **Profile → Registrations** and tap an event. Its page has the event's name at the
 top. It shows what you still have to do, your Vote4Dance ID and **My classes**, including
 **Waiting for the organization** and **Declined by the organization** (see [When your organization signs your entry](#when-your-organization-signs-your-entry)).
+
+A class whose places are given in turn is marked **Waiting for a place**, with your number in
+line under it. The card at the top names the classes: "In line: Jack & Jill Novice. We'll email
+you when you have a place. Nothing to pay until then."
 
 Paying, adding a class and withdrawing open the website. You may need to sign in there.
 

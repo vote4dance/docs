@@ -18,6 +18,7 @@ A dancer gets **one registration email per event**, not one per class. Every ema
 | When | Who gets it | What it says |
 |---|---|---|
 | A registration is created, waiting for approval or **Approved** | Every dancer on the registered team | The registration summary, sent at once. |
+| A sign-up is made in a price group approved [**As places allow**](/manager-guide/registration-periods/#as-places-allow) | Every dancer on the registered team | The summary with the status **Waiting for a place** and the line "You are in line for a place in this class. We'll email you as soon as you have one." When Vote4Dance gives the place, the summary is sent again with the class **Approved**. |
 | An online payment is completed | Every dancer on the team | The summary, with the classes that were paid as **Approved**. The person who paid also gets the card **receipt** link, and when a club paid, a link to the **invoice** made out to the club. |
 | A manager changes the status to Approved, Rejected or Cancelled | Every dancer on the team | The summary with the change highlighted. Sent only when the manager chooses **Change and email** (see [Email dancers when you change a status](#email-dancers-when-you-change-a-status)). Changes are gathered for about a minute, so approving several classes for the same dancer sends one email. |
 | A dancer or club coach cancels a class from their registrations | Every dancer on the team | The summary with the class crossed out. If the class was paid, an **About your payment** note says that cancelling does not refund the payment and how to reach the organizer. |
@@ -32,6 +33,8 @@ Every registration email also contains:
 - a **Questions?** box: replies go to the competition's **contact email** when one is set, a link to the event info when the event has a description, and a link to the [registration guide](/dancer/registration-for-event/). Use the event description for an FAQ; it is what the email links to.
 
 Not sent: nothing goes out for **Signed**, nothing is sent when you put sign-ups on the start list, and there is no reminder before the event. A team with no linked user accounts (a name-only entry) gets no email at all. The registration code is not shown in the emails.
+
+**Places with a pass.** A dancer who waits for a place in a class, party or dinner that comes with a pass gets e-mails of their own: when the place is theirs, when one is kept for them to pay, when the time to pay has passed, and when you take a place away. See [E-mails about places](/manager-guide/tracks/#e-mails-about-places).
 
 Stripe no longer sends its own receipt for a registration paid by card, since the receipt link is in the registration email. Your connected Stripe account's own setting for emailing customers about successful payments can still send one.
 

@@ -57,8 +57,9 @@ A price group with no rules lets in anyone who fits the class. The drawer asks b
 | **Birth year** | The year of birth counts, not the age on a certain day. Same choices of who. |
 | **Age span in the team** | Years between the oldest and the youngest dancer. Counted today, the day of the sign-up, not on the day of the event. |
 | **Number of sign-ups** | A real limit: at most this many sign-ups in each class, cancelled ones not counted. Someone who is in the middle of paying holds the place for up to a day. Staff can still add more after it is full. To stop sign-ups in a class right away, [close the class](/manager-guide/entries-and-participants/#close-sign-up-for-one-class) instead. |
-| **Places in the class** | For the check-in desk. It shows the places and who on the waiting list fits, but doesn't close registration. See [Places for the check-in desk](/manager-guide/registration-periods/#places-for-the-check-in-desk). |
-| **Balance between leaders and followers** | For a Jack & Jill: how many more leaders than followers, or the other way round, check-in takes in. Doesn't close registration. |
+| **Places in the class** | How many the class has room for. It doesn't close registration. Check-in shows the places and who on the waiting list fits, and in a price group approved **As places allow**, sign-ups get these places in turn. See [Places for the check-in desk](/manager-guide/registration-periods/#places-for-the-check-in-desk). |
+| **Balance between leaders and followers** | For a Jack & Jill: how many more leaders than followers, or the other way round, are let in. Dancers are let in one at a time, so the smallest value is 1. Check-in keeps to it, and so does a price group approved [**As places allow**](/manager-guide/registration-periods/#as-places-allow). Doesn't close registration. |
+| **Balance between leaders and followers, in percent** | Goes with the balance above: one role may be ahead of the other by the number, or by this percent of the other role, whichever is more. A percent alone counts as with the number 1. See [A number, a percent, or both](/manager-guide/leaders-and-followers/#a-number-a-percent-or-both). |
 | **Competitor size** | How many dancers the competitor is: solo, couple, or another number. Dancers can [start a group](/dancer/registration-for-event/#registering-in-a-group-or-formation) themselves only in a class where this allows more than 2. |
 | **Country** | The country in the dancer's profile. A dancer without one has to fill it in. |
 | **Level** | The dancer's level with the federation. Not checked when the event has no federation. |
@@ -66,6 +67,10 @@ A price group with no rules lets in anyone who fits the class. The drawer asks b
 | **Organization** | Each dancer says which organization they represent. |
 
 The sign-up limit, the places, the balance and the organization always apply, whichever of the "or" boxes is true.
+
+A balance with both a number and a percent is listed as one rule, for example "Leaders and followers differ by at most 2, or by 10% when that is more":
+
+![The card Your rules, by price group with the rule Leaders and followers differ by at most 2, or by 10% when that is more, applying to Jack & Jill and used at check-in](/assets/images/registration-rules/balance-percent.png)
 
 ### Extra classes only
 

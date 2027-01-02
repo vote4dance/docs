@@ -115,13 +115,13 @@ When a class has a limited number of places, the desk decides on the day who on 
 
 The places come from the registration rules: the organizer sets **Places** on a price group or on a class (see [What each condition checks](/manager-guide/registration-rules/#what-you-can-check)). A class with no places set shows **No limit**. Places never close registration, so more dancers can be registered than there are places; the ones who are not approved yet are the waiting list.
 
-Who is waiting: entries that are not approved yet, or that an organization has signed but nobody has paid. They wait when you approve the sign-ups yourself (**By you** on the price group), while an entry is unpaid, or while it waits for its club to sign. An entry that is paid online, or made in a price group that approves sign-ups **Directly** without card payment, is approved at once, whatever the places.
+Who is waiting: entries that are not approved yet, or that an organization has signed but nobody has paid. They wait when you approve the sign-ups yourself (**By you** on the price group) or let Vote4Dance give the places (**As places allow**), while an entry is unpaid, or while it waits for its club to sign. An entry that is paid online, or made in a price group that approves sign-ups **Directly** without card payment, is approved at once, whatever the places.
 
 **To take dancers in:**
 
 1. Open the Check-in app for the event and press **Classes**.
 2. Press a class. It opens beside the table, or from the bottom of the screen on a phone, on the **Queue** tab. The queue is in the order the entries were registered; an entry moved here from another class counts from the move. Each entry is one line: its place in the queue (green when it fits), the dancers' names, and **Unpaid** when it is not paid yet.
-3. Read the line under the names: **Fits**, or why there is no room yet (**class full**, **role full**, **would unbalance the roles**).
+3. Read the line under the names: **Free place**, or why there is no room yet (**Full**, **Makes the roles uneven**). **Free place · 2 ahead in the queue** means there is room, and two who came earlier have not been taken in yet.
 4. Press **Take in** on an entry to approve it. **Take in the first 3** takes in everyone who fits, in queue order, one at a time.
 5. To turn an entry down, press **⋮** on its line and choose **No room**. It is set to **Rejected**, and the desk is asked first. Nothing is refunded or e-mailed from here, so tell the dancer.
 
@@ -130,6 +130,16 @@ Taking in someone who does not fit is allowed: the desk is asked first, and told
 After each **Take in** or **No room**, the buttons stay grey until the queue shows the change, so the same dancer is never taken in twice. **Take in the first 3** says how many went in once the queue shows the last of them. If someone else changes the list while you work, the app stops and says how many were taken in. If the queue does not update within a few seconds, the app says so: the change is saved, so wait a moment before the next one.
 
 The address in the browser names the class you opened, so reloading the page, or sending the link to another desk, opens the same class.
+
+### When the places are given automatically
+
+In a price group approved **As places allow**, nobody has to take dancers in: each gets a place in turn as soon as there is one, also during the event, until the class starts or its heats are drawn (see [As places allow](/manager-guide/registration-periods/#as-places-allow)). The panel of such a class says "Places are given out automatically as they come free. You can still take someone in by hand."
+
+![The panel of a Jack & Jill whose places are given automatically: the places per role, 2 more followers than leaders, the largest difference, and five followers in the queue, each marked Makes the roles uneven](/assets/images/door/class-places-automatic.png){: width="360" }
+
+*Five followers wait for a leader. The next leader who registers gets a place at once, and the first follower in the queue with them.*
+
+**Take in** still works, for the one dancer you want to let in past the line. The desk is asked first, and everyone else keeps their turn.
 
 ### Who is in a class
 
@@ -233,6 +243,37 @@ One ticket admits one person, once per day it is valid for. Whoever shows the ti
 The desk sells the same products as the shop. Press **Sell** under the box on the event page of the Check-in app. The desk can hand the ticket over immediately, e-mail a receipt, or put it straight onto a scanned person's account. The receipt e-mail has a language picker that starts on the language of the event's country, so a visitor from abroad can get theirs in English or another app language. Customers pay in cash, or by card on a staff member's iPhone with Tap to Pay on iPhone (see [Tap to Pay on iPhone](/manager-guide/tap-to-pay/)); a customer can also scan the QR on the page and buy on their own phone. See [Shop](/manager-guide/shop/).
 
 ![The Sell page at the desk: tickets, meals and merch with plus and minus buttons, the cart with its total and Paid in cash, and a QR code for a customer who buys on their own phone](/assets/images/shop/desk-sell.png)
+
+## Tracks at the desk
+
+When the event gives places in classes, parties or dinners with what it sells (see [Tracks and places](/manager-guide/tracks/)), the desk can see who has a place and who waits, and can sell a ticket past a track's limits when the organizer has said so.
+
+### Who waits for a track
+
+**Waiting**, beside **People** and **Classes** under the search box, lists the event's tracks. It is there when the event has tracks, for those who hold the check-in desk.
+
+1. Open the Check-in app for the event and press **Waiting**.
+2. Read each track's places: "Leaders 10 of 24 · Followers 12 of 24", or "47 of 150" for a track that does not count leaders and followers. The tag says **Places left**, or how many wait: "5 waiting". A track can also be marked **Closed** or **By invitation**.
+3. Press a track. Its panel shows the places per role, how far apart the roles are ("2 more followers than leaders"), and under **Queue** everyone who waits. **Stands** says where each one stands: "2 among the followers", **Has an offer** for one whose place is kept while they pay, or **In no line** for one who waits for a partner or a payment first. **Why** says what they wait for.
+
+![The Waiting view at the desk: the event's tracks with their places on the left, and the chosen track with its places per role and its queue of five followers](/assets/images/door/tracks-waiting.png)
+
+The view is for reading, so that you can answer a dancer who asks where they stand. Places are given by themselves, and the organizer moves people in the shop (see [Give, move or take away a place yourself](/manager-guide/tracks/#give-move-or-take-away-a-place-yourself)).
+
+### Selling a ticket with a place
+
+Passes are never sold at the desk, as they are kept on the buyer's account. When the event has passes on sale, the **Sell** page has the link "A pass? The customer buys it online": it shows a QR code that opens the event's Tickets page on the customer's phone. Other tickets that give a place in a track are on the **Sell** page like any other product, with two differences:
+
+- **A ticket the buyer has to choose for is marked Sold online.** When the buyer picks classes, or says whether they dance as leader or follower, the desk cannot sell it: "This ticket has choices only the buyer can make: they buy it on their own phone." The buyer opens the event's **Tickets** page and buys it there.
+- **A ticket with a fixed place is sold at the desk,** one at a time: a ticket for the Saturday party, or a class ticket sold for one role, such as "Balboa Advanced, follower".
+
+![The tickets on the Sell page: two class tickets sold for one role with plus and minus buttons, and a ticket marked Sold online that cannot be added](/assets/images/door/sold-online.png){: width="520" }
+
+When the track is full, or the sale would make the difference between leaders and followers too large, the desk is asked first: **Sell past the track’s limits?**, with the reason, for example "Balboa Advanced has 6 places for followers and 6 are taken. Selling this ticket goes over the places." Press **Sell anyway** when the organizer has said so, or **Cancel**.
+
+![The window Sell past the track's limits? at the desk: Balboa Advanced has 6 places for followers and 6 are taken, with the buttons Cancel and Sell anyway](/assets/images/door/sell-anyway.png){: width="420" }
+
+**Sell anyway** is for the check-in desk and the organizer. The café counter and its till are refused a full track. The organizer sees it on the track's page, where **How** says "Sold at the desk by …, past the places".
 
 ## Check-in on a phone
 
